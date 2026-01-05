@@ -1,6 +1,6 @@
 import { ActionableSignal, EnrichedSignal, SignalEvaluation } from "../types/fusion-core.js";
 import { promises as fs } from "fs";
-import path from "path";
+import * as path from "path";
 
 /**
  * Action Router

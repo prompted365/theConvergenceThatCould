@@ -1,0 +1,4 @@
+{"timestamp":"2026-01-05T05:40:46.461Z","severity":"high","condition":"error_rate_high","message":"Webhook error rate exceeds 5%","details":{"current_rate":1,"threshold":0.05}}
+{"timestamp":"2026-01-05T05:40:46.461Z","severity":"critical","condition":"webhook_down","message":"Webhook server appears down","details":{"uptime":0}}
+{"timestamp":"2026-01-05T05:41:46.670Z","severity":"high","condition":"error_rate_high","message":"Webhook error rate exceeds 5%","details":{"current_rate":1,"threshold":0.05}}
+{"timestamp":"2026-01-05T05:41:46.670Z","severity":"critical","condition":"webhook_down","message":"Webhook server appears down","details":{"uptime":0}}

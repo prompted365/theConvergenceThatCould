@@ -2,6 +2,7 @@ import { z } from "zod";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { MeetgeekApiService } from "../services/meetgeek-api.js";
 import { getFusionCore, getDigestGenerator } from "../fusion-core/index.js";
+import { getAuditSystem } from "../webhook/audit-system.js";
 
 export class MeetingTools {
     constructor(
@@ -331,6 +332,257 @@ export class MeetingTools {
                         content: [{
                             type: "text",
                             text: `Error generating digest: ${error instanceof Error ? error.message : 'Unknown error'}`,
+                        }],
+                    };
+                }
+            }
+        );
+
+        // Tool: Get pending audits
+        this.mcpServer.tool(
+            "getPendingAudits",
+            {
+                limit: z.number().optional().default(10)
+            },
+            async (args) => {
+                try {
+                    const auditSystem = await getAuditSystem();
+                    const pendingAudits = await auditSystem.getPendingAudits();
+
+                    // Limit results
+                    const limitedAudits = pendingAudits.slice(0, args.limit);
+
+                    // Format response
+                    const response = {
+                        pending_audits: limitedAudits.map(audit => ({
+                            signal_id: audit.signal_id,
+                            created_at: audit.created_at,
+                            wake_reason: audit.claude_wake_reason,
+                            automated_urgency: audit.automated_analysis.action_urgency,
+                            participants: audit.raw_signal?.participants || []
+                        })),
+                        total: pendingAudits.length
+                    };
+
+                    return {
+                        content: [{
+                            type: "text",
+                            text: JSON.stringify(response, null, 2)
+                        }],
+                    };
+                } catch (error) {
+                    return {
+                        content: [{
+                            type: "text",
+                            text: `Error fetching pending audits: ${error instanceof Error ? error.message : 'Unknown error'}`,
+                        }],
+                    };
+                }
+            }
+        );
+
+        // Tool: Get audit prompt
+        this.mcpServer.tool(
+            "getAuditPrompt",
+            {
+                signalId: z.string()
+            },
+            async (args) => {
+                try {
+                    const auditSystem = await getAuditSystem();
+                    const promptContent = await auditSystem.getAuditPromptContent(args.signalId);
+
+                    return {
+                        content: [{
+                            type: "text",
+                            text: promptContent
+                        }],
+                    };
+                } catch (error) {
+                    return {
+                        content: [{
+                            type: "text",
+                            text: `Error fetching audit prompt: ${error instanceof Error ? error.message : 'Unknown error'}`,
+                        }],
+                    };
+                }
+            }
+        );
+
+        // Tool: Submit audit
+        this.mcpServer.tool(
+            "submitAudit",
+            {
+                signalId: z.string(),
+                corrections: z.object({
+                    content_vectors: z.object({
+                        contains_commitment: z.boolean().optional(),
+                        contains_threat: z.boolean().optional(),
+                        contains_blocker: z.boolean().optional(),
+                        contains_resource: z.boolean().optional(),
+                        contains_timeline: z.boolean().optional(),
+                        contains_new_actor: z.boolean().optional(),
+                        contains_contradiction: z.boolean().optional()
+                    }).optional(),
+                    mission_alignment: z.object({
+                        governance_distance: z.number().optional(),
+                        enterprise_distance: z.number().optional(),
+                        defense_distance: z.number().optional(),
+                        business_distance: z.number().optional()
+                    }).optional(),
+                    actor_assessment: z.record(z.object({
+                        reliability: z.number().optional(),
+                        authority_domains: z.array(z.string()).optional(),
+                        context: z.string().optional()
+                    })).optional(),
+                    routing: z.object({
+                        urgency: z.enum(["immediate", "high", "medium", "low", "archive"]).optional(),
+                        action: z.enum(["alert", "verify", "track", "archive"]).optional(),
+                        reasoning: z.string().optional()
+                    }).optional()
+                }),
+                audit_scores: z.object({
+                    content_vectors_accuracy: z.number().min(0).max(1),
+                    mission_alignment_accuracy: z.number().min(0).max(1),
+                    actor_assessment_accuracy: z.number().min(0).max(1),
+                    pattern_prediction_accuracy: z.number().min(0).max(1),
+                    routing_accuracy: z.number().min(0).max(1)
+                }),
+                strategic_analysis: z.string(),
+                learning_feedback: z.array(z.string())
+            },
+            async (args) => {
+                try {
+                    const auditSystem = await getAuditSystem();
+
+                    // Calculate overall accuracy
+                    const scores = args.audit_scores;
+                    const overall_accuracy = (
+                        scores.content_vectors_accuracy +
+                        scores.mission_alignment_accuracy +
+                        scores.actor_assessment_accuracy +
+                        scores.pattern_prediction_accuracy +
+                        scores.routing_accuracy
+                    ) / 5;
+
+                    const accuracyScores = {
+                        ...scores,
+                        overall_accuracy
+                    };
+
+                    const corrections = {
+                        content_vectors: args.corrections.content_vectors || {},
+                        mission_alignment: args.corrections.mission_alignment || {},
+                        actor_assessment: args.corrections.actor_assessment || {},
+                        routing: args.corrections.routing || {},
+                        strategic_analysis: args.strategic_analysis,
+                        learning_feedback: args.learning_feedback
+                    };
+
+                    await auditSystem.submitAudit(args.signalId, corrections, accuracyScores);
+
+                    return {
+                        content: [{
+                            type: "text",
+                            text: JSON.stringify({
+                                status: "success",
+                                signal_id: args.signalId,
+                                overall_accuracy,
+                                message: `Audit submitted successfully. Overall accuracy: ${(overall_accuracy * 100).toFixed(1)}%`
+                            }, null, 2)
+                        }],
+                    };
+                } catch (error) {
+                    return {
+                        content: [{
+                            type: "text",
+                            text: `Error submitting audit: ${error instanceof Error ? error.message : 'Unknown error'}`,
+                        }],
+                    };
+                }
+            }
+        );
+
+        // Tool: Get audit stats
+        this.mcpServer.tool(
+            "getAuditStats",
+            {},
+            async () => {
+                try {
+                    const auditSystem = await getAuditSystem();
+                    const stats = await auditSystem.getStats();
+
+                    return {
+                        content: [{
+                            type: "text",
+                            text: JSON.stringify(stats, null, 2)
+                        }],
+                    };
+                } catch (error) {
+                    return {
+                        content: [{
+                            type: "text",
+                            text: `Error fetching audit stats: ${error instanceof Error ? error.message : 'Unknown error'}`,
+                        }],
+                    };
+                }
+            }
+        );
+
+        // Tool: Get meta-learning report
+        this.mcpServer.tool(
+            "getMetaLearningReport",
+            {
+                days: z.number().optional().default(7)
+            },
+            async (args) => {
+                try {
+                    const auditSystem = await getAuditSystem();
+                    const report = await auditSystem.generateMetaLearningReport(args.days);
+
+                    return {
+                        content: [{
+                            type: "text",
+                            text: JSON.stringify(report, null, 2)
+                        }],
+                    };
+                } catch (error) {
+                    return {
+                        content: [{
+                            type: "text",
+                            text: `Error generating meta-learning report: ${error instanceof Error ? error.message : 'Unknown error'}`,
+                        }],
+                    };
+                }
+            }
+        );
+
+        // Tool: Approve adjustments
+        this.mcpServer.tool(
+            "approveAdjustments",
+            {
+                adjustments: z.array(z.object({
+                    type: z.string(),
+                    approved: z.boolean(),
+                    modified_value: z.any().optional()
+                }))
+            },
+            async (args) => {
+                try {
+                    const auditSystem = await getAuditSystem();
+                    const result = await auditSystem.applyAdjustments(args.adjustments);
+
+                    return {
+                        content: [{
+                            type: "text",
+                            text: JSON.stringify(result, null, 2)
+                        }],
+                    };
+                } catch (error) {
+                    return {
+                        content: [{
+                            type: "text",
+                            text: `Error applying adjustments: ${error instanceof Error ? error.message : 'Unknown error'}`,
                         }],
                     };
                 }

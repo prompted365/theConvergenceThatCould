@@ -1,0 +1,2 @@
+{"timestamp":"2026-01-05T05:40:46.461Z","alert_type":"webhook_down","severity":"critical","message":"Webhook server appears down","details":{"uptime":0},"requires_immediate_attention":true}
+{"timestamp":"2026-01-05T05:41:46.670Z","alert_type":"webhook_down","severity":"critical","message":"Webhook server appears down","details":{"uptime":0},"requires_immediate_attention":true}
