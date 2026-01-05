@@ -3,7 +3,8 @@
  *
  * Unified interface for multiple GPU backends:
  * - Hosted.AI (primary, when live)
- * - Cloudflare AI Gateway (fallback/development)
+ * - Hugging Face Spaces (Real-ESRGAN 4x upscaling, free GPU)
+ * - Cloudflare AI Gateway (LLM fallback)
  *
  * Supports automatic fallback and provider toggle
  */
@@ -14,8 +15,9 @@ import {
     GpuaasError,
 } from "./types.js";
 import { CloudflareClient, getCloudflareClient } from "./cloudflare-client.js";
+import { HuggingFaceClient, getHuggingFaceClient } from "./huggingface-client.js";
 
-export type GpuProvider = "hostedai" | "cloudflare";
+export type GpuProvider = "hostedai" | "huggingface" | "cloudflare";
 
 export interface GpuProviderConfig {
     primary: GpuProvider;
@@ -26,6 +28,10 @@ export interface GpuProviderConfig {
         adminToken: string;
         userUrl: string;
         userToken?: string;
+    };
+    huggingface?: {
+        apiToken?: string;
+        defaultSpace?: string;
     };
     cloudflare?: {
         accountId: string;
@@ -109,13 +115,45 @@ class HostedAIBackend implements GpuBackend {
 }
 
 /**
- * Cloudflare Backend (fallback)
+ * Cloudflare Backend (LLM fallback)
  */
 class CloudflareBackend implements GpuBackend {
     name: GpuProvider = "cloudflare";
     private client: CloudflareClient;
 
     constructor(client: CloudflareClient) {
+        this.client = client;
+    }
+
+    async executeJob(job: GpuJobRequest): Promise<GpuJobResult> {
+        return this.client.executeInference(job);
+    }
+
+    async enhanceImage(params: {
+        imageUrl: string;
+        scaleFactor: number;
+        model?: string;
+    }): Promise<{
+        enhancedImageUrl: string;
+        processingTimeMs: number;
+        costUsd: number;
+    }> {
+        return this.client.enhanceImage(params);
+    }
+
+    async healthCheck(): Promise<{ healthy: boolean; message: string }> {
+        return this.client.healthCheck();
+    }
+}
+
+/**
+ * Hugging Face Backend (Real-ESRGAN 4x upscaling)
+ */
+class HuggingFaceBackend implements GpuBackend {
+    name: GpuProvider = "huggingface";
+    private client: HuggingFaceClient;
+
+    constructor(client: HuggingFaceClient) {
         this.client = client;
     }
 
@@ -158,7 +196,7 @@ export class GpuProviderManager {
         this.backends = new Map();
         this.currentProvider = config.primary;
         this.stats = {
-            jobs_by_provider: { hostedai: 0, cloudflare: 0 },
+            jobs_by_provider: { hostedai: 0, huggingface: 0, cloudflare: 0 },
             fallbacks: 0,
             last_health_check: null,
         };
@@ -172,6 +210,11 @@ export class GpuProviderManager {
         const hostedai = new HostedAIBackend();
         this.backends.set("hostedai", hostedai);
 
+        // Initialize Hugging Face backend (always available - free)
+        const huggingfaceClient = await getHuggingFaceClient(this.config.huggingface);
+        const huggingface = new HuggingFaceBackend(huggingfaceClient);
+        this.backends.set("huggingface", huggingface);
+
         // Initialize Cloudflare backend if configured
         if (this.config.cloudflare) {
             const cloudflareClient = await getCloudflareClient(this.config.cloudflare);
@@ -184,28 +227,59 @@ export class GpuProviderManager {
     }
 
     /**
-     * Execute job with automatic fallback
+     * Select optimal provider for job type
+     */
+    private selectProviderForJob(job: GpuJobRequest): GpuProvider {
+        // Image processing: prefer HuggingFace (Real-ESRGAN)
+        if (job.job_type === "image_processing") {
+            if (this.currentProvider === "hostedai") {
+                return "hostedai"; // Custom GPU takes priority when live
+            }
+            if (this.backends.has("huggingface")) {
+                return "huggingface"; // Free Real-ESRGAN
+            }
+        }
+
+        // LLM inference: prefer Cloudflare or HostedAI
+        if (job.job_type === "inference") {
+            if (this.currentProvider === "cloudflare" || this.currentProvider === "hostedai") {
+                return this.currentProvider;
+            }
+            if (this.backends.has("cloudflare")) {
+                return "cloudflare";
+            }
+        }
+
+        // Default: use current provider
+        return this.currentProvider;
+    }
+
+    /**
+     * Execute job with automatic fallback and smart provider selection
      */
     async executeJob(job: GpuJobRequest): Promise<GpuJobResult & { provider: GpuProvider }> {
-        const primaryBackend = this.backends.get(this.currentProvider);
+        // Smart provider selection based on job type
+        const optimalProvider = this.selectProviderForJob(job);
+        const primaryBackend = this.backends.get(optimalProvider);
+
         if (!primaryBackend) {
             throw new GpuaasError(
-                `Provider ${this.currentProvider} not initialized`,
+                `Provider ${optimalProvider} not initialized`,
                 "PROVIDER_NOT_FOUND"
             );
         }
 
         try {
-            // Try primary provider
+            // Try optimal provider
             const result = await primaryBackend.executeJob(job);
-            this.stats.jobs_by_provider[this.currentProvider]++;
+            this.stats.jobs_by_provider[optimalProvider]++;
 
             return {
                 ...result,
-                provider: this.currentProvider,
+                provider: optimalProvider,
             };
         } catch (error: any) {
-            console.error(`Primary provider ${this.currentProvider} failed:`, error.message);
+            console.error(`Provider ${optimalProvider} failed:`, error.message);
 
             // Try fallback if enabled
             if (this.config.enableFallback && this.config.fallback) {
@@ -236,7 +310,8 @@ export class GpuProviderManager {
     }
 
     /**
-     * Enhance image with automatic fallback
+     * Enhance image with automatic fallback and smart provider selection
+     * Priority: hostedai (custom GPU) -> huggingface (Real-ESRGAN 4x) -> cloudflare (Stable Diffusion)
      */
     async enhanceImage(params: {
         imageUrl: string;
@@ -248,24 +323,30 @@ export class GpuProviderManager {
         costUsd: number;
         provider: GpuProvider;
     }> {
-        const primaryBackend = this.backends.get(this.currentProvider);
+        // Smart provider selection: prefer HuggingFace for Real-ESRGAN
+        let optimalProvider = this.currentProvider;
+        if (this.currentProvider !== "hostedai" && this.backends.has("huggingface")) {
+            optimalProvider = "huggingface"; // Free Real-ESRGAN 4x
+        }
+
+        const primaryBackend = this.backends.get(optimalProvider);
         if (!primaryBackend) {
             throw new GpuaasError(
-                `Provider ${this.currentProvider} not initialized`,
+                `Provider ${optimalProvider} not initialized`,
                 "PROVIDER_NOT_FOUND"
             );
         }
 
         try {
-            // Try primary provider
+            // Try optimal provider
             const result = await primaryBackend.enhanceImage(params);
 
             return {
                 ...result,
-                provider: this.currentProvider,
+                provider: optimalProvider,
             };
         } catch (error: any) {
-            console.error(`Primary provider ${this.currentProvider} failed:`, error.message);
+            console.error(`Provider ${optimalProvider} failed:`, error.message);
 
             // Try fallback if enabled
             if (this.config.enableFallback && this.config.fallback) {
@@ -375,14 +456,29 @@ export async function getProviderManager(config?: GpuProviderConfig): Promise<Gp
 
     if (!providerManagerInstance) {
         // Load from environment
-        const primary = (process.env.GPU_PROVIDER || "cloudflare") as GpuProvider;
+        const primary = (process.env.GPU_PROVIDER || "huggingface") as GpuProvider;
         const enableFallback = process.env.GPU_ENABLE_FALLBACK !== "false";
-        const fallback = primary === "hostedai" ? "cloudflare" : "hostedai";
+
+        // Fallback priority: hostedai -> huggingface -> cloudflare
+        let fallback: GpuProvider | undefined;
+        if (enableFallback) {
+            if (primary === "hostedai") {
+                fallback = "huggingface"; // HF for image tasks
+            } else if (primary === "huggingface") {
+                fallback = "cloudflare"; // CF for LLM tasks
+            } else {
+                fallback = "huggingface"; // Default to HF
+            }
+        }
 
         const config: GpuProviderConfig = {
             primary,
-            fallback: enableFallback ? fallback : undefined,
+            fallback,
             enableFallback,
+            huggingface: {
+                apiToken: process.env.HUGGINGFACE_API_TOKEN,
+                defaultSpace: process.env.HUGGINGFACE_DEFAULT_SPACE || "philz1337x/clarity-upscaler",
+            },
             cloudflare: {
                 accountId: process.env.CLOUDFLARE_ACCOUNT_ID || "",
                 gatewaySlug: process.env.CLOUDFLARE_GATEWAY_SLUG || "operationtorque",
