@@ -1,0 +1,2 @@
+[console_scripts]
+ner-engine = ner_engine.cli:main

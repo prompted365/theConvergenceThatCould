@@ -1,0 +1,10 @@
+═══════════════════════════════════════════════════════════
+Run ID: 26ad1089
+Timestamp: 20260108-022733
+Input: /Users/breydentaylor/Library/Mobile Documents/com~apple~CloudDocs/prompted_llc/prompted_sort_pile/December28-January7-IntelligenceArm-SIIOS+Prototypes.csv
+Staged Input: /Users/breydentaylor/operationTorque/tools/python/ner-engine/.staging/input/26ad1089/December28-January7-IntelligenceArm-SIIOS+Prototypes.csv
+Output: /Users/breydentaylor/operationTorque/output/ner-test
+Staging Output: /Users/breydentaylor/operationTorque/tools/python/ner-engine/.staging/output/26ad1089
+Args: --top-n 50 --verbose
+═══════════════════════════════════════════════════════════
+

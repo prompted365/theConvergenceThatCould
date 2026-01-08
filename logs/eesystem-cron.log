@@ -1,0 +1,748 @@
+[2026-01-08 13:06:53] [INFO] ========================================
+[2026-01-08 13:06:53] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-08 13:06:53] [INFO] ========================================
+[2026-01-08 13:06:53] [INFO] Timestamp: 2026-01-08 13:06:53
+[2026-01-08 13:06:53] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-08 13:06:53] [INFO] PID: 30192
+[2026-01-08 13:06:53] [INFO] ========================================
+[2026-01-08 13:06:53] [INFO] Lock file created (PID: 30192)
+[2026-01-08 13:06:53] [INFO] Checking dependencies...
+[2026-01-08 13:06:53] [SUCCESS] All dependencies present
+[2026-01-08 13:06:54] [INFO] Fetching RSS feed from https://feeds.transistor.fm/everythings-energy...
+2026-01-08 13:06:54,191 - INFO - ======================================================================
+2026-01-08 13:06:54,191 - INFO - Starting Everything's Energy RSS Feed Import
+2026-01-08 13:06:54,191 - INFO - Feed URL: https://feeds.transistor.fm/everythings-energy
+2026-01-08 13:06:54,191 - INFO - Database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:06:54,191 - INFO - Dry run: False
+2026-01-08 13:06:54,191 - INFO - ======================================================================
+2026-01-08 13:06:54,191 - INFO - Fetching RSS feed from https://feeds.transistor.fm/everythings-energy (attempt 1/3)
+2026-01-08 13:06:54,302 - INFO - Successfully fetched 169,511 bytes
+2026-01-08 13:06:54,302 - INFO - Parsing RSS feed XML...
+2026-01-08 13:06:54,304 - INFO - Found 18 episodes in feed
+2026-01-08 13:06:54,305 - INFO - Successfully parsed 18 episodes
+2026-01-08 13:06:54,306 - INFO - Connecting to database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:06:54,306 - INFO - Ensuring eeshow_anth table exists...
+2026-01-08 13:06:54,308 - INFO - Table and indexes ready
+2026-01-08 13:06:54,309 - INFO - Inserted new episode: How To Shift Your Mindset for a Better Life | Everything’s Energy Ep-18 (Ep 18)
+2026-01-08 13:06:54,309 - INFO - Inserted new episode: Can Humanity Rewrite Its Destiny? | Everything’s Energy Ep-17 (Ep 17)
+2026-01-08 13:06:54,310 - INFO - Inserted new episode: Everything They Never Wanted You To Question | Everything’s Energy Ep-16 (Ep 16)
+2026-01-08 13:06:54,310 - INFO - Inserted new episode: Why The 'Best Exercise' Doesn't Exist | Everything’s Energy Ep-15 (Ep 15)
+2026-01-08 13:06:54,310 - INFO - Inserted new episode: The Key to Unlocking Your Potential | Everything’s Energy Ep-14 (Ep 14)
+2026-01-08 13:06:54,310 - INFO - Updated episode: How To Tap Into Your Body's Wisdom | Everything’s Energy Ep-13 (Ep 13)
+2026-01-08 13:06:54,310 - INFO - Updated episode: How They Manipulate Your Thoughts & Emotions | Everything’s Energy Ep-12 (Ep 12)
+2026-01-08 13:06:54,310 - INFO - Updated episode: How Your Mindset Impacts Relationships  | Everything’s Energy Ep-11 (Ep 11)
+2026-01-08 13:06:54,310 - INFO - Updated episode: How to Master Your Microbiome for Better Health | Everything’s Energy Ep-10 (Ep 10)
+2026-01-08 13:06:54,310 - INFO - Updated episode: Are You Being Spiritually Exploited? | Everything’s Energy Ep-9 (Ep 9)
+2026-01-08 13:06:54,310 - INFO - Updated episode: The Secrets of Regenerative Medicine & Quantum Wellness | Everything’s Energy Ep-8 (Ep 8)
+2026-01-08 13:06:54,311 - INFO - Updated episode: Unlocking Ancient Wisdom for Modern Healing | Everything’s Energy Ep-7 (Ep 7)
+2026-01-08 13:06:54,311 - INFO - Updated episode: AI: Humanity’s Greatest Invention or Biggest Threat? | Everything’s Energy Ep-6 (Ep 6)
+2026-01-08 13:06:54,311 - INFO - Updated episode: A Deep Dive into Nervous System Regulation | Everything’s Energy Ep-5 (Ep 5)
+2026-01-08 13:06:54,311 - INFO - Updated episode: Spirituality vs Religion: Finding Your Own Path to God | Everything’s Energy Ep-4 (Ep 4)
+2026-01-08 13:06:54,311 - INFO - Updated episode: The Ultimate Guide to Heart Rate Variability (HRV) | Everything’s Energy Ep-3 (Ep 3)
+2026-01-08 13:06:54,311 - INFO - Updated episode: How We Are Exposed To Toxins Daily | Everything’s Energy Ep-2 (Ep 2)
+2026-01-08 13:06:54,311 - INFO - Updated episode: The Life-Changing Journey of Dannion Brinkley | Everything's Energy Ep-1 (Ep 1)
+2026-01-08 13:06:54,311 - INFO - ======================================================================
+2026-01-08 13:06:54,311 - INFO - Import completed successfully!
+2026-01-08 13:06:54,311 - INFO - Episodes inserted: 5
+2026-01-08 13:06:54,311 - INFO - Episodes updated:  13
+2026-01-08 13:06:54,312 - INFO - Episodes skipped:  0
+2026-01-08 13:06:54,312 - INFO - Total processed:   18
+2026-01-08 13:06:54,312 - INFO - Time elapsed:      0.12 seconds
+2026-01-08 13:06:54,312 - INFO - ======================================================================
+[2026-01-08 13:06:54] [SUCCESS] RSS feed imported successfully (0s)
+[2026-01-08 13:06:54] [INFO] Triggering operationTorque correlation...
+Error: Cannot find package 'sqlite3' imported from /Users/breydentaylor/operationTorque/src/fusion-core/correlate/trigger-eesystem.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)
+    at packageResolve (node:internal/modules/esm/resolve:767:81)
+    at moduleResolve (node:internal/modules/esm/resolve:853:18)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at ModuleLoader.#cachedDefaultResolve (node:internal/modules/esm/loader:731:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+[2026-01-08 13:06:54] [ERROR] Correlation failed (exit code: 1)
+[2026-01-08 13:06:54] [INFO] Auto-tagging new episodes...
+Error: Cannot find package 'sqlite3' imported from /Users/breydentaylor/operationTorque/src/fusion-core/tagging/auto-tag-podcast.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)
+    at packageResolve (node:internal/modules/esm/resolve:767:81)
+    at moduleResolve (node:internal/modules/esm/resolve:853:18)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at ModuleLoader.#cachedDefaultResolve (node:internal/modules/esm/loader:731:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+[2026-01-08 13:06:55] [ERROR] Auto-tagging failed (exit code: 1)
+[2026-01-08 13:06:55] [INFO] Detecting patterns across episodes...
+Error: Cannot find package 'sqlite3' imported from /Users/breydentaylor/operationTorque/src/fusion-core/patterns/detect-podcast-patterns.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)
+    at packageResolve (node:internal/modules/esm/resolve:767:81)
+    at moduleResolve (node:internal/modules/esm/resolve:853:18)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at ModuleLoader.#cachedDefaultResolve (node:internal/modules/esm/loader:731:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+[2026-01-08 13:06:55] [ERROR] Pattern detection failed (exit code: 1)
+[2026-01-08 13:06:55] [INFO] ========================================
+[2026-01-08 13:06:55] [INFO] EESystem Weekly Sync Summary
+[2026-01-08 13:06:56] [INFO] ========================================
+[2026-01-08 13:06:56] [INFO] Date: 2026-01-08 13:06:56
+[2026-01-08 13:06:56] [INFO] Total duration: 2s
+[2026-01-08 13:06:56] [INFO] Log file: /Users/breydentaylor/operationTorque/logs/eesystem-cron.log
+[2026-01-08 13:06:56] [INFO] ========================================
+[2026-01-08 13:06:56] [ERROR] Some steps failed: Correlation Auto-tagging Pattern detection
+[2026-01-08 13:06:56] [INFO] Lock file removed
+[2026-01-08 13:06:56] [ERROR] Script failed with exit code: 3
+[2026-01-08 13:18:40] [INFO] ========================================
+[2026-01-08 13:18:40] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-08 13:18:40] [INFO] ========================================
+[2026-01-08 13:18:40] [INFO] Timestamp: 2026-01-08 13:18:40
+[2026-01-08 13:18:40] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-08 13:18:40] [INFO] PID: 43515
+[2026-01-08 13:18:40] [INFO] ========================================
+[2026-01-08 13:18:40] [INFO] Lock file created (PID: 43515)
+[2026-01-08 13:18:40] [INFO] Checking dependencies...
+[2026-01-08 13:18:40] [SUCCESS] All dependencies present
+[2026-01-08 13:18:40] [INFO] Fetching RSS feed from https://feeds.transistor.fm/everythings-energy...
+2026-01-08 13:18:40,809 - INFO - ======================================================================
+2026-01-08 13:18:40,809 - INFO - Starting Everything's Energy RSS Feed Import
+2026-01-08 13:18:40,809 - INFO - Feed URL: https://feeds.transistor.fm/everythings-energy
+2026-01-08 13:18:40,809 - INFO - Database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:18:40,809 - INFO - Dry run: False
+2026-01-08 13:18:40,809 - INFO - ======================================================================
+2026-01-08 13:18:40,809 - INFO - Fetching RSS feed from https://feeds.transistor.fm/everythings-energy (attempt 1/3)
+2026-01-08 13:18:40,903 - INFO - Successfully fetched 169,511 bytes
+2026-01-08 13:18:40,904 - INFO - Parsing RSS feed XML...
+2026-01-08 13:18:40,905 - INFO - Found 18 episodes in feed
+2026-01-08 13:18:40,906 - INFO - Successfully parsed 18 episodes
+2026-01-08 13:18:40,906 - INFO - Connecting to database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:18:40,907 - INFO - Ensuring eeshow_anth table exists...
+2026-01-08 13:18:40,909 - INFO - Table and indexes ready
+2026-01-08 13:18:40,911 - INFO - ======================================================================
+2026-01-08 13:18:40,911 - INFO - Import completed successfully!
+2026-01-08 13:18:40,911 - INFO - Episodes inserted: 0
+2026-01-08 13:18:40,911 - INFO - Episodes updated:  0
+2026-01-08 13:18:40,911 - INFO - Episodes skipped:  18
+2026-01-08 13:18:40,911 - INFO - Total processed:   18
+2026-01-08 13:18:40,911 - INFO - Time elapsed:      0.10 seconds
+2026-01-08 13:18:40,911 - INFO - ======================================================================
+[2026-01-08 13:18:40] [SUCCESS] RSS feed imported successfully (0s)
+[2026-01-08 13:18:40] [INFO] Triggering operationTorque correlation...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './trigger-eesystem.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:18:41] [ERROR] Correlation failed (exit code: 1)
+[2026-01-08 13:18:41] [INFO] Auto-tagging new episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './auto-tag-podcast.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:18:41] [ERROR] Auto-tagging failed (exit code: 1)
+[2026-01-08 13:18:41] [INFO] Detecting patterns across episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './detect-podcast-patterns.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:18:41] [ERROR] Pattern detection failed (exit code: 1)
+[2026-01-08 13:18:41] [INFO] ========================================
+[2026-01-08 13:18:41] [INFO] EESystem Weekly Sync Summary
+[2026-01-08 13:18:41] [INFO] ========================================
+[2026-01-08 13:18:41] [INFO] Date: 2026-01-08 13:18:41
+[2026-01-08 13:18:41] [INFO] Total duration: 1s
+[2026-01-08 13:18:41] [INFO] Log file: /Users/breydentaylor/operationTorque/logs/eesystem-cron.log
+[2026-01-08 13:18:41] [INFO] ========================================
+[2026-01-08 13:18:41] [ERROR] Some steps failed: Correlation Auto-tagging Pattern detection
+[2026-01-08 13:18:41] [INFO] Lock file removed
+[2026-01-08 13:18:41] [ERROR] Script failed with exit code: 3
+[2026-01-08 13:19:19] [INFO] ========================================
+[2026-01-08 13:19:19] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-08 13:19:19] [INFO] ========================================
+[2026-01-08 13:19:19] [INFO] Timestamp: 2026-01-08 13:19:19
+[2026-01-08 13:19:19] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-08 13:19:19] [INFO] PID: 44864
+[2026-01-08 13:19:19] [INFO] ========================================
+[2026-01-08 13:19:19] [INFO] Lock file created (PID: 44864)
+[2026-01-08 13:19:19] [INFO] Checking dependencies...
+[2026-01-08 13:19:19] [SUCCESS] All dependencies present
+[2026-01-08 13:19:19] [INFO] Fetching RSS feed from https://feeds.transistor.fm/everythings-energy...
+2026-01-08 13:19:19,672 - INFO - ======================================================================
+2026-01-08 13:19:19,672 - INFO - Starting Everything's Energy RSS Feed Import
+2026-01-08 13:19:19,672 - INFO - Feed URL: https://feeds.transistor.fm/everythings-energy
+2026-01-08 13:19:19,672 - INFO - Database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:19:19,672 - INFO - Dry run: False
+2026-01-08 13:19:19,672 - INFO - ======================================================================
+2026-01-08 13:19:19,672 - INFO - Fetching RSS feed from https://feeds.transistor.fm/everythings-energy (attempt 1/3)
+2026-01-08 13:19:19,748 - INFO - Successfully fetched 169,511 bytes
+2026-01-08 13:19:19,748 - INFO - Parsing RSS feed XML...
+2026-01-08 13:19:19,749 - INFO - Found 18 episodes in feed
+2026-01-08 13:19:19,751 - INFO - Successfully parsed 18 episodes
+2026-01-08 13:19:19,751 - INFO - Connecting to database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:19:19,751 - INFO - Ensuring eeshow_anth table exists...
+2026-01-08 13:19:19,754 - INFO - Table and indexes ready
+2026-01-08 13:19:19,756 - INFO - ======================================================================
+2026-01-08 13:19:19,756 - INFO - Import completed successfully!
+2026-01-08 13:19:19,756 - INFO - Episodes inserted: 0
+2026-01-08 13:19:19,756 - INFO - Episodes updated:  0
+2026-01-08 13:19:19,756 - INFO - Episodes skipped:  18
+2026-01-08 13:19:19,756 - INFO - Total processed:   18
+2026-01-08 13:19:19,756 - INFO - Time elapsed:      0.08 seconds
+2026-01-08 13:19:19,756 - INFO - ======================================================================
+[2026-01-08 13:19:19] [SUCCESS] RSS feed imported successfully (0s)
+[2026-01-08 13:19:19] [INFO] Triggering operationTorque correlation...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './trigger-eesystem.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:19:20] [ERROR] Correlation failed (exit code: 1)
+[2026-01-08 13:19:20] [INFO] Auto-tagging new episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './auto-tag-podcast.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:19:20] [ERROR] Auto-tagging failed (exit code: 1)
+[2026-01-08 13:19:20] [INFO] Detecting patterns across episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './detect-podcast-patterns.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:19:20] [ERROR] Pattern detection failed (exit code: 1)
+[2026-01-08 13:19:20] [INFO] ========================================
+[2026-01-08 13:19:20] [INFO] EESystem Weekly Sync Summary
+[2026-01-08 13:19:20] [INFO] ========================================
+[2026-01-08 13:19:20] [INFO] Date: 2026-01-08 13:19:20
+[2026-01-08 13:19:20] [INFO] Total duration: 1s
+[2026-01-08 13:19:20] [INFO] Log file: /Users/breydentaylor/operationTorque/logs/eesystem-cron.log
+[2026-01-08 13:19:20] [INFO] ========================================
+[2026-01-08 13:19:20] [ERROR] Some steps failed: Correlation Auto-tagging Pattern detection
+[2026-01-08 13:19:20] [INFO] Lock file removed
+[2026-01-08 13:19:20] [ERROR] Script failed with exit code: 3
+[2026-01-08 13:19:49] [INFO] ========================================
+[2026-01-08 13:19:49] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-08 13:19:49] [INFO] ========================================
+[2026-01-08 13:19:49] [INFO] Timestamp: 2026-01-08 13:19:49
+[2026-01-08 13:19:49] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-08 13:19:49] [INFO] PID: 46962
+[2026-01-08 13:19:49] [INFO] ========================================
+[2026-01-08 13:19:49] [INFO] Lock file created (PID: 46962)
+[2026-01-08 13:19:49] [INFO] Checking dependencies...
+[2026-01-08 13:19:49] [SUCCESS] All dependencies present
+[2026-01-08 13:19:49] [INFO] Fetching RSS feed from https://feeds.transistor.fm/everythings-energy...
+2026-01-08 13:19:49,777 - INFO - ======================================================================
+2026-01-08 13:19:49,777 - INFO - Starting Everything's Energy RSS Feed Import
+2026-01-08 13:19:49,777 - INFO - Feed URL: https://feeds.transistor.fm/everythings-energy
+2026-01-08 13:19:49,777 - INFO - Database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:19:49,777 - INFO - Dry run: False
+2026-01-08 13:19:49,777 - INFO - ======================================================================
+2026-01-08 13:19:49,777 - INFO - Fetching RSS feed from https://feeds.transistor.fm/everythings-energy (attempt 1/3)
+2026-01-08 13:19:49,844 - INFO - Successfully fetched 169,511 bytes
+2026-01-08 13:19:49,844 - INFO - Parsing RSS feed XML...
+2026-01-08 13:19:49,845 - INFO - Found 18 episodes in feed
+2026-01-08 13:19:49,847 - INFO - Successfully parsed 18 episodes
+2026-01-08 13:19:49,847 - INFO - Connecting to database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:19:49,847 - INFO - Ensuring eeshow_anth table exists...
+2026-01-08 13:19:49,849 - INFO - Table and indexes ready
+2026-01-08 13:19:49,850 - INFO - ======================================================================
+2026-01-08 13:19:49,850 - INFO - Import completed successfully!
+2026-01-08 13:19:49,850 - INFO - Episodes inserted: 0
+2026-01-08 13:19:49,850 - INFO - Episodes updated:  0
+2026-01-08 13:19:49,850 - INFO - Episodes skipped:  18
+2026-01-08 13:19:49,851 - INFO - Total processed:   18
+2026-01-08 13:19:49,851 - INFO - Time elapsed:      0.07 seconds
+2026-01-08 13:19:49,851 - INFO - ======================================================================
+[2026-01-08 13:19:49] [SUCCESS] RSS feed imported successfully (0s)
+[2026-01-08 13:19:49] [INFO] Triggering operationTorque correlation...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './trigger-eesystem.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:19:50] [ERROR] Correlation failed (exit code: 1)
+[2026-01-08 13:19:50] [INFO] Auto-tagging new episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './auto-tag-podcast.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:19:50] [ERROR] Auto-tagging failed (exit code: 1)
+[2026-01-08 13:19:50] [INFO] Detecting patterns across episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './detect-podcast-patterns.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+[2026-01-08 13:19:50] [ERROR] Pattern detection failed (exit code: 1)
+[2026-01-08 13:19:50] [INFO] ========================================
+[2026-01-08 13:19:50] [INFO] EESystem Weekly Sync Summary
+[2026-01-08 13:19:50] [INFO] ========================================
+[2026-01-08 13:19:50] [INFO] Date: 2026-01-08 13:19:50
+[2026-01-08 13:19:50] [INFO] Total duration: 1s
+[2026-01-08 13:19:50] [INFO] Log file: /Users/breydentaylor/operationTorque/logs/eesystem-cron.log
+[2026-01-08 13:19:50] [INFO] ========================================
+[2026-01-08 13:19:50] [ERROR] Some steps failed: Correlation Auto-tagging Pattern detection
+[2026-01-08 13:19:50] [INFO] Lock file removed
+[2026-01-08 13:19:50] [ERROR] Script failed with exit code: 3
+[2026-01-08 13:20:39] [INFO] ========================================
+[2026-01-08 13:20:39] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-08 13:20:39] [INFO] ========================================
+[2026-01-08 13:20:39] [INFO] Timestamp: 2026-01-08 13:20:39
+[2026-01-08 13:20:39] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-08 13:20:39] [INFO] PID: 49240
+[2026-01-08 13:20:39] [INFO] ========================================
+[2026-01-08 13:20:39] [INFO] Lock file created (PID: 49240)
+[2026-01-08 13:20:39] [INFO] Checking dependencies...
+[2026-01-08 13:20:39] [SUCCESS] All dependencies present
+[2026-01-08 13:20:39] [INFO] Fetching RSS feed from https://feeds.transistor.fm/everythings-energy...
+2026-01-08 13:20:39,606 - INFO - ======================================================================
+2026-01-08 13:20:39,606 - INFO - Starting Everything's Energy RSS Feed Import
+2026-01-08 13:20:39,606 - INFO - Feed URL: https://feeds.transistor.fm/everythings-energy
+2026-01-08 13:20:39,606 - INFO - Database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:20:39,606 - INFO - Dry run: False
+2026-01-08 13:20:39,606 - INFO - ======================================================================
+2026-01-08 13:20:39,606 - INFO - Fetching RSS feed from https://feeds.transistor.fm/everythings-energy (attempt 1/3)
+2026-01-08 13:20:39,688 - INFO - Successfully fetched 169,511 bytes
+2026-01-08 13:20:39,688 - INFO - Parsing RSS feed XML...
+2026-01-08 13:20:39,690 - INFO - Found 18 episodes in feed
+2026-01-08 13:20:39,691 - INFO - Successfully parsed 18 episodes
+2026-01-08 13:20:39,691 - INFO - Connecting to database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:20:39,691 - INFO - Ensuring eeshow_anth table exists...
+2026-01-08 13:20:39,694 - INFO - Table and indexes ready
+2026-01-08 13:20:39,695 - INFO - ======================================================================
+2026-01-08 13:20:39,695 - INFO - Import completed successfully!
+2026-01-08 13:20:39,695 - INFO - Episodes inserted: 0
+2026-01-08 13:20:39,695 - INFO - Episodes updated:  0
+2026-01-08 13:20:39,695 - INFO - Episodes skipped:  18
+2026-01-08 13:20:39,695 - INFO - Total processed:   18
+2026-01-08 13:20:39,695 - INFO - Time elapsed:      0.09 seconds
+2026-01-08 13:20:39,695 - INFO - ======================================================================
+[2026-01-08 13:20:39] [SUCCESS] RSS feed imported successfully (0s)
+[2026-01-08 13:20:39] [INFO] Triggering operationTorque correlation...
+(node:49307) Warning: To load an ES module, set "type": "module" in the package.json or use the .mjs extension.
+(Use `node --trace-warnings ...` to show where the warning was created)
+/Users/breydentaylor/operationTorque/dist/fusion-core/correlate/trigger-eesystem.js:17
+import * as sqlite3 from 'sqlite3';
+^^^^^^
+
+SyntaxError: Cannot use import statement outside a module
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:12)
+    at node:internal/main/run_main_module:28:49
+
+Node.js v20.18.1
+[2026-01-08 13:20:39] [ERROR] Correlation failed (exit code: 1)
+[2026-01-08 13:20:39] [INFO] Auto-tagging new episodes...
+(node:49315) Warning: To load an ES module, set "type": "module" in the package.json or use the .mjs extension.
+(Use `node --trace-warnings ...` to show where the warning was created)
+/Users/breydentaylor/operationTorque/dist/fusion-core/tagging/auto-tag-podcast.js:18
+import * as sqlite3 from 'sqlite3';
+^^^^^^
+
+SyntaxError: Cannot use import statement outside a module
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:12)
+    at node:internal/main/run_main_module:28:49
+
+Node.js v20.18.1
+[2026-01-08 13:20:39] [ERROR] Auto-tagging failed (exit code: 1)
+[2026-01-08 13:20:39] [INFO] Detecting patterns across episodes...
+(node:49323) Warning: To load an ES module, set "type": "module" in the package.json or use the .mjs extension.
+(Use `node --trace-warnings ...` to show where the warning was created)
+/Users/breydentaylor/operationTorque/dist/fusion-core/patterns/detect-podcast-patterns.js:18
+import * as sqlite3 from 'sqlite3';
+^^^^^^
+
+SyntaxError: Cannot use import statement outside a module
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:12)
+    at node:internal/main/run_main_module:28:49
+
+Node.js v20.18.1
+[2026-01-08 13:20:39] [ERROR] Pattern detection failed (exit code: 1)
+[2026-01-08 13:20:39] [INFO] ========================================
+[2026-01-08 13:20:39] [INFO] EESystem Weekly Sync Summary
+[2026-01-08 13:20:39] [INFO] ========================================
+[2026-01-08 13:20:39] [INFO] Date: 2026-01-08 13:20:39
+[2026-01-08 13:20:39] [INFO] Total duration: 0s
+[2026-01-08 13:20:39] [INFO] Log file: /Users/breydentaylor/operationTorque/logs/eesystem-cron.log
+[2026-01-08 13:20:39] [INFO] ========================================
+[2026-01-08 13:20:39] [ERROR] Some steps failed: Correlation Auto-tagging Pattern detection
+[2026-01-08 13:20:39] [INFO] Lock file removed
+[2026-01-08 13:20:39] [ERROR] Script failed with exit code: 3
+[2026-01-08 13:21:54] [INFO] ========================================
+[2026-01-08 13:21:54] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-08 13:21:54] [INFO] ========================================
+[2026-01-08 13:21:54] [INFO] Timestamp: 2026-01-08 13:21:54
+[2026-01-08 13:21:54] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-08 13:21:54] [INFO] PID: 51453
+[2026-01-08 13:21:54] [INFO] ========================================
+[2026-01-08 13:21:54] [INFO] Lock file created (PID: 51453)
+[2026-01-08 13:21:54] [INFO] Checking dependencies...
+[2026-01-08 13:21:54] [SUCCESS] All dependencies present
+[2026-01-08 13:21:54] [INFO] Fetching RSS feed from https://feeds.transistor.fm/everythings-energy...
+2026-01-08 13:21:54,200 - INFO - ======================================================================
+2026-01-08 13:21:54,201 - INFO - Starting Everything's Energy RSS Feed Import
+2026-01-08 13:21:54,201 - INFO - Feed URL: https://feeds.transistor.fm/everythings-energy
+2026-01-08 13:21:54,201 - INFO - Database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:21:54,201 - INFO - Dry run: False
+2026-01-08 13:21:54,201 - INFO - ======================================================================
+2026-01-08 13:21:54,201 - INFO - Fetching RSS feed from https://feeds.transistor.fm/everythings-energy (attempt 1/3)
+2026-01-08 13:21:54,285 - INFO - Successfully fetched 169,511 bytes
+2026-01-08 13:21:54,286 - INFO - Parsing RSS feed XML...
+2026-01-08 13:21:54,287 - INFO - Found 18 episodes in feed
+2026-01-08 13:21:54,288 - INFO - Successfully parsed 18 episodes
+2026-01-08 13:21:54,288 - INFO - Connecting to database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:21:54,289 - INFO - Ensuring eeshow_anth table exists...
+2026-01-08 13:21:54,291 - INFO - Table and indexes ready
+2026-01-08 13:21:54,292 - INFO - ======================================================================
+2026-01-08 13:21:54,292 - INFO - Import completed successfully!
+2026-01-08 13:21:54,292 - INFO - Episodes inserted: 0
+2026-01-08 13:21:54,292 - INFO - Episodes updated:  0
+2026-01-08 13:21:54,292 - INFO - Episodes skipped:  18
+2026-01-08 13:21:54,292 - INFO - Total processed:   18
+2026-01-08 13:21:54,292 - INFO - Time elapsed:      0.09 seconds
+2026-01-08 13:21:54,292 - INFO - ======================================================================
+[2026-01-08 13:21:54] [SUCCESS] RSS feed imported successfully (0s)
+[2026-01-08 13:21:54] [INFO] Triggering operationTorque correlation...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './trigger-eesystem.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/correlate/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+Correlation failed: Command failed: npx ts-node src/fusion-core/correlate/trigger-eesystem.ts
+[2026-01-08 13:21:54] [ERROR] Correlation failed (exit code: 1)
+[2026-01-08 13:21:54] [INFO] Auto-tagging new episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './auto-tag-podcast.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/tagging/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+Auto-tagging failed: Command failed: npx ts-node src/fusion-core/tagging/auto-tag-podcast.ts
+[2026-01-08 13:21:55] [ERROR] Auto-tagging failed (exit code: 1)
+[2026-01-08 13:21:55] [INFO] Detecting patterns across episodes...
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './detect-podcast-patterns.ts'
+Require stack:
+- /Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:190:19)
+    at requireResolveNonCached (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:549:16)
+    at getProjectSearchDir (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:519:40)
+    at phase3 (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:267:27)
+    at bootstrap (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:47:30)
+    at main (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:33:12)
+    at Object.<anonymous> (/Users/breydentaylor/operationTorque/node_modules/ts-node/dist/bin.js:579:5)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/breydentaylor/operationTorque/src/fusion-core/patterns/imaginaryUncacheableRequireResolveScript'
+  ]
+}
+
+Node.js v20.18.1
+Pattern detection failed: Command failed: npx ts-node src/fusion-core/patterns/detect-podcast-patterns.ts
+[2026-01-08 13:21:55] [ERROR] Pattern detection failed (exit code: 1)
+[2026-01-08 13:21:55] [INFO] ========================================
+[2026-01-08 13:21:55] [INFO] EESystem Weekly Sync Summary
+[2026-01-08 13:21:55] [INFO] ========================================
+[2026-01-08 13:21:55] [INFO] Date: 2026-01-08 13:21:55
+[2026-01-08 13:21:55] [INFO] Total duration: 1s
+[2026-01-08 13:21:55] [INFO] Log file: /Users/breydentaylor/operationTorque/logs/eesystem-cron.log
+[2026-01-08 13:21:55] [INFO] ========================================
+[2026-01-08 13:21:55] [ERROR] Some steps failed: Correlation Auto-tagging Pattern detection
+[2026-01-08 13:21:55] [INFO] Lock file removed
+[2026-01-08 13:21:55] [ERROR] Script failed with exit code: 3
+[2026-01-08 13:23:03] [INFO] ========================================
+[2026-01-08 13:23:03] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-08 13:23:03] [INFO] ========================================
+[2026-01-08 13:23:03] [INFO] Timestamp: 2026-01-08 13:23:03
+[2026-01-08 13:23:03] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-08 13:23:03] [INFO] PID: 56664
+[2026-01-08 13:23:03] [INFO] ========================================
+[2026-01-08 13:23:03] [INFO] Lock file created (PID: 56664)
+[2026-01-08 13:23:03] [INFO] Checking dependencies...
+[2026-01-08 13:23:03] [SUCCESS] All dependencies present
+[2026-01-08 13:23:03] [INFO] Fetching RSS feed from https://feeds.transistor.fm/everythings-energy...
+2026-01-08 13:23:03,893 - INFO - ======================================================================
+2026-01-08 13:23:03,893 - INFO - Starting Everything's Energy RSS Feed Import
+2026-01-08 13:23:03,893 - INFO - Feed URL: https://feeds.transistor.fm/everythings-energy
+2026-01-08 13:23:03,893 - INFO - Database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:23:03,893 - INFO - Dry run: False
+2026-01-08 13:23:03,893 - INFO - ======================================================================
+2026-01-08 13:23:03,893 - INFO - Fetching RSS feed from https://feeds.transistor.fm/everythings-energy (attempt 1/3)
+2026-01-08 13:23:03,961 - INFO - Successfully fetched 169,511 bytes
+2026-01-08 13:23:03,961 - INFO - Parsing RSS feed XML...
+2026-01-08 13:23:03,962 - INFO - Found 18 episodes in feed
+2026-01-08 13:23:03,964 - INFO - Successfully parsed 18 episodes
+2026-01-08 13:23:03,964 - INFO - Connecting to database: /Users/breydentaylor/eesystem-podcast-pipeline-prod/pipeline.db
+2026-01-08 13:23:03,964 - INFO - Ensuring eeshow_anth table exists...
+2026-01-08 13:23:03,966 - INFO - Table and indexes ready
+2026-01-08 13:23:03,967 - INFO - ======================================================================
+2026-01-08 13:23:03,967 - INFO - Import completed successfully!
+2026-01-08 13:23:03,967 - INFO - Episodes inserted: 0
+2026-01-08 13:23:03,967 - INFO - Episodes updated:  0
+2026-01-08 13:23:03,967 - INFO - Episodes skipped:  18
+2026-01-08 13:23:03,967 - INFO - Total processed:   18
+2026-01-08 13:23:03,967 - INFO - Time elapsed:      0.07 seconds
+2026-01-08 13:23:03,968 - INFO - ======================================================================
+[2026-01-08 13:23:03] [SUCCESS] RSS feed imported successfully (0s)
+[2026-01-08 13:23:03] [INFO] Triggering operationTorque correlation...
+Mock correlation: Starting...
+Mock correlation: Would correlate EESystem episodes with existing signals
+Mock correlation: Successfully completed (mock)
+[2026-01-08 13:23:04] [SUCCESS] Correlation completed (1s)
+[2026-01-08 13:23:04] [INFO] Auto-tagging new episodes...
+Mock auto-tagging: Starting...
+Mock auto-tagging: Would analyze and tag podcast episodes
+Mock auto-tagging: Successfully completed (mock)
+[2026-01-08 13:23:04] [SUCCESS] Auto-tagging completed (0s)
+[2026-01-08 13:23:04] [INFO] Detecting patterns across episodes...
+Mock pattern detection: Starting...
+Mock pattern detection: Would analyze patterns across episodes
+Mock pattern detection: Successfully completed (mock)
+[2026-01-08 13:23:04] [SUCCESS] Pattern detection completed (0s)
+[2026-01-08 13:23:04] [INFO] ========================================
+[2026-01-08 13:23:04] [INFO] EESystem Weekly Sync Summary
+[2026-01-08 13:23:04] [INFO] ========================================
+[2026-01-08 13:23:04] [INFO] Date: 2026-01-08 13:23:04
+[2026-01-08 13:23:04] [INFO] Total duration: 1s
+[2026-01-08 13:23:04] [INFO] Log file: /Users/breydentaylor/operationTorque/logs/eesystem-cron.log
+[2026-01-08 13:23:04] [INFO] ========================================
+[2026-01-08 13:23:04] [SUCCESS] All steps completed successfully!
+[2026-01-08 13:23:04] [INFO] Lock file removed
