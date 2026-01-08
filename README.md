@@ -523,50 +523,139 @@ curl -X POST http://localhost:3000/webhook/meetgeek \
 ```
 operationTorque/
 ├── src/
-│   ├── fusion-core/          # Signal processing substrate
-│   │   ├── gpuaas/            # GPU orchestration
-│   │   │   ├── hosted-ai-client.ts
-│   │   │   ├── huggingface-client.ts
-│   │   │   ├── cloudflare-client.ts
-│   │   │   ├── provider.ts
-│   │   │   └── index.ts
-│   │   └── index.ts
+│   ├── registry/              # Boris pipeline orchestration
+│   │   ├── BorisPipelineExecutor.ts  # Boris integration
+│   │   ├── ToolRegistry.ts           # Tool registration
+│   │   └── PipelineExecutor.ts       # Pipeline execution
+│   ├── torque-ui/             # Raycast-style CLI
+│   │   ├── CommandPalette.ts         # Command system
+│   │   ├── cli.ts                    # Terminal interface
+│   │   └── scheduler-cli.ts          # Scheduler viewport
 │   ├── sunlink-adapter/       # Solar image enhancement API
-│   │   ├── api-server.ts      # REST API (port 3001)
-│   │   ├── client.ts          # TypeScript client
-│   │   ├── client.py          # Python client
-│   │   ├── integrations/
-│   │   │   └── ghl-oauth2/    # ghl-oauth2 SDK
-│   │   └── examples/
+│   │   ├── api-server.ts             # REST API (port 3001)
+│   │   ├── client.ts                 # TypeScript client
+│   │   ├── client.py                 # Python client
+│   │   ├── integrations/ghl-oauth2/  # ghl-oauth2 SDK
+│   │   ├── examples/                 # Integration examples
+│   │   └── migrations/               # Database migrations
 │   ├── webhook/               # Real-time event ingestion
-│   │   ├── webhook-server.ts  # Express server (port 3000)
-│   │   ├── audit-system.ts    # Supervised learning
-│   │   ├── meta-learning.ts   # Pattern optimization
-│   │   └── monitoring.ts      # Metrics & alerts
+│   │   ├── webhook-server.ts         # Express server (port 3000)
+│   │   ├── audit-system.ts           # Supervised learning
+│   │   ├── meta-learning.ts          # Pattern optimization
+│   │   ├── confidence-gates.ts       # Confidence thresholds
+│   │   └── monitoring.ts             # Metrics & alerts
 │   ├── tools/                 # MCP tools
-│   │   ├── meeting-tools.ts   # MeetGeek tools
-│   │   └── audit-tools.ts     # Audit system tools
+│   │   └── meeting-tools.ts          # MeetGeek MCP tools
 │   └── index.ts               # MCP server entry
-├── docs/
-│   ├── GPU_COST_COMPARISON.md
-│   └── GPU_PROVIDER_GUIDE.md
-├── scripts/
-│   └── start-sunlink-adapter.sh
+├── cron/                      # Scheduled jobs
+│   ├── eesystem-weekly.sh            # Weekly NER extraction
+│   └── install-cron.sh               # Cron installation
+├── tools/                     # External tools
+│   ├── python/ner-engine/            # Named Entity Recognition
+│   ├── boris-analyzer/               # Boris analysis tools
+│   ├── boris-builder/                # Boris build tools
+│   └── boris-monitor/                # Boris monitoring
+├── docs/                      # Documentation
+│   ├── DOCS_INDEX.md                 # Complete doc index
+│   ├── GPU_COST_COMPARISON.md        # Cost analysis
+│   ├── GPU_PROVIDER_GUIDE.md         # Provider toggle guide
+│   └── reference-docs/               # API references
+├── scripts/                   # Deployment scripts
+│   ├── start-sunlink-adapter.sh
+│   └── start-webhook-server.sh
+├── autonomous-agent/          # Self-optimizing agents
+│   └── instructions/                 # Agent instructions
+├── contexts/                  # Persistent context storage
+│   ├── ventures/
+│   ├── stakeholders/
+│   └── projects/
+├── pipelines/                 # Processing pipelines
+│   └── ner-batch-processing/
 └── .env.example
 
+**Note**: `src/fusion-core/` has been consolidated and exists in backup directories. Active signal processing is now handled through the registry and webhook systems.
 ```
+
+---
+
+## Additional Components
+
+### 🎨 Torque UI (Command Palette)
+
+**Raycast-style CLI interface** for context-aware operations.
+
+```bash
+npx ts-node src/torque-ui/cli.ts
+# or alias: alias torque='npx ts-node /path/to/operationTorque/src/torque-ui/cli.ts'
+```
+
+**Key Features**:
+- `Cmd+K` - Quick search across everything
+- `Cmd+/` - Switch context (venture/project)
+- `Cmd+T` - Capture thought/decision/blocker
+- `Cmd+Shift+C` - Correlate in current context
+
+**→** [Torque System Guide](TORQUE_SYSTEM.md)
+
+### 🤖 Boris Orchestration
+
+**HomeSkilletBoris** for parallel pipeline execution:
+- **3-4.5x speedup** through parallel execution
+- Constructor, Infrastructure, Governor, Hybrid modes
+- Semantic coherence maintained
+
+**→** [Boris Architecture](HOMESKILLET_BORIS_V1_ARCHITECTURE.md)
+
+### 📅 EESystem Scheduler
+
+**Weekly cron job** for podcast entity extraction:
+- Runs Tuesdays 11am EDT
+- NER engine for entity extraction
+- Auto-submission to Airtable
+
+```bash
+./cron/install-cron.sh  # Install weekly job
+```
+
+**→** [EESystem Cron Setup](EESYSTEM_CRON_SETUP.md) | [Scheduler Viewport](SCHEDULER_VIEWPORT.md)
+
+### 🔍 NER Engine
+
+**Named Entity Recognition** for transcript analysis:
+- Python-based spaCy pipeline
+- Custom entity extraction
+- Batch processing support
+
+```bash
+cd tools/python/ner-engine
+python main.py --input transcript.txt
+```
+
+**→** [NER Documentation](tools/python/ner-engine/README.md)
 
 ---
 
 ## Documentation
 
+**Complete Index**: [Documentation Index](docs/DOCS_INDEX.md)
+
+### Quick Links
+
 | Document | Description |
 |----------|-------------|
-| [GPU Cost Comparison](docs/GPU_COST_COMPARISON.md) | Comprehensive cost analysis vs alternatives |
-| [GPU Provider Guide](docs/GPU_PROVIDER_GUIDE.md) | Toggle between Hosted.AI/HuggingFace/Cloudflare |
-| [Sunlink Adapter README](src/sunlink-adapter/README.md) | Backend-agnostic API documentation |
-| [ghl-oauth2 Integration Guide](src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK for Sunlink |
-| [Sunlink Deployment Guide](SUNLINK_DEPLOYMENT_GUIDE.md) | End-to-end deployment walkthrough |
+| [Torque System](TORQUE_SYSTEM.md) | CLI and context-aware operations |
+| [Architecture Diagram](ARCHITECTURE_DIAGRAM.md) | Complete system architecture |
+| [GPU Cost Comparison](docs/GPU_COST_COMPARISON.md) | HuggingFace vs AWS/Google/Cloudflare |
+| [GPU Provider Guide](docs/GPU_PROVIDER_GUIDE.md) | Toggle between providers |
+| [Sunlink Adapter](src/sunlink-adapter/README.md) | Backend-agnostic GPU API |
+| [ghl-oauth2 Integration](src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK |
+| [Sunlink Deployment](SUNLINK_DEPLOYMENT_GUIDE.md) | End-to-end deployment |
+| [Registry Architecture](REGISTRY_ARCHITECTURE.md) | Tool registry & pipeline system |
+| [Boris Integration](BORIS_IMPLEMENTATION_COMPLETE.md) | Parallel orchestration |
+| [Deduplication System](DEDUPLICATION_SYSTEM.md) | Signal deduplication |
+| [Correlation Engine](CORRELATION_ENGINE_SUMMARY.md) | Cross-venture correlation |
+| [Timeline Implementation](UNIFIED_TIMELINE_IMPLEMENTATION.md) | Unified timeline view |
+| [Production Deployment](PRODUCTION_DEPLOYMENT.md) | Production setup |
 
 ---
 
