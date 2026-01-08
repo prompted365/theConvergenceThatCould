@@ -1,0 +1,127 @@
+{
+  "id": "boris-builder",
+  "version": "1.0.0",
+  "name": "Boris Builder",
+  "description": "Boris-orchestrated build and compilation tool for parallel asset generation",
+  "author": "operationTorque",
+  "license": "MIT",
+  "runtime": {
+    "language": "typescript",
+    "minVersion": "5.0.0",
+    "interpreter": "node"
+  },
+  "capabilities": [
+    "parallel-builds",
+    "asset-compilation",
+    "boris-orchestration",
+    "incremental-builds",
+    "cache-management"
+  ],
+  "interfaces": {
+    "typescript": {
+      "module": "index.ts",
+      "exports": ["build", "compile", "watch", "clean", "orchestrate"]
+    },
+    "cli": {
+      "command": "boris-builder",
+      "args": ["--project", "--mode", "--output"],
+      "flags": {
+        "mode": {
+          "type": "string",
+          "enum": ["constructor", "infrastructure", "hybrid"],
+          "description": "Boris build mode",
+          "default": "constructor"
+        },
+        "parallel": {
+          "type": "boolean",
+          "description": "Enable parallel builds",
+          "default": true
+        },
+        "watch": {
+          "type": "boolean",
+          "description": "Watch mode for incremental builds"
+        },
+        "cache": {
+          "type": "boolean",
+          "description": "Enable build cache",
+          "default": true
+        }
+      }
+    }
+  },
+  "inputs": {
+    "type": "directory",
+    "description": "Source directory with build configuration"
+  },
+  "outputs": [
+    {
+      "type": "directory",
+      "name": "build_output",
+      "description": "Compiled assets and artifacts"
+    },
+    {
+      "type": "json",
+      "name": "build_manifest",
+      "description": "Build manifest with Boris execution metrics",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "artifacts": { "type": "array" },
+          "dependencies": { "type": "object" },
+          "boris_metrics": { "type": "object" },
+          "build_time": { "type": "number" },
+          "parallel_stages": { "type": "number" }
+        }
+      }
+    }
+  ],
+  "dependencies": {
+    "npm": [
+      "@operationtorque/homeskillet-boris",
+      "esbuild",
+      "webpack",
+      "rollup"
+    ],
+    "tools": ["boris-executor", "boris-analyzer"]
+  },
+  "performance": {
+    "benchmark": "100 modules/sec with parallel compilation",
+    "scaling": "Sub-linear scaling, optimal at 8 workers",
+    "memory": "512MB base + 128MB per worker"
+  },
+  "boris": {
+    "modes": ["constructor", "infrastructure", "hybrid"],
+    "parallel_capable": true,
+    "max_workers": 12,
+    "cadence": {
+      "enabled": true,
+      "tempo_bpm": 140,
+      "rhythm": "4/4"
+    },
+    "phases": [
+      {
+        "name": "design",
+        "description": "Analyze dependencies and plan build graph"
+      },
+      {
+        "name": "implement",
+        "description": "Execute parallel compilation"
+      },
+      {
+        "name": "verify",
+        "description": "Validate outputs and run tests"
+      },
+      {
+        "name": "evolve",
+        "description": "Update cache and optimize for next build"
+      }
+    ]
+  },
+  "tags": ["boris", "builder", "compiler", "parallel", "constructor"],
+  "metadata": {
+    "created": "2025-01-08",
+    "boris_version": "1.0.0",
+    "orchestration": "homeskillet_boris",
+    "build_systems": ["esbuild", "webpack", "rollup"]
+  }
+}

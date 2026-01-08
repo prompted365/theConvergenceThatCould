@@ -7,23 +7,14 @@ description = "Anchored orchestration layer for operationTorque with Covenant/Fu
 license = "MIT"
 
 [dependencies]
-# Core async runtime
-tokio = { version = "1", features = ["full"] }
+# Core dependencies
 async-trait = "0.1"
-
-# Serialization
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
-
-# Error handling
 anyhow = "1.0"
 thiserror = "1.0"
-
-# Concurrency
 parking_lot = "0.12"
 dashmap = "6.0"
-
-# Utilities
 uuid = { version = "1.0", features = ["v4", "serde"] }
 chrono = { version = "0.4", features = ["serde"] }
 tracing = "0.1"
@@ -33,18 +24,36 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 wasm-bindgen = { version = "0.2", optional = true }
 wasm-bindgen-futures = { version = "0.4", optional = true }
 serde-wasm-bindgen = { version = "0.6", optional = true }
+console_error_panic_hook = { version = "0.1", optional = true }
+wasm-logger = { version = "0.2", optional = true }
+js-sys = { version = "0.3", optional = true }
+web-sys = { version = "0.3", optional = true }
 
 [dev-dependencies]
 tokio-test = "0.4"
 pretty_assertions = "1.0"
+wasm-bindgen-test = "0.3"
 
 [features]
 default = []
 wasm = [
     "wasm-bindgen",
     "wasm-bindgen-futures",
-    "serde-wasm-bindgen"
+    "serde-wasm-bindgen",
+    "console_error_panic_hook",
+    "wasm-logger",
+    "js-sys",
+    "web-sys"
 ]
 
 [lib]
 crate-type = ["cdylib", "rlib"]
+
+# Platform-specific dependencies
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+tokio = { version = "1", features = ["full"] }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+tokio = { version = "1", default-features = false, features = ["macros", "sync", "time"] }
+uuid = { version = "1.0", features = ["v4", "serde", "js"] }
+getrandom = { version = "0.2", features = ["js"] }

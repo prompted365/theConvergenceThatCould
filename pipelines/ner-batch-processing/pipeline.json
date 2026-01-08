@@ -1,0 +1,109 @@
+{
+  "$schema": "../../registry/schemas/pipeline.schema.json",
+  "id": "ner-batch-processing",
+  "version": "1.0.0",
+  "name": "NER Batch Processing Pipeline",
+  "description": "Batch process documents through NER engine for entity extraction and relationship mapping",
+  "author": "Prompted LLC",
+
+  "inputs": {
+    "source": "csv-file",
+    "format": "csv",
+    "schema": {
+      "uuid": "string (document ID)",
+      "content": "string (document text)",
+      "created_at": "string (optional timestamp)",
+      "friendlyName": "string (optional document name)"
+    }
+  },
+
+  "parameters": {
+    "input_csv": {
+      "type": "string",
+      "required": true,
+      "description": "Path to input CSV file with document data"
+    },
+    "output_dir": {
+      "type": "string",
+      "required": true,
+      "description": "Directory for NER output files"
+    },
+    "top_n": {
+      "type": "number",
+      "default": 25,
+      "description": "Number of top entities to export with evidence"
+    },
+    "focus_classes": {
+      "type": "string",
+      "default": "PERSON,ORG,HANDLE",
+      "description": "Comma-separated entity classes to focus on"
+    }
+  },
+
+  "stages": [
+    {
+      "id": "validate-input",
+      "tool": "ner-engine",
+      "interface": "python",
+      "action": "validate_csv",
+      "config": {
+        "input_path": "{{pipeline.params.input_csv}}"
+      }
+    },
+    {
+      "id": "extract-entities",
+      "tool": "ner-engine",
+      "interface": "cli",
+      "command": "python -m ner_engine.cli {{pipeline.params.input_csv}} {{pipeline.params.output_dir}} --top-n {{pipeline.params.top_n}} --focus-classes {{pipeline.params.focus_classes}} --verbose",
+      "outputs": {
+        "entities_summary": "ner_entities_summary.csv",
+        "doc_entity_edges": "ner_doc_entity_edges.csv",
+        "top_instances": "ner_top_person_instances.csv"
+      }
+    },
+    {
+      "id": "summarize-results",
+      "tool": "ner-engine",
+      "interface": "python",
+      "action": "summarize_results",
+      "inputs": ["extract-entities.entities_summary"],
+      "config": {
+        "entities_file": "{{stage.input.entities_summary}}"
+      }
+    }
+  ],
+
+  "error_handling": {
+    "strategy": "abort",
+    "retry": {
+      "max_attempts": 2,
+      "backoff": "linear",
+      "initial_delay_ms": 500
+    }
+  },
+
+  "monitoring": {
+    "log_level": "info",
+    "metrics": [
+      "duration",
+      "document_count",
+      "entity_count",
+      "unique_entities",
+      "processing_rate"
+    ]
+  },
+
+  "tags": [
+    "ner",
+    "entity-extraction",
+    "batch-processing",
+    "intelligence"
+  ],
+
+  "metadata": {
+    "createdAt": "2026-01-08T00:00:00Z",
+    "createdBy": "Boris Orchestrator",
+    "documentation": "./README.md",
+    "example_usage": "node src/registry/cli.js run ner-batch-processing --input-csv data/meetings.csv --output-dir output/ner/"
+  }
+}

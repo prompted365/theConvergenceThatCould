@@ -1,0 +1,95 @@
+{
+  "id": "boris-analyzer",
+  "version": "1.0.0",
+  "name": "Boris Analyzer",
+  "description": "Boris-aware data analysis tool supporting parallel processing",
+  "author": "operationTorque",
+  "license": "MIT",
+  "runtime": {
+    "language": "typescript",
+    "minVersion": "5.0.0",
+    "interpreter": "node"
+  },
+  "capabilities": [
+    "parallel-processing",
+    "data-analysis",
+    "boris-orchestration",
+    "streaming",
+    "batch-processing"
+  ],
+  "interfaces": {
+    "typescript": {
+      "module": "index.ts",
+      "exports": ["analyze", "processParallel", "streamProcess", "batchAnalyze"]
+    },
+    "cli": {
+      "command": "boris-analyzer",
+      "args": ["--mode", "--input", "--output"],
+      "flags": {
+        "mode": {
+          "type": "string",
+          "enum": ["governor", "constructor", "infrastructure", "hybrid"],
+          "description": "Boris operational mode"
+        },
+        "parallel": {
+          "type": "boolean",
+          "description": "Enable parallel processing"
+        },
+        "workers": {
+          "type": "number",
+          "description": "Number of parallel workers"
+        }
+      }
+    }
+  },
+  "inputs": {
+    "type": "json",
+    "required_columns": ["id", "data"],
+    "optional_columns": ["metadata", "timestamp"],
+    "description": "Input data for Boris analysis"
+  },
+  "outputs": [
+    {
+      "type": "json",
+      "name": "analysis_results",
+      "description": "Analyzed data with Boris metrics",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "results": { "type": "array" },
+          "metrics": { "type": "object" },
+          "boris_id": { "type": "string" },
+          "success_rate": { "type": "number" }
+        }
+      }
+    }
+  ],
+  "dependencies": {
+    "npm": [
+      "@operationtorque/homeskillet-boris",
+      "uuid",
+      "async"
+    ],
+    "tools": ["boris-executor"]
+  },
+  "performance": {
+    "benchmark": "10,000 records/sec with 4 parallel workers",
+    "scaling": "Linear up to 16 workers",
+    "memory": "256MB base + 64MB per worker"
+  },
+  "boris": {
+    "modes": ["governor", "constructor", "infrastructure", "hybrid"],
+    "parallel_capable": true,
+    "max_workers": 16,
+    "cadence": {
+      "enabled": true,
+      "tempo_bpm": 120
+    }
+  },
+  "tags": ["boris", "parallel", "analysis", "data-processing"],
+  "metadata": {
+    "created": "2025-01-08",
+    "boris_version": "1.0.0",
+    "orchestration": "homeskillet_boris"
+  }
+}

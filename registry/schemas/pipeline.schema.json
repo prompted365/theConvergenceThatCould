@@ -1,0 +1,221 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://prompted.com/schemas/pipeline.json",
+  "title": "Pipeline Manifest",
+  "description": "Pipeline definition for composing operationTorque tools",
+  "type": "object",
+  "required": ["id", "version", "name", "stages"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique pipeline identifier (kebab-case)",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "version": {
+      "type": "string",
+      "description": "Semantic version",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable pipeline name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Pipeline purpose and workflow"
+    },
+    "author": {
+      "type": "string",
+      "description": "Pipeline author/maintainer"
+    },
+    "inputs": {
+      "type": "object",
+      "description": "Pipeline input configuration",
+      "properties": {
+        "source": {
+          "type": "string",
+          "description": "Input source (webhook, file, api, etc.)"
+        },
+        "format": {
+          "type": "string",
+          "description": "Input data format (json, csv, etc.)"
+        },
+        "schema": {
+          "type": "object",
+          "description": "Expected input schema"
+        }
+      }
+    },
+    "parameters": {
+      "type": "object",
+      "description": "Pipeline parameters with defaults",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "type": {"type": "string"},
+          "default": {},
+          "description": {"type": "string"},
+          "required": {"type": "boolean"}
+        }
+      }
+    },
+    "stages": {
+      "type": "array",
+      "description": "Ordered pipeline stages",
+      "items": {
+        "type": "object",
+        "required": ["id", "tool"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Stage identifier (referenced by other stages)"
+          },
+          "tool": {
+            "type": "string",
+            "description": "Tool ID from registry"
+          },
+          "interface": {
+            "type": "string",
+            "enum": ["cli", "python", "typescript", "api", "mcp"],
+            "description": "Tool interface to use"
+          },
+          "action": {
+            "type": "string",
+            "description": "Specific tool action/method to invoke"
+          },
+          "command": {
+            "type": "string",
+            "description": "CLI command template (supports {{stage.input.*}} variables)"
+          },
+          "config": {
+            "type": "object",
+            "description": "Stage-specific configuration"
+          },
+          "inputs": {
+            "type": "array",
+            "description": "Input references from previous stages (format: stage-id.output-name)",
+            "items": {"type": "string"}
+          },
+          "outputs": {
+            "type": "object",
+            "description": "Named outputs from this stage",
+            "additionalProperties": {"type": "string"}
+          },
+          "condition": {
+            "type": "string",
+            "description": "Conditional execution expression"
+          },
+          "parallel": {
+            "type": "boolean",
+            "description": "Run this stage in parallel with adjacent stages",
+            "default": false
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "error_handling": {
+      "type": "object",
+      "description": "Pipeline error handling configuration",
+      "properties": {
+        "strategy": {
+          "type": "string",
+          "enum": ["abort", "continue", "retry"],
+          "default": "abort",
+          "description": "Error handling strategy"
+        },
+        "retry": {
+          "type": "object",
+          "properties": {
+            "max_attempts": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 3
+            },
+            "backoff": {
+              "type": "string",
+              "enum": ["linear", "exponential"],
+              "default": "exponential"
+            },
+            "initial_delay_ms": {
+              "type": "integer",
+              "default": 1000
+            }
+          }
+        },
+        "on_error": {
+          "type": "object",
+          "description": "Error handler stages",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "tool": {"type": "string"},
+              "action": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "monitoring": {
+      "type": "object",
+      "description": "Pipeline monitoring configuration",
+      "properties": {
+        "log_level": {
+          "type": "string",
+          "enum": ["debug", "info", "warn", "error"],
+          "default": "info"
+        },
+        "metrics": {
+          "type": "array",
+          "description": "Metrics to track",
+          "items": {"type": "string"}
+        },
+        "alerts": {
+          "type": "array",
+          "description": "Alert conditions",
+          "items": {
+            "type": "object",
+            "properties": {
+              "condition": {"type": "string"},
+              "channel": {"type": "string"},
+              "severity": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "scheduling": {
+      "type": "object",
+      "description": "Pipeline scheduling configuration",
+      "properties": {
+        "cron": {
+          "type": "string",
+          "description": "Cron expression for scheduled execution"
+        },
+        "timezone": {
+          "type": "string",
+          "default": "UTC"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "description": "Pipeline tags for discovery",
+      "items": {"type": "string"}
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional pipeline metadata",
+      "properties": {
+        "createdAt": {"type": "string", "format": "date-time"},
+        "updatedAt": {"type": "string", "format": "date-time"},
+        "createdBy": {"type": "string"},
+        "documentation": {"type": "string"}
+      }
+    }
+  }
+}

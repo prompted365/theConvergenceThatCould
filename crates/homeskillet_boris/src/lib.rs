@@ -9,6 +9,9 @@ pub mod boundary;
 pub mod state;
 pub mod errors;
 
+#[cfg(feature = "wasm")]
+pub mod wasm;
+
 use std::sync::Arc;
 use parking_lot::RwLock;
 use dashmap::DashMap;
@@ -445,7 +448,12 @@ impl HomeSkilletBoris {
             conductor.advance_beat().await?;
         }
 
+        // Execute children - parallel on native, sequential on WASM
+        #[cfg(not(target_arch = "wasm32"))]
         let mut tasks = Vec::new();
+
+        #[cfg(target_arch = "wasm32")]
+        let mut results = Vec::new();
 
         // Spawn constructor child if needed
         if needs_building {
@@ -457,10 +465,19 @@ impl HomeSkilletBoris {
             };
             let child = HomeSkilletBoris::new(child_config);
 
-            let mission_clone = mission.clone();
-            tasks.push(tokio::spawn(async move {
-                child.execute_constructor_mode(&mission_clone, None).await
-            }));
+            #[cfg(not(target_arch = "wasm32"))]
+            {
+                let mission_clone = mission.clone();
+                tasks.push(tokio::spawn(async move {
+                    child.execute_constructor_mode(&mission_clone, None).await
+                }));
+            }
+
+            #[cfg(target_arch = "wasm32")]
+            {
+                let result = child.execute_constructor_mode(mission, None).await;
+                results.push(result);
+            }
 
             children_spawned += 1;
             tracing::debug!("Spawned Constructor child");
@@ -476,10 +493,19 @@ impl HomeSkilletBoris {
             };
             let child = HomeSkilletBoris::new(child_config);
 
-            let mission_clone = mission.clone();
-            tasks.push(tokio::spawn(async move {
-                child.execute_infrastructure_mode(&mission_clone, None).await
-            }));
+            #[cfg(not(target_arch = "wasm32"))]
+            {
+                let mission_clone = mission.clone();
+                tasks.push(tokio::spawn(async move {
+                    child.execute_infrastructure_mode(&mission_clone, None).await
+                }));
+            }
+
+            #[cfg(target_arch = "wasm32")]
+            {
+                let result = child.execute_infrastructure_mode(mission, None).await;
+                results.push(result);
+            }
 
             children_spawned += 1;
             tracing::debug!("Spawned Infrastructure child");
@@ -495,10 +521,19 @@ impl HomeSkilletBoris {
             };
             let child = HomeSkilletBoris::new(child_config);
 
-            let mission_clone = mission.clone();
-            tasks.push(tokio::spawn(async move {
-                child.execute_governor_mode(&mission_clone, None).await
-            }));
+            #[cfg(not(target_arch = "wasm32"))]
+            {
+                let mission_clone = mission.clone();
+                tasks.push(tokio::spawn(async move {
+                    child.execute_governor_mode(&mission_clone, None).await
+                }));
+            }
+
+            #[cfg(target_arch = "wasm32")]
+            {
+                let result = child.execute_governor_mode(mission, None).await;
+                results.push(result);
+            }
 
             children_spawned += 1;
             tracing::debug!("Spawned Governor child");
@@ -510,21 +545,43 @@ impl HomeSkilletBoris {
         }
 
         let mut all_successful = true;
-        let mut results = Vec::new();
 
-        for task in tasks {
-            match task.await {
-                Ok(Ok(result)) => {
-                    all_successful &= result.success;
-                    results.push(result);
+        #[cfg(not(target_arch = "wasm32"))]
+        {
+            let mut results_vec = Vec::new();
+            for task in tasks {
+                match task.await {
+                    Ok(Ok(result)) => {
+                        all_successful &= result.success;
+                        results_vec.push(result);
+                    }
+                    Ok(Err(e)) => {
+                        all_successful = false;
+                        tracing::error!("Child execution failed: {}", e);
+                    }
+                    Err(e) => {
+                        all_successful = false;
+                        tracing::error!("Child task panicked: {}", e);
+                    }
                 }
-                Ok(Err(e)) => {
-                    all_successful = false;
-                    tracing::error!("Child execution failed: {}", e);
-                }
-                Err(e) => {
-                    all_successful = false;
-                    tracing::error!("Child task panicked: {}", e);
+            }
+            #[allow(unused_assignments)]
+            {
+                results = results_vec;
+            }
+        }
+
+        #[cfg(target_arch = "wasm32")]
+        {
+            for result in &results {
+                match result {
+                    Ok(res) => {
+                        all_successful &= res.success;
+                    }
+                    Err(e) => {
+                        all_successful = false;
+                        tracing::error!("Child execution failed: {}", e);
+                    }
                 }
             }
         }

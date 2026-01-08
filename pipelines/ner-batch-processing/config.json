@@ -1,0 +1,35 @@
+{
+  "description": "Runtime configuration for NER batch processing pipeline",
+
+  "defaults": {
+    "top_n": 25,
+    "focus_classes": "PERSON,ORG,HANDLE"
+  },
+
+  "presets": {
+    "quick-scan": {
+      "top_n": 10,
+      "focus_classes": "PERSON,ORG"
+    },
+    "deep-analysis": {
+      "top_n": 100,
+      "focus_classes": "PERSON,ORG,PLACE,CONCEPT,HANDLE"
+    },
+    "people-only": {
+      "top_n": 50,
+      "focus_classes": "PERSON,HANDLE"
+    }
+  },
+
+  "validation": {
+    "max_documents": 50000,
+    "max_file_size_mb": 500,
+    "required_columns": ["uuid", "content"]
+  },
+
+  "output": {
+    "format": "csv",
+    "compression": false,
+    "include_metadata": true
+  }
+}
