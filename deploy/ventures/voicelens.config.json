@@ -1,0 +1,133 @@
+{
+  "venture": "VoiceLens",
+  "environment": "production",
+  "description": "Voice analytics and transcription intelligence platform",
+  "boris": {
+    "mode": "hybrid",
+    "cadence": {
+      "enabled": true,
+      "tempo_bpm": 180,
+      "rhythm": "4/4",
+      "sync": "audio_stream"
+    },
+    "scaling": {
+      "min_workers": 6,
+      "max_workers": 24,
+      "auto_scale": true,
+      "scale_threshold": 0.65
+    }
+  },
+  "pipelines": [
+    {
+      "id": "boris-data-pipeline",
+      "enabled": true,
+      "schedule": "streaming",
+      "parameters": {
+        "boris_mode": "infrastructure",
+        "parallel_workers": 12,
+        "stream_processing": true,
+        "real_time": true
+      }
+    },
+    {
+      "id": "voice-analysis",
+      "enabled": true,
+      "schedule": "continuous",
+      "parameters": {
+        "boris_mode": "hybrid",
+        "analysis_depth": "comprehensive",
+        "features": [
+          "transcription",
+          "sentiment",
+          "speaker_diarization",
+          "emotion_detection",
+          "keyword_extraction"
+        ]
+      }
+    },
+    {
+      "id": "insights-generation",
+      "enabled": true,
+      "schedule": "*/30 * * * *",
+      "parameters": {
+        "boris_mode": "constructor",
+        "insight_type": "actionable",
+        "summarization": true
+      }
+    }
+  ],
+  "monitoring": {
+    "enabled": true,
+    "tool": "boris-monitor",
+    "config": {
+      "mode": "hybrid",
+      "interval": 500,
+      "alert_threshold": 92,
+      "dashboard_url": "https://voicelens.prompted365.com/boris",
+      "real_time_metrics": true,
+      "custom_metrics": [
+        "audio_throughput",
+        "transcription_accuracy",
+        "latency_p99",
+        "speaker_count",
+        "sentiment_distribution"
+      ]
+    }
+  },
+  "deployment": {
+    "type": "edge-computing",
+    "primary": "cloudflare-workers",
+    "fallback": "aws-lambda",
+    "edge_locations": 150,
+    "streaming": {
+      "protocol": "webrtc",
+      "codec": "opus",
+      "bitrate": "32kbps"
+    },
+    "resources": {
+      "requests": {
+        "memory": "128Mi",
+        "cpu": "100m"
+      },
+      "limits": {
+        "memory": "512Mi",
+        "cpu": "500m"
+      }
+    },
+    "wasm_module": {
+      "path": "/crates/homeskillet_boris/pkg/homeskillet_boris_bg.wasm",
+      "cache": true,
+      "edge_optimized": true,
+      "streaming_support": true
+    }
+  },
+  "features": {
+    "parallel_execution": true,
+    "real_time_streaming": true,
+    "multi_language_support": true,
+    "speaker_recognition": true,
+    "noise_cancellation": true,
+    "acoustic_modeling": true,
+    "meeting_intelligence": true
+  },
+  "audio": {
+    "formats": ["wav", "mp3", "opus", "webm"],
+    "sample_rates": [8000, 16000, 44100, 48000],
+    "channels": ["mono", "stereo"],
+    "preprocessing": {
+      "noise_reduction": true,
+      "normalization": true,
+      "vad": true
+    }
+  },
+  "metrics": {
+    "export": "cloudwatch",
+    "namespace": "VoiceLens/Boris",
+    "region": "us-east-1",
+    "dimensions": [
+      { "Name": "Environment", "Value": "production" },
+      { "Name": "Service", "Value": "boris-orchestration" }
+    ],
+    "retention": "30d"
+  }
+}
