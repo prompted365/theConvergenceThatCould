@@ -1,0 +1,97 @@
+{
+  "venture": "Forge",
+  "environment": "production",
+  "description": "Creative content generation and management platform",
+  "boris": {
+    "mode": "constructor",
+    "cadence": {
+      "enabled": true,
+      "tempo_bpm": 140,
+      "rhythm": "4/4",
+      "sync": "creative_flow"
+    },
+    "scaling": {
+      "min_workers": 8,
+      "max_workers": 32,
+      "auto_scale": true,
+      "scale_threshold": 0.75
+    }
+  },
+  "pipelines": [
+    {
+      "id": "boris-build-pipeline",
+      "enabled": true,
+      "schedule": "continuous",
+      "parameters": {
+        "boris_mode": "constructor",
+        "build_mode": "creative",
+        "parallel_workers": 16
+      }
+    },
+    {
+      "id": "content-generation",
+      "enabled": true,
+      "schedule": "on_demand",
+      "parameters": {
+        "boris_mode": "hybrid",
+        "quality": "premium",
+        "formats": ["video", "audio", "image", "text"]
+      }
+    }
+  ],
+  "monitoring": {
+    "enabled": true,
+    "tool": "boris-monitor",
+    "config": {
+      "mode": "hybrid",
+      "interval": 2000,
+      "alert_threshold": 85,
+      "dashboard_url": "https://forge.prompted365.com/boris",
+      "custom_metrics": [
+        "generation_speed",
+        "quality_score",
+        "resource_utilization",
+        "creative_diversity"
+      ]
+    }
+  },
+  "deployment": {
+    "type": "kubernetes",
+    "namespace": "forge-prod",
+    "replicas": 5,
+    "strategy": "RollingUpdate",
+    "gpu_enabled": true,
+    "resources": {
+      "requests": {
+        "memory": "2Gi",
+        "cpu": "1000m",
+        "nvidia.com/gpu": "1"
+      },
+      "limits": {
+        "memory": "8Gi",
+        "cpu": "4000m",
+        "nvidia.com/gpu": "2"
+      }
+    },
+    "wasm_module": {
+      "path": "/crates/homeskillet_boris/pkg/homeskillet_boris_bg.wasm",
+      "cache": true,
+      "gpu_acceleration": true
+    }
+  },
+  "features": {
+    "parallel_execution": true,
+    "gpu_acceleration": true,
+    "creative_orchestration": true,
+    "style_transfer": true,
+    "multi_modal_generation": true,
+    "collaborative_creation": true
+  },
+  "metrics": {
+    "export": "prometheus",
+    "endpoint": "/metrics",
+    "port": 9090,
+    "grafana_dashboard": "forge-boris-creative",
+    "retention": "60d"
+  }
+}

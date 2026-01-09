@@ -1,0 +1,189 @@
+{
+  "id": "boris-data-pipeline",
+  "version": "1.0.0",
+  "name": "Boris Data Processing Pipeline",
+  "description": "Demonstrates parallel data processing with Boris orchestration",
+  "author": "operationTorque",
+  "parameters": {
+    "input_file": {
+      "type": "string",
+      "description": "Input data file path",
+      "required": true
+    },
+    "output_dir": {
+      "type": "string",
+      "description": "Output directory for results",
+      "default": "./output"
+    },
+    "boris_mode": {
+      "type": "string",
+      "description": "Boris operational mode",
+      "default": "hybrid",
+      "enum": ["governor", "constructor", "infrastructure", "hybrid"]
+    },
+    "parallel_workers": {
+      "type": "number",
+      "description": "Number of parallel workers",
+      "default": 4
+    }
+  },
+  "stages": [
+    {
+      "id": "init-monitor",
+      "tool": "boris-monitor",
+      "interface": "typescript",
+      "action": "monitor",
+      "config": {
+        "mode": "governor",
+        "interval": 1000,
+        "alert_threshold": 90
+      },
+      "outputs": {
+        "metrics": "metrics.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "load-data",
+      "tool": "boris-analyzer",
+      "interface": "typescript",
+      "action": "streamProcess",
+      "config": {
+        "mode": "infrastructure",
+        "streaming": true
+      },
+      "outputs": {
+        "data": "loaded_data.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "analyze-chunk-1",
+      "tool": "boris-analyzer",
+      "interface": "typescript",
+      "action": "analyze",
+      "config": {
+        "mode": "hybrid",
+        "chunk_size": 1000,
+        "chunk_index": 0
+      },
+      "inputs": ["load-data.data"],
+      "outputs": {
+        "results": "chunk_1_results.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "analyze-chunk-2",
+      "tool": "boris-analyzer",
+      "interface": "typescript",
+      "action": "analyze",
+      "config": {
+        "mode": "hybrid",
+        "chunk_size": 1000,
+        "chunk_index": 1
+      },
+      "inputs": ["load-data.data"],
+      "outputs": {
+        "results": "chunk_2_results.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "analyze-chunk-3",
+      "tool": "boris-analyzer",
+      "interface": "typescript",
+      "action": "analyze",
+      "config": {
+        "mode": "hybrid",
+        "chunk_size": 1000,
+        "chunk_index": 2
+      },
+      "inputs": ["load-data.data"],
+      "outputs": {
+        "results": "chunk_3_results.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "analyze-chunk-4",
+      "tool": "boris-analyzer",
+      "interface": "typescript",
+      "action": "analyze",
+      "config": {
+        "mode": "hybrid",
+        "chunk_size": 1000,
+        "chunk_index": 3
+      },
+      "inputs": ["load-data.data"],
+      "outputs": {
+        "results": "chunk_4_results.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "merge-results",
+      "tool": "boris-analyzer",
+      "interface": "typescript",
+      "action": "batchAnalyze",
+      "config": {
+        "mode": "constructor",
+        "merge": true
+      },
+      "inputs": [
+        "analyze-chunk-1.results",
+        "analyze-chunk-2.results",
+        "analyze-chunk-3.results",
+        "analyze-chunk-4.results"
+      ],
+      "outputs": {
+        "final": "final_results.json",
+        "report": "analysis_report.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "generate-metrics",
+      "tool": "boris-monitor",
+      "interface": "typescript",
+      "action": "report",
+      "config": {
+        "mode": "governor",
+        "format": "detailed"
+      },
+      "inputs": ["init-monitor.metrics", "merge-results.report"],
+      "outputs": {
+        "metrics": "final_metrics.json",
+        "dashboard": "metrics_dashboard.html"
+      },
+      "parallel": false
+    }
+  ],
+  "error_handling": {
+    "strategy": "retry",
+    "retry": {
+      "max_attempts": 3,
+      "backoff": "exponential",
+      "initial_delay_ms": 1000
+    }
+  },
+  "monitoring": {
+    "log_level": "info",
+    "metrics": ["execution_time", "success_rate", "parallel_efficiency"],
+    "alerts": [
+      {
+        "condition": "success_rate < 0.9",
+        "channel": "slack",
+        "severity": "warning"
+      }
+    ]
+  },
+  "tags": ["boris", "parallel", "data-processing", "analytics"],
+  "metadata": {
+    "created": "2025-01-08",
+    "boris_version": "1.0.0",
+    "orchestration": "homeskillet_boris",
+    "parallel_stages": 4,
+    "expected_speedup": "3.2x"
+  }
+}

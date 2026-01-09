@@ -1,0 +1,93 @@
+{
+  "venture": "Sunlink",
+  "environment": "production",
+  "description": "Solar energy monitoring and optimization platform",
+  "boris": {
+    "mode": "infrastructure",
+    "cadence": {
+      "enabled": true,
+      "tempo_bpm": 60,
+      "rhythm": "4/4",
+      "sync": "solar_cycles"
+    },
+    "scaling": {
+      "min_workers": 4,
+      "max_workers": 12,
+      "auto_scale": true,
+      "scale_threshold": 0.6
+    }
+  },
+  "pipelines": [
+    {
+      "id": "boris-data-pipeline",
+      "enabled": true,
+      "schedule": "*/5 * * * *",
+      "parameters": {
+        "boris_mode": "infrastructure",
+        "parallel_workers": 6,
+        "input_file": "/data/solar_telemetry.json"
+      }
+    },
+    {
+      "id": "energy-optimization",
+      "enabled": true,
+      "schedule": "0 * * * *",
+      "parameters": {
+        "boris_mode": "governor",
+        "optimization_level": "aggressive"
+      }
+    }
+  ],
+  "monitoring": {
+    "enabled": true,
+    "tool": "boris-monitor",
+    "config": {
+      "mode": "governor",
+      "interval": 1000,
+      "alert_threshold": 95,
+      "dashboard_url": "https://sunlink.prompted365.com/boris",
+      "custom_metrics": [
+        "energy_production",
+        "panel_efficiency",
+        "weather_correlation"
+      ]
+    }
+  },
+  "deployment": {
+    "type": "docker-swarm",
+    "stack": "sunlink-boris",
+    "services": 5,
+    "placement": {
+      "constraints": ["node.role == worker"],
+      "preferences": ["spread node.labels.datacenter"]
+    },
+    "resources": {
+      "reservations": {
+        "memory": "256Mi",
+        "cpu": "250m"
+      },
+      "limits": {
+        "memory": "1Gi",
+        "cpu": "1000m"
+      }
+    },
+    "wasm_module": {
+      "path": "/crates/homeskillet_boris/pkg/homeskillet_boris_bg.wasm",
+      "cache": true,
+      "edge_deployment": true
+    }
+  },
+  "features": {
+    "parallel_execution": true,
+    "real_time_processing": true,
+    "predictive_analytics": true,
+    "weather_integration": true,
+    "grid_optimization": true
+  },
+  "metrics": {
+    "export": "influxdb",
+    "endpoint": "https://metrics.sunlink.com",
+    "database": "boris_metrics",
+    "retention": "90d"
+  }
+}

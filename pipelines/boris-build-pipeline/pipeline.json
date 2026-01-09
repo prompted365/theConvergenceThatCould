@@ -1,0 +1,269 @@
+{
+  "id": "boris-build-pipeline",
+  "version": "1.0.0",
+  "name": "Boris Parallel Build Pipeline",
+  "description": "Demonstrates parallel compilation and build orchestration with Boris",
+  "author": "operationTorque",
+  "parameters": {
+    "project_dir": {
+      "type": "string",
+      "description": "Project directory to build",
+      "required": true
+    },
+    "build_mode": {
+      "type": "string",
+      "description": "Build mode (development/production)",
+      "default": "production",
+      "enum": ["development", "production"]
+    },
+    "boris_mode": {
+      "type": "string",
+      "description": "Boris operational mode for builds",
+      "default": "constructor"
+    }
+  },
+  "stages": [
+    {
+      "id": "setup-monitor",
+      "tool": "boris-monitor",
+      "interface": "api",
+      "action": "initialize",
+      "config": {
+        "mode": "governor",
+        "port": 9090,
+        "dashboard": true
+      },
+      "outputs": {
+        "endpoint": "monitor_endpoint.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "clean-build",
+      "tool": "boris-builder",
+      "interface": "cli",
+      "command": "clean",
+      "config": {
+        "mode": "infrastructure",
+        "targets": ["dist", "build", ".cache"]
+      },
+      "parallel": false
+    },
+    {
+      "id": "build-core",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "build",
+      "config": {
+        "mode": "constructor",
+        "module": "core",
+        "bundler": "esbuild",
+        "minify": true
+      },
+      "outputs": {
+        "artifacts": "core_bundle.js",
+        "manifest": "core_manifest.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "build-ui",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "build",
+      "config": {
+        "mode": "constructor",
+        "module": "ui",
+        "bundler": "webpack",
+        "optimize": true
+      },
+      "outputs": {
+        "artifacts": "ui_bundle.js",
+        "styles": "ui_styles.css",
+        "manifest": "ui_manifest.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "build-api",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "build",
+      "config": {
+        "mode": "constructor",
+        "module": "api",
+        "bundler": "rollup",
+        "tree_shake": true
+      },
+      "outputs": {
+        "artifacts": "api_bundle.js",
+        "types": "api.d.ts",
+        "manifest": "api_manifest.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "build-workers",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "build",
+      "config": {
+        "mode": "constructor",
+        "module": "workers",
+        "bundler": "esbuild",
+        "target": "webworker"
+      },
+      "outputs": {
+        "artifacts": "workers_bundle.js",
+        "manifest": "workers_manifest.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "compile-wasm",
+      "tool": "boris-builder",
+      "interface": "cli",
+      "command": "compile",
+      "config": {
+        "mode": "infrastructure",
+        "target": "wasm",
+        "optimize": "size"
+      },
+      "outputs": {
+        "wasm": "module.wasm",
+        "bindings": "bindings.js"
+      },
+      "parallel": true
+    },
+    {
+      "id": "merge-manifests",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "orchestrate",
+      "config": {
+        "mode": "hybrid",
+        "action": "merge_manifests"
+      },
+      "inputs": [
+        "build-core.manifest",
+        "build-ui.manifest",
+        "build-api.manifest",
+        "build-workers.manifest"
+      ],
+      "outputs": {
+        "manifest": "build_manifest.json",
+        "dependency_graph": "dependencies.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "run-tests",
+      "tool": "boris-analyzer",
+      "interface": "cli",
+      "command": "test",
+      "config": {
+        "mode": "governor",
+        "parallel": true,
+        "coverage": true
+      },
+      "inputs": ["merge-manifests.manifest"],
+      "outputs": {
+        "results": "test_results.json",
+        "coverage": "coverage_report.html"
+      },
+      "parallel": false
+    },
+    {
+      "id": "analyze-performance",
+      "tool": "boris-analyzer",
+      "interface": "typescript",
+      "action": "processParallel",
+      "config": {
+        "mode": "governor",
+        "metrics": ["size", "performance", "complexity"]
+      },
+      "inputs": [
+        "build-core.artifacts",
+        "build-ui.artifacts",
+        "build-api.artifacts",
+        "build-workers.artifacts"
+      ],
+      "outputs": {
+        "analysis": "performance_analysis.json",
+        "recommendations": "optimization_recommendations.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "generate-report",
+      "tool": "boris-monitor",
+      "interface": "typescript",
+      "action": "report",
+      "config": {
+        "mode": "governor",
+        "format": "comprehensive",
+        "include_metrics": true
+      },
+      "inputs": [
+        "merge-manifests.manifest",
+        "run-tests.results",
+        "analyze-performance.analysis"
+      ],
+      "outputs": {
+        "report": "build_report.html",
+        "metrics": "build_metrics.json",
+        "boris_state": "boris_execution_state.json"
+      },
+      "parallel": false
+    }
+  ],
+  "error_handling": {
+    "strategy": "abort",
+    "retry": {
+      "max_attempts": 2,
+      "backoff": "linear",
+      "initial_delay_ms": 2000
+    },
+    "on_error": {
+      "build-failure": {
+        "tool": "boris-monitor",
+        "action": "alert"
+      }
+    }
+  },
+  "monitoring": {
+    "log_level": "debug",
+    "metrics": [
+      "build_time",
+      "bundle_size",
+      "parallel_efficiency",
+      "cache_hit_rate"
+    ],
+    "alerts": [
+      {
+        "condition": "build_time > 60000",
+        "channel": "email",
+        "severity": "warning"
+      },
+      {
+        "condition": "test_failure > 0",
+        "channel": "slack",
+        "severity": "critical"
+      }
+    ]
+  },
+  "scheduling": {
+    "cron": "0 2 * * *",
+    "timezone": "UTC",
+    "enabled": false
+  },
+  "tags": ["boris", "build", "parallel", "compilation", "ci/cd"],
+  "metadata": {
+    "created": "2025-01-08",
+    "boris_version": "1.0.0",
+    "orchestration": "homeskillet_boris",
+    "parallel_stages": 5,
+    "expected_speedup": "4.5x",
+    "build_targets": ["core", "ui", "api", "workers", "wasm"]
+  }
+}

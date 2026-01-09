@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://prompted.com/schemas/tool-manifest.json",
+  "title": "Tool Manifest",
+  "description": "Self-describing manifest for operationTorque tools",
+  "type": "object",
+  "required": ["id", "version", "name", "runtime", "capabilities", "interfaces"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique tool identifier (kebab-case)",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "version": {
+      "type": "string",
+      "description": "Semantic version",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable tool name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Tool purpose and functionality"
+    },
+    "author": {
+      "type": "string",
+      "description": "Tool author/maintainer"
+    },
+    "license": {
+      "type": "string",
+      "description": "License identifier (SPDX)"
+    },
+    "runtime": {
+      "type": "object",
+      "required": ["language"],
+      "properties": {
+        "language": {
+          "type": "string",
+          "enum": ["python", "typescript", "javascript", "rust", "go", "mcp"]
+        },
+        "minVersion": {
+          "type": "string",
+          "description": "Minimum language/runtime version"
+        },
+        "interpreter": {
+          "type": "string",
+          "description": "Command to invoke runtime (e.g., python3, node)"
+        }
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "description": "Semantic capabilities this tool provides",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "interfaces": {
+      "type": "object",
+      "description": "Available interfaces for invoking this tool",
+      "properties": {
+        "cli": {
+          "type": "object",
+          "properties": {
+            "command": {"type": "string"},
+            "args": {"type": "array", "items": {"type": "string"}},
+            "flags": {"type": "object"}
+          }
+        },
+        "python": {
+          "type": "object",
+          "properties": {
+            "module": {"type": "string"},
+            "exports": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "typescript": {
+          "type": "object",
+          "properties": {
+            "module": {"type": "string"},
+            "exports": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "api": {
+          "type": "object",
+          "properties": {
+            "baseUrl": {"type": "string", "format": "uri"},
+            "endpoints": {"type": "array"}
+          }
+        },
+        "mcp": {
+          "type": "object",
+          "properties": {
+            "protocol": {"type": "string"},
+            "tools": {"type": "array"}
+          }
+        }
+      }
+    },
+    "inputs": {
+      "type": "object",
+      "description": "Expected input format and schema"
+    },
+    "outputs": {
+      "type": "array",
+      "description": "Output formats produced by this tool",
+      "items": {
+        "type": "object",
+        "required": ["type", "name"],
+        "properties": {
+          "type": {"type": "string"},
+          "name": {"type": "string"},
+          "schema": {"type": "object"}
+        }
+      }
+    },
+    "dependencies": {
+      "type": "object",
+      "properties": {
+        "python": {"type": "array", "items": {"type": "string"}},
+        "npm": {"type": "array", "items": {"type": "string"}},
+        "system": {"type": "array", "items": {"type": "string"}},
+        "tools": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "performance": {
+      "type": "object",
+      "properties": {
+        "benchmark": {"type": "string"},
+        "scaling": {"type": "string"},
+        "memory": {"type": "string"}
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "repository": {"type": "string", "format": "uri"},
+        "documentation": {"type": "string"},
+        "tests": {"type": "string"},
+        "builtWith": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "$schema": "../../../registry/schemas/tool-manifest.schema.json",
+  "id": "ner-engine",
+  "version": "1.0.0",
+  "name": "NER Engine",
+  "description": "Deterministic named entity recognition with no ML dependencies. Extracts and classifies entities (PERSON, ORG, PLACE, CONCEPT) from text using regex patterns and heuristic classification.",
+  "author": "Prompted LLC",
+  "license": "MIT",
+
+  "runtime": {
+    "language": "python",
+    "minVersion": "3.8",
+    "interpreter": "python3"
+  },
+
+  "capabilities": [
+    "entity-extraction",
+    "text-classification",
+    "relationship-mapping",
+    "document-entity-graph",
+    "csv-export"
+  ],
+
+  "interfaces": {
+    "cli": {
+      "command": "python -m ner_engine.cli",
+      "args": ["<input_csv>", "<output_dir>"],
+      "flags": {
+        "--top-n": {
+          "type": "number",
+          "default": 25,
+          "description": "Number of top entities to export"
+        },
+        "--focus-classes": {
+          "type": "string[]",
+          "default": ["PERSON", "ORG", "HANDLE"],
+          "description": "Entity classes to focus on for top instances"
+        },
+        "--verbose": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show progress output"
+        }
+      }
+    },
+    "isolated": {
+      "command": "./run-isolated.sh",
+      "args": ["<input_csv>", "<output_dir>"],
+      "description": "Isolated execution with venv, staging, and file metadata tagging",
+      "features": [
+        "Isolated virtual environment",
+        "Input/output staging areas",
+        "macOS extended attribute tagging",
+        "Full audit trail logging",
+        "Spotlight-searchable metadata"
+      ]
+    },
+    "python": {
+      "module": "ner_engine",
+      "exports": [
+        "EntityGraph",
+        "extract_entities",
+        "classify_name_cand",
+        "export_entity_summary",
+        "export_doc_entity_edges",
+        "export_top_instances",
+        "get_snippet",
+        "ORG_HINTS",
+        "PLACE_HINTS",
+        "META_END"
+      ]
+    },
+    "api": null
+  },
+
+  "inputs": {
+    "type": "csv",
+    "required_columns": ["uuid", "content"],
+    "optional_columns": ["created_at", "friendlyName", "metadata"],
+    "description": "CSV file with document data. Each row is a document with unique ID and text content."
+  },
+
+  "outputs": [
+    {
+      "type": "csv",
+      "name": "ner_entities_summary.csv",
+      "description": "Aggregated entity summary with mention counts",
+      "schema": {
+        "entity_id": "int",
+        "class": "string (URL|EMAIL|HANDLE|PERSON|ORG|PLACE|CONCEPT|NAME)",
+        "value": "string",
+        "mentions": "int (total occurrences)",
+        "doc_count": "int (unique documents)"
+      }
+    },
+    {
+      "type": "csv",
+      "name": "ner_doc_entity_edges.csv",
+      "description": "Document-entity relationship edges",
+      "schema": {
+        "uuid": "string (document ID)",
+        "entity_id": "int",
+        "class": "string",
+        "value": "string"
+      }
+    },
+    {
+      "type": "csv",
+      "name": "ner_top_person_instances.csv",
+      "description": "Evidence instances with context snippets for top entities",
+      "schema": {
+        "entity_id": "int",
+        "entity": "string",
+        "class": "string",
+        "uuid": "string",
+        "created_at": "string",
+        "friendlyName": "string",
+        "snippet": "string (context window)"
+      }
+    }
+  ],
+
+  "dependencies": {
+    "python": ["pandas>=1.3.0"],
+    "system": [],
+    "tools": []
+  },
+
+  "performance": {
+    "benchmark": "100 documents in < 1s (0.30s measured)",
+    "scaling": "O(n) linear with document count",
+    "memory": "< 1GB for 10k documents"
+  },
+
+  "entityTypes": {
+    "deterministic": ["URL", "EMAIL", "HANDLE"],
+    "classified": ["PERSON", "ORG", "PLACE", "CONCEPT"],
+    "fallback": ["NAME"]
+  },
+
+  "extractionPatterns": {
+    "url": "https?://[^\\s)>\\]]+",
+    "email": "[\\w\\.-]+@[\\w\\.-]+\\.\\w+",
+    "handle": "@([A-Za-z0-9_]{2,})",
+    "capitalizedSequence": "2-4 token titlecase sequences with STOP_SINGLE filtering"
+  },
+
+  "classificationHeuristics": {
+    "PERSON": "2-3 titlecase words (e.g., 'John Smith')",
+    "ORG": "Contains organization hints or all-caps acronyms",
+    "PLACE": "Contains geographic location hints",
+    "CONCEPT": "Ends with metadata/category terms"
+  },
+
+  "extensibility": {
+    "hint_lists": [
+      "ORG_HINTS - Add organization terms",
+      "PLACE_HINTS - Add location names",
+      "META_END - Add concept endings"
+    ],
+    "custom_classification": "Modify classify_name_cand() for domain-specific logic"
+  },
+
+  "tags": [
+    "nlp",
+    "ner",
+    "entity-extraction",
+    "deterministic",
+    "no-ml",
+    "text-analysis",
+    "relationship-graph",
+    "intelligence",
+    "fusion-core-compatible"
+  ],
+
+  "useCases": [
+    "Meeting transcript entity tracking",
+    "Document intelligence fusion",
+    "Knowledge graph construction",
+    "Signal enrichment for audit system",
+    "Multi-source intelligence correlation"
+  ],
+
+  "isolation": {
+    "venv": {
+      "setup": "./setup-venv.sh",
+      "location": ".venv/",
+      "description": "Isolated virtual environment per tool"
+    },
+    "staging": {
+      "runner": "./run-isolated.sh",
+      "input_dir": ".staging/input/<run-id>/",
+      "output_dir": ".staging/output/<run-id>/",
+      "audit_log": ".staging/audit.log",
+      "description": "Preserves inputs/outputs with full provenance"
+    },
+    "file_tagging": {
+      "namespace": "com.prompted.ner",
+      "attributes": [
+        "source (original|copy|output)",
+        "input (source file path)",
+        "run_id (uuid)",
+        "timestamp (YYYYMMDD-HHMMSS)",
+        "staging (staging path)"
+      ],
+      "query_examples": [
+        "mdfind 'com_prompted_ner_run_id == \"<uuid>\"'",
+        "mdfind 'com_prompted_ner_source == \"output\"'"
+      ]
+    }
+  },
+
+  "metadata": {
+    "repository": "https://github.com/prompted365/operationTorque",
+    "documentation": "./NER_README.md",
+    "stagingDocs": "./VENV_AND_STAGING.md",
+    "tests": "./tests/",
+    "testCoverage": "87 tests, 100% passing",
+    "builtWith": "Boris Concurrent Development",
+    "developmentTime": "~3 hours (parallel execution)",
+    "createdBy": "Boris Orchestrator (6 parallel subagents)",
+    "createdDate": "2026-01-08",
+    "isolationPattern": "venv + staging + xattr tagging (reference implementation)"
+  }
+}

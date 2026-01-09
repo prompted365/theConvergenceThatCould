@@ -1,0 +1,150 @@
+{
+  "id": "boris-monitor",
+  "version": "1.0.0",
+  "name": "Boris Monitor",
+  "description": "Boris-integrated monitoring and governance tool for pipeline observability",
+  "author": "operationTorque",
+  "license": "MIT",
+  "runtime": {
+    "language": "typescript",
+    "minVersion": "5.0.0",
+    "interpreter": "node"
+  },
+  "capabilities": [
+    "real-time-monitoring",
+    "metrics-collection",
+    "boris-state-tracking",
+    "alerting",
+    "performance-analysis"
+  ],
+  "interfaces": {
+    "typescript": {
+      "module": "index.ts",
+      "exports": ["monitor", "collect", "analyze", "alert", "report"]
+    },
+    "cli": {
+      "command": "boris-monitor",
+      "args": ["--target", "--mode"],
+      "flags": {
+        "mode": {
+          "type": "string",
+          "enum": ["governor", "hybrid"],
+          "description": "Boris monitoring mode",
+          "default": "governor"
+        },
+        "interval": {
+          "type": "number",
+          "description": "Monitoring interval in milliseconds",
+          "default": 1000
+        },
+        "alert-threshold": {
+          "type": "number",
+          "description": "Success rate threshold for alerts (%)",
+          "default": 95
+        }
+      }
+    },
+    "api": {
+      "baseUrl": "http://localhost:9090",
+      "endpoints": [
+        {
+          "path": "/metrics",
+          "method": "GET",
+          "description": "Get current Boris metrics"
+        },
+        {
+          "path": "/state",
+          "method": "GET",
+          "description": "Get Boris state information"
+        },
+        {
+          "path": "/alerts",
+          "method": "POST",
+          "description": "Configure alert rules"
+        }
+      ]
+    }
+  },
+  "inputs": {
+    "type": "stream",
+    "description": "Real-time event stream from Boris execution"
+  },
+  "outputs": [
+    {
+      "type": "json",
+      "name": "metrics",
+      "description": "Collected metrics and performance data",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "timestamp": { "type": "number" },
+          "boris_id": { "type": "string" },
+          "mode": { "type": "string" },
+          "success_rate": { "type": "number" },
+          "executions": { "type": "object" },
+          "performance": { "type": "object" }
+        }
+      }
+    },
+    {
+      "type": "stream",
+      "name": "alerts",
+      "description": "Real-time alerts based on thresholds"
+    }
+  ],
+  "dependencies": {
+    "npm": [
+      "@operationtorque/homeskillet-boris",
+      "prometheus-client",
+      "winston",
+      "express"
+    ],
+    "tools": ["boris-executor"]
+  },
+  "performance": {
+    "benchmark": "10,000 metrics/sec collection rate",
+    "scaling": "Horizontal scaling with distributed collectors",
+    "memory": "128MB base + dynamic based on retention"
+  },
+  "boris": {
+    "modes": ["governor", "hybrid"],
+    "parallel_capable": false,
+    "cadence": {
+      "enabled": true,
+      "tempo_bpm": 60,
+      "rhythm": "4/4",
+      "sync": "heartbeat"
+    },
+    "governance": {
+      "policies": [
+        {
+          "name": "success_rate",
+          "threshold": 95,
+          "action": "alert"
+        },
+        {
+          "name": "latency",
+          "threshold": 1000,
+          "action": "scale"
+        },
+        {
+          "name": "error_rate",
+          "threshold": 5,
+          "action": "circuit_break"
+        }
+      ],
+      "reporting": {
+        "interval": 60000,
+        "format": "prometheus",
+        "retention": 604800000
+      }
+    }
+  },
+  "tags": ["boris", "monitoring", "governance", "observability", "metrics"],
+  "metadata": {
+    "created": "2025-01-08",
+    "boris_version": "1.0.0",
+    "orchestration": "homeskillet_boris",
+    "monitoring_stack": ["prometheus", "grafana", "winston"]
+  }
+}

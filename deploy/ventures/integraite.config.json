@@ -1,0 +1,82 @@
+{
+  "venture": "Integraite",
+  "environment": "production",
+  "description": "AI-driven integration and automation platform",
+  "boris": {
+    "mode": "hybrid",
+    "cadence": {
+      "enabled": true,
+      "tempo_bpm": 120,
+      "rhythm": "4/4"
+    },
+    "scaling": {
+      "min_workers": 2,
+      "max_workers": 16,
+      "auto_scale": true,
+      "scale_threshold": 0.7
+    }
+  },
+  "pipelines": [
+    {
+      "id": "boris-data-pipeline",
+      "enabled": true,
+      "schedule": "*/15 * * * *",
+      "parameters": {
+        "boris_mode": "hybrid",
+        "parallel_workers": 8
+      }
+    },
+    {
+      "id": "boris-build-pipeline",
+      "enabled": true,
+      "schedule": "0 */2 * * *",
+      "parameters": {
+        "boris_mode": "constructor",
+        "build_mode": "production"
+      }
+    }
+  ],
+  "monitoring": {
+    "enabled": true,
+    "tool": "boris-monitor",
+    "config": {
+      "mode": "governor",
+      "interval": 5000,
+      "alert_threshold": 90,
+      "dashboard_url": "https://integraite.prompted365.com/boris"
+    }
+  },
+  "deployment": {
+    "type": "kubernetes",
+    "namespace": "integraite-prod",
+    "replicas": 3,
+    "resources": {
+      "requests": {
+        "memory": "512Mi",
+        "cpu": "500m"
+      },
+      "limits": {
+        "memory": "2Gi",
+        "cpu": "2000m"
+      }
+    },
+    "wasm_module": {
+      "path": "/crates/homeskillet_boris/pkg/homeskillet_boris_bg.wasm",
+      "cache": true,
+      "preload": true
+    }
+  },
+  "features": {
+    "parallel_execution": true,
+    "mission_analysis": true,
+    "adaptive_scaling": true,
+    "performance_monitoring": true,
+    "automatic_recovery": true
+  },
+  "metrics": {
+    "export": "prometheus",
+    "endpoint": "/metrics",
+    "port": 9090,
+    "retention": "30d"
+  }
+}
