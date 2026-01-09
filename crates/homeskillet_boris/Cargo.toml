@@ -3,8 +3,15 @@ name = "homeskillet_boris"
 version = "1.0.0"
 edition = "2021"
 authors = ["Prompted LLC <breyden@prompted.com>"]
-description = "Anchored orchestration layer for operationTorque with Covenant/Fusion/Strike patterns"
+description = "Anchored orchestration layer for operationTorque with Covenant/Fusion/Strike patterns for parallel pipeline execution"
 license = "MIT"
+repository = "https://github.com/prompted365/operationTorque"
+homepage = "https://github.com/prompted365/operationTorque"
+documentation = "https://docs.rs/homeskillet_boris"
+keywords = ["orchestration", "parallel", "pipeline", "boris", "wasm"]
+categories = ["asynchronous", "web-programming", "wasm"]
+readme = "../../BORIS_IMPLEMENTATION_COMPLETE.md"
+exclude = ["target/", "*.sh", "*.log"]
 
 [dependencies]
 # Core dependencies

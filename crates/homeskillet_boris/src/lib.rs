@@ -452,7 +452,6 @@ impl HomeSkilletBoris {
         #[cfg(not(target_arch = "wasm32"))]
         let mut tasks = Vec::new();
 
-        #[cfg(target_arch = "wasm32")]
         let mut results = Vec::new();
 
         // Spawn constructor child if needed

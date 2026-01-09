@@ -1,8 +1,15 @@
 [package]
 name = "ubiquity-kernel"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-license = "Apache-2.0"
+authors = ["Prompted LLC <breyden@prompted.com>"]
+description = "Core kernel types and traits for Ubiquity consciousness-aware distributed intelligence systems"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/prompted365/operationTorque"
+homepage = "https://github.com/prompted365/operationTorque"
+documentation = "https://docs.rs/ubiquity-kernel"
+keywords = ["ubiquity", "consciousness", "distributed", "ai", "agents"]
+categories = ["mathematics", "science", "algorithms"]
 
 [dependencies]
 ndarray = "0.15"

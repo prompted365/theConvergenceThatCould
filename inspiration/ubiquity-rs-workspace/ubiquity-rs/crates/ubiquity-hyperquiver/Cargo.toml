@@ -1,9 +1,17 @@
 [package]
 name = "ubiquity-hyperquiver"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-license = "Apache-2.0"
+authors = ["Prompted LLC <breyden@prompted.com>"]
+description = "HyperQuiver extension: multilinear hyperedges for complex multi-input interactions in directed graph structures"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/prompted365/operationTorque"
+homepage = "https://github.com/prompted365/operationTorque"
+documentation = "https://docs.rs/ubiquity-hyperquiver"
+keywords = ["hyperquiver", "hypergraph", "multilinear", "quiver", "tensor"]
+categories = ["mathematics", "data-structures", "algorithms"]
 
 [dependencies]
-ndarray = "0.15"
-ubiquity-kernel = { path = "../ubiquity-kernel" }
+ndarray = { version = "0.15", features = ["serde"] }
+ubiquity-kernel = "0.2"
+serde = { version = "1.0", features = ["derive"] }
