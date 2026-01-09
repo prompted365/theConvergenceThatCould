@@ -2,3 +2,10 @@
 /dist
 *.env
 *.idea
+
+# Webhook logs
+webhook-logs/service-stderr.log
+webhook-logs/service-stdout.log
+
+# Date-stamped session files
+2026-*.txt
