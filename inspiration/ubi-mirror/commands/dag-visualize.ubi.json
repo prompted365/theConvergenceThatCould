@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/dag-visualize.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"dag-visualize\",\n  \"description\": \"Generate DAG state visualization\",\n  \"parameters\": {\n    \"state\": {\n      \"type\": \"string\",\n      \"description\": \"DAG state to visualize\",\n      \"required\": true\n    },\n    \"format\": {\n      \"type\": \"string\",\n      \"description\": \"Output format (svg, png, dot)\",\n      \"required\": false,\n      \"default\": \"svg\"\n    }\n  },\n  \"examples\": [\n    \"/dag-visualize current\",\n    \"/dag-visualize snapshot-123 --format png\",\n    \"/dag-visualize consensus --format dot\"\n  ],\n  \"output\": {\n    \"success\": \"Generated DAG visualization\",\n    \"format\": [\n      \"1. Visualization File\",\n      \"2. Node Statistics\",\n      \"3. Edge Statistics\",\n      \"4. Consensus Status\",\n      \"5. Performance Metrics\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_state\": \"State validation error\",\n    \"render_failure\": \"Visualization generation error\",\n    \"format_error\": \"Invalid output format\"\n  }\n}"
+}

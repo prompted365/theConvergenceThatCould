@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/crypto-validate.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"crypto-validate\",\n  \"description\": \"Validate cryptographic implementation\",\n  \"parameters\": {\n    \"algorithm\": {\n      \"type\": \"string\",\n      \"description\": \"Cryptographic algorithm to validate\",\n      \"required\": true\n    }\n  },\n  \"examples\": [\n    \"/crypto-validate ml-kem\",\n    \"/crypto-validate ml-dsa\",\n    \"/crypto-validate hqc\"\n  ],\n  \"output\": {\n    \"success\": \"Cryptographic validation results\",\n    \"format\": [\n      \"1. Test Vector Validation\",\n      \"2. Constant-time Analysis\",\n      \"3. Memory Safety Check\",\n      \"4. Known Attack Resistance\",\n      \"5. Compliance Report\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_algorithm\": \"List of supported algorithms\",\n    \"validation_failure\": \"Validation error details\",\n    \"security_concern\": \"Security warning details\"\n  }\n}"
+}

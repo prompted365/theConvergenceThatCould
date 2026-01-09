@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/implement-feature.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"implement-feature\",\n  \"description\": \"Implement feature to pass specified tests\",\n  \"parameters\": {\n    \"test-path\": {\n      \"type\": \"string\",\n      \"description\": \"Path to test file\",\n      \"required\": true\n    }\n  },\n  \"examples\": [\n    \"/implement-feature tests/crypto/ml_kem_test.rs\",\n    \"/implement-feature tests/network/peer_test.rs\"\n  ],\n  \"output\": {\n    \"success\": \"Feature implementation with passing tests\",\n    \"format\": [\n      \"1. Implementation Status\",\n      \"2. Test Results\",\n      \"3. Code Coverage\",\n      \"4. Performance Impact\",\n      \"5. Documentation Updates\"\n    ]\n  },\n  \"error_handling\": {\n    \"test_not_found\": \"Test file not found error\",\n    \"implementation_error\": \"Compilation or runtime errors\",\n    \"test_failure\": \"Failed test cases with details\"\n  }\n}"
+}

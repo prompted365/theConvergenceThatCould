@@ -1,0 +1,22 @@
+primary_gpu:
+  type: "A100-40GB"
+  instance_count: 1
+  memory_overcommit: 1.3
+
+budget_gpu:
+  type: "RTX-4090-24GB"
+  instance_count: 2
+  memory_overcommit: 1.5
+
+production_test:
+  type: "A6000-Ada-48GB"
+  instance_count: 2
+  memory_overcommit: 1.4
+
+storage: "500GB NVMe"
+
+virtualization_features:
+  - memory_pooling: true
+  - dynamic_scaling: true
+  - workload_migration: true
+  - moe_optimization: true

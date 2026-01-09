@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "programs/triplet_engine"
+]
+resolver = "2"

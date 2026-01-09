@@ -1,0 +1,2119 @@
+[
+    {
+        "title": "File Categorization and Naming",
+        "create_time": 1718007815.742845,
+        "update_time": 1718007817.40536,
+        "mapping": {
+            "644034e4-3cc6-4819-8b3f-a3ee51767422": {
+                "id": "644034e4-3cc6-4819-8b3f-a3ee51767422",
+                "message": {
+                    "id": "644034e4-3cc6-4819-8b3f-a3ee51767422",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "9d5f4356-45f6-4931-a890-d363f7ffd4ba"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "644034e4-3cc6-4819-8b3f-a3ee51767422"
+                ]
+            },
+            "9d5f4356-45f6-4931-a890-d363f7ffd4ba": {
+                "id": "9d5f4356-45f6-4931-a890-d363f7ffd4ba",
+                "message": {
+                    "id": "9d5f4356-45f6-4931-a890-d363f7ffd4ba",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "644034e4-3cc6-4819-8b3f-a3ee51767422",
+                "children": [
+                    "8dde97f2-4c12-4dea-8859-86576159c8c9"
+                ]
+            },
+            "8dde97f2-4c12-4dea-8859-86576159c8c9": {
+                "id": "8dde97f2-4c12-4dea-8859-86576159c8c9",
+                "message": {
+                    "id": "8dde97f2-4c12-4dea-8859-86576159c8c9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007815.750889,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nIndex,Student Email,Current Program: Level,Current Program: Program,Current Program: Admit Term,Current Program: Admit Type,Current Program: Catalog Term,Current Program: College,Current Program: Campus,Current Program: Major,Current Program: Major Concentration,Current Program: Minor,Current Program: Class Standing,Current Program: Credits,Secondary Program: Level,Secondary Program: Program,Secondary Program: Admit Term,Secondary Program: Catalog Term,Secondary Program: College,Secondary Program: Campus,Secondary Program: Major,Secondary Program: Major Concentration,Secondary Program: Minor,Other Secondary Program: Level,Other Secondary Program: Program,Other Secondary Program: Admit Term,Other Secondary Program: Catalog Term,Other Secondary Program: College,Other Secondary Program: Campus,Other Secondary Program: Major,Additional Notes\n0,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 90 - 104 hours,3.0,Undergraduate,Mathematics-BS,Fall 2021,Fall 2021,College of Science,West Lafayette,Mathematics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n1,Student,Undergraduate,Biology-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Health and Disease,,Spanish for the Professions,Senior 105+ hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n2,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Psychology,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n3,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Chemistry,Junior: 75 - 89 hours,3.0,Undergraduate,Liberal Arts-Cert,Fall 2022,Fall 2022,College of Liberal Arts,West Lafayette,Medical Humanities,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n4,Student,Undergraduate,Mathematics-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Actuarial Science,,\"Management, Economics\",Senior 90 - 104 hours,3.0,Undergraduate,Statistics-BS,Fall 2022,Fall 2022,College of Science,West Lafayette,Applied Statistics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n5,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 105+ hours,3.0,Undergraduate,Applications in Data Sci-Cert,Fall 2021,Fall 2021,College of Science,West Lafayette,Applications in Data Science,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n6,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Food Science, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n7,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Sophomore: 45 - 59 hours,3.0,Undergraduate,Economics Undecided,Fall 2023,Fall 2023,Daniels School of Business,West Lafayette,Pre Economics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n8,Student,Undergraduate,Computer Science-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Data Science,,,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n9,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n10,Student,Undergraduate,Computer Science-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Computer Science,\"Comp Graphics & Visualization, Software Engineering\",Mathematics,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n11,Student,Undergraduate,Biology-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Biology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n12,Student,Undergraduate,Aviation Management-BS,Fall 2023,Reentry,Fall 2020,Polytechnic Institute,West Lafayette,Aviation Management,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n13,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n14,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Forensic Sciences, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n15,Student,Undergraduate,Electrical Engr Tech-BS,Summer 2022,,Fall 2022,Polytechnic Institute,West Lafayette,Electrical Engr Technology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n16,Student,Undergraduate,Physics-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Applied Physics,,Astronomy,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n17,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n18,Student,Undergraduate,Computer Science-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Data Science,,Biological Sciences,Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n19,Student,Undergraduate,Statistics-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Applied Statistics,,,Sophomore: 30 - 44 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917f5cee982123d-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9d5f4356-45f6-4931-a890-d363f7ffd4ba",
+                "children": [
+                    "45adb061-6871-4821-a712-a1c15a57dbf4"
+                ]
+            },
+            "45adb061-6871-4821-a712-a1c15a57dbf4": {
+                "id": "45adb061-6871-4821-a712-a1c15a57dbf4",
+                "message": {
+                    "id": "45adb061-6871-4821-a712-a1c15a57dbf4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007816.819253,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "8dde97f2-4c12-4dea-8859-86576159c8c9",
+                        "request_id": "8917f5cee982123d-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8dde97f2-4c12-4dea-8859-86576159c8c9",
+                "children": [
+                    "67e04ad3-25b1-4b90-b8b2-0e1af5e8ffdb"
+                ]
+            },
+            "67e04ad3-25b1-4b90-b8b2-0e1af5e8ffdb": {
+                "id": "67e04ad3-25b1-4b90-b8b2-0e1af5e8ffdb",
+                "message": {
+                    "id": "67e04ad3-25b1-4b90-b8b2-0e1af5e8ffdb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007816.819348,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Student_Progress_Report_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "45adb061-6871-4821-a712-a1c15a57dbf4",
+                        "request_id": "8917f5cee982123d-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "45adb061-6871-4821-a712-a1c15a57dbf4",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "67e04ad3-25b1-4b90-b8b2-0e1af5e8ffdb",
+        "plugin_ids": null,
+        "conversation_id": "582a5a0f-97b6-47c3-bb7c-c77fb8189ee4",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "582a5a0f-97b6-47c3-bb7c-c77fb8189ee4"
+    },
+    {
+        "title": "Letter Categorization Purdue",
+        "create_time": 1718007567.070767,
+        "update_time": 1718007569.063356,
+        "mapping": {
+            "fc690eca-9c1c-41be-9db3-75873b5a787e": {
+                "id": "fc690eca-9c1c-41be-9db3-75873b5a787e",
+                "message": {
+                    "id": "fc690eca-9c1c-41be-9db3-75873b5a787e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "86fc79d7-dada-4e1c-83f3-5d47fc86e634"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "fc690eca-9c1c-41be-9db3-75873b5a787e"
+                ]
+            },
+            "86fc79d7-dada-4e1c-83f3-5d47fc86e634": {
+                "id": "86fc79d7-dada-4e1c-83f3-5d47fc86e634",
+                "message": {
+                    "id": "86fc79d7-dada-4e1c-83f3-5d47fc86e634",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fc690eca-9c1c-41be-9db3-75873b5a787e",
+                "children": [
+                    "45050305-16b1-4ba3-8e4b-7a7b97fd3036"
+                ]
+            },
+            "45050305-16b1-4ba3-8e4b-7a7b97fd3036": {
+                "id": "45050305-16b1-4ba3-8e4b-7a7b97fd3036",
+                "message": {
+                    "id": "45050305-16b1-4ba3-8e4b-7a7b97fd3036",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007567.079056,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917efbcab161230-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "86fc79d7-dada-4e1c-83f3-5d47fc86e634",
+                "children": [
+                    "ee0a8351-47b3-414a-9454-fe37d4ab53ff"
+                ]
+            },
+            "ee0a8351-47b3-414a-9454-fe37d4ab53ff": {
+                "id": "ee0a8351-47b3-414a-9454-fe37d4ab53ff",
+                "message": {
+                    "id": "ee0a8351-47b3-414a-9454-fe37d4ab53ff",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007568.417078,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "45050305-16b1-4ba3-8e4b-7a7b97fd3036",
+                        "request_id": "8917efbcab161230-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "45050305-16b1-4ba3-8e4b-7a7b97fd3036",
+                "children": [
+                    "09845fd1-396e-4bed-94cd-8b69650686f8"
+                ]
+            },
+            "09845fd1-396e-4bed-94cd-8b69650686f8": {
+                "id": "09845fd1-396e-4bed-94cd-8b69650686f8",
+                "message": {
+                    "id": "09845fd1-396e-4bed-94cd-8b69650686f8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007568.417157,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Persuasive_Letter_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "ee0a8351-47b3-414a-9454-fe37d4ab53ff",
+                        "request_id": "8917efbcab161230-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ee0a8351-47b3-414a-9454-fe37d4ab53ff",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "09845fd1-396e-4bed-94cd-8b69650686f8",
+        "plugin_ids": null,
+        "conversation_id": "e554ee9c-dc83-4cc6-9adc-62b9ddb4c4bd",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e554ee9c-dc83-4cc6-9adc-62b9ddb4c4bd"
+    },
+    {
+        "title": "Persuasive Letter Purdue",
+        "create_time": 1718007478.859147,
+        "update_time": 1718007480.102826,
+        "mapping": {
+            "25576ff4-0580-44b0-a8ed-0791fd3391ef": {
+                "id": "25576ff4-0580-44b0-a8ed-0791fd3391ef",
+                "message": {
+                    "id": "25576ff4-0580-44b0-a8ed-0791fd3391ef",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "ab2e58bf-37dc-415a-851a-4ba1c6236260"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "25576ff4-0580-44b0-a8ed-0791fd3391ef"
+                ]
+            },
+            "ab2e58bf-37dc-415a-851a-4ba1c6236260": {
+                "id": "ab2e58bf-37dc-415a-851a-4ba1c6236260",
+                "message": {
+                    "id": "ab2e58bf-37dc-415a-851a-4ba1c6236260",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "25576ff4-0580-44b0-a8ed-0791fd3391ef",
+                "children": [
+                    "4703ed0e-f914-452b-b13b-585ad5e319fa"
+                ]
+            },
+            "4703ed0e-f914-452b-b13b-585ad5e319fa": {
+                "id": "4703ed0e-f914-452b-b13b-585ad5e319fa",
+                "message": {
+                    "id": "4703ed0e-f914-452b-b13b-585ad5e319fa",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007478.86777,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917ed958e052237-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab2e58bf-37dc-415a-851a-4ba1c6236260",
+                "children": [
+                    "0feb0b76-cb5a-49d7-a07e-76d7945957c9"
+                ]
+            },
+            "0feb0b76-cb5a-49d7-a07e-76d7945957c9": {
+                "id": "0feb0b76-cb5a-49d7-a07e-76d7945957c9",
+                "message": {
+                    "id": "0feb0b76-cb5a-49d7-a07e-76d7945957c9",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007479.614495,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "4703ed0e-f914-452b-b13b-585ad5e319fa",
+                        "request_id": "8917ed958e052237-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4703ed0e-f914-452b-b13b-585ad5e319fa",
+                "children": [
+                    "c709ddc4-68af-4566-99ca-7234f527a822"
+                ]
+            },
+            "c709ddc4-68af-4566-99ca-7234f527a822": {
+                "id": "c709ddc4-68af-4566-99ca-7234f527a822",
+                "message": {
+                    "id": "c709ddc4-68af-4566-99ca-7234f527a822",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007479.61455,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Persuasive_Letter_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "0feb0b76-cb5a-49d7-a07e-76d7945957c9",
+                        "request_id": "8917ed958e052237-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0feb0b76-cb5a-49d7-a07e-76d7945957c9",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "c709ddc4-68af-4566-99ca-7234f527a822",
+        "plugin_ids": null,
+        "conversation_id": "0cb3b4ea-71d5-48d9-9147-9b6d8d55d36d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "0cb3b4ea-71d5-48d9-9147-9b6d8d55d36d"
+    },
+    {
+        "title": "Student Programs Credits Summary",
+        "create_time": 1718007365.814868,
+        "update_time": 1718007367.067214,
+        "mapping": {
+            "7eec0530-2c51-49c2-a661-7aa5a3ec9d60": {
+                "id": "7eec0530-2c51-49c2-a661-7aa5a3ec9d60",
+                "message": {
+                    "id": "7eec0530-2c51-49c2-a661-7aa5a3ec9d60",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "cf047006-6c0c-482e-86fd-e502cd577fdc"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "7eec0530-2c51-49c2-a661-7aa5a3ec9d60"
+                ]
+            },
+            "cf047006-6c0c-482e-86fd-e502cd577fdc": {
+                "id": "cf047006-6c0c-482e-86fd-e502cd577fdc",
+                "message": {
+                    "id": "cf047006-6c0c-482e-86fd-e502cd577fdc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7eec0530-2c51-49c2-a661-7aa5a3ec9d60",
+                "children": [
+                    "ce2189ee-324a-4aa6-9f71-4b0efea95659"
+                ]
+            },
+            "ce2189ee-324a-4aa6-9f71-4b0efea95659": {
+                "id": "ce2189ee-324a-4aa6-9f71-4b0efea95659",
+                "message": {
+                    "id": "ce2189ee-324a-4aa6-9f71-4b0efea95659",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007365.8245,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nIndex,Student Email,Current Program: Level,Current Program: Program,Current Program: Admit Term,Current Program: Admit Type,Current Program: Catalog Term,Current Program: College,Current Program: Campus,Current Program: Major,Current Program: Major Concentration,Current Program: Minor,Current Program: Class Standing,Current Program: Credits,Secondary Program: Level,Secondary Program: Program,Secondary Program: Admit Term,Secondary Program: Catalog Term,Secondary Program: College,Secondary Program: Campus,Secondary Program: Major,Secondary Program: Major Concentration,Secondary Program: Minor,Other Secondary Program: Level,Other Secondary Program: Program,Other Secondary Program: Admit Term,Other Secondary Program: Catalog Term,Other Secondary Program: College,Other Secondary Program: Campus,Other Secondary Program: Major,Additional Notes\n0,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 90 - 104 hours,3.0,Undergraduate,Mathematics-BS,Fall 2021,Fall 2021,College of Science,West Lafayette,Mathematics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n1,Student,Undergraduate,Biology-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Health and Disease,,Spanish for the Professions,Senior 105+ hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n2,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Psychology,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n3,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Chemistry,Junior: 75 - 89 hours,3.0,Undergraduate,Liberal Arts-Cert,Fall 2022,Fall 2022,College of Liberal Arts,West Lafayette,Medical Humanities,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n4,Student,Undergraduate,Mathematics-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Actuarial Science,,\"Management, Economics\",Senior 90 - 104 hours,3.0,Undergraduate,Statistics-BS,Fall 2022,Fall 2022,College of Science,West Lafayette,Applied Statistics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n5,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 105+ hours,3.0,Undergraduate,Applications in Data Sci-Cert,Fall 2021,Fall 2021,College of Science,West Lafayette,Applications in Data Science,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n6,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Food Science, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n7,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Sophomore: 45 - 59 hours,3.0,Undergraduate,Economics Undecided,Fall 2023,Fall 2023,Daniels School of Business,West Lafayette,Pre Economics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n8,Student,Undergraduate,Computer Science-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Data Science,,,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n9,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n10,Student,Undergraduate,Computer Science-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Computer Science,\"Comp Graphics & Visualization, Software Engineering\",Mathematics,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n11,Student,Undergraduate,Biology-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Biology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n12,Student,Undergraduate,Aviation Management-BS,Fall 2023,Reentry,Fall 2020,Polytechnic Institute,West Lafayette,Aviation Management,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n13,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n14,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Forensic Sciences, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n15,Student,Undergraduate,Electrical Engr Tech-BS,Summer 2022,,Fall 2022,Polytechnic Institute,West Lafayette,Electrical Engr Technology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n16,Student,Undergraduate,Physics-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Applied Physics,,Astronomy,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n17,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n18,Student,Undergraduate,Computer Science-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Data Science,,Biological Sciences,Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n19,Student,Undergraduate,Statistics-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Applied Statistics,,,Sophomore: 30 - 44 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917ead2fd3313e9-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "cf047006-6c0c-482e-86fd-e502cd577fdc",
+                "children": [
+                    "0ed121c8-6b2e-4071-8c72-ec8bb8edb85b"
+                ]
+            },
+            "0ed121c8-6b2e-4071-8c72-ec8bb8edb85b": {
+                "id": "0ed121c8-6b2e-4071-8c72-ec8bb8edb85b",
+                "message": {
+                    "id": "0ed121c8-6b2e-4071-8c72-ec8bb8edb85b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007366.478091,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "ce2189ee-324a-4aa6-9f71-4b0efea95659",
+                        "request_id": "8917ead2fd3313e9-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ce2189ee-324a-4aa6-9f71-4b0efea95659",
+                "children": [
+                    "45042df8-b416-4311-a06f-d00c730635da"
+                ]
+            },
+            "45042df8-b416-4311-a06f-d00c730635da": {
+                "id": "45042df8-b416-4311-a06f-d00c730635da",
+                "message": {
+                    "id": "45042df8-b416-4311-a06f-d00c730635da",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007366.478196,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "student_programs_credits_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "0ed121c8-6b2e-4071-8c72-ec8bb8edb85b",
+                        "request_id": "8917ead2fd3313e9-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0ed121c8-6b2e-4071-8c72-ec8bb8edb85b",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "45042df8-b416-4311-a06f-d00c730635da",
+        "plugin_ids": null,
+        "conversation_id": "e1f6ba24-1fbb-4094-b439-65d847059375",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e1f6ba24-1fbb-4094-b439-65d847059375"
+    },
+    {
+        "title": "Persuasive_Letter_cas_purdue",
+        "create_time": 1718007359.388354,
+        "update_time": 1718007360.663889,
+        "mapping": {
+            "1df8c3c2-d2d0-441d-8261-a554e09d7eb7": {
+                "id": "1df8c3c2-d2d0-441d-8261-a554e09d7eb7",
+                "message": {
+                    "id": "1df8c3c2-d2d0-441d-8261-a554e09d7eb7",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "6ff29ca7-0d56-40e0-9773-02b88c404f4c"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "1df8c3c2-d2d0-441d-8261-a554e09d7eb7"
+                ]
+            },
+            "6ff29ca7-0d56-40e0-9773-02b88c404f4c": {
+                "id": "6ff29ca7-0d56-40e0-9773-02b88c404f4c",
+                "message": {
+                    "id": "6ff29ca7-0d56-40e0-9773-02b88c404f4c",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1df8c3c2-d2d0-441d-8261-a554e09d7eb7",
+                "children": [
+                    "e5d30cf4-c392-47a1-b760-ac773eb6d077"
+                ]
+            },
+            "e5d30cf4-c392-47a1-b760-ac773eb6d077": {
+                "id": "e5d30cf4-c392-47a1-b760-ac773eb6d077",
+                "message": {
+                    "id": "e5d30cf4-c392-47a1-b760-ac773eb6d077",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007359.395877,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue\nPersuasive_Letter_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917eaaaef3161dc-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6ff29ca7-0d56-40e0-9773-02b88c404f4c",
+                "children": [
+                    "a1f06ef2-5a74-4658-ba73-53975fc018b5"
+                ]
+            },
+            "a1f06ef2-5a74-4658-ba73-53975fc018b5": {
+                "id": "a1f06ef2-5a74-4658-ba73-53975fc018b5",
+                "message": {
+                    "id": "a1f06ef2-5a74-4658-ba73-53975fc018b5",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007360.016251,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "e5d30cf4-c392-47a1-b760-ac773eb6d077",
+                        "request_id": "8917eaaaef3161dc-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e5d30cf4-c392-47a1-b760-ac773eb6d077",
+                "children": [
+                    "ac2ece87-f5f6-4cf7-b2b8-e0b6e202d06b"
+                ]
+            },
+            "ac2ece87-f5f6-4cf7-b2b8-e0b6e202d06b": {
+                "id": "ac2ece87-f5f6-4cf7-b2b8-e0b6e202d06b",
+                "message": {
+                    "id": "ac2ece87-f5f6-4cf7-b2b8-e0b6e202d06b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007360.016313,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Persuasive_Letter_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "a1f06ef2-5a74-4658-ba73-53975fc018b5",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8917eaaaef3161dc-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a1f06ef2-5a74-4658-ba73-53975fc018b5",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ac2ece87-f5f6-4cf7-b2b8-e0b6e202d06b",
+        "plugin_ids": null,
+        "conversation_id": "95394b78-3068-41eb-8938-7fe8e7472a17",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "95394b78-3068-41eb-8938-7fe8e7472a17"
+    },
+    {
+        "title": "File Categorization: Purdue_Data",
+        "create_time": 1718007302.721464,
+        "update_time": 1718007304.991954,
+        "mapping": {
+            "3f32c439-f6f1-4d5b-b59f-8ab1681298c5": {
+                "id": "3f32c439-f6f1-4d5b-b59f-8ab1681298c5",
+                "message": {
+                    "id": "3f32c439-f6f1-4d5b-b59f-8ab1681298c5",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "c4742a1a-6bb4-4bf1-927a-9d5c01b491f8"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3f32c439-f6f1-4d5b-b59f-8ab1681298c5"
+                ]
+            },
+            "c4742a1a-6bb4-4bf1-927a-9d5c01b491f8": {
+                "id": "c4742a1a-6bb4-4bf1-927a-9d5c01b491f8",
+                "message": {
+                    "id": "c4742a1a-6bb4-4bf1-927a-9d5c01b491f8",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3f32c439-f6f1-4d5b-b59f-8ab1681298c5",
+                "children": [
+                    "268ef30f-397e-4ec2-b433-a7a33153b535"
+                ]
+            },
+            "268ef30f-397e-4ec2-b433-a7a33153b535": {
+                "id": "268ef30f-397e-4ec2-b433-a7a33153b535",
+                "message": {
+                    "id": "268ef30f-397e-4ec2-b433-a7a33153b535",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007302.733822,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nIndex,Student Email,Current Program: Level,Current Program: Program,Current Program: Admit Term,Current Program: Admit Type,Current Program: Catalog Term,Current Program: College,Current Program: Campus,Current Program: Major,Current Program: Major Concentration,Current Program: Minor,Current Program: Class Standing,Current Program: Credits,Secondary Program: Level,Secondary Program: Program,Secondary Program: Admit Term,Secondary Program: Catalog Term,Secondary Program: College,Secondary Program: Campus,Secondary Program: Major,Secondary Program: Major Concentration,Secondary Program: Minor,Other Secondary Program: Level,Other Secondary Program: Program,Other Secondary Program: Admit Term,Other Secondary Program: Catalog Term,Other Secondary Program: College,Other Secondary Program: Campus,Other Secondary Program: Major,Additional Notes\n0,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 90 - 104 hours,3.0,Undergraduate,Mathematics-BS,Fall 2021,Fall 2021,College of Science,West Lafayette,Mathematics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n1,Student,Undergraduate,Biology-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Health and Disease,,Spanish for the Professions,Senior 105+ hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n2,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Psychology,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n3,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Chemistry,Junior: 75 - 89 hours,3.0,Undergraduate,Liberal Arts-Cert,Fall 2022,Fall 2022,College of Liberal Arts,West Lafayette,Medical Humanities,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n4,Student,Undergraduate,Mathematics-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Actuarial Science,,\"Management, Economics\",Senior 90 - 104 hours,3.0,Undergraduate,Statistics-BS,Fall 2022,Fall 2022,College of Science,West Lafayette,Applied Statistics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n5,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 105+ hours,3.0,Undergraduate,Applications in Data Sci-Cert,Fall 2021,Fall 2021,College of Science,West Lafayette,Applications in Data Science,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n6,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Food Science, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n7,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Sophomore: 45 - 59 hours,3.0,Undergraduate,Economics Undecided,Fall 2023,Fall 2023,Daniels School of Business,West Lafayette,Pre Economics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n8,Student,Undergraduate,Computer Science-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Data Science,,,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n9,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n10,Student,Undergraduate,Computer Science-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Computer Science,\"Comp Graphics & Visualization, Software Engineering\",Mathematics,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n11,Student,Undergraduate,Biology-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Biology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n12,Student,Undergraduate,Aviation Management-BS,Fall 2023,Reentry,Fall 2020,Polytechnic Institute,West Lafayette,Aviation Management,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n13,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n14,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Forensic Sciences, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n15,Student,Undergraduate,Electrical Engr Tech-BS,Summer 2022,,Fall 2022,Polytechnic Institute,West Lafayette,Electrical Engr Technology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n16,Student,Undergraduate,Physics-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Applied Physics,,Astronomy,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n17,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n18,Student,Undergraduate,Computer Science-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Data Science,,Biological Sciences,Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n19,Student,Undergraduate,Statistics-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Applied Statistics,,,Sophomore: 30 - 44 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917e947396b22f2-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c4742a1a-6bb4-4bf1-927a-9d5c01b491f8",
+                "children": [
+                    "8d53e32b-e42e-41a4-a5c2-27d7bb9b63bb"
+                ]
+            },
+            "8d53e32b-e42e-41a4-a5c2-27d7bb9b63bb": {
+                "id": "8d53e32b-e42e-41a4-a5c2-27d7bb9b63bb",
+                "message": {
+                    "id": "8d53e32b-e42e-41a4-a5c2-27d7bb9b63bb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007304.259352,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "268ef30f-397e-4ec2-b433-a7a33153b535",
+                        "request_id": "8917e947396b22f2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "268ef30f-397e-4ec2-b433-a7a33153b535",
+                "children": [
+                    "1d1cf19f-ae11-4f44-90f2-529f0ba7c683"
+                ]
+            },
+            "1d1cf19f-ae11-4f44-90f2-529f0ba7c683": {
+                "id": "1d1cf19f-ae11-4f44-90f2-529f0ba7c683",
+                "message": {
+                    "id": "1d1cf19f-ae11-4f44-90f2-529f0ba7c683",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007304.2595,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "student_data_management_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "8d53e32b-e42e-41a4-a5c2-27d7bb9b63bb",
+                        "request_id": "8917e947396b22f2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8d53e32b-e42e-41a4-a5c2-27d7bb9b63bb",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1d1cf19f-ae11-4f44-90f2-529f0ba7c683",
+        "plugin_ids": null,
+        "conversation_id": "24302ea3-9212-4d3c-90b7-4ae86f66f896",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "24302ea3-9212-4d3c-90b7-4ae86f66f896"
+    },
+    {
+        "title": "Groq Updates Edition",
+        "create_time": 1718007105.712434,
+        "update_time": 1718007107.703039,
+        "mapping": {
+            "32a85e25-06d6-41b7-a061-7528782ae423": {
+                "id": "32a85e25-06d6-41b7-a061-7528782ae423",
+                "message": {
+                    "id": "32a85e25-06d6-41b7-a061-7528782ae423",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "90f60c60-5b58-4f3f-a93e-8075f23b7116"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "32a85e25-06d6-41b7-a061-7528782ae423"
+                ]
+            },
+            "90f60c60-5b58-4f3f-a93e-8075f23b7116": {
+                "id": "90f60c60-5b58-4f3f-a93e-8075f23b7116",
+                "message": {
+                    "id": "90f60c60-5b58-4f3f-a93e-8075f23b7116",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "32a85e25-06d6-41b7-a061-7528782ae423",
+                "children": [
+                    "5b655647-9a65-4917-8d40-721c27c45672"
+                ]
+            },
+            "5b655647-9a65-4917-8d40-721c27c45672": {
+                "id": "5b655647-9a65-4917-8d40-721c27c45672",
+                "message": {
+                    "id": "5b655647-9a65-4917-8d40-721c27c45672",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007105.719417,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\n Groq Speed Read: Making It Real Across the Globe\nGroq <labs@groq.com> Tue, May 14 at 9:16 PM Reply-To: <labs@groq.com>\nTo: <breyden@prompted.community>\nBreyden Taylor <breyden@prompted.community>\n      Exclusive Groq Updates Edition 43\nWhat's New?\nWeekly Developer Spotlight. This week\u2019s spotlight covers work by GitHub user, Eswar Divi. Using NarrateLink, users can input any article URL and convert it into a podcast!\n \n Two For Three at the Meta AI Llama 3 Hackathon. This weekend over 300 hackers met at Shack15 in San Francisco. Our sponsor table was packed with folks and we increased Llama 3 8B and Llama 3 70B rates for 60 hackers during the event. The result? The 1st and 2nd place winners were powered by Groq! Congrats to all the participants and we\u2019re looking forward to Vapithon tomorrow at 11:30am PT, a virtual hackathon where our Chief Technology Evangelist and Head of Brand, Mark Heaps, will be joining for the fun.\n GroqChamps Ambassador Program. With 13K+ developers now part of our Discord community, we recently announced our GroqChamps Ambassador Program. This volunteer program recognizes and rewards exceptional members who help improve the Groq community by contributing their knowledge and expertise to help other members. Do you:\nHave a passion for helping others\nHold exceptional knowledge about Groq and GroqCloud Want to offer your technical expertise\nFind yourself regularly participating in our community\nThen reach out to us at groqchamps@groq.com with your resume and Discord username to be considered for the program!\n Ramping Capacity Daily. A big thank you to the boots-on-the-ground team of\n\n Groqsters enabling our increasing capacity. Installation scenes like this are a daily occurrence now!\n Groq Goes Coast to Coast, & Beyond. Last week, our CEO and Founder, Jonathan Ross, visited DC for a series of meetings and presentations, including the SCSP AI Expo and a White House visit, and then ventured to Palm Springs, CA for the IQT CEO Summit. This week, some of our team is in Hamburg, Germany at ISC High Performance 2024 and we\u2019re look forward to the NYSE Tech Summit SF this week where Jonathan will sit down for a fireside chat with venture capitalist Bill Tai of ACTAI Global.\n\n  About\nGroq builds the world's fastest AI inference technology. The LPUTM Inference Engine by Groq is a hardware and software platform that delivers exceptional compute speed, quality, and energy efficiency. Groq, headquartered in Silicon Valley, provides cloud and on-prem solutions at scale for AI applications. The LPU and related systems are designed, fabricated, and assembled in North America.\nAt Groq, the speed of iteration is the speed of innovation. Thanks for being on the journey with us!\nGroq, 301 Castro Street, Suite 200, Mountain View, CA 94041, United States Unsubscribe Manage preferences\n  "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917e4797ea76171-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "90f60c60-5b58-4f3f-a93e-8075f23b7116",
+                "children": [
+                    "bc3ad12d-dd72-48a8-90c4-222d2dfdaf0b"
+                ]
+            },
+            "bc3ad12d-dd72-48a8-90c4-222d2dfdaf0b": {
+                "id": "bc3ad12d-dd72-48a8-90c4-222d2dfdaf0b",
+                "message": {
+                    "id": "bc3ad12d-dd72-48a8-90c4-222d2dfdaf0b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007107.15695,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "5b655647-9a65-4917-8d40-721c27c45672",
+                        "request_id": "8917e4797ea76171-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5b655647-9a65-4917-8d40-721c27c45672",
+                "children": [
+                    "00bf8fea-0ca8-48ee-b57a-49c52566bff8"
+                ]
+            },
+            "00bf8fea-0ca8-48ee-b57a-49c52566bff8": {
+                "id": "00bf8fea-0ca8-48ee-b57a-49c52566bff8",
+                "message": {
+                    "id": "00bf8fea-0ca8-48ee-b57a-49c52566bff8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718007107.15701,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Groq_Updates_cas_prmptd"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAA",
+                        "parent_id": "bc3ad12d-dd72-48a8-90c4-222d2dfdaf0b",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8917e4797ea76171-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bc3ad12d-dd72-48a8-90c4-222d2dfdaf0b",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "00bf8fea-0ca8-48ee-b57a-49c52566bff8",
+        "plugin_ids": null,
+        "conversation_id": "3172a4a6-6f24-4b19-9894-9a1a3c724d9a",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "3172a4a6-6f24-4b19-9894-9a1a3c724d9a"
+    },
+    {
+        "title": "Program Info Categorized: Purdue",
+        "create_time": 1718006951.64781,
+        "update_time": 1718006953.046009,
+        "mapping": {
+            "4e6d53e8-1810-415f-a3c3-6e7c74b6f192": {
+                "id": "4e6d53e8-1810-415f-a3c3-6e7c74b6f192",
+                "message": {
+                    "id": "4e6d53e8-1810-415f-a3c3-6e7c74b6f192",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "433a5524-f5da-4e15-839a-7229258d77cf"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4e6d53e8-1810-415f-a3c3-6e7c74b6f192"
+                ]
+            },
+            "433a5524-f5da-4e15-839a-7229258d77cf": {
+                "id": "433a5524-f5da-4e15-839a-7229258d77cf",
+                "message": {
+                    "id": "433a5524-f5da-4e15-839a-7229258d77cf",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4e6d53e8-1810-415f-a3c3-6e7c74b6f192",
+                "children": [
+                    "52f1a7e1-0c13-41f4-90b9-5a606e674229"
+                ]
+            },
+            "52f1a7e1-0c13-41f4-90b9-5a606e674229": {
+                "id": "52f1a7e1-0c13-41f4-90b9-5a606e674229",
+                "message": {
+                    "id": "52f1a7e1-0c13-41f4-90b9-5a606e674229",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006951.654755,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nIndex,Student Email,Current Program: Level,Current Program: Program,Current Program: Admit Term,Current Program: Admit Type,Current Program: Catalog Term,Current Program: College,Current Program: Campus,Current Program: Major,Current Program: Major Concentration,Current Program: Minor,Current Program: Class Standing,Current Program: Credits,Secondary Program: Level,Secondary Program: Program,Secondary Program: Admit Term,Secondary Program: Catalog Term,Secondary Program: College,Secondary Program: Campus,Secondary Program: Major,Secondary Program: Major Concentration,Secondary Program: Minor,Other Secondary Program: Level,Other Secondary Program: Program,Other Secondary Program: Admit Term,Other Secondary Program: Catalog Term,Other Secondary Program: College,Other Secondary Program: Campus,Other Secondary Program: Major,Additional Notes\n0,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 90 - 104 hours,3.0,Undergraduate,Mathematics-BS,Fall 2021,Fall 2021,College of Science,West Lafayette,Mathematics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n1,Student,Undergraduate,Biology-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Health and Disease,,Spanish for the Professions,Senior 105+ hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n2,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Psychology,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n3,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,Chemistry,Junior: 75 - 89 hours,3.0,Undergraduate,Liberal Arts-Cert,Fall 2022,Fall 2022,College of Liberal Arts,West Lafayette,Medical Humanities,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n4,Student,Undergraduate,Mathematics-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Actuarial Science,,\"Management, Economics\",Senior 90 - 104 hours,3.0,Undergraduate,Statistics-BS,Fall 2022,Fall 2022,College of Science,West Lafayette,Applied Statistics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n5,Student,Undergraduate,Computer Science-BS,Fall 2021,New First Time,Fall 2021,College of Science,West Lafayette,Computer Science,Machine Intelligence,,Senior 105+ hours,3.0,Undergraduate,Applications in Data Sci-Cert,Fall 2021,Fall 2021,College of Science,West Lafayette,Applications in Data Science,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n6,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Food Science, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n7,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Sophomore: 45 - 59 hours,3.0,Undergraduate,Economics Undecided,Fall 2023,Fall 2023,Daniels School of Business,West Lafayette,Pre Economics,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n8,Student,Undergraduate,Computer Science-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Data Science,,,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n9,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n10,Student,Undergraduate,Computer Science-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Computer Science,\"Comp Graphics & Visualization, Software Engineering\",Mathematics,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n11,Student,Undergraduate,Biology-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Biology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n12,Student,Undergraduate,Aviation Management-BS,Fall 2023,Reentry,Fall 2020,Polytechnic Institute,West Lafayette,Aviation Management,,,Sophomore: 45 - 59 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n13,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Computer Science,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n14,Student,Undergraduate,Biology-BS,Fall 2022,New First Time,Fall 2022,College of Science,West Lafayette,Biology,,\"Forensic Sciences, Chemistry\",Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n15,Student,Undergraduate,Electrical Engr Tech-BS,Summer 2022,,Fall 2022,Polytechnic Institute,West Lafayette,Electrical Engr Technology,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n16,Student,Undergraduate,Physics-BS,Fall 2021,,Fall 2021,College of Science,West Lafayette,Applied Physics,,Astronomy,Senior 90 - 104 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n17,Student,Undergraduate,Computer Science-BS,Fall 2023,New First Time,Fall 2023,College of Science,West Lafayette,Artificial Intelligence,,,Junior: 60 - 74 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n18,Student,Undergraduate,Computer Science-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Data Science,,Biological Sciences,Junior: 75 - 89 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n19,Student,Undergraduate,Statistics-BS,Fall 2023,,Fall 2023,College of Science,West Lafayette,Applied Statistics,,,Sophomore: 30 - 44 hours,3.0,,,,,,,,,,,,,,,,,Credits and Class Standing are essential for understanding the student's progress.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917e0b689032267-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "433a5524-f5da-4e15-839a-7229258d77cf",
+                "children": [
+                    "8a057d21-aa90-4bc4-b694-95ff83bada77"
+                ]
+            },
+            "8a057d21-aa90-4bc4-b694-95ff83bada77": {
+                "id": "8a057d21-aa90-4bc4-b694-95ff83bada77",
+                "message": {
+                    "id": "8a057d21-aa90-4bc4-b694-95ff83bada77",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006952.405455,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "52f1a7e1-0c13-41f4-90b9-5a606e674229",
+                        "request_id": "8917e0b689032267-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "52f1a7e1-0c13-41f4-90b9-5a606e674229",
+                "children": [
+                    "3a78a34e-3fff-4e46-8f64-94090fa7bfa5"
+                ]
+            },
+            "3a78a34e-3fff-4e46-8f64-94090fa7bfa5": {
+                "id": "3a78a34e-3fff-4e46-8f64-94090fa7bfa5",
+                "message": {
+                    "id": "3a78a34e-3fff-4e46-8f64-94090fa7bfa5",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006952.405511,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "student_program_info_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "8a057d21-aa90-4bc4-b694-95ff83bada77",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8917e0b689032267-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8a057d21-aa90-4bc4-b694-95ff83bada77",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3a78a34e-3fff-4e46-8f64-94090fa7bfa5",
+        "plugin_ids": null,
+        "conversation_id": "e39f8f2d-fce5-4783-bfcf-34edf40cfcb6",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e39f8f2d-fce5-4783-bfcf-34edf40cfcb6"
+    },
+    {
+        "title": "Groq Updates Edition",
+        "create_time": 1718006939.407391,
+        "update_time": 1718006942.59202,
+        "mapping": {
+            "82426f2e-df84-4ff1-8f06-e4269e299e9a": {
+                "id": "82426f2e-df84-4ff1-8f06-e4269e299e9a",
+                "message": {
+                    "id": "82426f2e-df84-4ff1-8f06-e4269e299e9a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "1ae29434-2edf-488c-95e5-97c027fa7d86"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "82426f2e-df84-4ff1-8f06-e4269e299e9a"
+                ]
+            },
+            "1ae29434-2edf-488c-95e5-97c027fa7d86": {
+                "id": "1ae29434-2edf-488c-95e5-97c027fa7d86",
+                "message": {
+                    "id": "1ae29434-2edf-488c-95e5-97c027fa7d86",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "82426f2e-df84-4ff1-8f06-e4269e299e9a",
+                "children": [
+                    "8e94dc25-1d3d-45fd-bbc1-13a7b7956cc9"
+                ]
+            },
+            "8e94dc25-1d3d-45fd-bbc1-13a7b7956cc9": {
+                "id": "8e94dc25-1d3d-45fd-bbc1-13a7b7956cc9",
+                "message": {
+                    "id": "8e94dc25-1d3d-45fd-bbc1-13a7b7956cc9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006939.415023,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\n Groq Speed Read: Making It Real Across the Globe\nGroq <labs@groq.com> Tue, May 14 at 9:16 PM Reply-To: <labs@groq.com>\nTo: <breyden@prompted.community>\nBreyden Taylor <breyden@prompted.community>\n      Exclusive Groq Updates Edition 43\nWhat's New?\nWeekly Developer Spotlight. This week\u2019s spotlight covers work by GitHub user, Eswar Divi. Using NarrateLink, users can input any article URL and convert it into a podcast!\n \n Two For Three at the Meta AI Llama 3 Hackathon. This weekend over 300 hackers met at Shack15 in San Francisco. Our sponsor table was packed with folks and we increased Llama 3 8B and Llama 3 70B rates for 60 hackers during the event. The result? The 1st and 2nd place winners were powered by Groq! Congrats to all the participants and we\u2019re looking forward to Vapithon tomorrow at 11:30am PT, a virtual hackathon where our Chief Technology Evangelist and Head of Brand, Mark Heaps, will be joining for the fun.\n GroqChamps Ambassador Program. With 13K+ developers now part of our Discord community, we recently announced our GroqChamps Ambassador Program. This volunteer program recognizes and rewards exceptional members who help improve the Groq community by contributing their knowledge and expertise to help other members. Do you:\nHave a passion for helping others\nHold exceptional knowledge about Groq and GroqCloud Want to offer your technical expertise\nFind yourself regularly participating in our community\nThen reach out to us at groqchamps@groq.com with your resume and Discord username to be considered for the program!\n Ramping Capacity Daily. A big thank you to the boots-on-the-ground team of\n\n Groqsters enabling our increasing capacity. Installation scenes like this are a daily occurrence now!\n Groq Goes Coast to Coast, & Beyond. Last week, our CEO and Founder, Jonathan Ross, visited DC for a series of meetings and presentations, including the SCSP AI Expo and a White House visit, and then ventured to Palm Springs, CA for the IQT CEO Summit. This week, some of our team is in Hamburg, Germany at ISC High Performance 2024 and we\u2019re look forward to the NYSE Tech Summit SF this week where Jonathan will sit down for a fireside chat with venture capitalist Bill Tai of ACTAI Global.\n\n  About\nGroq builds the world's fastest AI inference technology. The LPUTM Inference Engine by Groq is a hardware and software platform that delivers exceptional compute speed, quality, and energy efficiency. Groq, headquartered in Silicon Valley, provides cloud and on-prem solutions at scale for AI applications. The LPU and related systems are designed, fabricated, and assembled in North America.\nAt Groq, the speed of iteration is the speed of innovation. Thanks for being on the journey with us!\nGroq, 301 Castro Street, Suite 200, Mountain View, CA 94041, United States Unsubscribe Manage preferences\n  "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917e06a0c796308-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1ae29434-2edf-488c-95e5-97c027fa7d86",
+                "children": [
+                    "05581af8-180f-49b1-a73b-b06a38614e0a"
+                ]
+            },
+            "05581af8-180f-49b1-a73b-b06a38614e0a": {
+                "id": "05581af8-180f-49b1-a73b-b06a38614e0a",
+                "message": {
+                    "id": "05581af8-180f-49b1-a73b-b06a38614e0a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006941.596493,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "8e94dc25-1d3d-45fd-bbc1-13a7b7956cc9",
+                        "request_id": "8917e06a0c796308-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8e94dc25-1d3d-45fd-bbc1-13a7b7956cc9",
+                "children": [
+                    "4eed2971-1177-4249-9855-6175ba23ebbb"
+                ]
+            },
+            "4eed2971-1177-4249-9855-6175ba23ebbb": {
+                "id": "4eed2971-1177-4249-9855-6175ba23ebbb",
+                "message": {
+                    "id": "4eed2971-1177-4249-9855-6175ba23ebbb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006941.596549,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Groq_Speed_Read_cas_prmptd"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AA",
+                        "parent_id": "05581af8-180f-49b1-a73b-b06a38614e0a",
+                        "request_id": "8917e06a0c796308-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "05581af8-180f-49b1-a73b-b06a38614e0a",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "4eed2971-1177-4249-9855-6175ba23ebbb",
+        "plugin_ids": null,
+        "conversation_id": "fc08755c-ec2e-438a-9b9a-47db30fb3b22",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "fc08755c-ec2e-438a-9b9a-47db30fb3b22"
+    },
+    {
+        "title": "AI Title Generation",
+        "create_time": 1718006400.185855,
+        "update_time": 1718006401.82375,
+        "mapping": {
+            "e8453a5a-b00f-4c76-8fdf-50397ff26784": {
+                "id": "e8453a5a-b00f-4c76-8fdf-50397ff26784",
+                "message": {
+                    "id": "e8453a5a-b00f-4c76-8fdf-50397ff26784",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "3e1a9741-be5a-4698-a8d1-31ca88ed4d48"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "e8453a5a-b00f-4c76-8fdf-50397ff26784"
+                ]
+            },
+            "3e1a9741-be5a-4698-a8d1-31ca88ed4d48": {
+                "id": "3e1a9741-be5a-4698-a8d1-31ca88ed4d48",
+                "message": {
+                    "id": "3e1a9741-be5a-4698-a8d1-31ca88ed4d48",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e8453a5a-b00f-4c76-8fdf-50397ff26784",
+                "children": [
+                    "a3a31f56-d84f-4024-8cf9-681e77bda662"
+                ]
+            },
+            "a3a31f56-d84f-4024-8cf9-681e77bda662": {
+                "id": "a3a31f56-d84f-4024-8cf9-681e77bda662",
+                "message": {
+                    "id": "a3a31f56-d84f-4024-8cf9-681e77bda662",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006400.19223,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\n Click To Skip To Main Content\n`\nHome\nAbout Contact\nHow it Works FAQ\nContact Us\nEmpowering Growth Through AI\nAI Solutions Accessible for Every Business\nPrompted LLC democratizes AI technology, providing scalable and accessible solutions that help businesses of all sizes\u2014especially small businesses\u2014enhance operational efficiency and customer engagement. Embrace AI to streamline processes, drive growth, and stay competitive.\nDiscover Our AI Solutions\n      \n  AI Integration for Operational Efficiency\nAccessible AI for All\nStreamline Your Business with AI\nWhether you're a small startup or a growing enterprise, our AI solutions are designed to adapt to your specific needs. From automating customer interactions to optimizing your marketing efforts, discover how AI can transform your business today.\nLearn More About AI\nEnhance Your Competitive Edge\n  \n  Customized AI Solutions\nTailor-Made AI to Fit Your Business Needs\nAt Prompted LLC, we understand that every business is unique. That\u2019s why our AI solutions are fully customizable, ensuring they align perfectly with your business goals and help you stand out in your industry.\nGet a Customized AI Solution\nDriving Business Growth\nEmpower Your Business with Advanced AI\nExplore how AI can revolutionize your business operations, from enhancing customer interactions to optimizing your supply chain. With Prompted LLC, gain the tools you need to transform challenges into opportunities for growth.\nSecure and Compliant\nAI solutions that prioritize security and compliance, protecting your data and operations.\nMaximize Efficiency\nHarness the power of AI to streamline processes and increase operational efficiency.\nReduce Risks\nMitigate risks with AI-driven analytics and proactive strategies.\n       \n Enhanced Insights\n Leverage AI for deeper business insights and smarter decision-making.\nAI Empowering Small Businesses\nReal Benefits of AI Adoption\nHow is AI is revolutionizing small business operations?\nCustomer Engagement\nOperational Efficiency\nCost Management\nBusiness Growth\nSmall Businesses Using AI 23%\nIncrease in Customer Satisfaction 86% Reduction in Operational Costs 45% Optimism for Future Growth with AI 84% Efficiency Gains from AI 82%\n \n Empowering Your Business with Cutting-Edge Innovation\nQuick Links\nHome\nAbout Services Contact\nHow it Works FAQ\nContact Us\nbreyden@prompted.community Lafayette, IN\nPrompted LLC\nFounded by Breyden Taylor\n    "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8917d33fd9e662e8-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3e1a9741-be5a-4698-a8d1-31ca88ed4d48",
+                "children": [
+                    "6fdda89b-a500-46f5-b56a-c8b73eb5679f"
+                ]
+            },
+            "6fdda89b-a500-46f5-b56a-c8b73eb5679f": {
+                "id": "6fdda89b-a500-46f5-b56a-c8b73eb5679f",
+                "message": {
+                    "id": "6fdda89b-a500-46f5-b56a-c8b73eb5679f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006401.03694,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "a3a31f56-d84f-4024-8cf9-681e77bda662",
+                        "request_id": "8917d33fd9e662e8-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a3a31f56-d84f-4024-8cf9-681e77bda662",
+                "children": [
+                    "ca6e89b3-e707-4388-b1b3-2f196f580e5a"
+                ]
+            },
+            "ca6e89b3-e707-4388-b1b3-2f196f580e5a": {
+                "id": "ca6e89b3-e707-4388-b1b3-2f196f580e5a",
+                "message": {
+                    "id": "ca6e89b3-e707-4388-b1b3-2f196f580e5a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718006401.037002,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Prompted_AISolutions_cas_prmptd"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "6fdda89b-a500-46f5-b56a-c8b73eb5679f",
+                        "request_id": "8917d33fd9e662e8-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6fdda89b-a500-46f5-b56a-c8b73eb5679f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ca6e89b3-e707-4388-b1b3-2f196f580e5a",
+        "plugin_ids": null,
+        "conversation_id": "46fff60c-5c44-4772-b6df-5a837d64073c",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "46fff60c-5c44-4772-b6df-5a837d64073c"
+    }
+]

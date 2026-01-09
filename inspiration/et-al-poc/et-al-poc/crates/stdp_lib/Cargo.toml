@@ -1,0 +1,12 @@
+[package]
+name = "stdp_lib"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+c-ffi = ["ffi_bridge"]
+
+[dependencies]
+ndarray = { workspace = true }
+ffi_bridge = { path = "../ffi_bridge", optional = true }

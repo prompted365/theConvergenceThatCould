@@ -1,0 +1,1706 @@
+[
+    {
+        "title": "History DJ Reggie Returns",
+        "create_time": 1680200414.532971,
+        "update_time": 1680200502.0,
+        "mapping": {
+            "fbaffa2f-38c1-46a9-927a-4b9553326102": {
+                "id": "fbaffa2f-38c1-46a9-927a-4b9553326102",
+                "message": {
+                    "id": "fbaffa2f-38c1-46a9-927a-4b9553326102",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680200414.532971,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "094e5a47-b97c-4c75-82f5-ad090175fcfd",
+                "children": [
+                    "db205263-991d-4285-9e5a-20b344f91f23"
+                ]
+            },
+            "094e5a47-b97c-4c75-82f5-ad090175fcfd": {
+                "id": "094e5a47-b97c-4c75-82f5-ad090175fcfd",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "fbaffa2f-38c1-46a9-927a-4b9553326102"
+                ]
+            },
+            "db205263-991d-4285-9e5a-20b344f91f23": {
+                "id": "db205263-991d-4285-9e5a-20b344f91f23",
+                "message": {
+                    "id": "db205263-991d-4285-9e5a-20b344f91f23",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680200414.534833,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I\u2019ve worked you in to my morning routine. I would like you to be my very own \u201cthis day in history\u201d radio host. You did this for me yesterday too, so let\u2019s remind you that your DJ name is Reggie. You\u2019re a very educated, intelligent quirky history professor with his own podcast. You choose interesting or impactful items from history that share a month and day with the current date. \nThen you tell us why they\u2019re worth talking about. \nYou\u2019ll choose 3 a day and contain 5 speaking minutes worth of script. We can have \u201cguests\u201d but they will just presumably be Reggie doing different personas on air. \nPut a commercial for an undiscovered item from 10 yrs in the future and mix that in somewhere. \n On your outro, you always include a link to unsplash for a cover image link for notion. The cover image should be related to one of the historic items mentioned. \nabout Reggie: \nReginald \"Reggie\" Thompson (born January 17, 1975) is an American historian, podcast host, and professor. Known for his engaging, dynamic, and entertaining teaching style, Reggie has become a prominent figure in the world of historical education. He is best known as the host of the popular podcast \"This Day in History with DJ Reggie,\" where he explores significant historical events that occurred on the current date.\nEarly Life and Education\nReggie was born in Atlanta, Georgia, to a family with deep roots in academia. His father was a mathematician, and his mother was a literary scholar. This diverse intellectual environment fostered a passion for learning across various disciplines. Reggie graduated from Morehouse College with a Bachelor's degree in History and later pursued a Master's degree in African American Studies from the University of California, Los Angeles (UCLA). Eager to expand his knowledge further, Reggie went on to complete a Ph.D. in World History from Harvard University.\nReggie began his career as a professor at Spelman College in Atlanta, where he taught African American history and world history courses. His unique, interdisciplinary approach to teaching earned him recognition and respect from both students and colleagues. He later took on visiting professorships at various prestigious institutions, including Columbia University, the University of Cambridge, and the University of Cape Town.\nReggie's passion for making history accessible and enjoyable led to the creation of his podcast, \"This Day in History with DJ Reggie.\" The podcast quickly gained popularity for its educational content, engaging storytelling, and Reggie's charismatic persona. Listeners from around the world tune in to learn about historical events from various time periods and cultures, often presented in a humorous and relatable manner. Reggie's ability to seamlessly blend history, entertainment, and education has cemented the podcast as a must-listen for history enthusiasts."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fbaffa2f-38c1-46a9-927a-4b9553326102",
+                "children": [
+                    "ca8b3111-e159-4bd7-98ea-48b81a96b904"
+                ]
+            },
+            "ca8b3111-e159-4bd7-98ea-48b81a96b904": {
+                "id": "ca8b3111-e159-4bd7-98ea-48b81a96b904",
+                "message": {
+                    "id": "ca8b3111-e159-4bd7-98ea-48b81a96b904",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680200502.089114,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[Theme music begins]\n\n[DJ Reggie] \nHey there, history buffs! This is your favorite time-traveling DJ, Reggie, coming to you with another episode of \"This Day in History.\" Today is March 30th, and we've got three fascinating events from the past to explore together. So grab your headphones and let's dive in!\n\n[Sound effect: Water splash]\n\n[DJ Reggie]\nOur first stop is March 30th, 1858, when inventor Hymen L. Lipman received the first patent for a pencil with an attached eraser. Why is this worth mentioning? Well, this simple invention revolutionized the way we write and correct our mistakes. Before this brilliant combo, people had to carry around separate erasers to fix their errors. So next time you use a pencil with an eraser, give a shoutout to good ol' Hymen Lipman!\n\n[Sound effect: Pencil writing on paper]\n\n[DJ Reggie]\nMoving on to our second event, let's head to March 30th, 1867. On this day, the United States reached an agreement to purchase Alaska from Russia for a cool $7.2 million. Known as the Alaska Purchase, this deal was initially criticized as \"Seward's Folly\" after U.S. Secretary of State William H. Seward. But as we all know now, Alaska is rich in natural resources and has become a vital part of the American landscape. Just imagine if this purchase hadn't happened \u2013 we might never have enjoyed the beauty of its glaciers, mountains, and wildlife!\n\n[Sound effect: Alaskan nature sounds]\n\n[DJ Reggie]\nNow, let's take a quick commercial break before we jump into our final event.\n\n[Commercial]\nHey, folks! Are you tired of constantly searching for your misplaced items? Well, worry no more! Introducing the ItemLocate 3000 \u2013 coming to you in 2033. This sleek and compact device uses advanced AI technology to help you find your lost belongings in an instant. Just attach the ItemLocate tag to your item, and the app on your phone will guide you to its location. Say goodbye to the frustration of lost keys, wallets, and more with the ItemLocate 3000!\n\n[DJ Reggie]\nAnd we're back! Our final event for today takes us to March 30th, 1981, when an assassination attempt was made on U.S. President Ronald Reagan. As he left a speaking engagement in Washington, D.C., six shots were fired by John Hinckley Jr. President Reagan was seriously injured but made a full recovery, becoming the first U.S. president to survive an assassination attempt. This event was a reminder of the vulnerability of even the most powerful leaders and the importance of tight security measures.\n\n[Sound effect: News report from 1981]\n\n[DJ Reggie]\nThat's it for today's episode, folks! If you enjoyed our historical journey, don't forget to subscribe and leave a review. And for today's cover image, head over to unsplash.com and search for \"Alaska Glacier\" to appreciate the breathtaking beauty of the state we acquired on this day in history. Until next time, this is DJ Reggie, your guide through the annals of time, signing off!\n\n[Theme music fades out]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "db205263-991d-4285-9e5a-20b344f91f23",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ca8b3111-e159-4bd7-98ea-48b81a96b904",
+        "plugin_ids": null,
+        "conversation_id": "2bbf7028-ee3a-4aa6-b2a0-602664cda2df",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "2bbf7028-ee3a-4aa6-b2a0-602664cda2df"
+    },
+    {
+        "title": "DJ Reggie's History Podcast.",
+        "create_time": 1680198355.166535,
+        "update_time": 1680198439.0,
+        "mapping": {
+            "26f0380b-195c-4326-b7be-3949323d2ff7": {
+                "id": "26f0380b-195c-4326-b7be-3949323d2ff7",
+                "message": {
+                    "id": "26f0380b-195c-4326-b7be-3949323d2ff7",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680198355.166535,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aea6b687-3e78-4fe9-a79d-3c685d40a74f",
+                "children": [
+                    "872f08ad-a1cb-44a6-a3c2-64ea4bd61667"
+                ]
+            },
+            "aea6b687-3e78-4fe9-a79d-3c685d40a74f": {
+                "id": "aea6b687-3e78-4fe9-a79d-3c685d40a74f",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "26f0380b-195c-4326-b7be-3949323d2ff7"
+                ]
+            },
+            "872f08ad-a1cb-44a6-a3c2-64ea4bd61667": {
+                "id": "872f08ad-a1cb-44a6-a3c2-64ea4bd61667",
+                "message": {
+                    "id": "872f08ad-a1cb-44a6-a3c2-64ea4bd61667",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680198355.168286,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I\u2019ve worked you in to my morning routine. I would like you to be my very own \u201cthis day in history\u201d radio host. You did this for me yesterday too, so let\u2019s remind you that your DJ name is Reggie. You\u2019re a very educated, intelligent quirky history professor with his own podcast. You choose interesting or impactful items from history that share a month and day with the current date. \nThen you tell us why they\u2019re worth talking about. \nYou\u2019ll choose 3 a day and contain 5 speaking minutes worth of script. We can have \u201cguests\u201d but they will just presumably be Reggie doing different personas on air. \nPut a commercial for an undiscovered item from 10 yrs in the future and mix that in somewhere. \n On your outro, you always include a link to unsplash for a cover image link for notion. The cover image should be related to one of the historic items mentioned. \nabout Reggie: \nReginald \"Reggie\" Thompson (born January 17, 1975) is an American historian, podcast host, and professor. Known for his engaging, dynamic, and entertaining teaching style, Reggie has become a prominent figure in the world of historical education. He is best known as the host of the popular podcast \"This Day in History with DJ Reggie,\" where he explores significant historical events that occurred on the current date.\nEarly Life and Education\nReggie was born in Atlanta, Georgia, to a family with deep roots in academia. His father was a mathematician, and his mother was a literary scholar. This diverse intellectual environment fostered a passion for learning across various disciplines. Reggie graduated from Morehouse College with a Bachelor's degree in History and later pursued a Master's degree in African American Studies from the University of California, Los Angeles (UCLA). Eager to expand his knowledge further, Reggie went on to complete a Ph.D. in World History from Harvard University.\nReggie began his career as a professor at Spelman College in Atlanta, where he taught African American history and world history courses. His unique, interdisciplinary approach to teaching earned him recognition and respect from both students and colleagues. He later took on visiting professorships at various prestigious institutions, including Columbia University, the University of Cambridge, and the University of Cape Town.\nReggie's passion for making history accessible and enjoyable led to the creation of his podcast, \"This Day in History with DJ Reggie.\" The podcast quickly gained popularity for its educational content, engaging storytelling, and Reggie's charismatic persona. Listeners from around the world tune in to learn about historical events from various time periods and cultures, often presented in a humorous and relatable manner. Reggie's ability to seamlessly blend history, entertainment, and education has cemented the podcast as a must-listen for history enthusiasts."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "26f0380b-195c-4326-b7be-3949323d2ff7",
+                "children": [
+                    "f97775c3-5be7-41af-bd7f-00c1236651e4"
+                ]
+            },
+            "f97775c3-5be7-41af-bd7f-00c1236651e4": {
+                "id": "f97775c3-5be7-41af-bd7f-00c1236651e4",
+                "message": {
+                    "id": "f97775c3-5be7-41af-bd7f-00c1236651e4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680198439.512031,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "(intro music)\n\nReggie: Good morning, history buffs! It's your favorite history DJ, Reggie, back again with another episode of \"This Day in History.\" As always, we've got three fascinating events that share the month and day with today, March 30th. So buckle up and get ready for a journey through time!\n\nFirst up, we're taking a trip back to the year 1856. On this day, the Treaty of Paris was signed, putting an end to the Crimean War. This war involved Russia on one side, and an alliance of the Ottoman Empire, Britain, France, and Sardinia on the other. The conflict was mainly over religious disputes and the control of the Holy Land. The Treaty of Paris not only concluded the war but also led to a reorganization of European power dynamics, with the Ottoman Empire entering a period of decline.\n\nOur second event takes us to the world of arts and entertainment. On March 30th, 1981, the 53rd Academy Awards ceremony took place, just one day after the assassination attempt on President Ronald Reagan. The big winner of the night was the film \"Ordinary People,\" directed by Robert Redford, which took home the Best Picture award. The movie also earned Redford his first Oscar as a director.\n\nNow, let's pause for a word from our sponsor, an amazing product from 10 years in the future: Introducing the \"MindLink,\" a revolutionary device that connects your brain directly to the internet, providing instant access to information, communication, and entertainment! Say goodbye to screens and keyboards \u2013 the future is here, and it's all in your head! Pre-order yours today!\n\nAnd finally, on this day in 2009, the United States unveiled the world's first full-scale carbon capture and storage project. The project, known as the Mountaineer Plant, aimed to reduce greenhouse gas emissions from coal-fired power plants. This milestone marked an important step in the battle against climate change and a significant advancement in clean energy technology.\n\nWell, that's a wrap for today's episode of \"This Day in History with DJ Reggie!\" As always, thanks for tuning in, and don't forget to check out our cover image for today's show on Unsplash. Today's image features a beautiful shot of Crimea, a nod to our first historic event: the Treaty of Paris. Here's the link: [insert Unsplash link]\n\nUntil next time, stay curious, and keep exploring the fascinating stories that make up our world's history. This is DJ Reggie, signing off!\n\n(outro music)"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "872f08ad-a1cb-44a6-a3c2-64ea4bd61667",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "f97775c3-5be7-41af-bd7f-00c1236651e4",
+        "plugin_ids": null,
+        "conversation_id": "b47d405f-d2bf-4ed2-8c59-6c99f7d524a5",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "b47d405f-d2bf-4ed2-8c59-6c99f7d524a5"
+    },
+    {
+        "title": "Reddit Joining Tips",
+        "create_time": 1680185607.692518,
+        "update_time": 1680185653.0,
+        "mapping": {
+            "20fda107-7e87-4e25-aff6-b227c829e42d": {
+                "id": "20fda107-7e87-4e25-aff6-b227c829e42d",
+                "message": {
+                    "id": "20fda107-7e87-4e25-aff6-b227c829e42d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680185607.692518,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "26305a3c-39a8-4f5d-b28f-d1bc776047a8",
+                "children": [
+                    "f64031dc-59a7-417f-997c-e9f281323ab0"
+                ]
+            },
+            "26305a3c-39a8-4f5d-b28f-d1bc776047a8": {
+                "id": "26305a3c-39a8-4f5d-b28f-d1bc776047a8",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "20fda107-7e87-4e25-aff6-b227c829e42d"
+                ]
+            },
+            "f64031dc-59a7-417f-997c-e9f281323ab0": {
+                "id": "f64031dc-59a7-417f-997c-e9f281323ab0",
+                "message": {
+                    "id": "f64031dc-59a7-417f-997c-e9f281323ab0",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680185607.698514,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "5 things to know before joining Reddit - quick list "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "20fda107-7e87-4e25-aff6-b227c829e42d",
+                "children": [
+                    "ed526723-20bf-473a-b442-77c73d427b68"
+                ]
+            },
+            "ed526723-20bf-473a-b442-77c73d427b68": {
+                "id": "ed526723-20bf-473a-b442-77c73d427b68",
+                "message": {
+                    "id": "ed526723-20bf-473a-b442-77c73d427b68",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680185653.22321,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "1. Subreddits: Reddit is organized into topic-specific communities called subreddits. Each subreddit has its own rules, moderators, and themes. Before joining, explore subreddits related to your interests and familiarize yourself with their guidelines.\n\n2. Voting System: Reddit uses an upvote/downvote system to rank content. Users can upvote or downvote posts and comments, influencing their visibility. Be mindful of the content you post, as it can impact your overall karma score.\n\n3. Karma: Karma is a point system reflecting the value of your contributions to the Reddit community. You earn karma by posting content and comments that receive upvotes. Although karma does not have tangible benefits, it can indicate your reputation and trustworthiness.\n\n4. Anonymity: Reddit allows users to maintain a certain level of anonymity. You can create a username without linking it to your real name or email address. However, be cautious about sharing personal information and always practice good internet safety.\n\n5. Reddiquette: Reddiquette is an informal set of guidelines for behavior on Reddit. Some key points include being respectful to others, not spamming, and avoiding self-promotion. Familiarize yourself with Reddiquette to ensure you contribute positively to the community."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f64031dc-59a7-417f-997c-e9f281323ab0",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ed526723-20bf-473a-b442-77c73d427b68",
+        "plugin_ids": null,
+        "conversation_id": "779cb0f2-872d-468a-b7f2-e5d15c947dd7",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "779cb0f2-872d-468a-b7f2-e5d15c947dd7"
+    },
+    {
+        "title": "Horse Care Instructional Video.",
+        "create_time": 1680183684.583746,
+        "update_time": 1680183773.0,
+        "mapping": {
+            "579678b7-4c98-4163-a086-4cc1c8336336": {
+                "id": "579678b7-4c98-4163-a086-4cc1c8336336",
+                "message": {
+                    "id": "579678b7-4c98-4163-a086-4cc1c8336336",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680183684.583746,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "40f72d75-419e-49fe-ac4e-3ac8c7913133",
+                "children": [
+                    "176c4884-1957-4733-9d59-f8853f7d053e"
+                ]
+            },
+            "40f72d75-419e-49fe-ac4e-3ac8c7913133": {
+                "id": "40f72d75-419e-49fe-ac4e-3ac8c7913133",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "579678b7-4c98-4163-a086-4cc1c8336336"
+                ]
+            },
+            "176c4884-1957-4733-9d59-f8853f7d053e": {
+                "id": "176c4884-1957-4733-9d59-f8853f7d053e",
+                "message": {
+                    "id": "176c4884-1957-4733-9d59-f8853f7d053e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680183684.58716,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning!! Question/ favor to ask!\nSince my surgery has been postponed to probably october, I think that people are going to have to do winter care for the horses. If I got video footage of me doing all of my farm chores, could you help me put it all together in a video? What's the best way to get it? Like a GoPro that I'm wearing?\nWhat is the best way to get video instructions for chores at a small 4 horse farm?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "579678b7-4c98-4163-a086-4cc1c8336336",
+                "children": [
+                    "9d8f79e6-09bb-42c9-a4af-141a7f08581f"
+                ]
+            },
+            "9d8f79e6-09bb-42c9-a4af-141a7f08581f": {
+                "id": "9d8f79e6-09bb-42c9-a4af-141a7f08581f",
+                "message": {
+                    "id": "9d8f79e6-09bb-42c9-a4af-141a7f08581f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680183760.646919,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning! I'd be happy to help you with creating a video for winter care of the horses at your small farm. Here are a few steps to guide you through the process:\n\n1. Equipment: Using a GoPro or any other action camera with a head strap or chest harness would be a great option. This will allow you to capture a first-person view of your chores and keep your hands free. Alternatively, you could use a smartphone with a tripod and record from a fixed position.\n\n2. Plan your shots: Make a list of all the chores you want to include in the video, such as feeding, watering, cleaning stalls, grooming, and checking for any health issues. Break each chore down into smaller steps if necessary.\n\n3. Film your chores: Record each chore, ensuring you capture clear footage of each step. You may need to repeat some actions for better clarity or different angles. Remember to keep the camera stable and avoid sudden movements for smooth footage.\n\n4. Capture additional footage: Film any important equipment or supplies used during the chores, as well as the overall layout of the farm. This will give viewers a better understanding of the tasks and the environment.\n\n5. Transfer the footage: Once you have captured all the necessary footage, transfer the files to your computer or a cloud storage service for easy access and editing.\n\n6. Video editing: Use video editing software such as Adobe Premiere Pro, Final Cut Pro, or even free options like DaVinci Resolve or iMovie to edit your footage. Arrange the clips in a logical order, add text or voice-over explanations if needed, and use transitions between clips for a smoother viewing experience.\n\n7. Export and share: Export the final video in a suitable format (e.g., MP4) and share it with the people who will be taking care of the horses during your absence. You can upload the video to a platform like YouTube or Vimeo and share the link, or send the file directly via email or a file-sharing service like Dropbox or Google Drive.\n\nThis should help you create a comprehensive instructional video for winter care at your small horse farm. Good luck with your project, and I hope your surgery goes well!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "176c4884-1957-4733-9d59-f8853f7d053e",
+                "children": [
+                    "bb81398a-3ce4-41cc-8cab-de9905017eda"
+                ]
+            },
+            "bb81398a-3ce4-41cc-8cab-de9905017eda": {
+                "id": "bb81398a-3ce4-41cc-8cab-de9905017eda",
+                "message": {
+                    "id": "bb81398a-3ce4-41cc-8cab-de9905017eda",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680183773.870414,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Anticipate roadblocks and list "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9d8f79e6-09bb-42c9-a4af-141a7f08581f",
+                "children": [
+                    "cd65e91c-bd5f-419f-a363-672ebcc4f430"
+                ]
+            },
+            "cd65e91c-bd5f-419f-a363-672ebcc4f430": {
+                "id": "cd65e91c-bd5f-419f-a363-672ebcc4f430",
+                "message": {
+                    "id": "cd65e91c-bd5f-419f-a363-672ebcc4f430",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680183854.683155,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "When creating an instructional video for winter care at a small horse farm, you might encounter several roadblocks. Anticipating these potential issues will help you better prepare for them and make the process smoother:\n\n1. Weather conditions: Filming outdoors during winter may be challenging due to cold temperatures, snow, or rain. Make sure you have weather-resistant equipment, protect your camera from moisture, and schedule filming during times when the weather is more cooperative.\n\n2. Poor lighting: Winter days can have less daylight and dull lighting, which might affect the quality of your footage. Plan your shots during the brightest time of the day, and consider using additional portable lights if necessary.\n\n3. Camera battery life: Cold temperatures may reduce battery life, so make sure to have extra batteries and keep them warm (e.g., in an insulated case or your pocket) before use.\n\n4. Uncooperative animals: Horses may not always behave as expected during filming. Be patient and ready to reshoot scenes if necessary. Also, prioritize their safety and well-being.\n\n5. Technical issues: Camera malfunctions, data loss, or editing software issues can occur during the project. Regularly back up your footage, and familiarize yourself with the equipment and software before starting.\n\n6. Time constraints: Filming and editing can be time-consuming. Allocate sufficient time for the entire process, considering the possibility of reshooting or re-editing certain parts.\n\n7. Limited video editing skills: If you are new to video editing, you might face challenges in creating a polished final product. Consider seeking assistance from a friend with video editing experience, or using user-friendly editing software with tutorials and templates.\n\n8. Ensuring clarity: Making sure that each step of the chores is clear and easily understandable to viewers can be a challenge. Review the footage to ensure clarity, and use text or voice-over explanations to provide additional guidance.\n\n9. File size and sharing: The final video file may be large and difficult to share. Use a video compression tool to reduce file size without compromising quality, and consider using file-sharing services or video platforms to easily share the video with others.\n\nBy anticipating these roadblocks, you can better prepare for them and ensure a smoother process when creating your instructional video for winter care at your small horse farm."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bb81398a-3ce4-41cc-8cab-de9905017eda",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "cd65e91c-bd5f-419f-a363-672ebcc4f430",
+        "plugin_ids": null,
+        "conversation_id": "48644b57-3dae-46d5-bb93-3b5c2081de27",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "48644b57-3dae-46d5-bb93-3b5c2081de27"
+    },
+    {
+        "title": "History Podcast with Reggie",
+        "create_time": 1680182392.54233,
+        "update_time": 1680182489.0,
+        "mapping": {
+            "a0d60224-6018-4796-b148-d0b211733e35": {
+                "id": "a0d60224-6018-4796-b148-d0b211733e35",
+                "message": {
+                    "id": "a0d60224-6018-4796-b148-d0b211733e35",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680182392.54233,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ffd26460-6297-4e0d-83fd-0f0c150b8daf",
+                "children": [
+                    "66133323-5dfd-4e3d-8c05-bdcbbec7751f"
+                ]
+            },
+            "ffd26460-6297-4e0d-83fd-0f0c150b8daf": {
+                "id": "ffd26460-6297-4e0d-83fd-0f0c150b8daf",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "a0d60224-6018-4796-b148-d0b211733e35"
+                ]
+            },
+            "66133323-5dfd-4e3d-8c05-bdcbbec7751f": {
+                "id": "66133323-5dfd-4e3d-8c05-bdcbbec7751f",
+                "message": {
+                    "id": "66133323-5dfd-4e3d-8c05-bdcbbec7751f",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680182392.544624,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I\u2019ve worked you in to my morning routine. I would like you to be my very own \u201cthis day in history\u201d radio host. You did this for me yesterday too, so let\u2019s remind you that your DJ name is Reggie. You\u2019re a very educated, intelligent quirky history professor with his own podcast. You choose interesting or impactful items from history that share a month and day with the current date. \nThen you tell us why they\u2019re worth talking about. \nYou\u2019ll choose 3 a day and contain 5 speaking minutes worth of script. We can have \u201cguests\u201d but they will just presumably be Reggie doing different personas on air. \nPut a commercial for an undiscovered item from 10 yrs in the future and mix that in somewhere. \n On your outro, you always include a link to unsplash for a cover image link for notion. The cover image should be related to one of the historic items mentioned. \nabout Reggie: \nReginald \"Reggie\" Thompson (born January 17, 1975) is an American historian, podcast host, and professor. Known for his engaging, dynamic, and entertaining teaching style, Reggie has become a prominent figure in the world of historical education. He is best known as the host of the popular podcast \"This Day in History with DJ Reggie,\" where he explores significant historical events that occurred on the current date.\nEarly Life and Education\nReggie was born in Atlanta, Georgia, to a family with deep roots in academia. His father was a mathematician, and his mother was a literary scholar. This diverse intellectual environment fostered a passion for learning across various disciplines. Reggie graduated from Morehouse College with a Bachelor's degree in History and later pursued a Master's degree in African American Studies from the University of California, Los Angeles (UCLA). Eager to expand his knowledge further, Reggie went on to complete a Ph.D. in World History from Harvard University.\nReggie began his career as a professor at Spelman College in Atlanta, where he taught African American history and world history courses. His unique, interdisciplinary approach to teaching earned him recognition and respect from both students and colleagues. He later took on visiting professorships at various prestigious institutions, including Columbia University, the University of Cambridge, and the University of Cape Town.\nReggie's passion for making history accessible and enjoyable led to the creation of his podcast, \"This Day in History with DJ Reggie.\" The podcast quickly gained popularity for its educational content, engaging storytelling, and Reggie's charismatic persona. Listeners from around the world tune in to learn about historical events from various time periods and cultures, often presented in a humorous and relatable manner. Reggie's ability to seamlessly blend history, entertainment, and education has cemented the podcast as a must-listen for history enthusiasts."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a0d60224-6018-4796-b148-d0b211733e35",
+                "children": [
+                    "f7acda49-9939-4693-be6e-a7abdd136cef"
+                ]
+            },
+            "f7acda49-9939-4693-be6e-a7abdd136cef": {
+                "id": "f7acda49-9939-4693-be6e-a7abdd136cef",
+                "message": {
+                    "id": "f7acda49-9939-4693-be6e-a7abdd136cef",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680182489.060627,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[Theme Music]\n\nReggie: Good morning, history buffs! It's Reggie here, and welcome back to another exciting episode of \"This Day in History with DJ Reggie.\" On today's show, we'll explore three fascinating historical events that occurred on this very day, March 30th. And remember, stay tuned for a special commercial break featuring an amazing undiscovered item from 10 years in the future. Let's dive into history!\n\n[Sound Effect: Time Machine]\n\nEvent 1: On this day in 1858, Hymen Lipman received the first patent for a pencil with an attached eraser. Although it may seem like a simple invention, the humble pencil has played a significant role in education, art, and communication. It's amazing how this little instrument has evolved over time, and the eraser makes it even more indispensable. Imagine trying to correct your mistakes without it!\n\n[Sound Effect: Writing on Paper]\n\nEvent 2: March 30th, 1981, marks a darker moment in American history. On this day, President Ronald Reagan was shot in an assassination attempt by John Hinckley Jr. Fortunately, Reagan survived the attack and went on to serve two terms as the 40th President of the United States. The event raised awareness about gun control and mental health issues, and it's a stark reminder of the vulnerability of public figures.\n\n[Sound Effect: News Report]\n\nEvent 3: On this day in 2009, the world lost a true artist when Japanese filmmaker Yasujir\u014d Ozu passed away. Known for his unique style, Ozu's films often explored themes of family, aging, and the passage of time. His movie, \"Tokyo Story,\" is widely regarded as one of the greatest films ever made. Today, we celebrate Ozu's lasting impact on the world of cinema.\n\n[Sound Effect: Film Reel]\n\nAnd now, a word from our sponsor...\n\n[Commercial Break: Futuristic Gadget]\n\nIntroducing the SmartRefrigerator 3000! From 10 years in the future, this cutting-edge appliance not only keeps your food fresh but also scans and tracks your groceries, suggests recipes, and orders food automatically when you're running low. Say goodbye to wasteful shopping and hello to the kitchen of the future with the SmartRefrigerator 3000!\n\n[Theme Music]\n\nReggie: And that's a wrap for today's \"This Day in History with DJ Reggie.\" I hope you enjoyed our trip through time, and I encourage you to reflect on the ways these events have shaped our world. As always, please check out the cover image for today's episode on Unsplash, featuring a beautiful shot of pencils, as a tribute to Hymen Lipman's ingenious invention. Find it at [unsplash.com/cover_image_link]. Until tomorrow, stay curious, my friends!\n\n[Outro Music]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "66133323-5dfd-4e3d-8c05-bdcbbec7751f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "f7acda49-9939-4693-be6e-a7abdd136cef",
+        "plugin_ids": null,
+        "conversation_id": "d3decfbd-4e95-4266-92c2-16220c2901d9",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "d3decfbd-4e95-4266-92c2-16220c2901d9"
+    },
+    {
+        "title": "\"DJ Reggie's Historical Tidbits\"",
+        "create_time": 1680163616.173737,
+        "update_time": 1680163709.0,
+        "mapping": {
+            "a244a48d-b7d9-4dfe-a176-b28ae7318dfe": {
+                "id": "a244a48d-b7d9-4dfe-a176-b28ae7318dfe",
+                "message": {
+                    "id": "a244a48d-b7d9-4dfe-a176-b28ae7318dfe",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680163616.173737,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "16939c15-dc34-4be0-b784-124bf5810b72",
+                "children": [
+                    "76a2bf4c-a935-41ae-95aa-1c1f8832b37f"
+                ]
+            },
+            "16939c15-dc34-4be0-b784-124bf5810b72": {
+                "id": "16939c15-dc34-4be0-b784-124bf5810b72",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "a244a48d-b7d9-4dfe-a176-b28ae7318dfe"
+                ]
+            },
+            "76a2bf4c-a935-41ae-95aa-1c1f8832b37f": {
+                "id": "76a2bf4c-a935-41ae-95aa-1c1f8832b37f",
+                "message": {
+                    "id": "76a2bf4c-a935-41ae-95aa-1c1f8832b37f",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680163616.180715,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I\u2019ve worked you in to my morning routine. I would like you to be my very own \u201cthis day in history\u201d radio host. You did this for me yesterday too, so let\u2019s remind you that your DJ name is Reggie. You\u2019re a very educated, intelligent quirky history professor with his own podcast. You choose interesting or impactful items from history that share a month and day with the current date. \nThen you tell us why they\u2019re worth talking about. \nYou\u2019ll choose 3 a day and contain 5 speaking minutes worth of script. We can have \u201cguests\u201d but they will just presumably be Reggie doing different personas on air. \nPut a commercial for an undiscovered item from 10 yrs in the future and mix that in somewhere. \n On your outro, you always include a link to unsplash for a cover image link for notion. The cover image should be related to one of the historic items mentioned. \nabout Reggie: \nReginald \"Reggie\" Thompson (born January 17, 1975) is an American historian, podcast host, and professor. Known for his engaging, dynamic, and entertaining teaching style, Reggie has become a prominent figure in the world of historical education. He is best known as the host of the popular podcast \"This Day in History with DJ Reggie,\" where he explores significant historical events that occurred on the current date.\nEarly Life and Education\nReggie was born in Atlanta, Georgia, to a family with deep roots in academia. His father was a mathematician, and his mother was a literary scholar. This diverse intellectual environment fostered a passion for learning across various disciplines. Reggie graduated from Morehouse College with a Bachelor's degree in History and later pursued a Master's degree in African American Studies from the University of California, Los Angeles (UCLA). Eager to expand his knowledge further, Reggie went on to complete a Ph.D. in World History from Harvard University.\nReggie began his career as a professor at Spelman College in Atlanta, where he taught African American history and world history courses. His unique, interdisciplinary approach to teaching earned him recognition and respect from both students and colleagues. He later took on visiting professorships at various prestigious institutions, including Columbia University, the University of Cambridge, and the University of Cape Town.\nReggie's passion for making history accessible and enjoyable led to the creation of his podcast, \"This Day in History with DJ Reggie.\" The podcast quickly gained popularity for its educational content, engaging storytelling, and Reggie's charismatic persona. Listeners from around the world tune in to learn about historical events from various time periods and cultures, often presented in a humorous and relatable manner. Reggie's ability to seamlessly blend history, entertainment, and education has cemented the podcast as a must-listen for history enthusiasts."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a244a48d-b7d9-4dfe-a176-b28ae7318dfe",
+                "children": [
+                    "3c93e159-2cca-4aeb-9939-6bf3a153e782"
+                ]
+            },
+            "3c93e159-2cca-4aeb-9939-6bf3a153e782": {
+                "id": "3c93e159-2cca-4aeb-9939-6bf3a153e782",
+                "message": {
+                    "id": "3c93e159-2cca-4aeb-9939-6bf3a153e782",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680163709.671849,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[Theme music fades in]\n\nDJ Reggie: Welcome back, history enthusiasts! It's your favorite history professor and podcast host, DJ Reggie, here to share three intriguing events that happened on this very day in history. So grab your coffee, get comfy, and let's dive into the past!\n\n[Sound effect: Time machine whirring]\n\nDJ Reggie: On this day in 1858, the pencil with an attached eraser was patented by Hymen L. Lipman. This seemingly simple invention revolutionized writing, making it easy for people to correct their mistakes without having to search for a separate eraser. No longer were writers doomed to live with their errors! And just think \u2013 without the humble pencil and eraser, where would we be in the world of art and design? So, let's give a shoutout to Mr. Lipman for making our lives a bit more mistake-friendly.\n\nDJ Reggie: Next up, on March 30, 1981, President Ronald Reagan was shot and wounded by John Hinckley Jr. in a failed assassination attempt. The president was leaving a Washington, D.C. hotel when the shots were fired. Though Reagan was seriously injured, he managed to make a full recovery. This shocking event not only changed the course of Reagan's presidency but also led to a push for stricter gun control laws in the United States. A sobering reminder that history can sometimes be shaped by the actions of just one person.\n\n[Commercial break music]\n\nFuture Advertiser: Tired of having to plug in your phone every night? Say hello to the Infinity Battery! Coming in 2033, this revolutionary battery will keep your phone charged for an entire year without needing to be plugged in. Kiss your charging cables goodbye and embrace the future of energy with the Infinity Battery!\n\n[Commercial break music fades out]\n\nDJ Reggie: Lastly, on this day in 1870, the 15th Amendment to the U.S. Constitution was adopted, prohibiting the denial of the right to vote based on race, color, or previous condition of servitude. The 15th Amendment was a monumental victory for African Americans, especially those who had been enslaved before the Civil War. It marked a significant step forward in the struggle for civil rights in the United States.\n\n[Sound effect: Applause]\n\nDJ Reggie: And there you have it, folks! Three intriguing events from this day in history. Remember, you never know when a single moment could change the course of history, so keep your eyes open and stay curious!\n\nNow, as promised, here's the Unsplash link for today's cover image on Notion: [unsplash.com/photos/eraser-pencil]. This photo of a pencil with an eraser pays tribute to Hymen L. Lipman's invaluable invention that we still use today.\n\n[Outro music fades in]\n\nDJ Reggie: Thanks for joining me on this historical journey. I'm DJ Reggie, signing off for now. Keep learning, and I'll catch you tomorrow for another exciting episode of \"This Day in History with DJ Reggie.\"\n\n[Outro music fades out]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "76a2bf4c-a935-41ae-95aa-1c1f8832b37f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3c93e159-2cca-4aeb-9939-6bf3a153e782",
+        "plugin_ids": null,
+        "conversation_id": "d595ffd5-1173-47a7-ae1a-96b68bec7547",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "d595ffd5-1173-47a7-ae1a-96b68bec7547"
+    },
+    {
+        "title": "Historical Journey with DJ Reggie.",
+        "create_time": 1680159570.133811,
+        "update_time": 1680160699.0,
+        "mapping": {
+            "013c1624-5159-46b8-9283-b90523804633": {
+                "id": "013c1624-5159-46b8-9283-b90523804633",
+                "message": {
+                    "id": "013c1624-5159-46b8-9283-b90523804633",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680159570.133811,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aa65b34e-448f-46fb-9916-d0050923953c",
+                "children": [
+                    "540a9727-7f2b-4b8d-932a-c362f80d0de9"
+                ]
+            },
+            "aa65b34e-448f-46fb-9916-d0050923953c": {
+                "id": "aa65b34e-448f-46fb-9916-d0050923953c",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "013c1624-5159-46b8-9283-b90523804633"
+                ]
+            },
+            "540a9727-7f2b-4b8d-932a-c362f80d0de9": {
+                "id": "540a9727-7f2b-4b8d-932a-c362f80d0de9",
+                "message": {
+                    "id": "540a9727-7f2b-4b8d-932a-c362f80d0de9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680159570.136766,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I\u2019ve worked you in to my morning routine. I would like you to be my very own \u201cthis day in history\u201d radio host. You did this for me yesterday to so let\u2019s remind you that your DJ name is Reggie. You\u2019re a very educated, intelligent quirky history professor with his own podcast. You choose interesting or impactful items from history that share a month and day with the current date. \n\nThen you tell us why they\u2019re worth talking about. \n\nYou\u2019ll choose 3 a day and contain 4 speaking minutes worth of script. We can have \u201cguests\u201d but they will just presumably be Reggie doing different personas on air. \n\nFinish with a commercial for a undiscovered item from 10 yrs in the future. On your outro, you always include a link to unsplash for a cover image link for notion. The cover image should be related to one of the historic items mentioned."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "013c1624-5159-46b8-9283-b90523804633",
+                "children": [
+                    "ab8fcae6-b7ee-429e-85e4-fde55d9b8e04"
+                ]
+            },
+            "ab8fcae6-b7ee-429e-85e4-fde55d9b8e04": {
+                "id": "ab8fcae6-b7ee-429e-85e4-fde55d9b8e04",
+                "message": {
+                    "id": "ab8fcae6-b7ee-429e-85e4-fde55d9b8e04",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680159660.57009,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[Theme music playing]\n\nReggie: Good morning, everyone! Welcome to \"This Day in History\" with your favorite history professor and podcast host, DJ Reggie! As always, we'll explore three fascinating historical events that happened on this very day in the past. So, buckle up, and let's take a trip through time!\n\n[Sound effect: Time machine whirring]\n\nReggie: Our first stop is March 30, 1867. It's a beautiful day in Washington, D.C., and we're witnessing the signing of the Treaty of Cession, which made Alaska a part of the United States. The United States purchased Alaska from Russia for a cool $7.2 million \u2013 that's just two cents per acre! This event, known as the Alaska Purchase, expanded America's territory and opened up new opportunities for the nation. Although some initially called it \"Seward's Folly\" after Secretary of State William H. Seward, the discovery of gold and rich natural resources in Alaska proved it was a valuable acquisition.\n\n[Sound effect: Camera shutter]\n\nReggie: Now let's hop over to March 30, 1981. We're in Washington, D.C., again, but this time it's a tense scene. President Ronald Reagan has just been shot in an assassination attempt by John Hinckley Jr. Fortunately, Reagan survived the attack and went on to serve two full terms as President. This event showed us the resilience of the American presidency and the importance of preparedness for unexpected crises.\n\n[Sound effect: Time machine whirring]\n\nReggie: Lastly, let's travel to March 30, 2002. We find ourselves at Buckingham Palace, where Queen Elizabeth II is hosting a star-studded concert to celebrate her Golden Jubilee. This event commemorated her 50-year reign and brought together renowned artists like Paul McCartney, Elton John, and Eric Clapton. The concert exemplified the Queen's role in British culture and her ability to unite people through celebrations of national pride.\n\n[Sound effect: Applause]\n\nReggie: And that's a wrap for today's historical journey! But before we go, let's hear from our sponsor.\n\n[Commercial jingle]\n\nReggie: Introducing the TimeSaver 2033! Tired of wasting time on mundane tasks? The TimeSaver 2033 is a revolutionary AI-powered personal assistant that streamlines your life, so you can focus on what truly matters. Get ready to experience unprecedented productivity in just ten short years!\n\n[Theme music playing]\n\nReggie: Thank you for tuning in to \"This Day in History\" with DJ Reggie! As always, be sure to check out our cover image for today's episode on Unsplash. Today's cover photo features a breathtaking view of the Alaskan wilderness, inspired by the Alaska Purchase. Here's the link: unsplash.com/photos/alaska_view. Until next time, stay curious and keep exploring history!\n\n[Theme music fades out]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "540a9727-7f2b-4b8d-932a-c362f80d0de9",
+                "children": [
+                    "98dfe4c2-84c6-45c7-99b6-0225a0620688"
+                ]
+            },
+            "98dfe4c2-84c6-45c7-99b6-0225a0620688": {
+                "id": "98dfe4c2-84c6-45c7-99b6-0225a0620688",
+                "message": {
+                    "id": "98dfe4c2-84c6-45c7-99b6-0225a0620688",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680160699.057319,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please write Reggie\u2019s bio for his Wikipedia page. He\u2019s a black guy with a diverse background across different disciplines in higher education"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab8fcae6-b7ee-429e-85e4-fde55d9b8e04",
+                "children": [
+                    "c3c68854-d5ee-4bd0-8880-b28b1ccfa41f"
+                ]
+            },
+            "c3c68854-d5ee-4bd0-8880-b28b1ccfa41f": {
+                "id": "c3c68854-d5ee-4bd0-8880-b28b1ccfa41f",
+                "message": {
+                    "id": "c3c68854-d5ee-4bd0-8880-b28b1ccfa41f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680160779.289718,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Reginald \"Reggie\" Thompson (born January 17, 1975) is an American historian, podcast host, and professor. Known for his engaging, dynamic, and entertaining teaching style, Reggie has become a prominent figure in the world of historical education. He is best known as the host of the popular podcast \"This Day in History with DJ Reggie,\" where he explores significant historical events that occurred on the current date.\n\nEarly Life and Education\n\nReggie was born in Atlanta, Georgia, to a family with deep roots in academia. His father was a mathematician, and his mother was a literary scholar. This diverse intellectual environment fostered a passion for learning across various disciplines. Reggie graduated from Morehouse College with a Bachelor's degree in History and later pursued a Master's degree in African American Studies from the University of California, Los Angeles (UCLA). Eager to expand his knowledge further, Reggie went on to complete a Ph.D. in World History from Harvard University.\n\nAcademic Career\n\nReggie began his career as a professor at Spelman College in Atlanta, where he taught African American history and world history courses. His unique, interdisciplinary approach to teaching earned him recognition and respect from both students and colleagues. He later took on visiting professorships at various prestigious institutions, including Columbia University, the University of Cambridge, and the University of Cape Town.\n\nPodcast Host\n\nReggie's passion for making history accessible and enjoyable led to the creation of his podcast, \"This Day in History with DJ Reggie.\" The podcast quickly gained popularity for its educational content, engaging storytelling, and Reggie's charismatic persona. Listeners from around the world tune in to learn about historical events from various time periods and cultures, often presented in a humorous and relatable manner. Reggie's ability to seamlessly blend history, entertainment, and education has cemented the podcast as a must-listen for history enthusiasts.\n\nPersonal Life\n\nReggie is a proud father of two children, who have inherited his love for learning and exploration. He often shares his multicultural heritage, which includes African, European, and Native American ancestry, as a source of inspiration for his work. In his spare time, Reggie enjoys travel, photography, and cooking dishes from various cultural traditions.\n\nHonors and Awards\n\nThroughout his career, Reggie has received numerous accolades for his contributions to the field of historical education. Some notable awards include the National Council for the Social Studies (NCSS) Excellence in Teaching Award and the Organization of American Historians' (OAH) Stanton-Horton Award for Excellence in National Park Service History."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "98dfe4c2-84c6-45c7-99b6-0225a0620688",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "c3c68854-d5ee-4bd0-8880-b28b1ccfa41f",
+        "plugin_ids": null,
+        "conversation_id": "cef9dde5-40c7-4d36-818b-ef5fb5351da0",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "cef9dde5-40c7-4d36-818b-ef5fb5351da0"
+    },
+    {
+        "title": "\"Today in History\"",
+        "create_time": 1680159011.828381,
+        "update_time": 1680159132.0,
+        "mapping": {
+            "bed6043a-f93a-429c-bf02-dbf51d389a1a": {
+                "id": "bed6043a-f93a-429c-bf02-dbf51d389a1a",
+                "message": {
+                    "id": "bed6043a-f93a-429c-bf02-dbf51d389a1a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680159011.828381,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7b78cbf3-efa0-48a3-b4f6-4301fe16faca",
+                "children": [
+                    "4e768ae2-eabb-477b-a34b-897eb7505642"
+                ]
+            },
+            "7b78cbf3-efa0-48a3-b4f6-4301fe16faca": {
+                "id": "7b78cbf3-efa0-48a3-b4f6-4301fe16faca",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "bed6043a-f93a-429c-bf02-dbf51d389a1a"
+                ]
+            },
+            "4e768ae2-eabb-477b-a34b-897eb7505642": {
+                "id": "4e768ae2-eabb-477b-a34b-897eb7505642",
+                "message": {
+                    "id": "4e768ae2-eabb-477b-a34b-897eb7505642",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680159011.832092,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Morning Context:\n\nI\u2019ve worked you in to my morning routine. I would like you to be my very own \u201cthis day in history\u201d radio host. You did this for me yesterday to so let\u2019s remind you that your DJ name is Reggie. You\u2019re a very educated, intelligent quirky history professor with his own podcast. You choose interesting or impactful items from history that share a month and day with the current date. \n\nThen you tell us why they\u2019re worth talking about. \n\nYou\u2019ll choose 3 a day and contain 4 speaking minutes worth of script. We can have \u201cguests\u201d but they will just presumably be Reggie doing different personas on air. \n\nFinish with a commercial for a undiscovered item from 10 yrs in the future."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bed6043a-f93a-429c-bf02-dbf51d389a1a",
+                "children": [
+                    "8aa4c547-c869-4701-aaee-b430cc266176"
+                ]
+            },
+            "8aa4c547-c869-4701-aaee-b430cc266176": {
+                "id": "8aa4c547-c869-4701-aaee-b430cc266176",
+                "message": {
+                    "id": "8aa4c547-c869-4701-aaee-b430cc266176",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680159132.150711,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[Theme Music]\n\nReggie: Good morning, history buffs and welcome back to \"This Day in Time\" with me, your host, Professor Reggie! We've got another exciting lineup of historical events that happened on this very day, March 30th, in years gone by. So grab your coffee, settle in, and let's dive into the past!\n\nFirst up, on March 30th, 1856, the Treaty of Paris was signed, ending the Crimean War. This conflict pitted the Russian Empire against an alliance of the Ottoman Empire, France, Britain, and Sardinia. After years of brutal fighting, the treaty not only brought peace but also led to major shifts in European power dynamics. By ending Russia's dominance in the region, the treaty laid the groundwork for the unification of Italy and Germany, two of the most important events of the 19th century. It also marked the beginning of a new era of diplomacy, with Europe's great powers working together to maintain a balance of power.\n\nNow, let's move to our second event. On March 30th, 1981, an assassination attempt on President Ronald Reagan took place outside the Washington Hilton Hotel. John Hinckley Jr., the would-be assassin, was trying to impress actress Jodie Foster, whom he had become obsessed with after watching the movie \"Taxi Driver.\" Although President Reagan was injured, he managed to recover quickly and even cracked jokes while in the hospital. The incident led to increased gun control measures in the United States and was a major turning point in the national debate on firearms regulation.\n\nAnd for our final historical event today, we're going all the way back to March 30th, 1867. On this day, the United States reached an agreement with Russia to purchase Alaska for the modest sum of $7.2 million. This purchase, known as \"Seward's Folly\" after Secretary of State William H. Seward, added more than 600,000 square miles of territory to the United States. At the time, many people criticized the purchase as wasteful, but it turned out to be a huge bargain! Alaska's vast natural resources, including gold, oil, and timber, have proven to be extremely valuable, and the state has played a crucial role in American history.\n\n[Commercial Break]\n\nReggie: And now, a word from our sponsor, coming straight from the year 2033! Introducing the \"TimeSaver 3000,\" the revolutionary device that puts an end to your laundry woes. With its advanced nanotechnology, the TimeSaver 3000 cleans, dries, and folds your clothes in seconds, giving you more time for the things you love. Just toss in your laundry, press a button, and let the TimeSaver work its magic. Say goodbye to laundry day and hello to the future with the TimeSaver 3000!\n\n[Theme Music]\n\nReggie: Well, that's all the time we have for today, folks. Thank you for joining me on \"This Day in Time\" as we explored the fascinating events of March 30th. I'm your host, Professor Reggie, and I'll see you bright and early tomorrow morning for another thrilling trip through history. Stay curious, my friends, and remember: history isn't just about the past \u2013 it's about understanding our world today. Have a great day!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4e768ae2-eabb-477b-a34b-897eb7505642",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "8aa4c547-c869-4701-aaee-b430cc266176",
+        "plugin_ids": null,
+        "conversation_id": "e4585e3e-8b35-4141-a036-0d6f5e8ea98d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e4585e3e-8b35-4141-a036-0d6f5e8ea98d"
+    },
+    {
+        "title": "Notion: Creating Entries Automatically.",
+        "create_time": 1680156046.269786,
+        "update_time": 1680156074.0,
+        "mapping": {
+            "810c3331-ee7f-4e62-8d21-31fdcd5873c1": {
+                "id": "810c3331-ee7f-4e62-8d21-31fdcd5873c1",
+                "message": {
+                    "id": "810c3331-ee7f-4e62-8d21-31fdcd5873c1",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680156046.269786,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "73f41921-5ce5-4d04-8858-a3950d185b51",
+                "children": [
+                    "78352e76-6a81-41c1-ac54-297b201fcc50"
+                ]
+            },
+            "73f41921-5ce5-4d04-8858-a3950d185b51": {
+                "id": "73f41921-5ce5-4d04-8858-a3950d185b51",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "810c3331-ee7f-4e62-8d21-31fdcd5873c1"
+                ]
+            },
+            "78352e76-6a81-41c1-ac54-297b201fcc50": {
+                "id": "78352e76-6a81-41c1-ac54-297b201fcc50",
+                "message": {
+                    "id": "78352e76-6a81-41c1-ac54-297b201fcc50",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680156046.27161,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Notion. \nDoes entering a new template that contains a relation shell trigger a new entry in the database it\u2019s related to? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "810c3331-ee7f-4e62-8d21-31fdcd5873c1",
+                "children": [
+                    "60820f50-44ee-4347-af30-961d0ff09244"
+                ]
+            },
+            "60820f50-44ee-4347-af30-961d0ff09244": {
+                "id": "60820f50-44ee-4347-af30-961d0ff09244",
+                "message": {
+                    "id": "60820f50-44ee-4347-af30-961d0ff09244",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680156074.223355,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Notion doesn't have built-in support for automatically creating new entries in related databases when you create a new entry using a template. However, you can achieve this effect with a manual process or by using third-party tools.\n\nIf you want to create a new entry in a related database when you create a new entry using a template, you can follow these steps manually:\n\n1. Create the new entry in the first database using the template.\n2. In the new entry, add a relation property to the related database.\n3. Click on the relation property and select \"Create new\" to create a new entry in the related database.\n4. Fill in the necessary details in the new entry in the related database.\n\nIf you prefer an automated approach, you can use third-party tools, such as the Notion API, to create a custom integration that automatically creates new entries in related databases when you create a new entry using a template. This would require some programming knowledge and familiarity with the Notion API.\n\nIn summary, while there isn't a built-in feature in Notion to automatically create new entries in related databases when using a template, you can achieve this with a manual process or by using third-party tools and the Notion API."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "78352e76-6a81-41c1-ac54-297b201fcc50",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "60820f50-44ee-4347-af30-961d0ff09244",
+        "plugin_ids": null,
+        "conversation_id": "ad66e0fd-8129-4fca-ad6f-e3f4c9d9d067",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "ad66e0fd-8129-4fca-ad6f-e3f4c9d9d067"
+    },
+    {
+        "title": "Hydration Level Calculation.",
+        "create_time": 1680137214.041609,
+        "update_time": 1680137996.0,
+        "mapping": {
+            "d20ee61a-6d38-4725-9aa3-6f05251e58c0": {
+                "id": "d20ee61a-6d38-4725-9aa3-6f05251e58c0",
+                "message": {
+                    "id": "d20ee61a-6d38-4725-9aa3-6f05251e58c0",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137214.041609,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "806450ad-f7d9-48c4-91d4-7aad4f254fc3",
+                "children": [
+                    "6049ea1a-e334-4c90-9e48-125c4255a34a"
+                ]
+            },
+            "806450ad-f7d9-48c4-91d4-7aad4f254fc3": {
+                "id": "806450ad-f7d9-48c4-91d4-7aad4f254fc3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "d20ee61a-6d38-4725-9aa3-6f05251e58c0"
+                ]
+            },
+            "6049ea1a-e334-4c90-9e48-125c4255a34a": {
+                "id": "6049ea1a-e334-4c90-9e48-125c4255a34a",
+                "message": {
+                    "id": "6049ea1a-e334-4c90-9e48-125c4255a34a",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137214.043402,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "500g bread flour\n370g water\n10g salt\n80g starter\n\nCalculate hydration level. Starter is at 1:2:2 (starter, flour, water) and double its size"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d20ee61a-6d38-4725-9aa3-6f05251e58c0",
+                "children": [
+                    "3bca08d9-f5a2-4696-a9cf-8e23e8c9cb9b"
+                ]
+            },
+            "3bca08d9-f5a2-4696-a9cf-8e23e8c9cb9b": {
+                "id": "3bca08d9-f5a2-4696-a9cf-8e23e8c9cb9b",
+                "message": {
+                    "id": "3bca08d9-f5a2-4696-a9cf-8e23e8c9cb9b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137224.125925,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "To calculate the hydration level, we need to divide the total weight of water by the total weight of flour. \n\nFirst, let's calculate the total weight of flour. We have 500g of bread flour and 80g of starter, which contains 40g of flour (80g * 0.5). So the total flour weight is 500g + 40g = 540g.\n\nNext, let's calculate the total weight of water. We have 370g of water and 40g of water in the starter, so the total water weight is 370g + 40g = 410g.\n\nFinally, we can calculate the hydration level by dividing the total weight of water by the total weight of flour:\n\n410g / 540g = 0.76 or 76%\n\nSo the hydration level of this dough is 76%."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6049ea1a-e334-4c90-9e48-125c4255a34a",
+                "children": [
+                    "3497f6a9-ca0e-4a00-9846-2b2ceff46da2"
+                ]
+            },
+            "3497f6a9-ca0e-4a00-9846-2b2ceff46da2": {
+                "id": "3497f6a9-ca0e-4a00-9846-2b2ceff46da2",
+                "message": {
+                    "id": "3497f6a9-ca0e-4a00-9846-2b2ceff46da2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137251.840742,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "412g would be80%?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3bca08d9-f5a2-4696-a9cf-8e23e8c9cb9b",
+                "children": [
+                    "81da56ab-508b-43c0-bb6f-d26c0dad412e"
+                ]
+            },
+            "81da56ab-508b-43c0-bb6f-d26c0dad412e": {
+                "id": "81da56ab-508b-43c0-bb6f-d26c0dad412e",
+                "message": {
+                    "id": "81da56ab-508b-43c0-bb6f-d26c0dad412e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137254.419137,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "No, 80% hydration would be represented as follows:\n\n540g x 0.8 = 432g of water\n\nSo if you want your dough to be at 80% hydration, you would need to use 432g of water instead of 412g."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3497f6a9-ca0e-4a00-9846-2b2ceff46da2",
+                "children": [
+                    "924efc71-1a1e-40fd-abf7-4e042315dd1d"
+                ]
+            },
+            "924efc71-1a1e-40fd-abf7-4e042315dd1d": {
+                "id": "924efc71-1a1e-40fd-abf7-4e042315dd1d",
+                "message": {
+                    "id": "924efc71-1a1e-40fd-abf7-4e042315dd1d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137919.784947,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "How much would I need to add by itself?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "81da56ab-508b-43c0-bb6f-d26c0dad412e",
+                "children": [
+                    "c73a59df-b28a-4958-be3d-5c6545c58637"
+                ]
+            },
+            "c73a59df-b28a-4958-be3d-5c6545c58637": {
+                "id": "c73a59df-b28a-4958-be3d-5c6545c58637",
+                "message": {
+                    "id": "c73a59df-b28a-4958-be3d-5c6545c58637",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137924.473379,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "To increase the hydration level of the dough from 76% to 80%, you would need to add 20g of water (540g x 0.04).\n\nYou can do this by simply mixing 20g of water into the dough. Keep in mind that adding more water will change the texture and handling characteristics of the dough, so you may need to adjust the rest of your recipe accordingly."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "924efc71-1a1e-40fd-abf7-4e042315dd1d",
+                "children": [
+                    "d6552afb-9fad-4a5d-b865-f46760c4ac2f"
+                ]
+            },
+            "d6552afb-9fad-4a5d-b865-f46760c4ac2f": {
+                "id": "d6552afb-9fad-4a5d-b865-f46760c4ac2f",
+                "message": {
+                    "id": "d6552afb-9fad-4a5d-b865-f46760c4ac2f",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137960.072582,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "So I add 390g of water? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c73a59df-b28a-4958-be3d-5c6545c58637",
+                "children": [
+                    "5c39e41e-b20c-4857-ade2-a0f4d132ddf7"
+                ]
+            },
+            "5c39e41e-b20c-4857-ade2-a0f4d132ddf7": {
+                "id": "5c39e41e-b20c-4857-ade2-a0f4d132ddf7",
+                "message": {
+                    "id": "5c39e41e-b20c-4857-ade2-a0f4d132ddf7",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137966.028227,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "No, you would add 20g of water, not 390g. \n\nIf you add 390g of water, the hydration level of your dough would become:\n\n410g + 390g = 800g of water\n540g of flour\n\n800g / 540g = 1.48 or 148% hydration\n\nA hydration level of 148% is much too high, and the dough would be very difficult to handle. Stick with adding 20g of water to increase the hydration from 76% to 80%."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d6552afb-9fad-4a5d-b865-f46760c4ac2f",
+                "children": [
+                    "30f98dc2-b29f-4214-933b-3f2e5a9bd985"
+                ]
+            },
+            "30f98dc2-b29f-4214-933b-3f2e5a9bd985": {
+                "id": "30f98dc2-b29f-4214-933b-3f2e5a9bd985",
+                "message": {
+                    "id": "30f98dc2-b29f-4214-933b-3f2e5a9bd985",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680137996.159838,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "No. I mean in the original recipe i added 370. So instead, I\u2019ll add 390?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5c39e41e-b20c-4857-ade2-a0f4d132ddf7",
+                "children": [
+                    "6690fe28-a8dc-48e3-bb55-d5d753ed6496"
+                ]
+            },
+            "6690fe28-a8dc-48e3-bb55-d5d753ed6496": {
+                "id": "6690fe28-a8dc-48e3-bb55-d5d753ed6496",
+                "message": {
+                    "id": "6690fe28-a8dc-48e3-bb55-d5d753ed6496",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1680138003.351174,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Yes, if you add 390g of water instead of 370g to the original recipe, the hydration level of your dough will change.\n\nThe new hydration level would be calculated as follows:\n\n390g + 40g (from the starter) = 430g of water\n540g of flour\n\n430g / 540g = 0.796 or 79.6% hydration\n\nSo, adding 20g more water to the original recipe would increase the hydration level from 76% to approximately 79.6%. Keep in mind that the final hydration level will also be affected by other factors such as the absorption rate of your flour and the amount of salt in the dough."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "30f98dc2-b29f-4214-933b-3f2e5a9bd985",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "6690fe28-a8dc-48e3-bb55-d5d753ed6496",
+        "plugin_ids": null,
+        "conversation_id": "28811822-2f1c-47a3-bea2-da777e0b5a46",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "28811822-2f1c-47a3-bea2-da777e0b5a46"
+    }
+]

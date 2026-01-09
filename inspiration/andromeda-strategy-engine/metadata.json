@@ -1,0 +1,5 @@
+{
+  "name": "Andromeda Strategy Engine Console",
+  "description": "A web-based Strategy Console for human stakeholders to inspect, approve, and adjust marketing and content plans. It provides dashboards and views for audience clusters, cognitive frames, communication matrix, publication schedules, influencer opportunities, and ee.show performance.",
+  "requestFramePermissions": []
+}

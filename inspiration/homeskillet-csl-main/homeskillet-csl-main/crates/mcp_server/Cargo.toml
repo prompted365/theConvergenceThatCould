@@ -1,0 +1,42 @@
+[package]
+name = "mcp_server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "mcp-cli"
+path = "src/cli.rs"
+
+[dependencies]
+harpoon_bridge = { path = "../harpoon_bridge" }
+resources = { path = "../resources" }
+orchestrator = { path = "../orchestrator" }
+engine_pymlx = { path = "../engine_pymlx" }
+
+# Core
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["io-std", "io-util", "macros", "rt-multi-thread", "net", "sync"] }
+tracing.workspace = true
+thiserror.workspace = true
+parking_lot.workspace = true
+uuid.workspace = true
+
+# MCP Protocol
+jsonrpc-core = "18.0"
+jsonrpc-derive = "18.0"
+
+# CLI
+clap = { version = "4.5", features = ["derive", "env"] }
+
+# HTTP Server
+axum.workspace = true
+tower-http = { workspace = true, features = ["cors", "trace"] }
+tokio-stream = "0.1"
+futures = "0.3"
+
+# SSE Support
+axum-sse = "0.5"

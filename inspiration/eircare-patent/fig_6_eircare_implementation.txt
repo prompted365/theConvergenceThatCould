@@ -1,0 +1,1 @@
+Placeholder for FIG. 6: Block diagram of the EirCare healthcare vertical implementation.

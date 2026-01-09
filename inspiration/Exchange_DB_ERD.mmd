@@ -1,0 +1,157 @@
+erDiagram
+  AGENTS {
+    int id
+    string name
+    string type
+    int tokens
+    int divergence_tokens
+    int alive
+  }
+  TRAITS {
+    int id
+    string name
+    string description
+  }
+  AGENT_TRAITS {
+    int agent_id
+    int trait_id
+  }
+  AGENT_STATES {
+    string id
+    string parent_id
+    string status
+    string agent_type
+    string agent_data
+    string traits
+    string capabilities
+    int tokens
+    float birth_time
+    float death_time
+  }
+  AGENT_EVENTS {
+    int id
+    string agent_id
+    float timestamp
+    string event_type
+    string event_data
+  }
+  CHALLENGE_STATES {
+    string id
+    int proposer_id
+    int solver_id
+    string status
+    string type
+    string challenge_data
+    string tier
+    float created_at
+    float updated_at
+  }
+  CHALLENGE_EVENTS {
+    int id
+    string challenge_id
+    float timestamp
+    string event_type
+    string event_data
+  }
+  SEASONS {
+    int id
+    int cycle_id
+    string name
+    string description
+    int position
+    float duration
+    float created_at
+  }
+  SEASON_CYCLES {
+    int id
+    string name
+    string description
+    boolean is_active
+    boolean auto_advance
+    float created_at
+    float updated_at
+  }
+  EXTERNAL_EVENTS {
+    int id
+    string name
+    string description
+    float duration
+    boolean recurring
+    float recurrence_interval
+    boolean is_active
+    float severity
+    float created_at
+    float last_triggered_at
+  }
+  EVENT_PARAMETERS {
+    int id
+    int event_id
+    string parameter_name
+    string modifier_type
+    float value_modifier
+  }
+  ENVIRONMENTAL_PARAMETERS {
+    int id
+    string name
+    float value
+    string description
+    float min_value
+    float max_value
+    float default_value
+    string category
+    string visibility
+    float created_at
+  }
+  ENVIRONMENTAL_CONTEXT {
+    int id
+    string agent_id
+    string parameter_name
+    float timestamp
+    float parameter_value
+    string context_data
+  }
+  ENVIRONMENTAL_SNAPSHOTS {
+    int id
+    int event_id
+    string agent_id
+    float timestamp
+    string snapshot_data
+  }
+  AGENT_LINEAGE {
+    int id
+    string parent_id
+    string child_id
+    float timestamp
+    string inheritance_data
+  }
+  LINEAGE_TREES {
+    int id
+    string root_agent_id
+    float timestamp
+    string tree_data
+    int generations
+    int total_agents
+    float branching_factor
+  }
+  TRAIT_INHERITANCE {
+    int id
+    int lineage_id
+    string trait_name
+    float timestamp
+    string inheritance_type
+    string parent_value
+    string child_value
+    float inheritance_factor
+  }
+  AGENTS ||--o{ AGENT_TRAITS : id→agent_id
+  TRAITS ||--o{ AGENT_TRAITS : id→trait_id
+  AGENTS ||--o{ CHALLENGE_STATES : id→proposer_id
+  AGENTS ||--o{ CHALLENGE_STATES : id→solver_id
+  CHALLENGE_STATES ||--o{ CHALLENGE_EVENTS : id→challenge_id
+  SEASON_CYCLES ||--o{ SEASONS : id→cycle_id
+  EXTERNAL_EVENTS ||--o{ EVENT_PARAMETERS : id→event_id
+  EXTERNAL_EVENTS ||--o{ ENVIRONMENTAL_SNAPSHOTS : id→event_id
+  AGENTS ||--o{ AGENT_LINEAGE : id→parent_id
+  AGENTS ||--o{ AGENT_LINEAGE : id→child_id
+  AGENTS ||--o{ LINEAGE_TREES : id→root_agent_id
+  LINEAGE_TREES ||--o{ TRAIT_INHERITANCE : id→lineage_id

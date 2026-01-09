@@ -1,0 +1,573 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard - Blok Automation{% endblock %}
+
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="row">
+    <!-- System Status Card -->
+    <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">System Status</h5>
+                <button class="btn btn-sm btn-outline-primary refresh-btn" data-target="system-status">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+            <div class="card-body">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="status-icon me-3">
+                        <i class="fas fa-circle text-success fs-4" id="system-status-icon"></i>
+                    </div>
+                    <div>
+                        <h3 class="mb-0" id="system-status-text">Ready</h3>
+                        <p class="text-muted mb-0" id="system-uptime">Uptime: 3 hours 12 minutes</p>
+                    </div>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-6">
+                        <div class="border rounded p-3 text-center">
+                            <h2 id="active-instances-count">0</h2>
+                            <p class="text-muted mb-0">Active Instances</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="border rounded p-3 text-center">
+                            <h2 id="completed-instances-count">0</h2>
+                            <p class="text-muted mb-0">Completed Today</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <p class="mb-2">System Resources</p>
+                    <div class="progress mb-2" style="height: 8px;">
+                        <div class="progress-bar" role="progressbar" style="width: 25%;" id="cpu-usage-bar"></div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <small>CPU: <span id="cpu-usage">25%</span></small>
+                        <small>Memory: <span id="memory-usage">512MB</span></small>
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <p class="mb-1">Last Update: <span id="last-update-time">Just now</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Activity Card -->
+    <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Recent Activity</h5>
+                <button class="btn btn-sm btn-outline-primary refresh-btn" data-target="recent-activity">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+            <div class="card-body">
+                <div class="activity-timeline" id="activity-timeline">
+                    <div class="activity-item">
+                        <div class="activity-icon bg-success rounded-circle">
+                            <i class="fas fa-check text-white"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p class="mb-0"><strong>Featured Carousel</strong> workflow completed</p>
+                            <p class="text-muted mb-0 small">3 minutes ago</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon bg-primary rounded-circle">
+                            <i class="fas fa-play text-white"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p class="mb-0"><strong>Neighborhood Page</strong> workflow started</p>
+                            <p class="text-muted mb-0 small">15 minutes ago</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon bg-danger rounded-circle">
+                            <i class="fas fa-times text-white"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p class="mb-0"><strong>Client Update</strong> workflow failed</p>
+                            <p class="text-muted mb-0 small">1 hour ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions Card -->
+    <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="mb-0">Quick Actions</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-grid gap-2">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#executeWorkflowModal">
+                        <i class="fas fa-play me-2"></i> Execute Workflow
+                    </button>
+                    <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#scheduleWorkflowModal">
+                        <i class="fas fa-calendar-alt me-2"></i> Schedule Workflow
+                    </button>
+                    <button class="btn btn-outline-primary" id="btn-manage-clients">
+                        <i class="fas fa-users me-2"></i> Manage Clients
+                    </button>
+                    <button class="btn btn-outline-primary" id="btn-system-settings">
+                        <i class="fas fa-cog me-2"></i> System Settings
+                    </button>
+                    <button class="btn btn-outline-danger" id="btn-stop-all">
+                        <i class="fas fa-stop-circle me-2"></i> Stop All Workflows
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- Workflow Stats Card -->
+    <div class="col-md-8 mb-4">
+        <div class="card h-100">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Workflow Statistics</h5>
+                <div>
+                    <select class="form-select form-select-sm" id="workflow-stats-period">
+                        <option value="day">Today</option>
+                        <option value="week" selected>This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="chart-container" style="position: relative; height:300px;">
+                    <canvas id="workflowStatsChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Workflow Success Rate Card -->
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="mb-0">Success Rates</h5>
+            </div>
+            <div class="card-body">
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Featured Carousel</span>
+                        <span>92%</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 92%;"></div>
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Neighborhood Page</span>
+                        <span>87%</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 87%;"></div>
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Client Update</span>
+                        <span>78%</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar bg-warning" role="progressbar" style="width: 78%;"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Overall System</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 85%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Execute Workflow Modal -->
+<div class="modal fade" id="executeWorkflowModal" tabindex="-1" aria-labelledby="executeWorkflowModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="executeWorkflowModalLabel">Execute Workflow</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="execute-workflow-form">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="workflow-select" class="form-label">Workflow</label>
+                        <select class="form-select" id="workflow-select" required>
+                            <option value="" selected disabled>Select a workflow</option>
+                            <option value="featured_carousel">Featured Carousel</option>
+                            <option value="neighborhood_page">Neighborhood Page</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="client-select" class="form-label">Client</label>
+                        <select class="form-select" id="client-select" required>
+                            <option value="" selected disabled>Select a client</option>
+                            <option value="client1_id">Michelle McDowell</option>
+                            <option value="client2_id">Sigmund Team</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="workflow-parameters" class="form-label">Parameters (JSON)</label>
+                        <textarea class="form-control" id="workflow-parameters" rows="5" placeholder='{"param1": "value1", "param2": "value2"}'></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Execute</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Schedule Workflow Modal -->
+<div class="modal fade" id="scheduleWorkflowModal" tabindex="-1" aria-labelledby="scheduleWorkflowModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="scheduleWorkflowModalLabel">Schedule Workflow</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="schedule-workflow-form">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="schedule-workflow-select" class="form-label">Workflow</label>
+                        <select class="form-select" id="schedule-workflow-select" required>
+                            <option value="" selected disabled>Select a workflow</option>
+                            <option value="featured_carousel">Featured Carousel</option>
+                            <option value="neighborhood_page">Neighborhood Page</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="schedule-client-select" class="form-label">Client</label>
+                        <select class="form-select" id="schedule-client-select" required>
+                            <option value="" selected disabled>Select a client</option>
+                            <option value="client1_id">Michelle McDowell</option>
+                            <option value="client2_id">Sigmund Team</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="schedule-datetime" class="form-label">Schedule Date/Time</label>
+                        <input type="datetime-local" class="form-control" id="schedule-datetime" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="schedule-parameters" class="form-label">Parameters (JSON)</label>
+                        <textarea class="form-control" id="schedule-parameters" rows="5" placeholder='{"param1": "value1", "param2": "value2"}'></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Schedule</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    // Initialize chart
+    var ctx = document.getElementById('workflowStatsChart').getContext('2d');
+    var workflowStatsChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+            datasets: [
+                {
+                    label: 'Featured Carousel',
+                    data: [5, 3, 4, 6, 2, 1, 0],
+                    borderColor: '#3498db',
+                    backgroundColor: 'rgba(52, 152, 219, 0.1)',
+                    tension: 0.4
+                },
+                {
+                    label: 'Neighborhood Page',
+                    data: [2, 4, 3, 1, 5, 2, 1],
+                    borderColor: '#2ecc71',
+                    backgroundColor: 'rgba(46, 204, 113, 0.1)',
+                    tension: 0.4
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'top'
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        precision: 0
+                    }
+                }
+            }
+        }
+    });
+
+    // Socket.IO event handlers for dashboard updates
+    socket.on('instance_update', function(instance) {
+        updateActivityTimeline(instance);
+        updateInstanceCounts();
+    });
+
+    socket.on('system_status', function(status) {
+        updateSystemStatus(status);
+    });
+
+    // Function to update activity timeline
+    function updateActivityTimeline(instance) {
+        if (!instance) return;
+        
+        const timelineEl = document.getElementById('activity-timeline');
+        const now = new Date();
+        const timestamp = new Date(instance.updated_at);
+        const timeDiff = Math.floor((now - timestamp) / 60000); // in minutes
+        let timeText = timeDiff + ' minutes ago';
+        
+        if (timeDiff < 1) {
+            timeText = 'Just now';
+        } else if (timeDiff >= 60) {
+            const hours = Math.floor(timeDiff / 60);
+            timeText = hours + ' hour' + (hours > 1 ? 's' : '') + ' ago';
+        }
+        
+        let iconClass = 'fa-play';
+        let bgClass = 'bg-primary';
+        
+        if (instance.status === 'completed') {
+            iconClass = 'fa-check';
+            bgClass = 'bg-success';
+        } else if (instance.status === 'failed') {
+            iconClass = 'fa-times';
+            bgClass = 'bg-danger';
+        }
+        
+        const newItem = document.createElement('div');
+        newItem.className = 'activity-item';
+        newItem.innerHTML = `
+            <div class="activity-icon ${bgClass} rounded-circle">
+                <i class="fas ${iconClass} text-white"></i>
+            </div>
+            <div class="activity-content">
+                <p class="mb-0"><strong>${instance.workflow_id}</strong> workflow ${instance.status}</p>
+                <p class="text-muted mb-0 small">${timeText}</p>
+            </div>
+        `;
+        
+        // Add to the beginning of the timeline
+        timelineEl.insertBefore(newItem, timelineEl.firstChild);
+        
+        // Remove older items if there are too many
+        while (timelineEl.children.length > 10) {
+            timelineEl.removeChild(timelineEl.lastChild);
+        }
+    }
+
+    // Function to update instance counts
+    function updateInstanceCounts() {
+        // This would be updated with real data from the API
+        document.getElementById('active-instances-count').textContent = '3';
+        document.getElementById('completed-instances-count').textContent = '12';
+    }
+
+    // Function to update system status
+    function updateSystemStatus(status) {
+        if (!status) return;
+        
+        const statusIcon = document.getElementById('system-status-icon');
+        const statusText = document.getElementById('system-status-text');
+        const lastUpdate = document.getElementById('last-update-time');
+        
+        statusText.textContent = status.status.charAt(0).toUpperCase() + status.status.slice(1);
+        lastUpdate.textContent = 'Just now';
+        
+        // Update icon color
+        statusIcon.className = 'fas fa-circle fs-4';
+        if (status.status === 'ready') {
+            statusIcon.classList.add('text-success');
+        } else if (status.status === 'error') {
+            statusIcon.classList.add('text-danger');
+        } else if (status.status === 'initializing') {
+            statusIcon.classList.add('text-warning');
+        } else {
+            statusIcon.classList.add('text-info');
+        }
+    }
+
+    // Handle form submissions
+    document.getElementById('execute-workflow-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const workflowId = document.getElementById('workflow-select').value;
+        const clientId = document.getElementById('client-select').value;
+        let parameters = {};
+        
+        try {
+            const paramsText = document.getElementById('workflow-parameters').value;
+            if (paramsText) {
+                parameters = JSON.parse(paramsText);
+            }
+        } catch (error) {
+            alert('Invalid JSON parameters');
+            return;
+        }
+        
+        // Call the API to execute the workflow
+        fetch('/api/execute', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                workflow_id: workflowId,
+                client_id: clientId,
+                parameters: parameters
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                // Close modal and show success message
+                const modal = bootstrap.Modal.getInstance(document.getElementById('executeWorkflowModal'));
+                modal.hide();
+                
+                // Create a toast notification
+                showToast('Workflow execution started successfully', 'success');
+            } else {
+                alert('Error: ' + data.error);
+            }
+        })
+        .catch(error => {
+            alert('Error: ' + error.message);
+        });
+    });
+
+    // Function to show toast notifications
+    function showToast(message, type = 'info') {
+        const toastContainer = document.querySelector('.toast-container');
+        if (!toastContainer) return;
+        
+        const toast = document.createElement('div');
+        toast.className = `toast align-items-center text-white bg-${type}`;
+        toast.setAttribute('role', 'alert');
+        toast.setAttribute('aria-live', 'assertive');
+        toast.setAttribute('aria-atomic', 'true');
+        
+        toast.innerHTML = `
+            <div class="d-flex">
+                <div class="toast-body">
+                    ${message}
+                </div>
+                <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        `;
+        
+        toastContainer.appendChild(toast);
+        const bsToast = new bootstrap.Toast(toast, { autohide: true, delay: 5000 });
+        bsToast.show();
+        
+        // Remove the toast after it's hidden
+        toast.addEventListener('hidden.bs.toast', function() {
+            toast.remove();
+        });
+    }
+
+    // Refresh buttons
+    document.querySelectorAll('.refresh-btn').forEach(button => {
+        button.addEventListener('click', function() {
+            const target = this.getAttribute('data-target');
+            
+            // Add spinning animation
+            const icon = this.querySelector('i');
+            icon.classList.add('fa-spin');
+            
+            // Simulate refresh with setTimeout
+            setTimeout(() => {
+                // Remove spinning animation
+                icon.classList.remove('fa-spin');
+                
+                // Update content based on the target
+                if (target === 'system-status') {
+                    socket.emit('request_update', {});
+                } else if (target === 'recent-activity') {
+                    // This would fetch recent activity from the API
+                    // For demo, we'll just show a toast
+                    showToast('Activity timeline refreshed', 'info');
+                }
+            }, 1000);
+        });
+    });
+
+    // Quick action buttons
+    document.getElementById('btn-manage-clients').addEventListener('click', function() {
+        window.location.href = "{{ url_for('clients') }}";
+    });
+
+    document.getElementById('btn-system-settings').addEventListener('click', function() {
+        window.location.href = "{{ url_for('settings') }}";
+    });
+
+    document.getElementById('btn-stop-all').addEventListener('click', function() {
+        if (confirm('Are you sure you want to stop all running workflows?')) {
+            // This would call an API endpoint to stop all workflows
+            // For demo, we'll just show a toast
+            showToast('All workflows stopped', 'warning');
+        }
+    });
+
+    // Period change for workflow stats chart
+    document.getElementById('workflow-stats-period').addEventListener('change', function() {
+        const period = this.value;
+        let labels = [];
+        
+        // Update chart labels based on selected period
+        if (period === 'day') {
+            labels = ['9am', '10am', '11am', '12pm', '1pm', '2pm', '3pm', '4pm', '5pm'];
+        } else if (period === 'week') {
+            labels = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+        } else if (period === 'month') {
+            labels = ['Week 1', 'Week 2', 'Week 3', 'Week 4'];
+        }
+        
+        // Update chart with new data
+        workflowStatsChart.data.labels = labels;
+        workflowStatsChart.update();
+    });
+
+    // Initialize the dashboard
+    updateInstanceCounts();
+    
+    // Set system uptime randomly for demo
+    const hours = Math.floor(Math.random() * 24);
+    const minutes = Math.floor(Math.random() * 60);
+    document.getElementById('system-uptime').textContent = 
+        `Uptime: ${hours} hour${hours !== 1 ? 's' : ''} ${minutes} minute${minutes !== 1 ? 's' : ''}`;
+    
+    // Request initial data
+    socket.emit('request_update', {});
+</script>
+{% endblock %}

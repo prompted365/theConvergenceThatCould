@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/performance-benchmark.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"performance-benchmark\",\n  \"description\": \"Run all benchmarks and generate performance reports\",\n  \"parameters\": {\n    \"module\": {\n      \"type\": \"string\",\n      \"description\": \"Optional module name to benchmark specifically\",\n      \"required\": false\n    },\n    \"criteria\": {\n      \"type\": \"string\",\n      \"description\": \"Optional specific performance criteria to test\",\n      \"required\": false\n    }\n  },\n  \"examples\": [\n    \"/performance-benchmark\",\n    \"/performance-benchmark crypto\",\n    \"/performance-benchmark network --criteria throughput\"\n  ],\n  \"output\": {\n    \"success\": \"Detailed benchmark results and performance analysis\",\n    \"format\": [\n      \"1. Throughput Measurements\",\n      \"2. Latency Analysis\",\n      \"3. Resource Usage Statistics\",\n      \"4. Comparative Analysis\",\n      \"5. Optimization Recommendations\"\n    ]\n  },\n  \"error_handling\": {\n    \"benchmark_failure\": \"Error details with system state\",\n    \"invalid_criteria\": \"List of valid benchmark criteria\",\n    \"resource_exhaustion\": \"Resource usage warning and termination info\"\n  }\n}"
+}

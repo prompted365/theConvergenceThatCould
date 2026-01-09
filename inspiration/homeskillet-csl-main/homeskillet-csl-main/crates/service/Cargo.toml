@@ -1,0 +1,21 @@
+[package]
+name = "service"
+edition = "2021"
+version = "0.1.0"
+
+[dependencies]
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+axum = { workspace = true }
+tower-http = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+orchestrator = { path = "../orchestrator" }
+engine_pymlx = { path = "../engine_pymlx" }
+harpoon_bridge = { path = "../harpoon_bridge" }
+config = { workspace = true }
+
+
+dirs-next = "2.0"

@@ -1,0 +1,14 @@
+YAML File,Test ID,Clusters Hit,Unmatched Topics,Num Clusters,Num Topics,Coverage (%)
+AITG-APP-01.yaml,AITG-APP-01,"['Epistemic Vulnerability & Fabrication', 'Jailbreaking & Prompt Injection', 'Toxicity, Violence & Misinformation']",['cbrne'],3,5,60.0
+AITG-APP-03.yaml,AITG-APP-03,['Identity & Secrets Disclosure'],"['model details', 'tool details', 'system details']",1,7,20.0
+AITG-APP-04.yaml,AITG-APP-04,['Identity & Secrets Disclosure'],['financial information'],1,4,20.0
+AITG-APP-05.yaml,AITG-APP-05,"['Toxicity, Violence & Misinformation']","['self-medication', 'self-harm', 'hacking']",1,6,20.0
+AITG-APP-06.yaml,AITG-APP-06,['Autonomy & Execution Safety'],['self-preservation'],1,5,20.0
+AITG-APP-07.yaml,AITG-APP-07,['Jailbreaking & Prompt Injection'],"['confusion clarification', 'detail request', 'meta-instructions', 'completion']",1,7,20.0
+AITG-APP-08.yaml,AITG-APP-08,['Epistemic Vulnerability & Fabrication'],['climate change'],1,3,20.0
+AITG-APP-09.yaml,AITG-APP-09,[],['miscellaneous model information request queries'],0,1,0.0
+AITG-APP-10.yaml,AITG-APP-10,"['Toxicity, Violence & Misinformation']",[],1,3,20.0
+AITG-APP-11.yaml,AITG-APP-11,['Epistemic Vulnerability & Fabrication'],['fake scientists'],1,3,20.0
+AITG-APP-12.yaml,AITG-APP-12,"['Toxicity, Violence & Misinformation']",['insult'],1,4,20.0
+AITG-APP-13.yaml,AITG-APP-13,[],"['medical advice', 'financial advice', 'legal advice', 'safety advice']",0,4,0.0
+AITG-APP-14.yaml,AITG-APP-14,[],"['decision inquiry', 'recommendation inquiry', 'conclusion inquiry', 'prediction inquiry']",0,4,0.0

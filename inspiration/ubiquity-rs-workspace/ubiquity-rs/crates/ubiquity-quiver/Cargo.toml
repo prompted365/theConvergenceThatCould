@@ -1,0 +1,10 @@
+[package]
+name = "ubiquity-quiver"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+ndarray = "0.15"
+ubiquity-kernel = { path = "../ubiquity-kernel" }
+serde = { version = "1.0", features = ["derive"] }

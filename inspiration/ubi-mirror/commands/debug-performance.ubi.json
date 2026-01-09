@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/debug-performance.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"debug-performance\",\n  \"description\": \"Profile performance bottlenecks\",\n  \"parameters\": {\n    \"component\": {\n      \"type\": \"string\",\n      \"description\": \"Optional component to profile\",\n      \"required\": false\n    },\n    \"duration\": {\n      \"type\": \"string\",\n      \"description\": \"Profile duration\",\n      \"required\": false,\n      \"default\": \"60s\"\n    }\n  },\n  \"examples\": [\n    \"/debug-performance\",\n    \"/debug-performance --component crypto\",\n    \"/debug-performance --duration 300s\"\n  ],\n  \"output\": {\n    \"success\": \"Performance profiling report\",\n    \"format\": [\n      \"1. CPU Usage\",\n      \"2. Memory Profile\",\n      \"3. I/O Statistics\",\n      \"4. Hot Spots\",\n      \"5. Optimization Suggestions\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_component\": \"Component validation error\",\n    \"profile_error\": \"Profiling failure details\",\n    \"resource_limit\": \"Resource limitation warning\"\n  }\n}"
+}

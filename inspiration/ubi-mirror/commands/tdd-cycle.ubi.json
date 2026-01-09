@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/tdd-cycle.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"tdd-cycle\",\n  \"description\": \"Execute complete Test-Driven Development cycle for a feature\",\n  \"parameters\": {\n    \"module\": {\n      \"type\": \"string\",\n      \"description\": \"Target module name (e.g., crypto, dag, network)\",\n      \"required\": true\n    },\n    \"feature\": {\n      \"type\": \"string\", \n      \"description\": \"Feature name to implement\",\n      \"required\": true\n    }\n  },\n  \"examples\": [\n    \"/tdd-cycle crypto ml_kem_implementation\",\n    \"/tdd-cycle network peer_discovery\",\n    \"/tdd-cycle dag consensus_finality\"\n  ],\n  \"output\": {\n    \"success\": \"Test suite passed and feature implementation complete\",\n    \"format\": [\n      \"1. Test Creation\",\n      \"2. Initial Test Failure (RED)\",\n      \"3. Implementation (GREEN)\", \n      \"4. Refactoring\",\n      \"5. Final Test Status\"\n    ]\n  },\n  \"error_handling\": {\n    \"test_failure\": \"Details of failing tests with suggestions\",\n    \"invalid_module\": \"List of valid module names\",\n    \"compilation_error\": \"Build errors with debug information\"\n  }\n}"
+}

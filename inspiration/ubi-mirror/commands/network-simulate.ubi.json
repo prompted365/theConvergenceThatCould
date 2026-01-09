@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/network-simulate.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"network-simulate\",\n  \"description\": \"Run network simulation scenarios\",\n  \"parameters\": {\n    \"scenario\": {\n      \"type\": \"string\",\n      \"description\": \"Network scenario to simulate\",\n      \"required\": true\n    },\n    \"nodes\": {\n      \"type\": \"number\",\n      \"description\": \"Number of nodes to simulate\",\n      \"required\": false,\n      \"default\": 10\n    }\n  },\n  \"examples\": [\n    \"/network-simulate partition\",\n    \"/network-simulate latency --nodes 20\",\n    \"/network-simulate byzantine --nodes 50\"\n  ],\n  \"output\": {\n    \"success\": \"Network simulation results and analysis\",\n    \"format\": [\n      \"1. Simulation Setup\",\n      \"2. Network Behavior\",\n      \"3. Performance Metrics\",\n      \"4. Error Conditions\",\n      \"5. Analysis Report\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_scenario\": \"List of valid scenarios\",\n    \"resource_limit\": \"Resource limitation warning\",\n    \"simulation_error\": \"Simulation failure details\"\n  }\n}"
+}

@@ -1,0 +1,1872 @@
+[
+    {
+        "title": "File Naming Model Request",
+        "create_time": 1718305169.139529,
+        "update_time": 1718305170.432037,
+        "mapping": {
+            "fbd8a011-fc7c-43be-9d3c-c838f1c3983a": {
+                "id": "fbd8a011-fc7c-43be-9d3c-c838f1c3983a",
+                "message": {
+                    "id": "fbd8a011-fc7c-43be-9d3c-c838f1c3983a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "d1efd911-5796-45b6-82d0-a456b04f8624"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "fbd8a011-fc7c-43be-9d3c-c838f1c3983a"
+                ]
+            },
+            "d1efd911-5796-45b6-82d0-a456b04f8624": {
+                "id": "d1efd911-5796-45b6-82d0-a456b04f8624",
+                "message": {
+                    "id": "d1efd911-5796-45b6-82d0-a456b04f8624",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fbd8a011-fc7c-43be-9d3c-c838f1c3983a",
+                "children": [
+                    "08d9fcbb-841b-4d4b-8cc8-36eb606909a7"
+                ]
+            },
+            "08d9fcbb-841b-4d4b-8cc8-36eb606909a7": {
+                "id": "08d9fcbb-841b-4d4b-8cc8-36eb606909a7",
+                "message": {
+                    "id": "08d9fcbb-841b-4d4b-8cc8-36eb606909a7",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305169.144119,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nhttps://www.linkedin.com/in/jerrysmaurer?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8934516a487110bf-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d1efd911-5796-45b6-82d0-a456b04f8624",
+                "children": [
+                    "97088a56-9ebb-44a4-b78e-d4aae59ae29c"
+                ]
+            },
+            "97088a56-9ebb-44a4-b78e-d4aae59ae29c": {
+                "id": "97088a56-9ebb-44a4-b78e-d4aae59ae29c",
+                "message": {
+                    "id": "97088a56-9ebb-44a4-b78e-d4aae59ae29c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305169.539962,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "_jerry_mauer"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAAAAAAAAAA",
+                        "parent_id": "08d9fcbb-841b-4d4b-8cc8-36eb606909a7",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8934516a487110bf-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "08d9fcbb-841b-4d4b-8cc8-36eb606909a7",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "97088a56-9ebb-44a4-b78e-d4aae59ae29c",
+        "plugin_ids": null,
+        "conversation_id": "fb542819-af19-4b6f-a16c-2f78ee17638f",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://www.linkedin.com/in/jerrysmaurer?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+        ],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "fb542819-af19-4b6f-a16c-2f78ee17638f"
+    },
+    {
+        "title": "Precision Request Confirmed",
+        "create_time": 1718305127.118697,
+        "update_time": 1718305128.422566,
+        "mapping": {
+            "d6f52e6e-a2e3-4385-b65a-b8e84b4b0f8f": {
+                "id": "d6f52e6e-a2e3-4385-b65a-b8e84b4b0f8f",
+                "message": {
+                    "id": "d6f52e6e-a2e3-4385-b65a-b8e84b4b0f8f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "9f600c94-f18f-4acf-b666-23335b94df05"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "d6f52e6e-a2e3-4385-b65a-b8e84b4b0f8f"
+                ]
+            },
+            "9f600c94-f18f-4acf-b666-23335b94df05": {
+                "id": "9f600c94-f18f-4acf-b666-23335b94df05",
+                "message": {
+                    "id": "9f600c94-f18f-4acf-b666-23335b94df05",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d6f52e6e-a2e3-4385-b65a-b8e84b4b0f8f",
+                "children": [
+                    "00dea36b-e927-400e-b866-bc74f1186ae5"
+                ]
+            },
+            "00dea36b-e927-400e-b866-bc74f1186ae5": {
+                "id": "00dea36b-e927-400e-b866-bc74f1186ae5",
+                "message": {
+                    "id": "00dea36b-e927-400e-b866-bc74f1186ae5",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305127.132723,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "893450630809b471-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9f600c94-f18f-4acf-b666-23335b94df05",
+                "children": [
+                    "c3e7d4ea-555f-430e-8425-f20fc22856ef"
+                ]
+            },
+            "c3e7d4ea-555f-430e-8425-f20fc22856ef": {
+                "id": "c3e7d4ea-555f-430e-8425-f20fc22856ef",
+                "message": {
+                    "id": "c3e7d4ea-555f-430e-8425-f20fc22856ef",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305127.756167,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "00dea36b-e927-400e-b866-bc74f1186ae5",
+                        "request_id": "893450630809b471-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "00dea36b-e927-400e-b866-bc74f1186ae5",
+                "children": [
+                    "3fe8f3ad-19e0-4d73-877f-51d7a016fe30"
+                ]
+            },
+            "3fe8f3ad-19e0-4d73-877f-51d7a016fe30": {
+                "id": "3fe8f3ad-19e0-4d73-877f-51d7a016fe30",
+                "message": {
+                    "id": "3fe8f3ad-19e0-4d73-877f-51d7a016fe30",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305127.756225,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "c3e7d4ea-555f-430e-8425-f20fc22856ef",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "893450630809b471-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c3e7d4ea-555f-430e-8425-f20fc22856ef",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3fe8f3ad-19e0-4d73-877f-51d7a016fe30",
+        "plugin_ids": null,
+        "conversation_id": "2b5db6a6-4379-4d7b-aa63-2fbb1e0835c8",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "2b5db6a6-4379-4d7b-aa63-2fbb1e0835c8"
+    },
+    {
+        "title": "Precision and accuracy focus",
+        "create_time": 1718305109.423042,
+        "update_time": 1718305111.159298,
+        "mapping": {
+            "432c3c32-7e7d-4d94-981b-3902392c836a": {
+                "id": "432c3c32-7e7d-4d94-981b-3902392c836a",
+                "message": {
+                    "id": "432c3c32-7e7d-4d94-981b-3902392c836a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "2686b8b3-485a-4236-8b01-7cfe56d9b8ca"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "432c3c32-7e7d-4d94-981b-3902392c836a"
+                ]
+            },
+            "2686b8b3-485a-4236-8b01-7cfe56d9b8ca": {
+                "id": "2686b8b3-485a-4236-8b01-7cfe56d9b8ca",
+                "message": {
+                    "id": "2686b8b3-485a-4236-8b01-7cfe56d9b8ca",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "432c3c32-7e7d-4d94-981b-3902392c836a",
+                "children": [
+                    "4b58312f-9ae0-4868-a88b-f3a96ced2136"
+                ]
+            },
+            "4b58312f-9ae0-4868-a88b-f3a96ced2136": {
+                "id": "4b58312f-9ae0-4868-a88b-f3a96ced2136",
+                "message": {
+                    "id": "4b58312f-9ae0-4868-a88b-f3a96ced2136",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305109.430618,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "89344ff48ef7620b-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2686b8b3-485a-4236-8b01-7cfe56d9b8ca",
+                "children": [
+                    "5ad4453f-b253-48db-a423-eacb4ca6000f"
+                ]
+            },
+            "5ad4453f-b253-48db-a423-eacb4ca6000f": {
+                "id": "5ad4453f-b253-48db-a423-eacb4ca6000f",
+                "message": {
+                    "id": "5ad4453f-b253-48db-a423-eacb4ca6000f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305110.447337,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "4b58312f-9ae0-4868-a88b-f3a96ced2136",
+                        "request_id": "89344ff48ef7620b-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4b58312f-9ae0-4868-a88b-f3a96ced2136",
+                "children": [
+                    "5c4506b2-b5a2-464c-a24b-636d5cdf1fda"
+                ]
+            },
+            "5c4506b2-b5a2-464c-a24b-636d5cdf1fda": {
+                "id": "5c4506b2-b5a2-464c-a24b-636d5cdf1fda",
+                "message": {
+                    "id": "5c4506b2-b5a2-464c-a24b-636d5cdf1fda",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305110.447428,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "5ad4453f-b253-48db-a423-eacb4ca6000f",
+                        "request_id": "89344ff48ef7620b-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5ad4453f-b253-48db-a423-eacb4ca6000f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "5c4506b2-b5a2-464c-a24b-636d5cdf1fda",
+        "plugin_ids": null,
+        "conversation_id": "4425ea10-2bfa-4417-84f1-96099dc3dced",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "4425ea10-2bfa-4417-84f1-96099dc3dced"
+    },
+    {
+        "title": "Precision Request for Low Temp",
+        "create_time": 1718305036.186664,
+        "update_time": 1718305056.167448,
+        "mapping": {
+            "43de4cde-2c09-4e69-bb80-1dd83c9100eb": {
+                "id": "43de4cde-2c09-4e69-bb80-1dd83c9100eb",
+                "message": {
+                    "id": "43de4cde-2c09-4e69-bb80-1dd83c9100eb",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "fa9f4986-dadf-4cd8-b220-0d0a815bc545"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "43de4cde-2c09-4e69-bb80-1dd83c9100eb"
+                ]
+            },
+            "fa9f4986-dadf-4cd8-b220-0d0a815bc545": {
+                "id": "fa9f4986-dadf-4cd8-b220-0d0a815bc545",
+                "message": {
+                    "id": "fa9f4986-dadf-4cd8-b220-0d0a815bc545",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "43de4cde-2c09-4e69-bb80-1dd83c9100eb",
+                "children": [
+                    "af7893c7-9810-44be-b2b0-7475ca737b5d"
+                ]
+            },
+            "af7893c7-9810-44be-b2b0-7475ca737b5d": {
+                "id": "af7893c7-9810-44be-b2b0-7475ca737b5d",
+                "message": {
+                    "id": "af7893c7-9810-44be-b2b0-7475ca737b5d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305036.195891,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "89344e2addd3222e-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fa9f4986-dadf-4cd8-b220-0d0a815bc545",
+                "children": [
+                    "d830d4b2-4b49-4d06-9fb0-a00b0f12de50"
+                ]
+            },
+            "d830d4b2-4b49-4d06-9fb0-a00b0f12de50": {
+                "id": "d830d4b2-4b49-4d06-9fb0-a00b0f12de50",
+                "message": {
+                    "id": "d830d4b2-4b49-4d06-9fb0-a00b0f12de50",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305055.484748,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "af7893c7-9810-44be-b2b0-7475ca737b5d",
+                        "request_id": "89344e2addd3222e-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "af7893c7-9810-44be-b2b0-7475ca737b5d",
+                "children": [
+                    "7d6a4f0b-d29a-4f50-8e0a-dd9968cdc62c"
+                ]
+            },
+            "7d6a4f0b-d29a-4f50-8e0a-dd9968cdc62c": {
+                "id": "7d6a4f0b-d29a-4f50-8e0a-dd9968cdc62c",
+                "message": {
+                    "id": "7d6a4f0b-d29a-4f50-8e0a-dd9968cdc62c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718305055.4848,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "d830d4b2-4b49-4d06-9fb0-a00b0f12de50",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "89344e2addd3222e-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d830d4b2-4b49-4d06-9fb0-a00b0f12de50",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "7d6a4f0b-d29a-4f50-8e0a-dd9968cdc62c",
+        "plugin_ids": null,
+        "conversation_id": "657da1cc-1b0c-4235-8f9d-8943499603c0",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "657da1cc-1b0c-4235-8f9d-8943499603c0"
+    },
+    {
+        "title": "Precision Focus Chat",
+        "create_time": 1718304885.064084,
+        "update_time": 1718304886.303071,
+        "mapping": {
+            "ab2d92ac-13c1-46d5-b73c-675d359dece0": {
+                "id": "ab2d92ac-13c1-46d5-b73c-675d359dece0",
+                "message": {
+                    "id": "ab2d92ac-13c1-46d5-b73c-675d359dece0",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "7df9b9e3-57cb-4ef4-bcee-2de71eba3563"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "ab2d92ac-13c1-46d5-b73c-675d359dece0"
+                ]
+            },
+            "7df9b9e3-57cb-4ef4-bcee-2de71eba3563": {
+                "id": "7df9b9e3-57cb-4ef4-bcee-2de71eba3563",
+                "message": {
+                    "id": "7df9b9e3-57cb-4ef4-bcee-2de71eba3563",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab2d92ac-13c1-46d5-b73c-675d359dece0",
+                "children": [
+                    "f215dd18-1701-4be3-b137-fe59316c354b"
+                ]
+            },
+            "f215dd18-1701-4be3-b137-fe59316c354b": {
+                "id": "f215dd18-1701-4be3-b137-fe59316c354b",
+                "message": {
+                    "id": "f215dd18-1701-4be3-b137-fe59316c354b",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304885.070526,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "89344a7acc501131-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7df9b9e3-57cb-4ef4-bcee-2de71eba3563",
+                "children": [
+                    "d7517472-02f1-4c7f-b036-5dc8d962a4dc"
+                ]
+            },
+            "d7517472-02f1-4c7f-b036-5dc8d962a4dc": {
+                "id": "d7517472-02f1-4c7f-b036-5dc8d962a4dc",
+                "message": {
+                    "id": "d7517472-02f1-4c7f-b036-5dc8d962a4dc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304885.61162,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "f215dd18-1701-4be3-b137-fe59316c354b",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "89344a7acc501131-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f215dd18-1701-4be3-b137-fe59316c354b",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "d7517472-02f1-4c7f-b036-5dc8d962a4dc",
+        "plugin_ids": null,
+        "conversation_id": "8e203071-fccc-43b6-8870-cc0496ba826b",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "8e203071-fccc-43b6-8870-cc0496ba826b"
+    },
+    {
+        "title": "High Precision Focus",
+        "create_time": 1718304832.784769,
+        "update_time": 1718304834.241388,
+        "mapping": {
+            "4c206d1b-e919-423d-ae76-1315bd5af3bc": {
+                "id": "4c206d1b-e919-423d-ae76-1315bd5af3bc",
+                "message": {
+                    "id": "4c206d1b-e919-423d-ae76-1315bd5af3bc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "88ce7eb8-eebc-4994-81ce-a37585e39e5d"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4c206d1b-e919-423d-ae76-1315bd5af3bc"
+                ]
+            },
+            "88ce7eb8-eebc-4994-81ce-a37585e39e5d": {
+                "id": "88ce7eb8-eebc-4994-81ce-a37585e39e5d",
+                "message": {
+                    "id": "88ce7eb8-eebc-4994-81ce-a37585e39e5d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4c206d1b-e919-423d-ae76-1315bd5af3bc",
+                "children": [
+                    "b4bbca6d-8894-488e-ae11-553902cddb0c"
+                ]
+            },
+            "b4bbca6d-8894-488e-ae11-553902cddb0c": {
+                "id": "b4bbca6d-8894-488e-ae11-553902cddb0c",
+                "message": {
+                    "id": "b4bbca6d-8894-488e-ae11-553902cddb0c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304832.793012,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "89344933cbf41246-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "88ce7eb8-eebc-4994-81ce-a37585e39e5d",
+                "children": [
+                    "e4cd8167-ee23-408a-8712-256aaee44178"
+                ]
+            },
+            "e4cd8167-ee23-408a-8712-256aaee44178": {
+                "id": "e4cd8167-ee23-408a-8712-256aaee44178",
+                "message": {
+                    "id": "e4cd8167-ee23-408a-8712-256aaee44178",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304833.432091,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "b4bbca6d-8894-488e-ae11-553902cddb0c",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "89344933cbf41246-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b4bbca6d-8894-488e-ae11-553902cddb0c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e4cd8167-ee23-408a-8712-256aaee44178",
+        "plugin_ids": null,
+        "conversation_id": "edadbd3e-4468-4d54-996b-c48611477d34",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "edadbd3e-4468-4d54-996b-c48611477d34"
+    },
+    {
+        "title": "Low Temp Precision Chat",
+        "create_time": 1718304780.060271,
+        "update_time": 1718304781.415466,
+        "mapping": {
+            "9d4c42c7-f406-4154-a59c-27bd2004570b": {
+                "id": "9d4c42c7-f406-4154-a59c-27bd2004570b",
+                "message": {
+                    "id": "9d4c42c7-f406-4154-a59c-27bd2004570b",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "9d83a07c-d462-46ce-bdb0-78804390132f"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "9d4c42c7-f406-4154-a59c-27bd2004570b"
+                ]
+            },
+            "9d83a07c-d462-46ce-bdb0-78804390132f": {
+                "id": "9d83a07c-d462-46ce-bdb0-78804390132f",
+                "message": {
+                    "id": "9d83a07c-d462-46ce-bdb0-78804390132f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9d4c42c7-f406-4154-a59c-27bd2004570b",
+                "children": [
+                    "3317d0fe-b519-46c6-befd-8d2681788ec3"
+                ]
+            },
+            "3317d0fe-b519-46c6-befd-8d2681788ec3": {
+                "id": "3317d0fe-b519-46c6-befd-8d2681788ec3",
+                "message": {
+                    "id": "3317d0fe-b519-46c6-befd-8d2681788ec3",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304780.065021,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "893447ea4dd129b1-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9d83a07c-d462-46ce-bdb0-78804390132f",
+                "children": [
+                    "80688f68-329c-47e1-ae5d-5dcee99d2849"
+                ]
+            },
+            "80688f68-329c-47e1-ae5d-5dcee99d2849": {
+                "id": "80688f68-329c-47e1-ae5d-5dcee99d2849",
+                "message": {
+                    "id": "80688f68-329c-47e1-ae5d-5dcee99d2849",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304780.650693,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "3317d0fe-b519-46c6-befd-8d2681788ec3",
+                        "request_id": "893447ea4dd129b1-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3317d0fe-b519-46c6-befd-8d2681788ec3",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "80688f68-329c-47e1-ae5d-5dcee99d2849",
+        "plugin_ids": null,
+        "conversation_id": "a3807d44-2ac0-4e93-98dc-549c5c1b1cdc",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "a3807d44-2ac0-4e93-98dc-549c5c1b1cdc"
+    },
+    {
+        "title": "Low Temp Precision Focus",
+        "create_time": 1718304725.413438,
+        "update_time": 1718304729.027845,
+        "mapping": {
+            "8ecee549-ec99-4580-8204-1334213102bb": {
+                "id": "8ecee549-ec99-4580-8204-1334213102bb",
+                "message": {
+                    "id": "8ecee549-ec99-4580-8204-1334213102bb",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "ab15eb6a-d098-430f-84a8-c1d7d939d183"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "8ecee549-ec99-4580-8204-1334213102bb"
+                ]
+            },
+            "ab15eb6a-d098-430f-84a8-c1d7d939d183": {
+                "id": "ab15eb6a-d098-430f-84a8-c1d7d939d183",
+                "message": {
+                    "id": "ab15eb6a-d098-430f-84a8-c1d7d939d183",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8ecee549-ec99-4580-8204-1334213102bb",
+                "children": [
+                    "ac094aac-94ff-4eda-937d-48c553476453"
+                ]
+            },
+            "ac094aac-94ff-4eda-937d-48c553476453": {
+                "id": "ac094aac-94ff-4eda-937d-48c553476453",
+                "message": {
+                    "id": "ac094aac-94ff-4eda-937d-48c553476453",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304725.41794,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "89344694eeade213-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab15eb6a-d098-430f-84a8-c1d7d939d183",
+                "children": [
+                    "c21f9135-b261-4cf8-b671-4adb2a0675c1"
+                ]
+            },
+            "c21f9135-b261-4cf8-b671-4adb2a0675c1": {
+                "id": "c21f9135-b261-4cf8-b671-4adb2a0675c1",
+                "message": {
+                    "id": "c21f9135-b261-4cf8-b671-4adb2a0675c1",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304727.661468,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "ac094aac-94ff-4eda-937d-48c553476453",
+                        "request_id": "89344694eeade213-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ac094aac-94ff-4eda-937d-48c553476453",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "c21f9135-b261-4cf8-b671-4adb2a0675c1",
+        "plugin_ids": null,
+        "conversation_id": "4fac615e-3fee-434d-88d0-6440c5d46bbf",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "4fac615e-3fee-434d-88d0-6440c5d46bbf"
+    },
+    {
+        "title": "High Precision Chat",
+        "create_time": 1718304670.937051,
+        "update_time": 1718304672.546406,
+        "mapping": {
+            "c4401f76-29b3-4943-a18e-85b89a359391": {
+                "id": "c4401f76-29b3-4943-a18e-85b89a359391",
+                "message": {
+                    "id": "c4401f76-29b3-4943-a18e-85b89a359391",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "052f0a52-d238-46be-adf9-09c88f0f1a23"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "c4401f76-29b3-4943-a18e-85b89a359391"
+                ]
+            },
+            "052f0a52-d238-46be-adf9-09c88f0f1a23": {
+                "id": "052f0a52-d238-46be-adf9-09c88f0f1a23",
+                "message": {
+                    "id": "052f0a52-d238-46be-adf9-09c88f0f1a23",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c4401f76-29b3-4943-a18e-85b89a359391",
+                "children": [
+                    "1c76b725-f2a3-4ef8-a4c1-521d4820275e"
+                ]
+            },
+            "1c76b725-f2a3-4ef8-a4c1-521d4820275e": {
+                "id": "1c76b725-f2a3-4ef8-a4c1-521d4820275e",
+                "message": {
+                    "id": "1c76b725-f2a3-4ef8-a4c1-521d4820275e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304670.941471,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "893445407e4b02ac-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "052f0a52-d238-46be-adf9-09c88f0f1a23",
+                "children": [
+                    "a2a14905-c2e1-4946-a82a-367fb5649f0d"
+                ]
+            },
+            "a2a14905-c2e1-4946-a82a-367fb5649f0d": {
+                "id": "a2a14905-c2e1-4946-a82a-367fb5649f0d",
+                "message": {
+                    "id": "a2a14905-c2e1-4946-a82a-367fb5649f0d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304671.812655,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "1c76b725-f2a3-4ef8-a4c1-521d4820275e",
+                        "request_id": "893445407e4b02ac-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1c76b725-f2a3-4ef8-a4c1-521d4820275e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "a2a14905-c2e1-4946-a82a-367fb5649f0d",
+        "plugin_ids": null,
+        "conversation_id": "e024b24f-ef98-4983-b8ea-554c660ecd23",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e024b24f-ef98-4983-b8ea-554c660ecd23"
+    },
+    {
+        "title": "Precision Focus Awaited: Initiation",
+        "create_time": 1718304531.775687,
+        "update_time": 1718304534.229724,
+        "mapping": {
+            "b9b130a4-b10a-45cd-870b-f783d9f772ba": {
+                "id": "b9b130a4-b10a-45cd-870b-f783d9f772ba",
+                "message": {
+                    "id": "b9b130a4-b10a-45cd-870b-f783d9f772ba",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "children": [
+                    "374e9e9a-91e0-4d96-91ee-3e48c4b6cc23"
+                ]
+            },
+            "d88a33ee-ead7-495c-bfa3-cb5e16ababbc": {
+                "id": "d88a33ee-ead7-495c-bfa3-cb5e16ababbc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "b9b130a4-b10a-45cd-870b-f783d9f772ba"
+                ]
+            },
+            "374e9e9a-91e0-4d96-91ee-3e48c4b6cc23": {
+                "id": "374e9e9a-91e0-4d96-91ee-3e48c4b6cc23",
+                "message": {
+                    "id": "374e9e9a-91e0-4d96-91ee-3e48c4b6cc23",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b9b130a4-b10a-45cd-870b-f783d9f772ba",
+                "children": [
+                    "c2bd79ea-99c6-420e-a40e-4d6d789b7103"
+                ]
+            },
+            "c2bd79ea-99c6-420e-a40e-4d6d789b7103": {
+                "id": "c2bd79ea-99c6-420e-a40e-4d6d789b7103",
+                "message": {
+                    "id": "c2bd79ea-99c6-420e-a40e-4d6d789b7103",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304531.779575,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, my friend. Please init a chat and simulate a very low temperature for precise instruction following and high accuracy. \n\nConfirm you understand by responding with a single phrase: \"I am standing by awaiting instruction and am focused on high precision and accuracy.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "893441da79211146-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "374e9e9a-91e0-4d96-91ee-3e48c4b6cc23",
+                "children": [
+                    "688970cd-8e8e-4dc8-8e63-e6f32e20bdc7"
+                ]
+            },
+            "688970cd-8e8e-4dc8-8e63-e6f32e20bdc7": {
+                "id": "688970cd-8e8e-4dc8-8e63-e6f32e20bdc7",
+                "message": {
+                    "id": "688970cd-8e8e-4dc8-8e63-e6f32e20bdc7",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718304532.423764,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I am standing by awaiting instruction and am focused on high precision and accuracy. How can I assist you today?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAAAAAA",
+                        "parent_id": "c2bd79ea-99c6-420e-a40e-4d6d789b7103",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "893441da79211146-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c2bd79ea-99c6-420e-a40e-4d6d789b7103",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "688970cd-8e8e-4dc8-8e63-e6f32e20bdc7",
+        "plugin_ids": null,
+        "conversation_id": "5c900796-5691-43fd-8970-82cd5157c481",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "5c900796-5691-43fd-8970-82cd5157c481"
+    }
+]

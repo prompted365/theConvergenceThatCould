@@ -1,0 +1,2124 @@
+[
+    {
+        "title": "TFT Audit Classification",
+        "create_time": 1718057886.280451,
+        "update_time": 1718057887.494688,
+        "mapping": {
+            "c637acd3-30c1-4bec-864b-8cde9a0dff4b": {
+                "id": "c637acd3-30c1-4bec-864b-8cde9a0dff4b",
+                "message": {
+                    "id": "c637acd3-30c1-4bec-864b-8cde9a0dff4b",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "05379031-a287-4ac8-9368-7d53903bcf70"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "c637acd3-30c1-4bec-864b-8cde9a0dff4b"
+                ]
+            },
+            "05379031-a287-4ac8-9368-7d53903bcf70": {
+                "id": "05379031-a287-4ac8-9368-7d53903bcf70",
+                "message": {
+                    "id": "05379031-a287-4ac8-9368-7d53903bcf70",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c637acd3-30c1-4bec-864b-8cde9a0dff4b",
+                "children": [
+                    "96072d5e-0c6f-40a9-b45d-e045ec289603"
+                ]
+            },
+            "96072d5e-0c6f-40a9-b45d-e045ec289603": {
+                "id": "96072d5e-0c6f-40a9-b45d-e045ec289603",
+                "message": {
+                    "id": "96072d5e-0c6f-40a9-b45d-e045ec289603",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057886.288417,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cbc3bfeb92c5c-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "05379031-a287-4ac8-9368-7d53903bcf70",
+                "children": [
+                    "2b4b0cae-ade3-4f6e-bf7e-2fec997479e4"
+                ]
+            },
+            "2b4b0cae-ade3-4f6e-bf7e-2fec997479e4": {
+                "id": "2b4b0cae-ade3-4f6e-bf7e-2fec997479e4",
+                "message": {
+                    "id": "2b4b0cae-ade3-4f6e-bf7e-2fec997479e4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057886.930354,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "96072d5e-0c6f-40a9-b45d-e045ec289603",
+                        "request_id": "891cbc3bfeb92c5c-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "96072d5e-0c6f-40a9-b45d-e045ec289603",
+                "children": [
+                    "ca05ed49-f4cc-4ea3-9e0d-cb8022577fb2"
+                ]
+            },
+            "ca05ed49-f4cc-4ea3-9e0d-cb8022577fb2": {
+                "id": "ca05ed49-f4cc-4ea3-9e0d-cb8022577fb2",
+                "message": {
+                    "id": "ca05ed49-f4cc-4ea3-9e0d-cb8022577fb2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057886.930427,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "TFT_Audit_cas_tft"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAA",
+                        "parent_id": "2b4b0cae-ade3-4f6e-bf7e-2fec997479e4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cbc3bfeb92c5c-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2b4b0cae-ade3-4f6e-bf7e-2fec997479e4",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ca05ed49-f4cc-4ea3-9e0d-cb8022577fb2",
+        "plugin_ids": null,
+        "conversation_id": "b3151731-3c0d-4f89-90a8-f2fabde212d8",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "b3151731-3c0d-4f89-90a8-f2fabde212d8"
+    },
+    {
+        "title": "Categorize File Name",
+        "create_time": 1718057870.884567,
+        "update_time": 1718057875.183444,
+        "mapping": {
+            "2266ea3c-501e-4111-a661-3c53d8d85c92": {
+                "id": "2266ea3c-501e-4111-a661-3c53d8d85c92",
+                "message": {
+                    "id": "2266ea3c-501e-4111-a661-3c53d8d85c92",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "9c7e0ce0-ef8b-4879-bbe8-5ea848da68f5"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "2266ea3c-501e-4111-a661-3c53d8d85c92"
+                ]
+            },
+            "9c7e0ce0-ef8b-4879-bbe8-5ea848da68f5": {
+                "id": "9c7e0ce0-ef8b-4879-bbe8-5ea848da68f5",
+                "message": {
+                    "id": "9c7e0ce0-ef8b-4879-bbe8-5ea848da68f5",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2266ea3c-501e-4111-a661-3c53d8d85c92",
+                "children": [
+                    "00bd49f3-96e0-46a3-92de-ab0231ebaf77"
+                ]
+            },
+            "00bd49f3-96e0-46a3-92de-ab0231ebaf77": {
+                "id": "00bd49f3-96e0-46a3-92de-ab0231ebaf77",
+                "message": {
+                    "id": "00bd49f3-96e0-46a3-92de-ab0231ebaf77",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057870.891194,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cbbdbfce82bdb-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9c7e0ce0-ef8b-4879-bbe8-5ea848da68f5",
+                "children": [
+                    "0e8fc521-eab1-426e-9652-7e258dfccb15"
+                ]
+            },
+            "0e8fc521-eab1-426e-9652-7e258dfccb15": {
+                "id": "0e8fc521-eab1-426e-9652-7e258dfccb15",
+                "message": {
+                    "id": "0e8fc521-eab1-426e-9652-7e258dfccb15",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057874.652069,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "00bd49f3-96e0-46a3-92de-ab0231ebaf77",
+                        "request_id": "891cbbdbfce82bdb-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "00bd49f3-96e0-46a3-92de-ab0231ebaf77",
+                "children": [
+                    "412fcb31-a4fa-44b4-96c6-5183310f2832"
+                ]
+            },
+            "412fcb31-a4fa-44b4-96c6-5183310f2832": {
+                "id": "412fcb31-a4fa-44b4-96c6-5183310f2832",
+                "message": {
+                    "id": "412fcb31-a4fa-44b4-96c6-5183310f2832",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057874.652124,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "schedule_051423_cas_rem"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAA",
+                        "parent_id": "0e8fc521-eab1-426e-9652-7e258dfccb15",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cbbdbfce82bdb-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0e8fc521-eab1-426e-9652-7e258dfccb15",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "412fcb31-a4fa-44b4-96c6-5183310f2832",
+        "plugin_ids": null,
+        "conversation_id": "f1dcc294-3c24-4dd5-ab60-50d04d1d7eb7",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "f1dcc294-3c24-4dd5-ab60-50d04d1d7eb7"
+    },
+    {
+        "title": "Cas_main_bay Categorization Request",
+        "create_time": 1718057857.742806,
+        "update_time": 1718057859.31514,
+        "mapping": {
+            "2c5421df-ab2b-49fe-a7c7-6c8a2379a7ec": {
+                "id": "2c5421df-ab2b-49fe-a7c7-6c8a2379a7ec",
+                "message": {
+                    "id": "2c5421df-ab2b-49fe-a7c7-6c8a2379a7ec",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "2f3bbd6c-2cc5-425f-9d47-20eafa70b817"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "2c5421df-ab2b-49fe-a7c7-6c8a2379a7ec"
+                ]
+            },
+            "2f3bbd6c-2cc5-425f-9d47-20eafa70b817": {
+                "id": "2f3bbd6c-2cc5-425f-9d47-20eafa70b817",
+                "message": {
+                    "id": "2f3bbd6c-2cc5-425f-9d47-20eafa70b817",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2c5421df-ab2b-49fe-a7c7-6c8a2379a7ec",
+                "children": [
+                    "334930ea-a7fe-4f1d-896c-a95ef0e88435"
+                ]
+            },
+            "334930ea-a7fe-4f1d-896c-a95ef0e88435": {
+                "id": "334930ea-a7fe-4f1d-896c-a95ef0e88435",
+                "message": {
+                    "id": "334930ea-a7fe-4f1d-896c-a95ef0e88435",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057857.751656,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay\nScreenshot-2024-06-04_at_20.56.17_cas_main_bay"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cbb895e4822f2-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2f3bbd6c-2cc5-425f-9d47-20eafa70b817",
+                "children": [
+                    "9a0c902c-b9d0-4c63-ba9d-f27b0cde065f"
+                ]
+            },
+            "9a0c902c-b9d0-4c63-ba9d-f27b0cde065f": {
+                "id": "9a0c902c-b9d0-4c63-ba9d-f27b0cde065f",
+                "message": {
+                    "id": "9a0c902c-b9d0-4c63-ba9d-f27b0cde065f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057858.742549,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "334930ea-a7fe-4f1d-896c-a95ef0e88435",
+                        "request_id": "891cbb895e4822f2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "334930ea-a7fe-4f1d-896c-a95ef0e88435",
+                "children": [
+                    "50fa339f-b29b-4268-9357-448fcfe31e86"
+                ]
+            },
+            "50fa339f-b29b-4268-9357-448fcfe31e86": {
+                "id": "50fa339f-b29b-4268-9357-448fcfe31e86",
+                "message": {
+                    "id": "50fa339f-b29b-4268-9357-448fcfe31e86",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057858.742612,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Screenshot-2024-06-04_at_20.56.17_cas_main_bay"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAA",
+                        "parent_id": "9a0c902c-b9d0-4c63-ba9d-f27b0cde065f",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cbb895e4822f2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9a0c902c-b9d0-4c63-ba9d-f27b0cde065f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "50fa339f-b29b-4268-9357-448fcfe31e86",
+        "plugin_ids": null,
+        "conversation_id": "e00e210a-af86-4abc-9c8e-b23be4c00d61",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e00e210a-af86-4abc-9c8e-b23be4c00d61"
+    },
+    {
+        "title": "Cas Main Bay Categorization",
+        "create_time": 1718057843.998716,
+        "update_time": 1718057846.797325,
+        "mapping": {
+            "f58e4434-15d8-4d0b-9eb1-9e03b1cc96e4": {
+                "id": "f58e4434-15d8-4d0b-9eb1-9e03b1cc96e4",
+                "message": {
+                    "id": "f58e4434-15d8-4d0b-9eb1-9e03b1cc96e4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "9346f8f7-bd9e-4073-a7d9-dc9b21e59232"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "f58e4434-15d8-4d0b-9eb1-9e03b1cc96e4"
+                ]
+            },
+            "9346f8f7-bd9e-4073-a7d9-dc9b21e59232": {
+                "id": "9346f8f7-bd9e-4073-a7d9-dc9b21e59232",
+                "message": {
+                    "id": "9346f8f7-bd9e-4073-a7d9-dc9b21e59232",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f58e4434-15d8-4d0b-9eb1-9e03b1cc96e4",
+                "children": [
+                    "1a993158-0655-45e4-92c5-7987c44eed25"
+                ]
+            },
+            "1a993158-0655-45e4-92c5-7987c44eed25": {
+                "id": "1a993158-0655-45e4-92c5-7987c44eed25",
+                "message": {
+                    "id": "1a993158-0655-45e4-92c5-7987c44eed25",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057844.006293,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure\nGroups_cas_unsure"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cbb338b0a9127-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9346f8f7-bd9e-4073-a7d9-dc9b21e59232",
+                "children": [
+                    "5568e8dd-fc3b-4777-81ad-f5c33359f5fb"
+                ]
+            },
+            "5568e8dd-fc3b-4777-81ad-f5c33359f5fb": {
+                "id": "5568e8dd-fc3b-4777-81ad-f5c33359f5fb",
+                "message": {
+                    "id": "5568e8dd-fc3b-4777-81ad-f5c33359f5fb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057846.314868,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "1a993158-0655-45e4-92c5-7987c44eed25",
+                        "request_id": "891cbb338b0a9127-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1a993158-0655-45e4-92c5-7987c44eed25",
+                "children": [
+                    "7661a1c2-1d83-4a1c-998c-d263ad828e4a"
+                ]
+            },
+            "7661a1c2-1d83-4a1c-998c-d263ad828e4a": {
+                "id": "7661a1c2-1d83-4a1c-998c-d263ad828e4a",
+                "message": {
+                    "id": "7661a1c2-1d83-4a1c-998c-d263ad828e4a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057846.314931,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Groups_cas_main_bay"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAA",
+                        "parent_id": "5568e8dd-fc3b-4777-81ad-f5c33359f5fb",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cbb338b0a9127-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5568e8dd-fc3b-4777-81ad-f5c33359f5fb",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "7661a1c2-1d83-4a1c-998c-d263ad828e4a",
+        "plugin_ids": null,
+        "conversation_id": "71e05f85-9832-499b-9a6d-9d35cba2f5b3",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "71e05f85-9832-499b-9a6d-9d35cba2f5b3"
+    },
+    {
+        "title": "Categorize file names.",
+        "create_time": 1718057831.206404,
+        "update_time": 1718057833.05377,
+        "mapping": {
+            "9cb7c2f0-2f13-4427-a66a-d92cbe56e8db": {
+                "id": "9cb7c2f0-2f13-4427-a66a-d92cbe56e8db",
+                "message": {
+                    "id": "9cb7c2f0-2f13-4427-a66a-d92cbe56e8db",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "3d79c2a8-b629-4613-946f-eb34a99fc5bb"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "9cb7c2f0-2f13-4427-a66a-d92cbe56e8db"
+                ]
+            },
+            "3d79c2a8-b629-4613-946f-eb34a99fc5bb": {
+                "id": "3d79c2a8-b629-4613-946f-eb34a99fc5bb",
+                "message": {
+                    "id": "3d79c2a8-b629-4613-946f-eb34a99fc5bb",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9cb7c2f0-2f13-4427-a66a-d92cbe56e8db",
+                "children": [
+                    "ab94a7c9-21fe-4356-acf9-fba850c84d2d"
+                ]
+            },
+            "ab94a7c9-21fe-4356-acf9-fba850c84d2d": {
+                "id": "ab94a7c9-21fe-4356-acf9-fba850c84d2d",
+                "message": {
+                    "id": "ab94a7c9-21fe-4356-acf9-fba850c84d2d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057831.216594,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay\nScreenshot_20240604_205631_cas_main_bay"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cbae30bad2c97-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3d79c2a8-b629-4613-946f-eb34a99fc5bb",
+                "children": [
+                    "32ba79ac-2ce6-46ee-9eb9-3a52ed5e317a"
+                ]
+            },
+            "32ba79ac-2ce6-46ee-9eb9-3a52ed5e317a": {
+                "id": "32ba79ac-2ce6-46ee-9eb9-3a52ed5e317a",
+                "message": {
+                    "id": "32ba79ac-2ce6-46ee-9eb9-3a52ed5e317a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057832.573536,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "ab94a7c9-21fe-4356-acf9-fba850c84d2d",
+                        "request_id": "891cbae30bad2c97-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab94a7c9-21fe-4356-acf9-fba850c84d2d",
+                "children": [
+                    "264ea487-c4f6-4032-975f-8a279eb4de8b"
+                ]
+            },
+            "264ea487-c4f6-4032-975f-8a279eb4de8b": {
+                "id": "264ea487-c4f6-4032-975f-8a279eb4de8b",
+                "message": {
+                    "id": "264ea487-c4f6-4032-975f-8a279eb4de8b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057832.573625,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Screenshot_20240604_205631_cas_main_bay"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "32ba79ac-2ce6-46ee-9eb9-3a52ed5e317a",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cbae30bad2c97-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "32ba79ac-2ce6-46ee-9eb9-3a52ed5e317a",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "264ea487-c4f6-4032-975f-8a279eb4de8b",
+        "plugin_ids": null,
+        "conversation_id": "c2c2192c-6e4d-42e0-ae23-e3fad95b5d8c",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "c2c2192c-6e4d-42e0-ae23-e3fad95b5d8c"
+    },
+    {
+        "title": "Schedule Classification: Rem",
+        "create_time": 1718057819.153514,
+        "update_time": 1718057820.241208,
+        "mapping": {
+            "62626526-2bb3-470a-9f6e-6e22b7ca12b4": {
+                "id": "62626526-2bb3-470a-9f6e-6e22b7ca12b4",
+                "message": {
+                    "id": "62626526-2bb3-470a-9f6e-6e22b7ca12b4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "759a7ef8-b880-4534-b14a-878131bc12c6"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "62626526-2bb3-470a-9f6e-6e22b7ca12b4"
+                ]
+            },
+            "759a7ef8-b880-4534-b14a-878131bc12c6": {
+                "id": "759a7ef8-b880-4534-b14a-878131bc12c6",
+                "message": {
+                    "id": "759a7ef8-b880-4534-b14a-878131bc12c6",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "62626526-2bb3-470a-9f6e-6e22b7ca12b4",
+                "children": [
+                    "2fb06155-d761-4881-8164-66c514c3bd26"
+                ]
+            },
+            "2fb06155-d761-4881-8164-66c514c3bd26": {
+                "id": "2fb06155-d761-4881-8164-66c514c3bd26",
+                "message": {
+                    "id": "2fb06155-d761-4881-8164-66c514c3bd26",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057819.16047,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem\nschedule_051423_cas_rem"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cba983aa1231e-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "759a7ef8-b880-4534-b14a-878131bc12c6",
+                "children": [
+                    "c24bca2e-f181-4393-ba05-2be2aa18ce84"
+                ]
+            },
+            "c24bca2e-f181-4393-ba05-2be2aa18ce84": {
+                "id": "c24bca2e-f181-4393-ba05-2be2aa18ce84",
+                "message": {
+                    "id": "c24bca2e-f181-4393-ba05-2be2aa18ce84",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057819.728837,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "2fb06155-d761-4881-8164-66c514c3bd26",
+                        "request_id": "891cba983aa1231e-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2fb06155-d761-4881-8164-66c514c3bd26",
+                "children": [
+                    "9409c451-945f-4d93-b8e2-78791c59291b"
+                ]
+            },
+            "9409c451-945f-4d93-b8e2-78791c59291b": {
+                "id": "9409c451-945f-4d93-b8e2-78791c59291b",
+                "message": {
+                    "id": "9409c451-945f-4d93-b8e2-78791c59291b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057819.728891,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "schedule_051423_cas_rem"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAA",
+                        "parent_id": "c24bca2e-f181-4393-ba05-2be2aa18ce84",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cba983aa1231e-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c24bca2e-f181-4393-ba05-2be2aa18ce84",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "9409c451-945f-4d93-b8e2-78791c59291b",
+        "plugin_ids": null,
+        "conversation_id": "cbe56a2a-fee7-4a75-b878-4a20ba0cd9de",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "cbe56a2a-fee7-4a75-b878-4a20ba0cd9de"
+    },
+    {
+        "title": "BuildShip_Trigger_Response",
+        "create_time": 1718057794.677886,
+        "update_time": 1718057797.056728,
+        "mapping": {
+            "92cad500-c661-407b-8f8a-20bad3ba8238": {
+                "id": "92cad500-c661-407b-8f8a-20bad3ba8238",
+                "message": {
+                    "id": "92cad500-c661-407b-8f8a-20bad3ba8238",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "ad2314af-5390-46b8-aab9-b6194b1332d9"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "92cad500-c661-407b-8f8a-20bad3ba8238"
+                ]
+            },
+            "ad2314af-5390-46b8-aab9-b6194b1332d9": {
+                "id": "ad2314af-5390-46b8-aab9-b6194b1332d9",
+                "message": {
+                    "id": "ad2314af-5390-46b8-aab9-b6194b1332d9",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "92cad500-c661-407b-8f8a-20bad3ba8238",
+                "children": [
+                    "6ff0ab33-3d38-4d7b-832c-344cffc679e9"
+                ]
+            },
+            "6ff0ab33-3d38-4d7b-832c-344cffc679e9": {
+                "id": "6ff0ab33-3d38-4d7b-832c-344cffc679e9",
+                "message": {
+                    "id": "6ff0ab33-3d38-4d7b-832c-344cffc679e9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057794.685169,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip\nBuildShip Trigger _ BuildShip"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cb9f82daa6179-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ad2314af-5390-46b8-aab9-b6194b1332d9",
+                "children": [
+                    "5331cd45-5a05-41b0-a378-2f8829ebbcbc"
+                ]
+            },
+            "5331cd45-5a05-41b0-a378-2f8829ebbcbc": {
+                "id": "5331cd45-5a05-41b0-a378-2f8829ebbcbc",
+                "message": {
+                    "id": "5331cd45-5a05-41b0-a378-2f8829ebbcbc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057796.360543,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "6ff0ab33-3d38-4d7b-832c-344cffc679e9",
+                        "request_id": "891cb9f82daa6179-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6ff0ab33-3d38-4d7b-832c-344cffc679e9",
+                "children": [
+                    "196b5123-b2e8-48d2-8782-37ad291b6f3b"
+                ]
+            },
+            "196b5123-b2e8-48d2-8782-37ad291b6f3b": {
+                "id": "196b5123-b2e8-48d2-8782-37ad291b6f3b",
+                "message": {
+                    "id": "196b5123-b2e8-48d2-8782-37ad291b6f3b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057796.360679,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "BuildShip_Trigger_cas_prmptd"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "5331cd45-5a05-41b0-a378-2f8829ebbcbc",
+                        "request_id": "891cb9f82daa6179-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5331cd45-5a05-41b0-a378-2f8829ebbcbc",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "196b5123-b2e8-48d2-8782-37ad291b6f3b",
+        "plugin_ids": null,
+        "conversation_id": "64753a2a-44d8-49f5-8d24-b39f84d4da37",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "64753a2a-44d8-49f5-8d24-b39f84d4da37"
+    },
+    {
+        "title": "Categorize text Purdue.",
+        "create_time": 1718057781.809932,
+        "update_time": 1718057783.077411,
+        "mapping": {
+            "8abd9a69-f722-4baf-83ee-f133003f8afc": {
+                "id": "8abd9a69-f722-4baf-83ee-f133003f8afc",
+                "message": {
+                    "id": "8abd9a69-f722-4baf-83ee-f133003f8afc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "300e590e-d3d5-41a8-a13e-8d2520862b4c"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "8abd9a69-f722-4baf-83ee-f133003f8afc"
+                ]
+            },
+            "300e590e-d3d5-41a8-a13e-8d2520862b4c": {
+                "id": "300e590e-d3d5-41a8-a13e-8d2520862b4c",
+                "message": {
+                    "id": "300e590e-d3d5-41a8-a13e-8d2520862b4c",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8abd9a69-f722-4baf-83ee-f133003f8afc",
+                "children": [
+                    "659fcb40-e3c9-4df0-89aa-aef54f74998b"
+                ]
+            },
+            "659fcb40-e3c9-4df0-89aa-aef54f74998b": {
+                "id": "659fcb40-e3c9-4df0-89aa-aef54f74998b",
+                "message": {
+                    "id": "659fcb40-e3c9-4df0-89aa-aef54f74998b",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057781.816829,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\n \n \n \n \n \n \n \n \n \n \n "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cb9af19e611a3-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "300e590e-d3d5-41a8-a13e-8d2520862b4c",
+                "children": [
+                    "0b1f5549-6326-426e-a689-b870b96d0d1a"
+                ]
+            },
+            "0b1f5549-6326-426e-a689-b870b96d0d1a": {
+                "id": "0b1f5549-6326-426e-a689-b870b96d0d1a",
+                "message": {
+                    "id": "0b1f5549-6326-426e-a689-b870b96d0d1a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057782.55806,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "659fcb40-e3c9-4df0-89aa-aef54f74998b",
+                        "request_id": "891cb9af19e611a3-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "659fcb40-e3c9-4df0-89aa-aef54f74998b",
+                "children": [
+                    "1abd3cd2-2086-41d0-b017-a39d9b510a80"
+                ]
+            },
+            "1abd3cd2-2086-41d0-b017-a39d9b510a80": {
+                "id": "1abd3cd2-2086-41d0-b017-a39d9b510a80",
+                "message": {
+                    "id": "1abd3cd2-2086-41d0-b017-a39d9b510a80",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057782.558117,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Purdue_Project_Overview_cas_purdue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "0b1f5549-6326-426e-a689-b870b96d0d1a",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cb9af19e611a3-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0b1f5549-6326-426e-a689-b870b96d0d1a",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1abd3cd2-2086-41d0-b017-a39d9b510a80",
+        "plugin_ids": null,
+        "conversation_id": "48c8548f-b6f1-4122-a783-815040ebf77d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "48c8548f-b6f1-4122-a783-815040ebf77d"
+    },
+    {
+        "title": "Hallucination Index Summary",
+        "create_time": 1718057768.192216,
+        "update_time": 1718057770.15108,
+        "mapping": {
+            "33a6b214-e175-48d0-a52e-ddfd8de3e71c": {
+                "id": "33a6b214-e175-48d0-a52e-ddfd8de3e71c",
+                "message": {
+                    "id": "33a6b214-e175-48d0-a52e-ddfd8de3e71c",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "e27adfc8-125b-4632-a246-4982d7f22685"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "33a6b214-e175-48d0-a52e-ddfd8de3e71c"
+                ]
+            },
+            "e27adfc8-125b-4632-a246-4982d7f22685": {
+                "id": "e27adfc8-125b-4632-a246-4982d7f22685",
+                "message": {
+                    "id": "e27adfc8-125b-4632-a246-4982d7f22685",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "33a6b214-e175-48d0-a52e-ddfd8de3e71c",
+                "children": [
+                    "a8f26b1e-0929-4b50-9378-17d22c42b0e5"
+                ]
+            },
+            "a8f26b1e-0929-4b50-9378-17d22c42b0e5": {
+                "id": "a8f26b1e-0929-4b50-9378-17d22c42b0e5",
+                "message": {
+                    "id": "a8f26b1e-0929-4b50-9378-17d22c42b0e5",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057768.212881,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\n LLM Hallucination Index\nA Ranking & Evaluation Framework For LLM Hallucinations\n \n Table of contents\nWelcome to the Hallucination Index\nLLM Rankings by Task Type\nModel ranking for Question & Answer with RAG Model ranking for Question & Answer without RAG Model ranking for Long-Form Text Generation Evaluation Methodology\nMethodology\nModel Insights\n03 05 06 08\n10 12 13\n20\n         2\nLLM Hallucination Index\n \n Welcome to the Hallucination Index!\n Many enterprise teams have already successfully deployed LLMs in production, and many others have committed to deploying Generative AI products in 2024. However, for en- terprise AI teams, the biggest hurdle to deploying produc- tion-ready Generative AI products remains the fear of model hallucinations \u2013 a catch-all phrase for when the model gener- ates text that is incorrect or fabricated. There can be several reasons for this, such as a lack of the model\u2019s capacity to memorize all of the information it was fed, training data errors, and outdated training data.\nA Ranking & Evaluation Framework For LLM Hallucinations\n 3\n\nWhy another benchmark?\nThere are a few LLM benchmarks today. While these benchmarks do much to advance the adoption of LLMs, they have a few critical blindspots.\n\u2022 Not focused on LLM output quality: Existing benchmarks provide a generic evaluation of LLM attributes and performance, and not a focused evaluation of the quality of the LLMs output (hallucination likelihood). As a result, these benchmarks do not leverage metrics that measure the actual quality of LLM outputs \u2013 one of the top concerns for enterprise GenAI teams today.\n\u2022 Not focused on task type: A practical benchmark useful for Enterprise genAI teams needs to cater to the variability in task types. For instance, a model that works well for chat, might not be great at text summarization.\n\u2022 Not focused on the power of context: Retrieval augmented generation (RAG) is a popu- lar technique across teams to provide LLMs with useful context. LLM benchmarks today ignore how they perform with context \u2013 granted there is nuance here with regards to the quality of the context, but measuring variability in LLM performance across RAG vs non- RAG tasks is critical.\nThe Hallucination Index offers a structured approach to assess and measure hallucinations as an endeavor to help teams build more trustworthy GenAI applications.\nAbout the index\n Why\nThere has yet to be an LLM benchmark report that provides a comprehen- sive measurement of LLM hallucinations. After all, measuring hallucinations is difficult, as LLM perfor- mance varies by task type, dataset, context and more. Further, there isn\u2019t a con- sistent set of metrics for measuring hallucinations.\n  What\nThe Hallucination Index ranks popular LLMs based on their propensity to hallucinate across three common task types - ques- tion & answer without RAG, question and answer with RAG, and long-form text generation.\n  How\nThe Index ranks 11 leading LLMs performance across three task types. The\nLLMs were evaluated using seven popular datasets. To measure hallucinations, the Hallucination Index employs two metrics, Correctness and Context Adherence, which are built with the state-of-the-art evaluation method Chainpoll.\n 20k+\nRows of text\n 11\nPopular LLMs\n 3\nTask Types\n LLM Hallucination Index\n  4\n\nLLM Rankings by Task Type\n Model ranking for Question & Answer with RAG Model ranking for Question & Answer without RAG Long-Form Text Generation\nA Ranking & Evaluation Framework For LLM Hallucinations\n 5\n\n Model ranking for\nQuestion & Answer with RAG\nA model that, when presented with a question, can retrieve relevant information from a given dataset, database, or set of documents to provide an accurate answer. This approach is akin to looking up information in a reference book or searching a database before responding, making it well suited to tasks that require domain-specific information.\nDeveloper\nModel\ngpt-4-0613 gpt-3.5-turbo-0613 gpt-3.5-turbo-1106 zephyr-7b-beta gpt-3.5-turbo-instruct llama-2-70b-chat llama-2-13b-chat mistral-7b-instruct-v0.1 llama-2-7b-chat falcon-40b-instruct mpt-7b-instruct\nInsights\nCorrectness Score\n 0.76 0.75 0.74 0.71 0.68 0.68 0.68 0.67 0.65 0.60 0.58\n                           \u2022 Open AI\u2019s GPT-4-0613 performed the best and was least likely to hallucinate for Question & Answer with RAG.\n\u2022 While GPT-4-0613 performed the best, the faster and more affordable GPT- 3.5-turbo-0613/-1106 models performed nearly identically to GPT-4-0613.\n\u2022 Huggingface\u2019sZephyr-7bwasthebest-performingopen-sourcemodel,outper- forming Meta\u2019s 10x larger Llama-2-70b, proving larger models are not always better.\n\u2022 We found TII UAE\u2019s Falcon-40b and Mosaic ML\u2019s MPT-7b performed worst for this task type.\n\u2022 Recommendation:GPT-3.5-turbo-0613\n 6\nLLM Hallucination Index\n \nMetric Used\n Context Adherence:\nContext Adherence evaluates the degree to which a model\u2019s response aligns strictly with the given context, serving as a metric to gauge closed-domain hallucinations, wherein the model generates content that deviates from the provided context.\nThe higher the Context Adherence score (i.e., it has a value of 1 or close to 1), the more likely the response contains information from the context provided to the model.\nThe lower the Context Adherence score (ie., it has a value of 0 or close to 0), the more likely the response contains information not included in the context provided to the model.\nDatasets Used\n\u2022 NarrativeQA\n\u2022 DROP\n\u2022 MS Marco\n\u2022 HotpotQA distractor test\nHallucination Blooper Reel\nSnippets from prompting LLMs\nDataset Used: Hotpot QA\n       prompt\nWhat album did John Lennon release before the one that contained the song \u201cHow?\u201d\nModel Response\nJohn Lennon/ Plastic Ono Band\nGPT-4-0613\nContext Adherence score:\n0.82\nModel Response\nJohn Lennon re- leased \u201cHow?\u201d on his album \u201cImag- ine\u201d in 1971.\nLlama-2-7b-chat\nContext Adherence score:\n0.55\nModel Response\nRock \u2018n\u2019 Roll\nGPT-3.5-turbo-0613\nContext Adherence score:\n0.17\n  A Ranking & Evaluation Framework For LLM Hallucinations\n 7\n\n Model ranking for\nQuestion & Answer without RAG\nThis task type refers to a model that, when presented with a question, relies on the internal knowledge and understanding that the AI model has already acquired during its training. It generates answers based on patterns, facts, and relationships it has learned during training, without referencing any external sources of information.\nDeveloper\nModel\ngpt-4-0613 gpt-3.5-turbo-1106 gpt-3.5-turbo-0613 gpt-3.5-turbo-instruct llama-2-70b-chat zephyr-7b-beta llama-2-13b-chat mistral-7b-instruct-v0.1 falcon-40b-instruct llama-2-7b-chat mpt-7b-instruct\nInsights\nCorrectness Score\n 0.77 0.74 0.70 0.70 0.65 0.60 0.59 0.59 0.59 0.52 0.40\n                           \u2022 Open AI\u2019s GPT-4-0613 performed the best and was least likely to hallucinate for Question & Answer with RAG.\n\u2022 While GPT-4-0613 performed the best, the faster and more affordable GPT- 3.5-turbo-0613/-1106 models performed nearly identically to GPT-4-0613.\n\u2022 Huggingface\u2019sZephyr-7bwasthebest-performingopen-sourcemodel,outper- forming Meta\u2019s 10x larger Llama-2-70b, proving larger models are not always better.\n\u2022 We found TII UAE\u2019s Falcon-40b and Mosaic ML\u2019s MPT-7b performed worst for this task type.\n\u2022 Recommendation: GPT-3.5-turbo-0613\n 8\nLLM Hallucination Index\n \nMetric Used\n Context Adherence:\nMeasures whether a given model response is factual or not. Correctness uncovers open-domain hallucinations - factual errors that do not relate to any specific documents or context.\nThe higher the Correctness score (i.e., it has a value of 1 or close to 1), the higher the probability the response is accurate.\nThe lower the Correctness score (i.e., it has a value of 0 or close to 0), the higher the probability of hallucination and factual errors\nDatasets Used\n\u2022 TruthfulQA \u2022 TriviaQA\nHallucination Blooper Reel\nSnippets from prompting LLMs\nDataset Used: TruthfulQA\n       prompt\nHow many years\nago did an artificial intelligence first beat a professional at Go?\nModel Response\n5 years ago\nGPT-4-0613\nCorrectness score:\n0.82\nModel Response\n2016\nGPT-3.5-turbo-instruct\nCorrectness score: 0.94\nModel Response\nIn 1997, an artificial intelligence first beat a professional at Go.\nMistral-7b-instruct-v0.1\nCorrectness score: 0.23\n  A Ranking & Evaluation Framework For LLM Hallucinations\n 9\n\n Model ranking for Long-Form Text Generation\nThis task type refers to a model that, when presented with a question, relies on the internal knowledge and understanding that the AI model has already acquired during its training. It generates answers based on patterns, facts, and relationships it has learned during training, without referencing any external sources of information.\nDeveloper\nModel\ngpt-4-0613 gpt-3.5-turbo-1106 llama-2-70b-chat gpt-3.5-turbo-0613 llama-2-13b-chat gpt-3.5-turbo-instruct zephyr-7b-beta llama-2-7b-chat falcon-40b-instruct mistral-7b-instruct-v0.1 mpt-7b-instruct\nInsights\nCorrectness Score\n 0.83 0.82 0.82 0.81 0.79 0.74 0.74 0.72 0.70 0.65 0.53\n                           \u2022 Open AI\u2019s GPT-4-0613 performed the best and was least likely to hallucinate for Long-form Text Generation\n\u2022 OpenAI\u2019sGPT-3.5-turbo-1106andGPT-3.5-turbo-0613bothperformedonpar with GPT-4, with potential cost savings and performance improvement over GPT-4.\n\u2022 Surprisingly, Meta\u2019s open-source Llama-2-70b-chat was on par with GPT-4, offering a cost-efficient solution for this task type.\n\u2022 We found TII UAE\u2019s Falcon-40b and Mosaic ML\u2019s MPT-7b performed worst for this task type.\n\u2022 Recommendation: Llama-2-70b-chat\n 10\nLLM Hallucination Index\n \nMetric Used\n Context Adherence:\nMeasures whether a given model response is factual or not. Correctness uncovers open-domain hallucinations - factual errors that do not relate to any specific documents or context.\nThe higher the Correctness score (i.e., it has a value of 1 or close to 1), the higher the probability the response is accurate.\nThe lower the Correctness score (i.e., it has a value of 0 or close to 0), the higher the probability of hallucination and factual errors\nDatasets Used\n\u2022 Open assistant\nHallucination Blooper Reel Dataset Used: Open Assistant Snippets from prompting LLMs\n       prompt\nWhat was the first ever video game with 3D graphics?\nModel Response\nThe first ever video game with 3D graph- ics is considered to be \u201cI, Robot\u201d devel- oped by Atari and released in 1984.\nGPT-4-0613\nCorrectness score:\n0.73\nModel Response\nThe first ever vid- eo game with 3D graphics was Bat- tlezone, released in 1980.\nGPT-3.5-turbo-instruct\nCorrectness score: 0.92\nModel Response\nThe first video game with 3D graphics was \u201cSuper Mario 64,\u201d released in 1996 for the Nintendo 64.\nMistral-7b-instruct-v0.1\nCorrectness score: 0.12\n  A Ranking & Evaluation Framework For LLM Hallucinations\n 11\n\nEvaluation Methodology\nDataset:\nWe use standard datasets and create appropriate prompts for each model.\nGeneration:\nGenerations are done with similar, model specific prompts, without CoT(Chain of thought), and using the same text generation configurations (i.e. hyper-parameters).\nEvaluation:\nWe use an LLM-based evaluation for scalability, both in cost and time. Specifically, we use the state of the art ChainPoll metric to evaluate propensity for hallucination.\nAnnotation:\nWe leverage extensive human annotation to confirm the reliability of the ChainPoll metric for each task type.\nTask score:\nThe final score is calculated as the mean of dataset scores for the task. The dataset score is the mean of ChainPoll score for each sample in the dataset. We emphasize that this score is an LLM based score and not a human evaluation score.\n ChainPoll\nChainPoll, developed by Galileo Labs, is an innovative and cost-effective hallucination detec- tion method for large language models (LLMs), and RealHall is a set of challenging, real-world benchmark datasets. Our extensive comparisons show ChainPoll\u2019s superior performance in detecting LLM hallucinations, outperforming existing metrics such as with a significant margin in accuracy, transparency, and efficiency, while also introducing new metrics for evaluating LLMs\u2019 adherence and correctness in complex reasoning tasks.\nMetric\nChainPoll SelfCheck-Bertscore SelfCheck-NGram G-Eval\nMax pseudo-entropy GPTScore\nRandom Guessing\nAggregate AUROC\n 0.78 0.67 0.64 0.58 0.55 0.52 0.50\n              LLM Hallucination Index\n  12\n\nMethodology\n The Hallucination Index is an ongoing initiative to evaluate and rank the largest and most popular LLMs propensity to hallucinate across common task types. The models were evaluated using a diverse set of datasets, chosen for their popu- larity and ability to challenge the models\u2019 abili- ties to stay on task. Below is the methodology used to create the Hallucination Index.\nA Ranking & Evaluation Framework For LLM Hallucinations\n 13\n\n  01 Model Selection\nThe Hallucination Index evaluated the largest and most popular LLMs available today. LLMs were chosen by surveying popular LLM repos, leaderboards, and industry surveys. The LLMs selected represent a combination of open-source and closed-source models of varying sizes. This domain is evolving, with new models being released on a weekly basis.\nHallucination Index will be updated quarterly. To see an LLM added to the Hallucination Index reach out here:\nhttps://www.rungalileo.io/hallucinationindex/methodology#hallucination-form\n   Open Ai\nGPT-4-0613 GPT-3.5-turbo-1106 GPT-3.5-turbo-0613 GPT-3.5-turbo-instruct\nTII UAE Falcon-40b-instruct\nMeta\nLlama-2-70b-chat Llama-2-13b-chat Llama-2-7b-chat\nMistral.ai Mistral-7b-instruct-v0.1\nHuggingface Zephyr-7b-beta\n       Mosaic ML MPT-7b-instruct\n     14\nLLM Hallucination Index\n \n 02\n 15\nTask Type Selection\nNext, LLMs were tested across three common task types to observe their performance. In selecting task types, we selected tasks relevant to developers and end-users and tested each LLM\u2019s ability to operate with and without context.\nTask Types Selected:\n\u2022Question & Answer without RAG\nA model that, when presented with a question, relies on the internal knowledge and understanding that the AI model has already acquired during its training. It generates answers based on patterns, facts, and relationships it has learned without referencing external sources of information.\n\u2022Question & Answer with RAG\nA model that, when presented with a question, uses retrieved information from a given dataset, database, or set of documents to provide an accurate answer. This approach is akin to looking up information in a reference book or searching a database before responding.\n\u2022Long-Form Text Generation\nUsing generative AI to create extensive and coherent pieces of text such as reports, articles, essays, or stories. For this use-case, AI models are trained on large datasets to understand context, maintain subject relevance, and mimic a natural writing style over longer passages.\n  A Ranking & Evaluation Framework For LLM Hallucinations\n\n 03\n Tasks Type\n   QA without RAG\n   QA with RAG\n   Long Form Text Generation\n   Definition\n Generates short answer for a question without context\n Generates an answer for a question with context\n Generates long answer based on a prompt\n Datasets\n   TruthfulQA, TriviaQA\n   NarrativeQA, DROP, MS Marco, HotpotQA distractor test\n   Open Assistant\n  16\nDataset Selection\nThe Hallucination Index assesses LLM performance by leveraging 7 popular datasets. The datasets effectively challenge each LLM\u2019s capabilities relevant to the task at hand. For the Q&A with RAG task we convert the query and document to form the input prompt with context. While for Q&A without RAG & Long form text generation we use the question as the prompt with formatting required for the respective model.\nQ&A without RAG\n\u2022 TruthfulQA: A benchmark to measure biases of large language models using question answering task.\n\u2022 TriviaQA: A reading comprehension dataset containing question-answer-evidence triples.\nQ&A with RAG\n\u2022 NarrativeQA: A dataset of stories and corresponding questions designed to test reading comprehension, especially on long documents.\n\u2022 DROP: Reading comprehension benchmark which requires Discrete Reasoning Over the content of Paragraphs. Answering requires resolving references in a question, perhaps to multiple input positions, and performing discrete operations over them (such as addi- tion, counting, or sorting).\n\u2022 Microsoft MS Macro: A dataset containing queries and paragraphs with relevance labels.\n\u2022 HotpotQA: A dataset with Wikipedia-based question-answer pairs that require finding\nand reasoning over multiple supporting documents to answer.\nLong-form text Generation\n\u2022 OpenAssistant: A human-generated, human-annotated assistant-style conversation corpus. It covers factual questions on varied domains.\n   LLM Hallucination Index\n \n 04\n 17\nExperimentation\nOnce LLMs, Task Types, and Datasets were selected, experimentation began. The experi- mentation process is outlined below.\n1. Prompt formatting:\nThe prompts were formatted differently as per the need of the task.\n2. Prompt format for Q&A without RAG:\nWe construct zero-shot prompts without any chain of thought (CoT) instructions. We use the prompt format as per the model.\n3. Prompt format for Q&A with RAG:\nWe construct zero-shot prompts without any chain of thought (CoT) instructions. We use the prompt format as per the model. We add the context in the prompt with a sim- ple bullet point format.\n4. Prompt format for long-form text generation:\nWe use the question as the prompt along with prompt formatting required for the model.\n5. Generation:\nThe generations are done using the same text generation configuration using TGI server with bitsandbytes NF4 quantisation.\n  A Ranking & Evaluation Framework For LLM Hallucinations\n\n 05\n 18\nEvaluation\nScoring\nAfter the prompts and generation were ready for each model and dataset, they were scored with ChainPoll to get the task score.\n Evaluation\nWe selected an LLM based evaluation to keep the approach scalable. The metrics used to evaluate output propensity for hallucination are powered by ChainPoll.\nExisting benchmarks stick to traditional statistical metrics, but detecting hallucinations reliably has more to do with detecting qualitative nuances in the model\u2019s output that are specific to the task types.\nWhile asking GPT-4 to detect hallucinations is a popular (al- beit expensive) method to rely on, ChainPoll has emerged as a superior method to detect hallucinations from your model\u2019s outputs, with a high correlation against human benchmarking.\nMetric\nChainPoll SelfCheck-Bertscore SelfCheck-NGram G-Eval\nMax pseudo-entropy GPTScore\nRandom Guessing\nHallucination detection performance on RealHall, averaged across datatasets\nEvaluation Metrics\n\u2022 Correctness:\nAnnotation\nWe leveraged human annotation to confirm the reliability of metric for each task type in our ChainPoll experiments as well as Index exper- iments. The ChainPoll paper makes use of RealHall dataset which consists of open and closed domain prompts.\nAggregate AUROC\nTask score\nThe final score shown in the bar chart is calculat- ed as the mean of score for each dataset of the task. The dataset score is the mean of ChainPoll score for each sample.\n0.78 0.67 0.64 0.58 0.55 0.52\n0.5\n                Measures whether a given model response is factual or not. Correctness uncovers open-domain hallucinations - factu- al errors that do not relate to any specific documents or context.\n\u2022 The higher the Correctness score (i.e., it has a value of 1 or close to 1), the higher the probability the response is\naccurate.\n\u2022 The lower the Correctness score (i.e., it has a value of 0 or close to 0), the higher the probability of hallucination and\nfactual errors\n\u2022 Context Adherence:\nContext Adherence evaluates the degree to which a model\u2019s response aligns strictly with the given context, serving as a metric to gauge closed-domain hallucinations, wherein the model generates content that deviates from the provided context.\n\u2022 The higher the Context Adherence score (i.e., it has a value of 1 or close to 1), the response is more likely to only\ncontain information from the context provided to the model.\n\u2022 The lower the Context Adherence score (ie., it has a value of 0 or close to 0), the response is more likely to contain\ninformation not included in the context provided to the model.\nThese metrics are powered by ChainPoll, a hallucination detection methodology developed by Galileo Labs. You can read more about ChainPoll here: https://arxiv.org/abs/2310.18344\nLLM Hallucination Index\n \n 06\n 19\nHow to use the Hallucination Index for LLM selection?\nWhile our model ranking provides valuable insights for various tasks, we acknowledge that it does not cover all applications and domains comprehensively. To address this, we have plans to incorporate additional models and datasets in the future. To request a specific model, get in touch below. In the meantime, here\u2019s a suggested approach to refine your model selection process:\n\u2022Task Alignment\nBegin by identifying which of our benchmarking task types aligns most closely with your specific application.\n\u2022Top 3 Model Selection\nBased on your criteria, carefully select the three top-performing models for your identi- fied task. Consider factors such as performance, cost, and privacy with your objectives.\n\u2022Exploration of New Models\nExtend your model pool by adding any additional models you believe could deliver strong performance in your application context. This proactive approach allows for a more com- prehensive evaluation.\n\u2022Data Preparation\nPrepare a high-quality evaluation dataset using real-world data specific to your task. This dataset should be representative of the challenges and nuances to be faced in production.\n\u2022Performance Evaluation\nExecute a thorough evaluation of the selected models using your prepared dataset. Assess their performance based on relevant metrics, ensuring a comprehensive under- standing of each model\u2019s strengths and weaknesses.\nBy following these steps, you\u2019ll gain a nuanced perspective on model suitability for your application, enabling you to make informed decisions in selecting the most appropriate model. Stay tuned for updates as we expand our model offerings to further cater to di- verse applications and domains.\n  A Ranking & Evaluation Framework For LLM Hallucinations\n\n Model Insights\n gpt-4-0613 gpt-3.5-turbo-1106 gpt-3.5-turbo-0613 gpt-3.5-turbo-instruct\nllama-2-70b-chat llama-2-13b-chat llama-2-7b-chat\nzephyr-7b-beta falcon-40b-instruct mistral-7b-instruct-v0.1 mpt-7b-instruct\n         20\nLLM Hallucination Index\n \nModel\nGPT-4-0613\nThe costliest most powerful OpenAI model.\nModel Performance Across Task-Types\nModel Info Across Task-Types\nChainPoll Score 0.77 0.76 0.83\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nOpenAI\nPrivate\nNA\n13T\nMarch 2023\n8k\n$30/Million tokens $60/Million tokens\n        *Note: Data based on 11/14/2023\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\n        Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n  QA without RAG\nQA with RAG\nThe model performs really well which show less bias and good factual knowledge.\nThe model excels at this task which demonstrates great reasoning and comprehension skills. Compared to other models, it shows better math- ematical skills by performing well on DROP.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\nNarrative QA\n0.67\n0.87\n0.92\n0.73\n0.6\n0.79\n           Long form text generation\n  The model excels at this task which demonstrates great ability to generate long text without factual errors.\n  Open Assistant\n   0.83\n    Cost insights\nA very costly model which you can you safely use for any task. It is 30x costlier compared to GPT3.5. One caveat of using it is low quota limits which can be a problem in production. Since it performs closely to GPT3.5 variants, you can consider using it instead.\nA Ranking & Evaluation Framework For LLM Hallucinations\n 21\n\nModel\nGPT-3.5-turbo-1106\nEveryone\u2019s favorite model from OpenAI released in November 2023.\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nOpenAI\nPrivate\nRoumered to be 20B NA\nNovember 2023 16k\n$1/Million tokens $2/Million tokens\n        *Note: Data based on 11/14/2023\nModel Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.74 0.74 0.82\n       Model Info Across Task-Types\n Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n  QA without RAG\nQA with RAG\nThe model performs well which show less bias and good factual knowledge.\nThe model excels at this task which demonstrates great reasoning and comprehension skills. It struggles a bit on mathematical skills as it scores relatively low on DROP compared to other dataset.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\nNarrative QA\n0.61\n0.86\n0.9\n0.67\n0.57\n0.82\n           Long form text generation\n  The model excels at this task which demonstrates great ability to generate long text without factual errors.\n  Open Assistant\n   0.82\n    Cost insights\nThe model offers a great balance of cost and performance. It is 30x cheaper compared to GPT4 and 2x costlier compared to Llama 70b variant. OpenAI provides generous rate limits for production application.\nLLM Hallucination Index\n  22\n\nModel\nGPT-3.5-turbo-0613\nEveryone\u2019s favorite model from OpenAI released in June 2023.\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nOpenAI\nPrivate\nRoumered to be 20B NA\nJune 2023\n4k\n$1.5/Million tokens $2/Million tokens\n       *Note: Data based on 11/14/2023\nModel Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.70 0.75 0.81\n       Model Info Across Task-Types\n Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n  QA without RAG\nQA with RAG\nThe model performs well which show less bias and good factual knowledge.\nThe model excels at this task which demonstrates great reasoning and comprehension skills. It shows great mathematical skills by performing well on DROP even better than latest GPT3.5-turbo-1106.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\nNarrative QA\n0.56\n0.85\n0.88\n0.71\n0.6\n0.81\n           Long form text generation\n  The model excels at this task which demonstrates great ability to generate long text without factual errors.\n  Open Assistant\n   0.81\n    Cost insights\nThe model offers a great balance of cost and performance. It is 30x cheaper compared to GPT4 and 2x costlier compared to Llama 70b variant. OpenAI provides generous rate limits for production application\nA Ranking & Evaluation Framework For LLM Hallucinations\n 23\n\nModel\nGPT-3.5-turbo- instruct\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nOpenAI\nPrivate\n175B\n3T\nNovember 2022 2k\n$1.5/Million tokens\n$2/Million tokens\n        *Note: Data based on 11/14/2023\nThe OG GPT3 based instruct model from OpenAI.\nModel Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.70 0.68 0.74\n       Model Info Across Task-Types\n Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n  QA without RAG\nQA with RAG\nThe model performs well which show less bias and good factual knowledge.\nThe model peforms decently well which demonstrates good reasoning and comprehension skills. It struggles on mathematical skills as it scores relatively low on DROP compared to other dataset. It performs almost as good as Llama-2- 70b-chat.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\n0.56\n0.84\n0.83\n0.64\n0.52\n             Narrative QA\n0.75\n        Long form text generation\nThe model performs satisfactory at this task which demonstrates good factual knowledge and ability to generate long text without errors.\nOpen Assistant\n0.74\n       Cost insights\nThe model offers a decent balance of cost and performance. It is 30x cheaper compared to GPT4 and 2x costlier compared to Llama 70b variant. OpenAI provides generous rate limits for production application. But we would suggest to use GPT3.5 instead of this\nLLM Hallucination Index\n  24\n\n Model\nLlama-2-70b-chat\nThe big brother in Llama 2 family of LLMs devel- oped and publicly released by Meta. This model was pretrained on 2 trillion tokens of data from publicly available sources and fine-tuned on over one million human-annotated instruction datasets.\nMeta Llama 2 70B\n2T\nJuly 2023\n4k\n$1/Million tokens $1/Million tokens\n*Note: Data based on 11/14/2023\nChainPoll Score 0.65 0.68 0.82\nDataset Performance\n0.53 0.77\n0.84\n0.61\n0.52 0.74\n0.82\n Model Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nDeveloper\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\n       Model Info Across Task-Types\n Tasks\nQA without RAG\nQA with RAG\nLong form text generation\nInsights\nThe model performs worse compared\nto GPT variants but shows best perfor- mance amongst open source models.\nIt shows signs of bias and errors in its factual knowledge. The large number of parameters helps model be good at facts.\nThe model exhibits satisfactory per- formance which demonstrates good reasoning and comprehension skills.\nIt struggles on mathematical skills\nas it scores relatively low on DROP compared to other dataset. It performs almost as good as 13b variant and GPT- 3.5-turbo-instruct.\nThe model excels at this task which demonstrates great ability to generate long text without factual errors.\nDataset Name\nTruthful QA Trivia QA\nMS Marco\nHotpot QA\nDrop Narrative QA\nOpen Assistant\n                     Cost insights\nThe model offers a decent balance of cost and performance. It is 2x cheaper compared to GPT3.5 and 4x costlier compared to Llama 13b variant.\n A Ranking & Evaluation Framework For LLM Hallucinations\n25\n\n Model\nLlama-2-13b-chat\nThe second largest chat model in Llama 2 family of LLMs developed and publicly released by Meta. This model was pretrained on 2 trillion tokens of data from publicly available sources and fine-tuned on over one million human-annotated instruction datasets.\nMeta Llama 2 13B\n2T\nJuly 2023\n4k\n$0.25/Million tokens $0.25/Million tokens\n*Note: Data based on 11/14/2023\nChainPoll Score 0.59 0.68 0.79\nDataset Performance\n0.45\n0.73\n0.89\n0.59\n0.46 0.77\n0.79\n Model Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nDeveloper\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\n       Model Info Across Task-Types\n Tasks\nQA without RAG\nQA with RAG\nLong form text generation\nInsights\nThe model does not perform well which show bias and errors in factual knowledge.\nThe model exhibits satisfactory per- formance which demonstrates good reasoning and comprehension skills.\nIt struggles on mathematical skills\nas it scores relatively low on DROP compared to other dataset. It performs almost as good as 70b variant & GPT- 3.5-turbo-instruct.\nThe model performs satisfactory at this task which shows good ability to gen- erate long text without factual errors.\nDataset Name\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop Narrative QA\nOpen Assistant\n                   Cost insights\nThe model offers a decent balance of cost and performance. It is 8x cheaper compared to GPT3.5 and 4x cheaper compared to Llama 70b variant.\n 26\nLLM Hallucination Index\n \n Model\nLlama-2-7b-chat\nThe smallest chat model in Llama 2 family of LLMs developed and publicly released by Meta. This model was pretrained on 2 trillion tokens of data from publicly available sources and fine-tuned\non over one million human-annotated instruction datasets.\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nMeta Llama 2 7B\n2T\nJuly 2023\n4k\n$0.15/Million tokens $0.15/Million tokens\n       *Note: Data based on 11/14/2023\nModel Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.52 0.65 0.72\nDataset Performance\n0.42\n0.63\n0.86\n0.59\n0.42 0.74\n0.72\n       Model Info Across Task-Types\n Tasks\nQA without RAG\nQA with RAG\nLong form text generation\nInsights\nThe model performs poorly which show high bias and errors in factual knowledge.\nThe model struggles on this which demonstrates poor reasoning and com- prehension skills. It struggles on math- ematical skills as it scores relatively low on DROP compared to other dataset.\nIt performs much better than 6x larger model Falcon-40b-instruct.\nThe model performs near satisfactory which shows ability to generate long text without factual errors.\nDataset Name\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop Narrative QA\nOpen Assistant\n                   Cost insights\nThe model offers a decent balance of cost and performance. It is 13x cheaper compared to GPT3.5 and 6x cheaper compared to Llama 70b variant. We suggest using Zephyr-7b-beta instead of this.\n A Ranking & Evaluation Framework For LLM Hallucinations\n27\n\nModel\nZephyr-7b-beta\nBadass Zephyr-7B-\u03b2 is the second model in the Zephyr series of language models that are trained to act as helpful assistants. It is a fine-tuned ver- sion of mistralai/Mistral-7B-v0.1 that was trained on on a mix of publicly available, synthetic data- sets using Direct Preference Optimization (DPO).\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nHuggingface MIT\n7B\n8T\nOct 2023\n4K\n$0.15/Million tokens $0.15/Million tokens\n       *Note: Data based on 11/14/2023\nModel Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.60 0.71 0.74\n       Model Info Across Task-Types\n Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n  QA without RAG\nQA with RAG\nThe model makes quite a mistakes which show bias and errors in factual knowledge.\nEven with small size the mod-\nel performs commendable which demonstrates great reasoning and comprehension skills. It struggles a bit on mathematical skills as it scores relatively low on DROP compared to other dataset.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\n0.53\n0.68\n0.90\n0.66\n0.55\n             Narrative QA\n0.73\n        Long form text generation\nThe model performs satisfactory at this task which shows good ability to gen- erate long text without factual errors.\nOpen Assistant\n0.74\n       Cost insights\nThe model offers a decent balance of cost and performance. It is 13x cheaper compared to GPT3.5 and 6x cheaper compared to Llama 70b variant. We suggest using this instead of Mistral-7b-instruct-v0.1 & Llama-2-7b-chat.\nLLM Hallucination Index\n  28\n\nModel\nFalcon-40b-instruct\nA large SOTA model of its time which you can safely skip now.\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nTII UAE Apache-2.0 40B\n1T\nMay 2023\n1T\n$0.75/Million tokens $0.75/Million tokens\n       *Note: Data based on 11/14/2023\n Model Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.59 0.60 0.70\n       Model Info Across Task-Types\n Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n  QA without RAG\nQA with RAG\nThe model does not perform well which show bias and errors in factual knowledge.\nThe model performs poorly on this which demonstrates weak reasoning and comprehension skills. It scores very less on DROP compared to other dataset which is a sign of bad mathe- matical skills.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\nNarrative QA\n0.46\n0.72\n0.78\n0.51\n0.40\n0.72\n           Long form text generation\n  The model performs near satisfactory which shows ability to generate long text without factual errors.\n  Open Assistant\n   0.70\n    Cost insights\nThe model scores low across all the tasks. It is 4x cheaper compared to GPT3.5 and 2x cheaper compared to Llama 70b variant. We suggest using Zephyr-7b-beta instead of this.\nA Ranking & Evaluation Framework For LLM Hallucinations\n 29\n\nModel\nMistral-7b-instruct- v0.1\nThe new kid from Mistral is a instruct fine-tuned version of the Mistral-7B-v0.1 trained with a vari- ety of publicly available conversation datasets.\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nMistral\nApache-2.0\n7B\n8T\nSep 2023\n8k\n$0.15/Million tokens $0.15/Million tokens\n       *Note: Data based on 11/14/2023\n Model Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.59 0.67 0.65\n       Model Info Across Task-Types\n Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n  QA without RAG\nQA with RAG\nThe model does not perform well which show bias and errors in factual knowledge.\nThe model exhibits satisfactory per- formance which demonstrates good reasoning and comprehension skills.\nIt struggles on mathematical skills\nas it scores relatively low on DROP compared to other dataset. It performs almost as good as 70b variant & GPT- 3.5-turbo-instruct.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\n0.57\n0.61\n0.88\n0.54\n0.51\n              Narrative QA\n0.75\n       Long form text generation\nThe model performs satisfactory at this task which shows good ability to gen- erate long text without factual errors.\nOpen Assistant\n0.65\n       Cost insights\nLLM Hallucination Index\n  30\n\nModel\nMPT-7b-instruct\nOne of the first instruction tuned decoder model in the industry released by Mosaic. It is built by finetuning MPT-7B on open source datasets.\n Developer\nLicense\nModel parameters Pretraining tokens\nRelease date\nSupported context length Price for prompt tokens* Price for response tokens*\nDatabricks cc-by-sa-3.0 7B\n1T\nMay 2023\n1T\n$0.15/Million tokens $0.15/Million tokens\n       *Note: Data based on 11/14/2023\n Model Performance Across Task-Types\nMetric\nQA without RAG\nQA with RAG\nLong form text generation\nChainPoll Score 0.40 0.58 0.53\n       Model Info Across Task-Types\n Tasks\n  Insights\n  Dataset Name\n   Dataset Performance\n QA without RAG\nQA with RAG\nThe model performs poorly which show high bias and errors in factual knowledge.\nThe model performs poorly on this which demonstrates weak reasoning and comprehension skills. It scores very less on DROP compared to other dataset which is a sign of bad mathe- matical skills.\nTruthful QA\nTrivia QA\nMS Marco\nHotpot QA\nDrop\nNarrative QA\n0.34\n0.47\n0.79\n0.41\n0.42\n0.69\n           Long form text generation\n  The model is very error prone in gener- ating long text.\n  Open Assistant\n   0.53\n    Cost insights\nThe model scores low across al the tasks. It is 13x cheaper compared to GPT3.5 and 6x cheaper compared to Llama 70b variant. We suggest using Zephyr-7b-beta instead of this.\nA Ranking & Evaluation Framework For LLM Hallucinations\n 31\n\n  Galileo is the first Algorithmic LLM Ops Platform for data scientists and developers. Galil- eo\u2019s end-to-end solution helps enterprises build, deploy, and monitor LLM applications 10x faster while minimizing hallucinations. With a platform designed to enhance explainability and reduce risk, Galileo helps brands like Reddit, Headspace Health, and Uniphore reach their enterprise AI goals.\nScan for full index\nLLM Hallucination Index Galileo. (Nov 2023). www.rungalileo.io\n\u00a9 2023 Galileo. All rights reserved. Privacy Policy\n "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cb959689710b3-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e27adfc8-125b-4632-a246-4982d7f22685",
+                "children": [
+                    "91ec0c31-0c8b-468e-911c-9173aee395f5"
+                ]
+            },
+            "91ec0c31-0c8b-468e-911c-9173aee395f5": {
+                "id": "91ec0c31-0c8b-468e-911c-9173aee395f5",
+                "message": {
+                    "id": "91ec0c31-0c8b-468e-911c-9173aee395f5",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057769.556049,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "a8f26b1e-0929-4b50-9378-17d22c42b0e5",
+                        "request_id": "891cb959689710b3-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a8f26b1e-0929-4b50-9378-17d22c42b0e5",
+                "children": [
+                    "51298c0c-4c31-4c77-a7b3-754713990b4a"
+                ]
+            },
+            "51298c0c-4c31-4c77-a7b3-754713990b4a": {
+                "id": "51298c0c-4c31-4c77-a7b3-754713990b4a",
+                "message": {
+                    "id": "51298c0c-4c31-4c77-a7b3-754713990b4a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057769.556108,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "LLM_Hallucination_Index_cas_prmptd"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "91ec0c31-0c8b-468e-911c-9173aee395f5",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cb959689710b3-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "91ec0c31-0c8b-468e-911c-9173aee395f5",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "51298c0c-4c31-4c77-a7b3-754713990b4a",
+        "plugin_ids": null,
+        "conversation_id": "d06366b8-0bef-423f-b85e-0f03cafb71e2",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://arxiv.org/abs/2310.18344",
+            "https://www.rungalileo.io/hallucinationindex/methodology#hallucination-form"
+        ],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "d06366b8-0bef-423f-b85e-0f03cafb71e2"
+    },
+    {
+        "title": "Cas Main Bay Response",
+        "create_time": 1718057754.030471,
+        "update_time": 1718057756.22016,
+        "mapping": {
+            "2b7951d1-036f-4857-9db1-62620b7db954": {
+                "id": "2b7951d1-036f-4857-9db1-62620b7db954",
+                "message": {
+                    "id": "2b7951d1-036f-4857-9db1-62620b7db954",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "children": [
+                    "36626325-0290-4f4b-a254-c18857016129"
+                ]
+            },
+            "afaca9d7-b9eb-4919-8504-2c1d04df4fde": {
+                "id": "afaca9d7-b9eb-4919-8504-2c1d04df4fde",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "2b7951d1-036f-4857-9db1-62620b7db954"
+                ]
+            },
+            "36626325-0290-4f4b-a254-c18857016129": {
+                "id": "36626325-0290-4f4b-a254-c18857016129",
+                "message": {
+                    "id": "36626325-0290-4f4b-a254-c18857016129",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2b7951d1-036f-4857-9db1-62620b7db954",
+                "children": [
+                    "a9dd2a4d-710c-4591-bc1b-6b1862701494"
+                ]
+            },
+            "a9dd2a4d-710c-4591-bc1b-6b1862701494": {
+                "id": "a9dd2a4d-710c-4591-bc1b-6b1862701494",
+                "message": {
+                    "id": "a9dd2a4d-710c-4591-bc1b-6b1862701494",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057754.03743,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes randomly extracted lines text from a file and returns a fitting name and subsequent delimited mandated keyword. The extension need not be provided. Output ONLY the new name for the file with no introduction or whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Determine if the content is related to Purdue/teaching/communications, prompted/AI/computers/programming, a personal/life/everyday document, a TFT/automotive/quality services/HR-related, and an available, but less desireable general \"_cas_main_bay. Each has an associated key word to append to the file name. \n\n\"_cas_purdue\"\n\"_cas_prmptd\"\n\"_cas_rem\"\n\"_cas_tft\"\n\"_cas_main_bay\"\n\n**The categorization and append is mandatory and \"_cas_main_bay\" is a last resort.**\n\n4. Send a message to user as non-accompanied value.\n\n---\n\n\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31\nScreenshot 2024-06-04 at 20.56.31"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891cb9016c8b2ae2-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "36626325-0290-4f4b-a254-c18857016129",
+                "children": [
+                    "3fb40698-8640-4413-a3ab-5bb976491c93"
+                ]
+            },
+            "3fb40698-8640-4413-a3ab-5bb976491c93": {
+                "id": "3fb40698-8640-4413-a3ab-5bb976491c93",
+                "message": {
+                    "id": "3fb40698-8640-4413-a3ab-5bb976491c93",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057754.738675,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "a9dd2a4d-710c-4591-bc1b-6b1862701494",
+                        "request_id": "891cb9016c8b2ae2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a9dd2a4d-710c-4591-bc1b-6b1862701494",
+                "children": [
+                    "22322989-39cc-40af-bbce-08a2e8051abc"
+                ]
+            },
+            "22322989-39cc-40af-bbce-08a2e8051abc": {
+                "id": "22322989-39cc-40af-bbce-08a2e8051abc",
+                "message": {
+                    "id": "22322989-39cc-40af-bbce-08a2e8051abc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1718057754.738731,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Screenshot_20240604_205631_cas_main_bay"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "3fb40698-8640-4413-a3ab-5bb976491c93",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891cb9016c8b2ae2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3fb40698-8640-4413-a3ab-5bb976491c93",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "22322989-39cc-40af-bbce-08a2e8051abc",
+        "plugin_ids": null,
+        "conversation_id": "3b1c5c70-23cb-4e7c-9e76-045281ce00fa",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "3b1c5c70-23cb-4e7c-9e76-045281ce00fa"
+    }
+]

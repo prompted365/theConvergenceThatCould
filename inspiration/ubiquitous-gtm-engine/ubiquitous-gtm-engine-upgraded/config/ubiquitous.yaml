@@ -1,0 +1,108 @@
+actors:
+  sources:
+    - name: "Anchor Source"
+      role: "anchor"
+      influence_type: "education"
+      channel_strength: 0.90
+    - name: "Reach Source"
+      role: "reach"
+      influence_type: "distribution"
+      channel_strength: 0.85
+    - name: "Depth Source"
+      role: "depth"
+      influence_type: "expertise"
+      channel_strength: 0.82
+  bridges:
+    - name: "Enterprise Bridge A"
+    - name: "Ecosystem Bridge B"
+  operators:
+    - name: "Ops Lead"
+    - name: "Ops Cohort"
+
+kpis:
+  conversion_lift_pct: 15.0
+  inbound_to_outbound_ratio: 1.0
+  monthly_churn_pct: 4.0
+
+graph:
+  nodes:
+    - key: "sources"
+      label: "Sources"
+    - key: "pilot_program"
+      label: "Pilot Program"
+    - key: "case_studies"
+      label: "Case Studies"
+    - key: "partner_integrations"
+      label: "Partner Integrations"
+    - key: "academy"
+      label: "Academy"
+    - key: "affiliate_network"
+      label: "Affiliate Network"
+    - key: "unified_campaign"
+      label: "Unified Campaign"
+  edges:
+    - from: "sources"
+      to: "pilot_program"
+      activation_label: "M1"
+    - from: "pilot_program"
+      to: "case_studies"
+      activation_label: "M2"
+    - from: "sources"
+      to: "unified_campaign"
+      activation_label: "M3"
+    - from: "partner_integrations"
+      to: "case_studies"
+      activation_label: "M4"
+    - from: "sources"
+      to: "academy"
+      activation_label: "M7"
+    - from: "academy"
+      to: "affiliate_network"
+      activation_label: "M8"
+
+milestones:
+  - key: "M1"
+    name: "Credibility Anchor (Sources)"
+    rule: { type: "EventCount", kind: "qualified_session", filter: { props: { actor_role: "source" } }, window_days: 90, gte: 5000 }
+  - key: "M2"
+    name: "Proof of Lift (Pilot)"
+    depends_on: ["M1"]
+    rule: { type: "MetricThreshold", key: "conversion_lift_pct", gte: 15.0 }
+  - key: "M3"
+    name: "Cross-Channel Merge"
+    depends_on: ["M2"]
+    rule: { type: "OverlapPct", tags_any: ["education","outbound"], window_days: 60, gte_pct: 10.0 }
+  - key: "M4"
+    name: "Governance Layer"
+    depends_on: ["M3"]
+    rule: { type: "EventCount", kind: "api_integration_completed", gte: 3 }
+  - key: "M5"
+    name: "Flywheel Autonomy"
+    depends_on: ["M4"]
+    rule: { type: "MetricThreshold", key: "inbound_to_outbound_ratio", gte: 1.0 }
+  - key: "M6"
+    name: "Case Study Loop"
+    depends_on: ["M2"]
+    rule: { type: "EventCount", kind: "case_study_published", tags_any: ["enterprise"], gte: 2, window_days: 180 }
+  - key: "M7"
+    name: "Academy Launch"
+    depends_on: ["M1"]
+    rule: { type: "EventCount", kind: "qualified_session", filter: { props: { source: "source" } }, gte: 10000, window_days: 60 }
+  - key: "M8"
+    name: "Affiliate Network Activation"
+    depends_on: ["M7"]
+    rule: { type: "All", rules: [
+        { type: "EventCount", kind: "affiliate_signup", gte: 50 },
+        { type: "EventCount", kind: "affiliate_first_revenue", gte: 10 }
+      ]}
+  - key: "M9"
+    name: "Platform Integrations Tier 1"
+    depends_on: ["M4"]
+    rule: { type: "EventCount", kind: "platform_integration_completed", tags_any: ["tier1"], gte: 3 }
+  - key: "M10"
+    name: "Compliance Ready"
+    depends_on: ["M4"]
+    rule: { type: "All", rules: [
+        { type: "ArtifactPresent", key: "compliance_addendum_published" },
+        { type: "ArtifactPresent", key: "internal_audit_passed" }
+      ]}

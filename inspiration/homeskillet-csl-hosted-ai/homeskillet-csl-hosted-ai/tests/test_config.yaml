@@ -1,0 +1,48 @@
+# Test configuration for unified orchestrator
+
+# Test models (using mock configurations)
+models:
+  gemma:
+    repo: "test/gemma-mock"
+    context_limit: 512
+    temperature: 0.1
+    top_p: 0.9
+    max_new_tokens: 64
+  
+  qwen:
+    repo: "test/qwen-mock"
+    context_limit: 1024
+    temperature: 0.7
+    top_p: 0.95
+    max_new_tokens: 128
+    enable_thinking: false
+
+# Test HostedAI configuration
+hosted_ai:
+  base_url: "http://localhost:8888"
+  api_key: "test-key-123"
+  pool: "test-pool"
+  overcommit: true
+
+# Test Harpoon settings
+harpoon:
+  hygiene_threshold: 0.7
+  max_batch_size: 32
+  thread_count: 4
+
+# Test GitHub settings
+github:
+  token: "test-github-token"
+  orgs: ["test-org"]
+
+# Test server settings
+server:
+  base_url: "http://localhost:8080"
+  webhook_secret: "test-webhook-secret"
+
+# Test agent settings
+agents:
+  requesty_api_key: "test-requesty-key"
+  llm_model: "test-model"
+  max_subagents: 3
+  autonomy_level: "manual-review"

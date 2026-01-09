@@ -1,0 +1,14 @@
+
+[coordinator]
+broadcast = "BellCastAgent"
+memory    = "OracleVaultAgent"
+constraint= "FlyingButtressAgent"
+
+[agents]
+oracle   = { path = "backend/src/agents/oracle_vault.rs" }
+bell     = { path = "backend/src/agents/bell_cast.rs" }
+buttress = { path = "backend/src/agents/flying_buttress.rs" }
+glass    = { path = "backend/src/agents/stained_glass.rs" }
+cloister = { path = "backend/src/agents/cloister.rs" }
+lattice  = { path = "backend/src/agents/lattice_work.rs" }
+pulse    = { path = "backend/src/agents/mycelial_pulse.rs" }

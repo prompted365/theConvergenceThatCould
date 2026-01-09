@@ -1,0 +1,17 @@
+
+trip_conditions:
+  - name: unverified_claim
+    when:
+      - field: agent.claim_verified
+        equals: false
+    action: reassign
+
+  - name: silence_timeout
+    when:
+      - field: agent.last_heartbeat_ms
+        greater_than: 120000
+    action: escalate_to_metastragist
+
+fallbacks:
+  reassign: "Assign to LatticeWorkAgent and annotate provenance."
+  escalate_to_metastragist: "MetaStrategist reviews plan curvature; tighten constraints."

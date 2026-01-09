@@ -1,0 +1,2248 @@
+[
+    {
+        "title": "MemoryManager Overview BondAI",
+        "create_time": 1728627041.987762,
+        "update_time": 1728627046.1689,
+        "mapping": {
+            "8de45bc2-bdec-4e15-acd1-6dc8d376f630": {
+                "id": "8de45bc2-bdec-4e15-acd1-6dc8d376f630",
+                "message": {
+                    "id": "8de45bc2-bdec-4e15-acd1-6dc8d376f630",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "7db5d1fa-64cc-4f5f-860a-719f0da347dc"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "8de45bc2-bdec-4e15-acd1-6dc8d376f630"
+                ]
+            },
+            "7db5d1fa-64cc-4f5f-860a-719f0da347dc": {
+                "id": "7db5d1fa-64cc-4f5f-860a-719f0da347dc",
+                "message": {
+                    "id": "7db5d1fa-64cc-4f5f-860a-719f0da347dc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8de45bc2-bdec-4e15-acd1-6dc8d376f630",
+                "children": [
+                    "90dacb4c-1844-4d78-b0c8-925b2ab1bffc"
+                ]
+            },
+            "90dacb4c-1844-4d78-b0c8-925b2ab1bffc": {
+                "id": "90dacb4c-1844-4d78-b0c8-925b2ab1bffc",
+                "message": {
+                    "id": "90dacb4c-1844-4d78-b0c8-925b2ab1bffc",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728627041.993804,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: MemoryManager | BondAI\n\nURL Source: https://bondai.dev/docs/agent-memory/memory-manager\n\nMarkdown Content:\nThe MemoryManager class in BondAI is designed to orchestrate the memory management strategy across different types of memory data sources. It used to manage the memory requirements of BondAI agents, including ConversationalAgent and ReAct Agents.\n\n```\nclass MemoryManager:    def __init__(        self,        core_memory_datasource: CoreMemoryDataSource | None = None,        conversation_memory_datasource: ConversationMemoryDataSource | None = None,        archival_memory_datasource: ArchivalMemoryDataSource | None = None,        prompt_builder: Callable[..., str] | None = None,    ):\n```\n\n```\nfrom bondai.agents import ConversationalAgentfrom bondai.memory import MemoryManager, PersistentCoreMemoryDataSource, PersistentConversationMemoryDataSource, PersistentArchivalMemoryDataSource# Initialize the memory manager with persistent datasourcesmemory_manager = MemoryManager(    core_memory_datasource=PersistentCoreMemoryDataSource(),    conversation_memory_datasource=PersistentConversationMemoryDataSource(),    archival_memory_datasource=PersistentArchivalMemoryDataSource())# Configure an Agent to use this MemoryManageragent = ConversationalAgent(memory_manager=memory_manager)\n```\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0cb04359ab1ce8-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7db5d1fa-64cc-4f5f-860a-719f0da347dc",
+                "children": [
+                    "889230a8-4ca6-4c6a-bfbb-188c87aa509c"
+                ]
+            },
+            "889230a8-4ca6-4c6a-bfbb-188c87aa509c": {
+                "id": "889230a8-4ca6-4c6a-bfbb-188c87aa509c",
+                "message": {
+                    "id": "889230a8-4ca6-4c6a-bfbb-188c87aa509c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728627045.306855,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "90dacb4c-1844-4d78-b0c8-925b2ab1bffc",
+                        "request_id": "8d0cb04359ab1ce8-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "90dacb4c-1844-4d78-b0c8-925b2ab1bffc",
+                "children": [
+                    "6a548c8e-ed38-4a4a-b9d7-e81e5e089fcf"
+                ]
+            },
+            "6a548c8e-ed38-4a4a-b9d7-e81e5e089fcf": {
+                "id": "6a548c8e-ed38-4a4a-b9d7-e81e5e089fcf",
+                "message": {
+                    "id": "6a548c8e-ed38-4a4a-b9d7-e81e5e089fcf",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728627045.307061,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nMemoryManager in BondAI\n\n## Summary\nThe MemoryManager class in BondAI facilitates effective memory management across various memory data sources for AI agents, specifically designed for the needs of ConversationalAgent and ReAct Agents. It enables efficient orchestration of memory strategies, allowing agents to leverage different types of memory data sources, including core, conversation, and archival memories.\n\n## Evaluation\nThe implementation of the MemoryManager enhances the operational efficiency of AI agents by ensuring they can maintain context and retrieve relevant information across different interactions. The use of persistent data sources allows for continuity in memory management, which is crucial for delivering a cohesive user experience. The structure is modular, enabling easy configuration and integration with various data sources, making it adaptable for different use cases in AI applications.\n\n## Takeaways\nThe MemoryManager class is essential for developers working with BondAI, as it streamlines memory management for AI agents. Understanding how to configure the MemoryManager with persistent data sources can significantly enhance the performance of conversational AI systems. This capability is particularly beneficial for applications requiring complex dialogue management and contextual awareness over extended interactions.\n\n## Keywords\nMemoryManager, BondAI, AI agents, ConversationalAgent, memory management, persistent data sources, contextual awareness"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "889230a8-4ca6-4c6a-bfbb-188c87aa509c",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0cb04359ab1ce8-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "889230a8-4ca6-4c6a-bfbb-188c87aa509c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "6a548c8e-ed38-4a4a-b9d7-e81e5e089fcf",
+        "plugin_ids": null,
+        "conversation_id": "6708c161-cdd0-8008-91d5-be8302000461",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/agent-memory/memory-manager"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708c161-cdd0-8008-91d5-be8302000461"
+    },
+    {
+        "title": "BondAI Conversation Memory Overview",
+        "create_time": 1728627006.742924,
+        "update_time": 1728627012.550347,
+        "mapping": {
+            "b6c14afc-8eef-4463-b0b6-a42fe9e708d7": {
+                "id": "b6c14afc-8eef-4463-b0b6-a42fe9e708d7",
+                "message": {
+                    "id": "b6c14afc-8eef-4463-b0b6-a42fe9e708d7",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "89c6813a-43eb-4319-aec7-73b288784cdb"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "b6c14afc-8eef-4463-b0b6-a42fe9e708d7"
+                ]
+            },
+            "89c6813a-43eb-4319-aec7-73b288784cdb": {
+                "id": "89c6813a-43eb-4319-aec7-73b288784cdb",
+                "message": {
+                    "id": "89c6813a-43eb-4319-aec7-73b288784cdb",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b6c14afc-8eef-4463-b0b6-a42fe9e708d7",
+                "children": [
+                    "fef035fd-84c1-4943-8054-df30510ad311"
+                ]
+            },
+            "fef035fd-84c1-4943-8054-df30510ad311": {
+                "id": "fef035fd-84c1-4943-8054-df30510ad311",
+                "message": {
+                    "id": "fef035fd-84c1-4943-8054-df30510ad311",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728627006.748945,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: Conversation Memory | BondAI\n\nURL Source: https://bondai.dev/docs/agent-memory/conversation-memory\n\nMarkdown Content:\nConversation Memory in BondAI, inspired by the [MemGPT paper](https://arxiv.org/pdf/2310.08560.pdf), assists with maintaining a coherent and continuous dialogue with users. It stores the complete history of interactions and messages, allowing agents to reference previous conversations and provide more relevant and personalized responses. This memory layer is crucial for tasks that require recalling past interactions that may no longer fit inside the LLM context window.\n\nConversationMemoryDataSource\n----------------------------\n\n**bondai.memory.ConversationMemoryDataSource**\n\nThe ConversationMemoryDataSource class is an abstract base class in BondAI that defines the interface for conversation memory management. It outlines methods for adding, removing, searching, and clearing conversation messages, facilitating dynamic interaction history management.\n\n```\nclass ConversationMemoryDataSource(ABC):    @property    @abstractmethod    def messages(self) -> List[AgentMessage]:        pass    @abstractmethod    def add(self, message: AgentMessage):        pass    @abstractmethod    def remove(self, message: AgentMessage):        pass    def remove_after(self, timestamp: datetime, inclusive: bool = True):        pass    @abstractmethod    def search(        self,        query: str,        start_date: datetime = None,        end_date: datetime = None,        page: int = 0,    ) -> List[str]:        pass    @abstractmethod    def clear(self):        pass\n```\n\n### Key Features[\u200b](https://bondai.dev/docs/agent-memory/conversation-memory#key-features \"Direct link to Key Features\")\n\n*   **Dynamic Interaction History**: Stores and manages the history of conversations between agents and users.\n*   **Search Functionality**: Provides methods to search through past messages based on queries or date ranges.\n*   **Message Management**: Offers functions to add new messages, remove specific messages, and clear the entire history.\n\nInMemoryConversationMemoryDataSource\n------------------------------------\n\n**bondai.memory.InMemoryConversationMemoryDataSource**\n\nThe InMemoryConversationMemoryDataSource class is an implementation of ConversationMemoryDataSource that stores conversation history in memory. This variant is suitable for temporary or testing environments where persistence of conversation history is not necessary.\n\n```\nclass InMemoryConversationMemoryDataSource(ConversationMemoryDataSource):    def __init__(self, page_size=10):        ...\n```\n\n### Usage Example[\u200b](https://bondai.dev/docs/agent-memory/conversation-memory#usage-example \"Direct link to Usage Example\")\n\n```\nfrom bondai.memory.conversation.datasources import InMemoryConversationMemoryDataSource# Initialize an In-Memory Conversation Memory Data Sourceconversation_memory = InMemoryConversationMemoryDataSource()# Add messagesconversation_memory.add(ConversationMessage(message=\"My dog's name is Max.\"))# Search messagesresults = conversation_memory.search('dog')print(results)\n```\n\n### Parameters[\u200b](https://bondai.dev/docs/agent-memory/conversation-memory#parameters \"Direct link to Parameters\")\n\n*   **page\\_size (int)**: Determines the number of messages to return per page during search operations.\n\nPersistentConversationMemoryDataSource\n--------------------------------------\n\n**bondai.memory.PersistentConversationMemoryDataSource**\n\nThe PersistentConversationMemoryDataSource class offers a persistent approach to storing conversation history. It saves the interaction data to a file, ensuring that conversation history is maintained even after the agent or application restarts.\n\n```\nclass PersistentConversationMemoryDataSource(InMemoryConversationMemoryDataSource):    def __init__(        self,         file_path: str = \"./.memory/conversation-memory.json\",         page_size=10    ):        ...\n```\n\n### Usage Example[\u200b](https://bondai.dev/docs/agent-memory/conversation-memory#usage-example-1 \"Direct link to Usage Example\")\n\n```\nfrom bondai.memory.conversation.datasources import PersistentConversationMemoryDataSource# Initialize a Persistent Conversation Memory Data Sourcepersistent_memory = PersistentConversationMemoryDataSource()# Adding a message automatically saves it diskpersistent_memory.add(ConversationMessage(message=\"Persistent message\"))\n```\n\n### Parameters[\u200b](https://bondai.dev/docs/agent-memory/conversation-memory#parameters-1 \"Direct link to Parameters\")\n\n*   **file\\_path (str)**: Path to the file where conversation history is stored.\n*   **page\\_size (int)**: The number of messages to display per page in search results.\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0caf672d605077-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "89c6813a-43eb-4319-aec7-73b288784cdb",
+                "children": [
+                    "60257a23-ed8f-4733-9319-67ba6181ee6a"
+                ]
+            },
+            "60257a23-ed8f-4733-9319-67ba6181ee6a": {
+                "id": "60257a23-ed8f-4733-9319-67ba6181ee6a",
+                "message": {
+                    "id": "60257a23-ed8f-4733-9319-67ba6181ee6a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728627011.49459,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "fef035fd-84c1-4943-8054-df30510ad311",
+                        "request_id": "8d0caf672d605077-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fef035fd-84c1-4943-8054-df30510ad311",
+                "children": [
+                    "d2a55a2a-850f-44b2-8a39-0a1022d3454e"
+                ]
+            },
+            "d2a55a2a-850f-44b2-8a39-0a1022d3454e": {
+                "id": "d2a55a2a-850f-44b2-8a39-0a1022d3454e",
+                "message": {
+                    "id": "d2a55a2a-850f-44b2-8a39-0a1022d3454e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728627011.494808,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nConversation Memory in BondAI\n\n## Summary\nConversation Memory in BondAI is designed to enhance user interactions by maintaining a continuous dialogue history. It allows agents to access past messages, ensuring relevant and personalized responses. This feature is particularly valuable in scenarios where context extends beyond the typical limits of language model (LLM) processing. The architecture includes classes for managing conversation memory, offering both in-memory and persistent storage options.\n\n## Evaluation\nThe implementation of the ConversationMemoryDataSource class and its derivatives provides a robust framework for memory management within AI agents. The key features such as dynamic interaction history, advanced search functionality, and message management capabilities cater well to the needs of complex conversational applications. The choice between in-memory and persistent data sources allows developers to tailor their solutions based on use-case requirements, whether for temporary testing or long-term user engagement.\n\n## Takeaways\n- BondAI's Conversation Memory enables agents to recall and reference past interactions, fostering coherent dialogues.\n- The architecture supports both transient (in-memory) and persistent data storage, allowing flexibility in application design.\n- Enhanced search capabilities improve the usability of historical conversation data.\n- Effective memory management can significantly improve user experience by providing personalized interactions.\n- The underlying design draws inspiration from recent advancements in conversational memory research, reflecting a modern approach to AI dialogue systems.\n\n## Keywords\nBondAI, conversation memory, AI agents, memory management, user interaction, persistent storage, dynamic dialogue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "60257a23-ed8f-4733-9319-67ba6181ee6a",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0caf672d605077-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "60257a23-ed8f-4733-9319-67ba6181ee6a",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "d2a55a2a-850f-44b2-8a39-0a1022d3454e",
+        "plugin_ids": null,
+        "conversation_id": "6708c13e-9648-8008-ae9f-0e845bb98a0d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/agent-memory/conversation-memory#parameters",
+            "https://arxiv.org/pdf/2310.08560.pdf",
+            "https://bondai.dev/docs/agent-memory/conversation-memory#parameters-1",
+            "https://bondai.dev/docs/agent-memory/conversation-memory#key-features",
+            "https://bondai.dev/docs/agent-memory/conversation-memory#usage-example",
+            "https://bondai.dev/docs/agent-memory/conversation-memory#usage-example-1",
+            "https://bondai.dev/docs/agent-memory/conversation-memory"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708c13e-9648-8008-ae9f-0e845bb98a0d"
+    },
+    {
+        "title": "BondAI Documentation Issue",
+        "create_time": 1728626910.494139,
+        "update_time": 1728626916.043916,
+        "mapping": {
+            "4d1d8fc3-f615-4b92-9404-cccbd32bb293": {
+                "id": "4d1d8fc3-f615-4b92-9404-cccbd32bb293",
+                "message": {
+                    "id": "4d1d8fc3-f615-4b92-9404-cccbd32bb293",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "5a72e2cb-2eab-4abf-9712-5fd0c6686c5a"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4d1d8fc3-f615-4b92-9404-cccbd32bb293"
+                ]
+            },
+            "5a72e2cb-2eab-4abf-9712-5fd0c6686c5a": {
+                "id": "5a72e2cb-2eab-4abf-9712-5fd0c6686c5a",
+                "message": {
+                    "id": "5a72e2cb-2eab-4abf-9712-5fd0c6686c5a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4d1d8fc3-f615-4b92-9404-cccbd32bb293",
+                "children": [
+                    "a7c71c55-981c-46c8-9c60-69c8a2af25ed"
+                ]
+            },
+            "a7c71c55-981c-46c8-9c60-69c8a2af25ed": {
+                "id": "a7c71c55-981c-46c8-9c60-69c8a2af25ed",
+                "message": {
+                    "id": "a7c71c55-981c-46c8-9c60-69c8a2af25ed",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626910.50377,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: BondAI\n\nURL Source: https://bondai.dev/docs/agent-memory/core-memory\n\nMarkdown Content:\nYour Docusaurus site did not load properly.\n\nA very common reason is a wrong site [baseUrl configuration](https://docusaurus.io/docs/docusaurus.config.js/#baseUrl).\n\nCurrent configured baseUrl = / (default value)\n\nWe suggest trying baseUrl = /docs/agent-memory/core-memory/\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0cad0d383313cf-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5a72e2cb-2eab-4abf-9712-5fd0c6686c5a",
+                "children": [
+                    "1ed02623-0be3-4519-9bb3-579b09117251"
+                ]
+            },
+            "1ed02623-0be3-4519-9bb3-579b09117251": {
+                "id": "1ed02623-0be3-4519-9bb3-579b09117251",
+                "message": {
+                    "id": "1ed02623-0be3-4519-9bb3-579b09117251",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626914.902515,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "a7c71c55-981c-46c8-9c60-69c8a2af25ed",
+                        "request_id": "8d0cad0d383313cf-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a7c71c55-981c-46c8-9c60-69c8a2af25ed",
+                "children": [
+                    "1e08881f-91bb-47c9-a18c-2991934da142"
+                ]
+            },
+            "1e08881f-91bb-47c9-a18c-2991934da142": {
+                "id": "1e08881f-91bb-47c9-a18c-2991934da142",
+                "message": {
+                    "id": "1e08881f-91bb-47c9-a18c-2991934da142",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626914.903899,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nBondAI Documentation Error\n\n## Summary\nThe BondAI documentation site encountered a loading issue, likely due to an incorrect `baseUrl` configuration in the Docusaurus setup. The current configuration is set to the default value of `/`, which is not appropriate for accessing the core memory section of the documentation. The recommended action is to adjust the `baseUrl` to `/docs/agent-memory/core-memory/` for proper access.\n\n## Evaluation\nThis issue highlights a common configuration error in Docusaurus implementations, which can hinder user experience and accessibility of documentation. Correcting the `baseUrl` is crucial for users to navigate effectively to the intended documentation sections. Ensuring proper configuration can enhance the reliability of technical documentation platforms.\n\n## Takeaways\n1. Configuration errors can prevent proper access to documentation.\n2. Adjusting the `baseUrl` is a common solution to navigation issues in Docusaurus.\n3. Proper documentation accessibility is essential for user experience in AI applications.\n4. Regular checks of documentation settings can prevent user frustration.\n5. Understanding Docusaurus configurations is beneficial for maintaining documentation sites.\n6. Clear communication of documentation changes is important for users.\n7. Technical documentation must be user-friendly and easily accessible.\n\n## Keywords\nBondAI, documentation error, Docusaurus, baseUrl configuration, user experience, technical documentation, AI applications"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "1ed02623-0be3-4519-9bb3-579b09117251",
+                        "request_id": "8d0cad0d383313cf-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1ed02623-0be3-4519-9bb3-579b09117251",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1e08881f-91bb-47c9-a18c-2991934da142",
+        "plugin_ids": null,
+        "conversation_id": "6708c0de-4c0c-8008-a610-a2841d5cd4bd",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/agent-memory/core-memory",
+            "https://docusaurus.io/docs/docusaurus.config.js/#baseUrl"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708c0de-4c0c-8008-a610-a2841d5cd4bd"
+    },
+    {
+        "title": "Multi-Agent Systems Overview",
+        "create_time": 1728626729.199337,
+        "update_time": 1728626738.148422,
+        "mapping": {
+            "214e4573-56c9-43c3-a1b2-f4a047a3d4f4": {
+                "id": "214e4573-56c9-43c3-a1b2-f4a047a3d4f4",
+                "message": {
+                    "id": "214e4573-56c9-43c3-a1b2-f4a047a3d4f4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "0a791cd9-a8a6-4a24-8346-d10776790b72"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "214e4573-56c9-43c3-a1b2-f4a047a3d4f4"
+                ]
+            },
+            "0a791cd9-a8a6-4a24-8346-d10776790b72": {
+                "id": "0a791cd9-a8a6-4a24-8346-d10776790b72",
+                "message": {
+                    "id": "0a791cd9-a8a6-4a24-8346-d10776790b72",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "214e4573-56c9-43c3-a1b2-f4a047a3d4f4",
+                "children": [
+                    "d5b47dcc-bd79-4459-b4e6-dc083f516a16"
+                ]
+            },
+            "d5b47dcc-bd79-4459-b4e6-dc083f516a16": {
+                "id": "d5b47dcc-bd79-4459-b4e6-dc083f516a16",
+                "message": {
+                    "id": "d5b47dcc-bd79-4459-b4e6-dc083f516a16",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626729.203729,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: Multi-Agent Systems | BondAI\n\nURL Source: https://bondai.dev/docs/multi-agent-systems/\n\nMarkdown Content:\nMulti-Agent Systems (MAS) in BondAI represent a sophisticated approach to developing interactive, collaborative AI applications. At the core of MAS in BondAI are three primary classes: [ConversationalAgent](https://bondai.dev/docs/agents/conversational-agent), [GroupConversation](https://bondai.dev/docs/multi-agent-systems/group-conversation), and [TeamConversationConfig](https://bondai.dev/docs/multi-agent-systems/team-conversation-config).\n\n**ConversationalAgent** acts as the fundamental building block of MAS, embodying individual agents with specific roles or expertise. These agents can engage in dialogues, process information, and perform tasks based on their programming and interactions.\n\n**GroupConversation** is the framework that orchestrates communication among multiple agents. It allows various ConversationalAgents to interact within a shared conversational space, enabling information exchange, collaborative problem-solving, and decision-making processes. This class manages the dynamics of the conversation, ensuring coherent interactions among all participating agents.\n\n**TeamConversationConfig** is crucial for structuring the conversation architecture within a MAS. It defines how agents are grouped and how they can communicate with each other. This configuration can set up hierarchical structures, dividing agents into teams or layers, and determining the flow of information between them. It plays a pivotal role in managing complex conversations where different agents contribute distinct insights or skills towards a common goal.\n\nTogether, these classes enable the development of complex MAS architectures in BondAI, where agents can work in unison or independently, mimicking real-world team dynamics and collaborative environments. This system opens up possibilities for applications requiring nuanced interactions and emergent intelligence.\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0ca8a098772925-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0a791cd9-a8a6-4a24-8346-d10776790b72",
+                "children": [
+                    "cf37dc3f-9371-4959-8b58-94ccc569b660"
+                ]
+            },
+            "cf37dc3f-9371-4959-8b58-94ccc569b660": {
+                "id": "cf37dc3f-9371-4959-8b58-94ccc569b660",
+                "message": {
+                    "id": "cf37dc3f-9371-4959-8b58-94ccc569b660",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626736.193778,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "d5b47dcc-bd79-4459-b4e6-dc083f516a16",
+                        "request_id": "8d0ca8a098772925-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d5b47dcc-bd79-4459-b4e6-dc083f516a16",
+                "children": [
+                    "ec3e5785-0cd9-4988-aa44-952d9447c5bd"
+                ]
+            },
+            "ec3e5785-0cd9-4988-aa44-952d9447c5bd": {
+                "id": "ec3e5785-0cd9-4988-aa44-952d9447c5bd",
+                "message": {
+                    "id": "ec3e5785-0cd9-4988-aa44-952d9447c5bd",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626736.193951,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nMulti-Agent Systems in BondAI\n\n## Summary\nMulti-Agent Systems (MAS) in BondAI offer an innovative framework for creating collaborative AI applications. This system comprises three key components: ConversationalAgent, GroupConversation, and TeamConversationConfig. The ConversationalAgent serves as the individual agent, equipped to engage in dialogues and execute tasks. The GroupConversation facilitates communication among multiple agents, fostering information exchange and collaborative problem-solving. Lastly, TeamConversationConfig structures the conversational architecture, defining how agents are organized and how they interact. Together, these components enable sophisticated interactions, mirroring real-world teamwork and enhancing the potential for emergent intelligence in AI applications.\n\n## Evaluation\nThe architecture of MAS in BondAI is designed to enhance the capabilities of AI by enabling multiple agents to collaborate effectively. This approach is particularly valuable for applications requiring complex interactions and nuanced decision-making. The clear delineation of roles and structured communication promotes efficiency and coherence in conversations, making MAS a promising solution for developing advanced AI systems that can adapt to dynamic environments.\n\n## Takeaways\n1. MAS in BondAI enhances collaborative AI applications through structured agent interactions.\n2. The ConversationalAgent serves as a versatile building block for individual AI capabilities.\n3. GroupConversation fosters efficient communication and problem-solving among multiple agents.\n4. TeamConversationConfig plays a critical role in managing the architecture and flow of information.\n5. The system supports complex interactions, mimicking real-world team dynamics.\n6. Applications can benefit from emergent intelligence through agent collaboration.\n7. The design is adaptable for various scenarios requiring collaborative decision-making.\n\n## Keywords\nMulti-Agent Systems, BondAI, ConversationalAgent, GroupConversation, TeamConversationConfig, collaborative AI, emergent intelligence"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "cf37dc3f-9371-4959-8b58-94ccc569b660",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0ca8a098772925-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "cf37dc3f-9371-4959-8b58-94ccc569b660",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ec3e5785-0cd9-4988-aa44-952d9447c5bd",
+        "plugin_ids": null,
+        "conversation_id": "6708c029-1910-8008-9d45-516648cba0e7",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/multi-agent-systems/team-conversation-config",
+            "https://bondai.dev/docs/multi-agent-systems/",
+            "https://bondai.dev/docs/multi-agent-systems/group-conversation",
+            "https://bondai.dev/docs/agents/conversational-agent"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708c029-1910-8008-9d45-516648cba0e7"
+    },
+    {
+        "title": "Conversational Agents Overview",
+        "create_time": 1728626677.677455,
+        "update_time": 1728626682.126416,
+        "mapping": {
+            "50f013ab-88e0-4f17-8248-6bcb3a959106": {
+                "id": "50f013ab-88e0-4f17-8248-6bcb3a959106",
+                "message": {
+                    "id": "50f013ab-88e0-4f17-8248-6bcb3a959106",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "2655e178-ae67-4155-897d-ad26095c8857"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "50f013ab-88e0-4f17-8248-6bcb3a959106"
+                ]
+            },
+            "2655e178-ae67-4155-897d-ad26095c8857": {
+                "id": "2655e178-ae67-4155-897d-ad26095c8857",
+                "message": {
+                    "id": "2655e178-ae67-4155-897d-ad26095c8857",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "50f013ab-88e0-4f17-8248-6bcb3a959106",
+                "children": [
+                    "690a3751-b5b4-4e70-930c-9b3693fd9ef2"
+                ]
+            },
+            "690a3751-b5b4-4e70-930c-9b3693fd9ef2": {
+                "id": "690a3751-b5b4-4e70-930c-9b3693fd9ef2",
+                "message": {
+                    "id": "690a3751-b5b4-4e70-930c-9b3693fd9ef2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626677.685215,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: Conversational Agents | BondAI\n\nURL Source: https://bondai.dev/docs/agents/conversational-agent\n\nMarkdown Content:\nConversational Agents | BondAI\n===============   \n\n[Skip to main content](https://bondai.dev/docs/agents/conversational-agent#__docusaurus_skipToContent_fallback)\n\n[![Image 1: BondAI Logo](https://bondai.dev/img/bondai-logo.png) **BondAI**](https://bondai.dev/)[Meet BondAI](https://bondai.dev/docs/intro)\n\n[GitHub](https://github.com/krohling/bondai)\n\n*   [Meet BondAI](https://bondai.dev/docs/intro)\n*   [Getting Started](https://bondai.dev/docs/getting-started)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n    \n    *   [ReAct Agents](https://bondai.dev/docs/agents/react-agent)\n    *   [Conversational Agents](https://bondai.dev/docs/agents/conversational-agent)\n*   [Multi-Agent Systems](https://bondai.dev/docs/multi-agent-systems/)\n    \n*   [Memory Management](https://bondai.dev/docs/agent-memory/)\n    \n*   [Tools](https://bondai.dev/docs/category/tools)\n    \n*   [API Specification](https://bondai.dev/docs/category/api-specification)\n    \n*   [Examples](https://bondai.dev/docs/category/examples)\n    \n*   [Command Line Interface](https://bondai.dev/docs/cli)\n*   [Using Docker](https://bondai.dev/docs/docker)\n*   [Azure OpenAI Services](https://bondai.dev/docs/azure)\n\n*   [](https://bondai.dev/)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n*   Conversational Agents\n\nOn this page\n\nConversational Agents\n=====================\n\nConversationalAgent\n===================\n\n**bondai.agents.ConversationalAgent**\n\nThe ConversationalAgent in BondAI is inspired by the AutoGen framework as described in the paper [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework](https://arxiv.org/abs/2308.08155). The ConversationalAgent class in BondAI supports single agent interactions with an end user as well as the development of complex Multi-Agent Systems (MAS). MAS are a novel approach to developing LLM applications by employing multiple agents that communicate with each other to solve tasks. These agents are highly customizable, can engage in conversations, and allow for seamless human participation. This multi-agent system, unlike traditional models that rely on a single LLM agent, enables a more diverse and efficient approach to task resolution. It utilizes the strengths of LLMs while addressing their limitations through collaborative agent interactions and human input. This approach is particularly beneficial for a wide range of applications, including coding, mathematics, and online decision-making, by leveraging the power of multiple agents for complex problem-solving and improved reasoning capabilities\n\n```\nclass ConversationalAgent(Agent, ConversationMember):    def __init__(        self,        llm: LLM | None = None,        ...        enable_conversation_tools: bool = True,        enable_conversational_content_responses: bool = True,        enable_exit_conversation: bool = True,        quiet: bool = True,    ):\n```\n\nUsage Example[\u200b](https://bondai.dev/docs/agents/conversational-agent#usage-example \"Direct link to Usage Example\")\n------------------------------------------------------------------------------------------------------------------\n\n```\nfrom bondai.agents import ConversationalAgentfrom bondai.models.openai import OpenAILLM, OpenAIModelNames# Initialize the conversational agentconv_agent = ConversationalAgent(llm=OpenAILLM(OpenAIModelNames.GPT4_0613))# Configure and run the conversational agentresponse = conv_agent.send_message(\"Hello, how can I assist you today?\")\n```\n\nKey Features[\u200b](https://bondai.dev/docs/agents/conversational-agent#key-features \"Direct link to Key Features\")\n---------------------------------------------------------------------------------------------------------------\n\n*   Supports response streaming\n*   Specializes in conversational interactions.\n*   Supports asynchronous messaging.\n*   Extends Agent's capabilities with conversation-specific tools.\n*   Customizable persona and instructions for interactions (embedded in system prompt).\n*   Event-driven architecture with additional conversation-specific events.\n\nParameters[\u200b](https://bondai.dev/docs/agents/conversational-agent#parameters \"Direct link to Parameters\")\n---------------------------------------------------------------------------------------------------------\n\n*   Inherits all parameters from [Agent](https://bondai.dev/docs/agents/react-agent).\n*   **enable\\_conversation\\_tools**: Flag to enable conversation-specific tools.\n*   **enable\\_conversational\\_content\\_responses**: Flag to enable responses based on conversational content.\n*   **enable\\_exit\\_conversation**: Flag to enable the functionality to exit a conversation.\n*   **quiet**: Controls verbosity, inherited from Agent.\n\nMethods[\u200b](https://bondai.dev/docs/agents/conversational-agent#methods \"Direct link to Methods\")\n------------------------------------------------------------------------------------------------\n\n*   Inherits all methods from [Agent](https://bondai.dev/docs/agents/react-agent).\n*   **send\\_message\\_async(message: str | ConversationMessage, sender\\_name: str = 'user', group\\_members: List\\[ConversationMember\\] | None = None, group\\_messages: List\\[AgentMessage\\] | None = None, max\\_attempts: int = 3, require\\_response: bool = True)**: Sends a message asynchronously. Allows specification of the message, sender name, group members, group messages, maximum send attempts, and whether a response is required.\n*   **send\\_message(message: str | ConversationMessage, sender\\_name: str = 'user', group\\_members: List\\[ConversationMember\\] | None = None, group\\_messages: List\\[AgentMessage\\] | None = None, max\\_attempts: int = 3, require\\_response: bool = True)**: Sends a message synchronously and processes the response. Accepts the same parameters as send\\_message\\_async.\n\nConversational Events[\u200b](https://bondai.dev/docs/agents/conversational-agent#conversational-events \"Direct link to Conversational Events\")\n------------------------------------------------------------------------------------------------------------------------------------------\n\nThe ConversationalAgent class in BondAI surfaces several key events relevant to conversation handling. These events provide hooks for custom behaviors or additional processing during different stages of a conversation. Here's a list of these events:\n\n*   **message\\_received**: Triggered when a message is received by the agent. This event can be used to execute actions upon the receipt of a new message.\n*   **message\\_completed**: Occurs when the agent successfully processes and completes a message. It is useful for post-processing or logging after a message exchange.\n*   **message\\_error**: Fired when there is an error in processing a message. This event allows for handling exceptions or errors that occur during message processing.\n*   **conversation\\_exited**: Triggered when the agent exits a conversation. This can be used to clean up or reset the agent's state at the end of a conversation.\n\nThese events enhance the ConversationalAgent's capabilities, allowing for a more dynamic and responsive conversational flow, and providing opportunities for custom handling and integration in conversational applications.\n\n[Previous ReAct Agents](https://bondai.dev/docs/agents/react-agent)[Next Multi-Agent Systems](https://bondai.dev/docs/multi-agent-systems/)\n\n*   [Usage Example](https://bondai.dev/docs/agents/conversational-agent#usage-example)\n*   [Key Features](https://bondai.dev/docs/agents/conversational-agent#key-features)\n*   [Parameters](https://bondai.dev/docs/agents/conversational-agent#parameters)\n*   [Methods](https://bondai.dev/docs/agents/conversational-agent#methods)\n*   [Conversational Events](https://bondai.dev/docs/agents/conversational-agent#conversational-events)\n\nDocs\n\n*   [Tutorial](https://bondai.dev/docs/intro)\n\nCommunity\n\n*   [Discord](https://discordapp.com/invite/docusaurus)\n\nMore\n\n*   [Github](https://github.com/krohling/bondai)\n*   [DockerHub](https://hub.docker.com/r/krohling/bondai)\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0ca75e0c0cacac-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2655e178-ae67-4155-897d-ad26095c8857",
+                "children": [
+                    "623335a0-fef6-471a-855e-763992074ff1"
+                ]
+            },
+            "623335a0-fef6-471a-855e-763992074ff1": {
+                "id": "623335a0-fef6-471a-855e-763992074ff1",
+                "message": {
+                    "id": "623335a0-fef6-471a-855e-763992074ff1",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626681.113605,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "690a3751-b5b4-4e70-930c-9b3693fd9ef2",
+                        "request_id": "8d0ca75e0c0cacac-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "690a3751-b5b4-4e70-930c-9b3693fd9ef2",
+                "children": [
+                    "16743628-23cd-4423-9a79-a6e38bde967a"
+                ]
+            },
+            "16743628-23cd-4423-9a79-a6e38bde967a": {
+                "id": "16743628-23cd-4423-9a79-a6e38bde967a",
+                "message": {
+                    "id": "16743628-23cd-4423-9a79-a6e38bde967a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626681.113952,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nConversational Agents in BondAI\n\n## Summary\nThe Conversational Agent class in BondAI is designed to facilitate both single agent-user interactions and the development of complex Multi-Agent Systems (MAS). Inspired by the AutoGen framework, it allows agents to communicate effectively to tackle various tasks, enhancing capabilities in areas like coding, mathematics, and decision-making. The agent features customizable personas, asynchronous messaging, and specialized tools for conversation, aiming to optimize the performance of LLM applications.\n\n## Evaluation\nBondAI's Conversational Agent represents a significant advancement in the application of LLM technology. By promoting collaborative interactions between multiple agents, it addresses the limitations of single-agent systems. The integration of conversational events and asynchronous messaging enhances user experience and enables more dynamic conversational flows. Furthermore, its customizable nature allows for tailored interactions, making it suitable for diverse applications across industries.\n\n## Takeaways\n- BondAI's Conversational Agent enhances LLM applications through multi-agent communication.\n- It supports asynchronous messaging and allows for real-time interactions.\n- Customizable personas can be defined to suit various conversational contexts.\n- The agent features a robust event-driven architecture for improved responsiveness.\n- Its ability to handle errors and manage conversation exits adds to its utility.\n- The approach can significantly improve problem-solving and reasoning capabilities.\n- This framework opens avenues for more complex and interactive AI-driven applications.\n\n## Keywords\nConversational Agents, Multi-Agent Systems, LLM Applications, Asynchronous Messaging, Customizable Personas, Event-Driven Architecture, Error Handling"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "623335a0-fef6-471a-855e-763992074ff1",
+                        "request_id": "8d0ca75e0c0cacac-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "623335a0-fef6-471a-855e-763992074ff1",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "16743628-23cd-4423-9a79-a6e38bde967a",
+        "plugin_ids": null,
+        "conversation_id": "6708bff5-7ed8-8008-954f-15450d7a0e9c",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/cli",
+            "https://bondai.dev/docs/agents/conversational-agent#usage-example",
+            "https://bondai.dev/docs/agent-memory/",
+            "https://bondai.dev/docs/intro",
+            "https://bondai.dev/docs/category/api-specification",
+            "https://bondai.dev/docs/category/tools",
+            "https://bondai.dev/docs/agents/conversational-agent#conversational-events",
+            "https://discordapp.com/invite/docusaurus",
+            "https://bondai.dev/docs/agents/conversational-agent#key-features",
+            "https://bondai.dev/docs/category/examples",
+            "https://hub.docker.com/r/krohling/bondai",
+            "https://bondai.dev/docs/agents/conversational-agent#__docusaurus_skipToContent_fallback",
+            "https://bondai.dev/docs/agents/conversational-agent#parameters",
+            "https://bondai.dev/docs/multi-agent-systems/",
+            "https://bondai.dev/docs/agents/",
+            "https://bondai.dev/docs/docker",
+            "https://github.com/krohling/bondai",
+            "https://bondai.dev/docs/azure",
+            "https://bondai.dev/docs/agents/react-agent",
+            "https://bondai.dev/img/bondai-logo.png",
+            "https://bondai.dev/docs/agents/conversational-agent",
+            "https://bondai.dev/docs/agents/conversational-agent#methods",
+            "https://bondai.dev/docs/getting-started",
+            "https://arxiv.org/abs/2308.08155",
+            "https://bondai.dev/"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708bff5-7ed8-8008-954f-15450d7a0e9c"
+    },
+    {
+        "title": "Conversational Agents Overview",
+        "create_time": 1728626674.450785,
+        "update_time": 1728626680.12957,
+        "mapping": {
+            "1d9b58bd-0629-439c-9a3c-dc59a22e6f54": {
+                "id": "1d9b58bd-0629-439c-9a3c-dc59a22e6f54",
+                "message": {
+                    "id": "1d9b58bd-0629-439c-9a3c-dc59a22e6f54",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "429a9d53-7d50-4a87-88e1-cb807d696a45"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "1d9b58bd-0629-439c-9a3c-dc59a22e6f54"
+                ]
+            },
+            "429a9d53-7d50-4a87-88e1-cb807d696a45": {
+                "id": "429a9d53-7d50-4a87-88e1-cb807d696a45",
+                "message": {
+                    "id": "429a9d53-7d50-4a87-88e1-cb807d696a45",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1d9b58bd-0629-439c-9a3c-dc59a22e6f54",
+                "children": [
+                    "4222fc56-de8d-4d95-ae88-8b256f5cb838"
+                ]
+            },
+            "4222fc56-de8d-4d95-ae88-8b256f5cb838": {
+                "id": "4222fc56-de8d-4d95-ae88-8b256f5cb838",
+                "message": {
+                    "id": "4222fc56-de8d-4d95-ae88-8b256f5cb838",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626674.46407,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: Conversational Agents | BondAI\n\nURL Source: https://bondai.dev/docs/agents/conversational-agent\n\nMarkdown Content:\nConversational Agents | BondAI\n===============   \n\n[Skip to main content](https://bondai.dev/docs/agents/conversational-agent#__docusaurus_skipToContent_fallback)\n\n[![Image 1: BondAI Logo](https://bondai.dev/img/bondai-logo.png) **BondAI**](https://bondai.dev/)[Meet BondAI](https://bondai.dev/docs/intro)\n\n[GitHub](https://github.com/krohling/bondai)\n\n*   [Meet BondAI](https://bondai.dev/docs/intro)\n*   [Getting Started](https://bondai.dev/docs/getting-started)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n    \n    *   [ReAct Agents](https://bondai.dev/docs/agents/react-agent)\n    *   [Conversational Agents](https://bondai.dev/docs/agents/conversational-agent)\n*   [Multi-Agent Systems](https://bondai.dev/docs/multi-agent-systems/)\n    \n*   [Memory Management](https://bondai.dev/docs/agent-memory/)\n    \n*   [Tools](https://bondai.dev/docs/category/tools)\n    \n*   [API Specification](https://bondai.dev/docs/category/api-specification)\n    \n*   [Examples](https://bondai.dev/docs/category/examples)\n    \n*   [Command Line Interface](https://bondai.dev/docs/cli)\n*   [Using Docker](https://bondai.dev/docs/docker)\n*   [Azure OpenAI Services](https://bondai.dev/docs/azure)\n\n*   [](https://bondai.dev/)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n*   Conversational Agents\n\nOn this page\n\nConversational Agents\n=====================\n\nConversationalAgent\n===================\n\n**bondai.agents.ConversationalAgent**\n\nThe ConversationalAgent in BondAI is inspired by the AutoGen framework as described in the paper [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework](https://arxiv.org/abs/2308.08155). The ConversationalAgent class in BondAI supports single agent interactions with an end user as well as the development of complex Multi-Agent Systems (MAS). MAS are a novel approach to developing LLM applications by employing multiple agents that communicate with each other to solve tasks. These agents are highly customizable, can engage in conversations, and allow for seamless human participation. This multi-agent system, unlike traditional models that rely on a single LLM agent, enables a more diverse and efficient approach to task resolution. It utilizes the strengths of LLMs while addressing their limitations through collaborative agent interactions and human input. This approach is particularly beneficial for a wide range of applications, including coding, mathematics, and online decision-making, by leveraging the power of multiple agents for complex problem-solving and improved reasoning capabilities\n\n```\nclass ConversationalAgent(Agent, ConversationMember):    def __init__(        self,        llm: LLM | None = None,        ...        enable_conversation_tools: bool = True,        enable_conversational_content_responses: bool = True,        enable_exit_conversation: bool = True,        quiet: bool = True,    ):\n```\n\nUsage Example[\u200b](https://bondai.dev/docs/agents/conversational-agent#usage-example \"Direct link to Usage Example\")\n------------------------------------------------------------------------------------------------------------------\n\n```\nfrom bondai.agents import ConversationalAgentfrom bondai.models.openai import OpenAILLM, OpenAIModelNames# Initialize the conversational agentconv_agent = ConversationalAgent(llm=OpenAILLM(OpenAIModelNames.GPT4_0613))# Configure and run the conversational agentresponse = conv_agent.send_message(\"Hello, how can I assist you today?\")\n```\n\nKey Features[\u200b](https://bondai.dev/docs/agents/conversational-agent#key-features \"Direct link to Key Features\")\n---------------------------------------------------------------------------------------------------------------\n\n*   Supports response streaming\n*   Specializes in conversational interactions.\n*   Supports asynchronous messaging.\n*   Extends Agent's capabilities with conversation-specific tools.\n*   Customizable persona and instructions for interactions (embedded in system prompt).\n*   Event-driven architecture with additional conversation-specific events.\n\nParameters[\u200b](https://bondai.dev/docs/agents/conversational-agent#parameters \"Direct link to Parameters\")\n---------------------------------------------------------------------------------------------------------\n\n*   Inherits all parameters from [Agent](https://bondai.dev/docs/agents/react-agent).\n*   **enable\\_conversation\\_tools**: Flag to enable conversation-specific tools.\n*   **enable\\_conversational\\_content\\_responses**: Flag to enable responses based on conversational content.\n*   **enable\\_exit\\_conversation**: Flag to enable the functionality to exit a conversation.\n*   **quiet**: Controls verbosity, inherited from Agent.\n\nMethods[\u200b](https://bondai.dev/docs/agents/conversational-agent#methods \"Direct link to Methods\")\n------------------------------------------------------------------------------------------------\n\n*   Inherits all methods from [Agent](https://bondai.dev/docs/agents/react-agent).\n*   **send\\_message\\_async(message: str | ConversationMessage, sender\\_name: str = 'user', group\\_members: List\\[ConversationMember\\] | None = None, group\\_messages: List\\[AgentMessage\\] | None = None, max\\_attempts: int = 3, require\\_response: bool = True)**: Sends a message asynchronously. Allows specification of the message, sender name, group members, group messages, maximum send attempts, and whether a response is required.\n*   **send\\_message(message: str | ConversationMessage, sender\\_name: str = 'user', group\\_members: List\\[ConversationMember\\] | None = None, group\\_messages: List\\[AgentMessage\\] | None = None, max\\_attempts: int = 3, require\\_response: bool = True)**: Sends a message synchronously and processes the response. Accepts the same parameters as send\\_message\\_async.\n\nConversational Events[\u200b](https://bondai.dev/docs/agents/conversational-agent#conversational-events \"Direct link to Conversational Events\")\n------------------------------------------------------------------------------------------------------------------------------------------\n\nThe ConversationalAgent class in BondAI surfaces several key events relevant to conversation handling. These events provide hooks for custom behaviors or additional processing during different stages of a conversation. Here's a list of these events:\n\n*   **message\\_received**: Triggered when a message is received by the agent. This event can be used to execute actions upon the receipt of a new message.\n*   **message\\_completed**: Occurs when the agent successfully processes and completes a message. It is useful for post-processing or logging after a message exchange.\n*   **message\\_error**: Fired when there is an error in processing a message. This event allows for handling exceptions or errors that occur during message processing.\n*   **conversation\\_exited**: Triggered when the agent exits a conversation. This can be used to clean up or reset the agent's state at the end of a conversation.\n\nThese events enhance the ConversationalAgent's capabilities, allowing for a more dynamic and responsive conversational flow, and providing opportunities for custom handling and integration in conversational applications.\n\n[Previous ReAct Agents](https://bondai.dev/docs/agents/react-agent)[Next Multi-Agent Systems](https://bondai.dev/docs/multi-agent-systems/)\n\n*   [Usage Example](https://bondai.dev/docs/agents/conversational-agent#usage-example)\n*   [Key Features](https://bondai.dev/docs/agents/conversational-agent#key-features)\n*   [Parameters](https://bondai.dev/docs/agents/conversational-agent#parameters)\n*   [Methods](https://bondai.dev/docs/agents/conversational-agent#methods)\n*   [Conversational Events](https://bondai.dev/docs/agents/conversational-agent#conversational-events)\n\nDocs\n\n*   [Tutorial](https://bondai.dev/docs/intro)\n\nCommunity\n\n*   [Discord](https://discordapp.com/invite/docusaurus)\n\nMore\n\n*   [Github](https://github.com/krohling/bondai)\n*   [DockerHub](https://hub.docker.com/r/krohling/bondai)\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0ca74a3bebacac-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "429a9d53-7d50-4a87-88e1-cb807d696a45",
+                "children": [
+                    "d0707e4c-2f5e-42f9-a2f9-d8779da3fb0c"
+                ]
+            },
+            "d0707e4c-2f5e-42f9-a2f9-d8779da3fb0c": {
+                "id": "d0707e4c-2f5e-42f9-a2f9-d8779da3fb0c",
+                "message": {
+                    "id": "d0707e4c-2f5e-42f9-a2f9-d8779da3fb0c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626679.043919,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "4222fc56-de8d-4d95-ae88-8b256f5cb838",
+                        "request_id": "8d0ca74a3bebacac-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4222fc56-de8d-4d95-ae88-8b256f5cb838",
+                "children": [
+                    "d577c3a5-0a4a-4c68-b352-5b14f970b899"
+                ]
+            },
+            "d577c3a5-0a4a-4c68-b352-5b14f970b899": {
+                "id": "d577c3a5-0a4a-4c68-b352-5b14f970b899",
+                "message": {
+                    "id": "d577c3a5-0a4a-4c68-b352-5b14f970b899",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626679.045143,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nConversational Agents in BondAI\n\n## Summary\nThe Conversational Agent in BondAI is a versatile tool designed for interactive communications, drawing inspiration from the AutoGen framework. It allows for both single-agent and complex multi-agent system (MAS) interactions, facilitating diverse problem-solving capabilities. The agent supports features like asynchronous messaging and customizable personas, enhancing user engagement and enabling human participation in the conversation process. It aims to leverage the strengths of large language models (LLMs) while mitigating their limitations through collaborative interactions.\n\n## Evaluation\nThe Conversational Agent stands out due to its ability to handle asynchronous messaging and customizable interactions, making it suitable for various applications, including coding and decision-making. Its event-driven architecture allows for real-time responses and dynamic engagement, which can significantly enhance user experience. The integration of multiple agents further diversifies the problem-solving approach, enabling more complex and efficient solutions. However, its reliance on LLMs may still present challenges in certain contexts, where understanding nuances or specialized knowledge is required.\n\n## Takeaways\n- The Conversational Agent supports both individual and multi-agent interactions, enhancing collaboration.\n- Key features include asynchronous messaging, response streaming, and customizable personas.\n- The event-driven architecture allows for enhanced conversation handling, including error management and state resetting.\n- Applications range from coding support to complex decision-making processes, indicating its versatility.\n- The approach aims to improve reasoning capabilities and task resolution through collaborative agent interactions.\n\n## Keywords\nConversational Agents, BondAI, Multi-Agent Systems, Asynchronous Messaging, Customizable Personas, AutoGen Framework, Problem-Solving"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "d0707e4c-2f5e-42f9-a2f9-d8779da3fb0c",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0ca74a3bebacac-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d0707e4c-2f5e-42f9-a2f9-d8779da3fb0c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "d577c3a5-0a4a-4c68-b352-5b14f970b899",
+        "plugin_ids": null,
+        "conversation_id": "6708bff2-4748-8008-a338-c48e3398e86c",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/cli",
+            "https://bondai.dev/docs/agents/conversational-agent#usage-example",
+            "https://bondai.dev/docs/agent-memory/",
+            "https://bondai.dev/docs/intro",
+            "https://bondai.dev/docs/category/api-specification",
+            "https://bondai.dev/docs/category/tools",
+            "https://bondai.dev/docs/agents/conversational-agent#conversational-events",
+            "https://discordapp.com/invite/docusaurus",
+            "https://bondai.dev/docs/agents/conversational-agent#key-features",
+            "https://bondai.dev/docs/category/examples",
+            "https://hub.docker.com/r/krohling/bondai",
+            "https://bondai.dev/docs/agents/conversational-agent#__docusaurus_skipToContent_fallback",
+            "https://bondai.dev/docs/agents/conversational-agent#parameters",
+            "https://bondai.dev/docs/multi-agent-systems/",
+            "https://bondai.dev/docs/agents/",
+            "https://bondai.dev/docs/docker",
+            "https://github.com/krohling/bondai",
+            "https://bondai.dev/docs/azure",
+            "https://bondai.dev/docs/agents/react-agent",
+            "https://bondai.dev/img/bondai-logo.png",
+            "https://bondai.dev/docs/agents/conversational-agent",
+            "https://bondai.dev/docs/agents/conversational-agent#methods",
+            "https://bondai.dev/docs/getting-started",
+            "https://arxiv.org/abs/2308.08155",
+            "https://bondai.dev/"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708bff2-4748-8008-a338-c48e3398e86c"
+    },
+    {
+        "title": "Conversational Agents Overview",
+        "create_time": 1728626656.725103,
+        "update_time": 1728626662.066479,
+        "mapping": {
+            "2cfd5ab7-083a-442c-a9bb-ff6c2e0ba927": {
+                "id": "2cfd5ab7-083a-442c-a9bb-ff6c2e0ba927",
+                "message": {
+                    "id": "2cfd5ab7-083a-442c-a9bb-ff6c2e0ba927",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "c0cafc52-30d1-43dd-9ac9-5742e185a749"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "2cfd5ab7-083a-442c-a9bb-ff6c2e0ba927"
+                ]
+            },
+            "c0cafc52-30d1-43dd-9ac9-5742e185a749": {
+                "id": "c0cafc52-30d1-43dd-9ac9-5742e185a749",
+                "message": {
+                    "id": "c0cafc52-30d1-43dd-9ac9-5742e185a749",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2cfd5ab7-083a-442c-a9bb-ff6c2e0ba927",
+                "children": [
+                    "17641373-7d29-4338-bd19-db527ed34dc3"
+                ]
+            },
+            "17641373-7d29-4338-bd19-db527ed34dc3": {
+                "id": "17641373-7d29-4338-bd19-db527ed34dc3",
+                "message": {
+                    "id": "17641373-7d29-4338-bd19-db527ed34dc3",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626656.728741,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: Conversational Agents | BondAI\n\nURL Source: https://bondai.dev/docs/agents/conversational-agent\n\nMarkdown Content:\nConversational Agents | BondAI\n===============   \n\n[Skip to main content](https://bondai.dev/docs/agents/conversational-agent#__docusaurus_skipToContent_fallback)\n\n[![Image 1: BondAI Logo](https://bondai.dev/img/bondai-logo.png) **BondAI**](https://bondai.dev/)[Meet BondAI](https://bondai.dev/docs/intro)\n\n[GitHub](https://github.com/krohling/bondai)\n\n*   [Meet BondAI](https://bondai.dev/docs/intro)\n*   [Getting Started](https://bondai.dev/docs/getting-started)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n    \n    *   [ReAct Agents](https://bondai.dev/docs/agents/react-agent)\n    *   [Conversational Agents](https://bondai.dev/docs/agents/conversational-agent)\n*   [Multi-Agent Systems](https://bondai.dev/docs/multi-agent-systems/)\n    \n*   [Memory Management](https://bondai.dev/docs/agent-memory/)\n    \n*   [Tools](https://bondai.dev/docs/category/tools)\n    \n*   [API Specification](https://bondai.dev/docs/category/api-specification)\n    \n*   [Examples](https://bondai.dev/docs/category/examples)\n    \n*   [Command Line Interface](https://bondai.dev/docs/cli)\n*   [Using Docker](https://bondai.dev/docs/docker)\n*   [Azure OpenAI Services](https://bondai.dev/docs/azure)\n\n*   [](https://bondai.dev/)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n*   Conversational Agents\n\nOn this page\n\nConversational Agents\n=====================\n\nConversationalAgent\n===================\n\n**bondai.agents.ConversationalAgent**\n\nThe ConversationalAgent in BondAI is inspired by the AutoGen framework as described in the paper [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework](https://arxiv.org/abs/2308.08155). The ConversationalAgent class in BondAI supports single agent interactions with an end user as well as the development of complex Multi-Agent Systems (MAS). MAS are a novel approach to developing LLM applications by employing multiple agents that communicate with each other to solve tasks. These agents are highly customizable, can engage in conversations, and allow for seamless human participation. This multi-agent system, unlike traditional models that rely on a single LLM agent, enables a more diverse and efficient approach to task resolution. It utilizes the strengths of LLMs while addressing their limitations through collaborative agent interactions and human input. This approach is particularly beneficial for a wide range of applications, including coding, mathematics, and online decision-making, by leveraging the power of multiple agents for complex problem-solving and improved reasoning capabilities\n\n```\nclass ConversationalAgent(Agent, ConversationMember):    def __init__(        self,        llm: LLM | None = None,        ...        enable_conversation_tools: bool = True,        enable_conversational_content_responses: bool = True,        enable_exit_conversation: bool = True,        quiet: bool = True,    ):\n```\n\nUsage Example[\u200b](https://bondai.dev/docs/agents/conversational-agent#usage-example \"Direct link to Usage Example\")\n------------------------------------------------------------------------------------------------------------------\n\n```\nfrom bondai.agents import ConversationalAgentfrom bondai.models.openai import OpenAILLM, OpenAIModelNames# Initialize the conversational agentconv_agent = ConversationalAgent(llm=OpenAILLM(OpenAIModelNames.GPT4_0613))# Configure and run the conversational agentresponse = conv_agent.send_message(\"Hello, how can I assist you today?\")\n```\n\nKey Features[\u200b](https://bondai.dev/docs/agents/conversational-agent#key-features \"Direct link to Key Features\")\n---------------------------------------------------------------------------------------------------------------\n\n*   Supports response streaming\n*   Specializes in conversational interactions.\n*   Supports asynchronous messaging.\n*   Extends Agent's capabilities with conversation-specific tools.\n*   Customizable persona and instructions for interactions (embedded in system prompt).\n*   Event-driven architecture with additional conversation-specific events.\n\nParameters[\u200b](https://bondai.dev/docs/agents/conversational-agent#parameters \"Direct link to Parameters\")\n---------------------------------------------------------------------------------------------------------\n\n*   Inherits all parameters from [Agent](https://bondai.dev/docs/agents/react-agent).\n*   **enable\\_conversation\\_tools**: Flag to enable conversation-specific tools.\n*   **enable\\_conversational\\_content\\_responses**: Flag to enable responses based on conversational content.\n*   **enable\\_exit\\_conversation**: Flag to enable the functionality to exit a conversation.\n*   **quiet**: Controls verbosity, inherited from Agent.\n\nMethods[\u200b](https://bondai.dev/docs/agents/conversational-agent#methods \"Direct link to Methods\")\n------------------------------------------------------------------------------------------------\n\n*   Inherits all methods from [Agent](https://bondai.dev/docs/agents/react-agent).\n*   **send\\_message\\_async(message: str | ConversationMessage, sender\\_name: str = 'user', group\\_members: List\\[ConversationMember\\] | None = None, group\\_messages: List\\[AgentMessage\\] | None = None, max\\_attempts: int = 3, require\\_response: bool = True)**: Sends a message asynchronously. Allows specification of the message, sender name, group members, group messages, maximum send attempts, and whether a response is required.\n*   **send\\_message(message: str | ConversationMessage, sender\\_name: str = 'user', group\\_members: List\\[ConversationMember\\] | None = None, group\\_messages: List\\[AgentMessage\\] | None = None, max\\_attempts: int = 3, require\\_response: bool = True)**: Sends a message synchronously and processes the response. Accepts the same parameters as send\\_message\\_async.\n\nConversational Events[\u200b](https://bondai.dev/docs/agents/conversational-agent#conversational-events \"Direct link to Conversational Events\")\n------------------------------------------------------------------------------------------------------------------------------------------\n\nThe ConversationalAgent class in BondAI surfaces several key events relevant to conversation handling. These events provide hooks for custom behaviors or additional processing during different stages of a conversation. Here's a list of these events:\n\n*   **message\\_received**: Triggered when a message is received by the agent. This event can be used to execute actions upon the receipt of a new message.\n*   **message\\_completed**: Occurs when the agent successfully processes and completes a message. It is useful for post-processing or logging after a message exchange.\n*   **message\\_error**: Fired when there is an error in processing a message. This event allows for handling exceptions or errors that occur during message processing.\n*   **conversation\\_exited**: Triggered when the agent exits a conversation. This can be used to clean up or reset the agent's state at the end of a conversation.\n\nThese events enhance the ConversationalAgent's capabilities, allowing for a more dynamic and responsive conversational flow, and providing opportunities for custom handling and integration in conversational applications.\n\n[Previous ReAct Agents](https://bondai.dev/docs/agents/react-agent)[Next Multi-Agent Systems](https://bondai.dev/docs/multi-agent-systems/)\n\n*   [Usage Example](https://bondai.dev/docs/agents/conversational-agent#usage-example)\n*   [Key Features](https://bondai.dev/docs/agents/conversational-agent#key-features)\n*   [Parameters](https://bondai.dev/docs/agents/conversational-agent#parameters)\n*   [Methods](https://bondai.dev/docs/agents/conversational-agent#methods)\n*   [Conversational Events](https://bondai.dev/docs/agents/conversational-agent#conversational-events)\n\nDocs\n\n*   [Tutorial](https://bondai.dev/docs/intro)\n\nCommunity\n\n*   [Discord](https://discordapp.com/invite/docusaurus)\n\nMore\n\n*   [Github](https://github.com/krohling/bondai)\n*   [DockerHub](https://hub.docker.com/r/krohling/bondai)\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0ca6db1be102ab-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c0cafc52-30d1-43dd-9ac9-5742e185a749",
+                "children": [
+                    "d430a71c-1d1b-4688-8c42-461782a5ef2e"
+                ]
+            },
+            "d430a71c-1d1b-4688-8c42-461782a5ef2e": {
+                "id": "d430a71c-1d1b-4688-8c42-461782a5ef2e",
+                "message": {
+                    "id": "d430a71c-1d1b-4688-8c42-461782a5ef2e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626660.176555,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "17641373-7d29-4338-bd19-db527ed34dc3",
+                        "request_id": "8d0ca6db1be102ab-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "17641373-7d29-4338-bd19-db527ed34dc3",
+                "children": [
+                    "a22f6aba-fd67-47f9-a1c3-783a5bfc8ff9"
+                ]
+            },
+            "a22f6aba-fd67-47f9-a1c3-783a5bfc8ff9": {
+                "id": "a22f6aba-fd67-47f9-a1c3-783a5bfc8ff9",
+                "message": {
+                    "id": "a22f6aba-fd67-47f9-a1c3-783a5bfc8ff9",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626660.17671,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nConversational Agents in BondAI\n\n## Summary\nThe ConversationalAgent in BondAI is designed for both single-agent interactions and the creation of complex Multi-Agent Systems (MAS), inspired by the AutoGen framework. This agent facilitates collaborative problem-solving by allowing multiple agents to communicate, enhancing capabilities in coding, mathematics, and decision-making tasks. It features customizable personas, supports asynchronous messaging, and integrates conversation-specific tools, providing a robust framework for developing advanced conversational applications.\n\n## Evaluation\nBondAI's ConversationalAgent represents a significant advancement in the use of conversational agents within AI. By enabling multi-agent interactions, it addresses the limitations of traditional single-agent systems, promoting improved reasoning and task resolution. The architecture is well-suited for diverse applications, making it a valuable asset for developers looking to leverage the full potential of LLMs. Additionally, the incorporation of event-driven architecture and customizable interaction tools enhances user engagement and operational efficiency.\n\n## Takeaways\n1. The ConversationalAgent supports both individual and multi-agent interactions.\n2. It leverages collaborative communication to solve complex tasks effectively.\n3. The agent's customization options allow for tailored user experiences.\n4. Asynchronous messaging capabilities enhance responsiveness in conversations.\n5. Event-driven architecture provides dynamic interaction possibilities.\n6. The system's design is particularly beneficial for coding, mathematics, and decision-making tasks.\n7. Overall, BondAI's approach fosters a more engaging and efficient AI conversational environment.\n\n## Keywords\nConversationalAgent, BondAI, Multi-Agent Systems, LLM applications, event-driven architecture, asynchronous messaging, customizable interactions"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "d430a71c-1d1b-4688-8c42-461782a5ef2e",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0ca6db1be102ab-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d430a71c-1d1b-4688-8c42-461782a5ef2e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "a22f6aba-fd67-47f9-a1c3-783a5bfc8ff9",
+        "plugin_ids": null,
+        "conversation_id": "6708bfe0-9474-8008-beb7-73c87466daad",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/cli",
+            "https://bondai.dev/docs/agents/conversational-agent#usage-example",
+            "https://bondai.dev/docs/agent-memory/",
+            "https://bondai.dev/docs/intro",
+            "https://bondai.dev/docs/category/api-specification",
+            "https://bondai.dev/docs/category/tools",
+            "https://bondai.dev/docs/agents/conversational-agent#conversational-events",
+            "https://discordapp.com/invite/docusaurus",
+            "https://bondai.dev/docs/agents/conversational-agent#key-features",
+            "https://bondai.dev/docs/category/examples",
+            "https://hub.docker.com/r/krohling/bondai",
+            "https://bondai.dev/docs/agents/conversational-agent#__docusaurus_skipToContent_fallback",
+            "https://bondai.dev/docs/agents/conversational-agent#parameters",
+            "https://bondai.dev/docs/multi-agent-systems/",
+            "https://bondai.dev/docs/agents/",
+            "https://bondai.dev/docs/docker",
+            "https://github.com/krohling/bondai",
+            "https://bondai.dev/docs/azure",
+            "https://bondai.dev/docs/agents/react-agent",
+            "https://bondai.dev/img/bondai-logo.png",
+            "https://bondai.dev/docs/agents/conversational-agent",
+            "https://bondai.dev/docs/agents/conversational-agent#methods",
+            "https://bondai.dev/docs/getting-started",
+            "https://arxiv.org/abs/2308.08155",
+            "https://bondai.dev/"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708bfe0-9474-8008-beb7-73c87466daad"
+    },
+    {
+        "title": "ReAct Agents Overview",
+        "create_time": 1728626579.761685,
+        "update_time": 1728626584.576522,
+        "mapping": {
+            "41a6c7ed-47c5-460e-8155-ee5a1cec9a78": {
+                "id": "41a6c7ed-47c5-460e-8155-ee5a1cec9a78",
+                "message": {
+                    "id": "41a6c7ed-47c5-460e-8155-ee5a1cec9a78",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "ccc06668-b2b6-496e-bc04-231a9a5fdf5e"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "41a6c7ed-47c5-460e-8155-ee5a1cec9a78"
+                ]
+            },
+            "ccc06668-b2b6-496e-bc04-231a9a5fdf5e": {
+                "id": "ccc06668-b2b6-496e-bc04-231a9a5fdf5e",
+                "message": {
+                    "id": "ccc06668-b2b6-496e-bc04-231a9a5fdf5e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "41a6c7ed-47c5-460e-8155-ee5a1cec9a78",
+                "children": [
+                    "bb00f827-0e74-46a0-89be-d3891ca5efb0"
+                ]
+            },
+            "bb00f827-0e74-46a0-89be-d3891ca5efb0": {
+                "id": "bb00f827-0e74-46a0-89be-d3891ca5efb0",
+                "message": {
+                    "id": "bb00f827-0e74-46a0-89be-d3891ca5efb0",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626579.772264,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: ReAct Agents | BondAI\n\nURL Source: https://bondai.dev/docs/agents/react-agent\n\nMarkdown Content:\nReAct Agents | BondAI\n===============   \n\n[Skip to main content](https://bondai.dev/docs/agents/react-agent#__docusaurus_skipToContent_fallback)\n\n[![Image 1: BondAI Logo](https://bondai.dev/img/bondai-logo.png) **BondAI**](https://bondai.dev/)[Meet BondAI](https://bondai.dev/docs/intro)\n\n[GitHub](https://github.com/krohling/bondai)\n\n*   [Meet BondAI](https://bondai.dev/docs/intro)\n*   [Getting Started](https://bondai.dev/docs/getting-started)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n    \n    *   [ReAct Agents](https://bondai.dev/docs/agents/react-agent)\n    *   [Conversational Agents](https://bondai.dev/docs/agents/conversational-agent)\n*   [Multi-Agent Systems](https://bondai.dev/docs/multi-agent-systems/)\n    \n*   [Memory Management](https://bondai.dev/docs/agent-memory/)\n    \n*   [Tools](https://bondai.dev/docs/category/tools)\n    \n*   [API Specification](https://bondai.dev/docs/category/api-specification)\n    \n*   [Examples](https://bondai.dev/docs/category/examples)\n    \n*   [Command Line Interface](https://bondai.dev/docs/cli)\n*   [Using Docker](https://bondai.dev/docs/docker)\n*   [Azure OpenAI Services](https://bondai.dev/docs/azure)\n\n*   [](https://bondai.dev/)\n*   [Agents in BondAI](https://bondai.dev/docs/agents/)\n*   ReAct Agents\n\nOn this page\n\nReAct Agents\n============\n\nReAct Agents in BondAI are based on research findings in the [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/pdf/2210.03629.pdf) paper. The ReAct architecture bridges reasoning and actions in large language models (LLMs) via the use of tools that are able to interact with the Agent's environment. This methodology enables LLMs to generate both reasoning traces and task-specific actions in an intertwined manner, enhancing the interaction between the two. Reasoning traces aid the model in inducing, tracking, and updating action plans and handling exceptions, while the action component allows the model to interface with external sources like knowledge bases for additional information. ReAct demonstrates improved performance in various tasks, notably overcoming issues in chain-of-thought reasoning and outperforming other methods in decision-making benchmarks.\n\nAgent\n=====\n\n**bondai.agents.Agent**\n\nReAct Agents are implemented using the Agent class in BondAI.\n\n```\nclass Agent:    def __init__(        self,        llm: LLM | None = None,        embedding_model: EmbeddingModel | None = None,        tools: List[Tool] | None = None,        quiet: bool = True,        allowed_events: List[str] | None = None,        messages: List[AgentMessage] | None = None,        system_prompt_sections: List[Callable[[], str]] | None = None,        system_prompt_builder: Callable[..., str] = None,        message_prompt_builder: Callable[..., str] = None,        memory_manager: MemoryManager | None = None,        max_context_length: int = None,        max_context_pressure_ratio: float = 0.8,        max_tool_retries: int = 3,        max_tool_response_tokens=2000,        enable_context_compression: bool = False,        enable_final_answer_tool: bool = True,    ):\n```\n\nUsage Example[\u200b](https://bondai.dev/docs/agents/react-agent#usage-example \"Direct link to Usage Example\")\n---------------------------------------------------------------------------------------------------------\n\n```\nfrom bondai.agents import Agentfrom bondai.models.openai import OpenAILLM, OpenAIModelNames# Initialize the agentagent = Agent(llm=OpenAILLM(OpenAIModelNames.GPT4_0613))# Add tools and configure the agentagent.add_tool(custom_tool)# Run the agent for a specific taskresult = agent.run(task=\"Answer customer queries\")\n```\n\nKey Features[\u200b](https://bondai.dev/docs/agents/react-agent#key-features \"Direct link to Key Features\")\n------------------------------------------------------------------------------------------------------\n\n*   Event-driven architecture.\n*   Integration with large language models (LLMs).\n*   Integrated embedding models (semantic search).\n*   Tool management and execution.\n*   Context and message handling.\n*   Memory management.\n*   Context compression capabilities.\n\nParameters[\u200b](https://bondai.dev/docs/agents/react-agent#parameters \"Direct link to Parameters\")\n------------------------------------------------------------------------------------------------\n\n*   **llm**: Instance of an LLM implementation (i.e. OpenAI GPT-N)\n*   **embedding\\_model**: Embedding model instance for handling embeddings.\n*   **tools**: List of Tool instances that the agent can use.\n*   **quiet**: Boolean flag for silent operation. Defaults to 'True'.\n*   **messages**: List of AgentMessage instances representing the agent's message memory.\n*   **system\\_prompt\\_sections**: List of callables that return sections of the system prompt. These are dynamically injected into the system prompt at runtime.\n*   **system\\_prompt\\_builder**: Callable for building the system prompt.\n*   **message\\_prompt\\_builder**: Callable for formatting messages.\n*   **memory\\_manager**: Instance of MemoryManager for memory management.\n*   **max\\_context\\_length**: Maximum allowed context length. This defaults to 95% of the LLM's maximum context size.\n*   **max\\_context\\_pressure\\_ratio**: Maximum context pressure allowed before context compression occurs. This defaults to 80% of the `max_content_length`.\n*   **max\\_tool\\_retries**: Maximum number of retries for tool execution.\n*   **max\\_tool\\_response\\_tokens**: Maximum number of tokens allowed for tool outputs. This defaults to 2000.\n*   **enable\\_context\\_compression**: Flag to enable/disable context compression.\n*   **enable\\_final\\_answer\\_tool**: Flag to include the FinalAnswerTool by default which allows the Agent to exit once it has completed it's task.\n\nMethods[\u200b](https://bondai.dev/docs/agents/react-agent#methods \"Direct link to Methods\")\n---------------------------------------------------------------------------------------\n\n*   **id**: Property returning the unique identifier of the agent. No parameters.\n*   **status**: Property indicating the current status of the agent. No parameters.\n*   **tools**: Property listing the tools available to the agent. No parameters.\n*   **clear\\_messages**: Clears the agent's message history. No parameters.\n*   **add\\_tool(tool: Tool)**: Adds a tool to the agent's toolset.\n*   **remove\\_tool(tool\\_name: str)**: Removes a tool from the agent's toolset based on the tool\\_name.\n*   **to\\_dict**: Converts the agent's state into a dictionary. No parameters.\n*   **save\\_state**: Saves the current state of the agent. Optional parameter file\\_path: str for specifying the file path to save the state.\n*   **load\\_state(state: Dict)**: Loads the agent's state from a state dictionary.\n*   **run(task: str, max\\_steps: int = None, max\\_budget: float = None)**: Executes the agent's primary functionality for a task with optional parameters max\\_steps and max\\_budget.\n*   **run\\_async(task: str, max\\_steps: int = None, max\\_budget: float = None)**: Starts the agent's execution in a separate thread for a task with optional parameters max\\_steps and max\\_budget.\n*   **stop(timeout=10)**: Gracefully stops the agent's execution with a timeout duration in seconds.\n\nAgent Events[\u200b](https://bondai.dev/docs/agents/react-agent#agent-events \"Direct link to Agent Events\")\n------------------------------------------------------------------------------------------------------\n\n*   **tool\\_selected**: Occurs when a tool within the agent's toolkit is selected for use. It allows for actions or logging upon tool activation.\n*   **tool\\_error**: Fired when an error occurs during the execution of a tool. This event facilitates error handling and debugging of tool-related issues.\n*   **tool\\_completed**: Triggered upon the successful completion of a tool's operation. Useful for post-processing steps or confirmation of task completion.\n*   **streaming\\_content\\_updated**: This is fired as new data chunks arrive from the LLM for a content response. This is very useful for streaming responses to an end user.\n*   **streaming\\_function\\_udpated**: This is fired as new data chunks are receied from the LLM for a function selection. This is allows for tool data logging without waiting for the LLM to finish it's response.\n\n[Previous Agents in BondAI](https://bondai.dev/docs/agents/)[Next Conversational Agents](https://bondai.dev/docs/agents/conversational-agent)\n\n*   [Usage Example](https://bondai.dev/docs/agents/react-agent#usage-example)\n*   [Key Features](https://bondai.dev/docs/agents/react-agent#key-features)\n*   [Parameters](https://bondai.dev/docs/agents/react-agent#parameters)\n*   [Methods](https://bondai.dev/docs/agents/react-agent#methods)\n*   [Agent Events](https://bondai.dev/docs/agents/react-agent#agent-events)\n\nDocs\n\n*   [Tutorial](https://bondai.dev/docs/intro)\n\nCommunity\n\n*   [Discord](https://discordapp.com/invite/docusaurus)\n\nMore\n\n*   [Github](https://github.com/krohling/bondai)\n*   [DockerHub](https://hub.docker.com/r/krohling/bondai)\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0ca4fa39bd2d61-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ccc06668-b2b6-496e-bc04-231a9a5fdf5e",
+                "children": [
+                    "ec05794f-f256-4504-9ba3-58fb7aa098ec"
+                ]
+            },
+            "ec05794f-f256-4504-9ba3-58fb7aa098ec": {
+                "id": "ec05794f-f256-4504-9ba3-58fb7aa098ec",
+                "message": {
+                    "id": "ec05794f-f256-4504-9ba3-58fb7aa098ec",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626583.076233,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "bb00f827-0e74-46a0-89be-d3891ca5efb0",
+                        "request_id": "8d0ca4fa39bd2d61-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bb00f827-0e74-46a0-89be-d3891ca5efb0",
+                "children": [
+                    "233ddd48-fe92-436c-b539-d19d2799dfd5"
+                ]
+            },
+            "233ddd48-fe92-436c-b539-d19d2799dfd5": {
+                "id": "233ddd48-fe92-436c-b539-d19d2799dfd5",
+                "message": {
+                    "id": "233ddd48-fe92-436c-b539-d19d2799dfd5",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728626583.076491,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nReAct Agents in BondAI\n\n## Summary\nReAct Agents in BondAI leverage the ReAct architecture, which combines reasoning and action in large language models (LLMs) to improve task performance. This model enables agents to generate reasoning traces alongside actions, enhancing their interaction with the environment and enabling more effective decision-making. Key features include event-driven architecture, tool management, and memory management, facilitating improved functionality in customer query resolution and other tasks.\n\n## Evaluation\nThe ReAct framework represents a significant advancement in the integration of reasoning and action within AI systems. Its design allows for seamless interaction with external tools and knowledge bases, enhancing the agent's ability to perform complex tasks. The emphasis on memory and context management further strengthens its capabilities, making it suitable for a range of applications in customer service and beyond. Overall, the ReAct Agents show promising results in overcoming challenges faced by traditional reasoning methods, particularly in chain-of-thought reasoning and decision-making benchmarks.\n\n## Takeaways\n- ReAct Agents effectively merge reasoning and action in LLMs, leading to improved performance.\n- The architecture facilitates interaction with external knowledge bases, enhancing task execution.\n- Key features such as memory management and event-driven architecture support complex workflows.\n- The agents can be easily customized and integrated into existing systems, making them versatile tools for various applications.\n\n## Keywords\nReAct Agents, BondAI, large language models, reasoning, action, event-driven architecture, memory management"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "ec05794f-f256-4504-9ba3-58fb7aa098ec",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0ca4fa39bd2d61-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ec05794f-f256-4504-9ba3-58fb7aa098ec",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "233ddd48-fe92-436c-b539-d19d2799dfd5",
+        "plugin_ids": null,
+        "conversation_id": "6708bf93-92c4-8008-a641-668f461041ca",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://bondai.dev/docs/cli",
+            "https://arxiv.org/pdf/2210.03629.pdf",
+            "https://bondai.dev/docs/agents/react-agent#usage-example",
+            "https://bondai.dev/docs/agent-memory/",
+            "https://bondai.dev/docs/intro",
+            "https://bondai.dev/docs/category/api-specification",
+            "https://bondai.dev/docs/category/tools",
+            "https://discordapp.com/invite/docusaurus",
+            "https://bondai.dev/docs/category/examples",
+            "https://bondai.dev/docs/agents/react-agent#parameters",
+            "https://hub.docker.com/r/krohling/bondai",
+            "https://bondai.dev/docs/agents/react-agent#agent-events",
+            "https://bondai.dev/docs/multi-agent-systems/",
+            "https://bondai.dev/docs/agents/",
+            "https://bondai.dev/docs/docker",
+            "https://github.com/krohling/bondai",
+            "https://bondai.dev/docs/agents/react-agent#__docusaurus_skipToContent_fallback",
+            "https://bondai.dev/docs/azure",
+            "https://bondai.dev/docs/agents/react-agent#methods",
+            "https://bondai.dev/docs/agents/react-agent",
+            "https://bondai.dev/docs/agents/react-agent#key-features",
+            "https://bondai.dev/img/bondai-logo.png",
+            "https://bondai.dev/docs/agents/conversational-agent",
+            "https://bondai.dev/docs/getting-started",
+            "https://bondai.dev/"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708bf93-92c4-8008-a641-668f461041ca"
+    },
+    {
+        "title": "Toolhouse AI Login Summary",
+        "create_time": 1728624359.454592,
+        "update_time": 1728624363.192345,
+        "mapping": {
+            "bc5a2885-e816-478e-a9c1-6612e79076bd": {
+                "id": "bc5a2885-e816-478e-a9c1-6612e79076bd",
+                "message": {
+                    "id": "bc5a2885-e816-478e-a9c1-6612e79076bd",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "children": [
+                    "669be17c-616d-4ab9-8d31-467f69b151a2"
+                ]
+            },
+            "74331fc5-8207-4a69-98cb-b58df6cd3429": {
+                "id": "74331fc5-8207-4a69-98cb-b58df6cd3429",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "bc5a2885-e816-478e-a9c1-6612e79076bd"
+                ]
+            },
+            "669be17c-616d-4ab9-8d31-467f69b151a2": {
+                "id": "669be17c-616d-4ab9-8d31-467f69b151a2",
+                "message": {
+                    "id": "669be17c-616d-4ab9-8d31-467f69b151a2",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bc5a2885-e816-478e-a9c1-6612e79076bd",
+                "children": [
+                    "5cc5e4bf-d433-482c-bd18-5b2a01a7a9be"
+                ]
+            },
+            "5cc5e4bf-d433-482c-bd18-5b2a01a7a9be": {
+                "id": "5cc5e4bf-d433-482c-bd18-5b2a01a7a9be",
+                "message": {
+                    "id": "5cc5e4bf-d433-482c-bd18-5b2a01a7a9be",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728624359.465987,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: Home\n\nURL Source: https://app.toolhouse.ai/\n\nMarkdown Content:\nLogin\n-----\n\nEnter your email below to login to your account\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0c6ec57feee258-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "669be17c-616d-4ab9-8d31-467f69b151a2",
+                "children": [
+                    "befa6419-460c-4790-be3c-77d6ff2ada1e"
+                ]
+            },
+            "befa6419-460c-4790-be3c-77d6ff2ada1e": {
+                "id": "befa6419-460c-4790-be3c-77d6ff2ada1e",
+                "message": {
+                    "id": "befa6419-460c-4790-be3c-77d6ff2ada1e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728624362.452376,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "5cc5e4bf-d433-482c-bd18-5b2a01a7a9be",
+                        "request_id": "8d0c6ec57feee258-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5cc5e4bf-d433-482c-bd18-5b2a01a7a9be",
+                "children": [
+                    "923b2d08-5112-46e9-9cf3-06b7fb186616"
+                ]
+            },
+            "923b2d08-5112-46e9-9cf3-06b7fb186616": {
+                "id": "923b2d08-5112-46e9-9cf3-06b7fb186616",
+                "message": {
+                    "id": "923b2d08-5112-46e9-9cf3-06b7fb186616",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728624362.452619,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nHome\n\n## Summary\nThe Home page of Toolhouse AI provides a straightforward interface for users to log in to their accounts. It includes a simple form that requires users to enter their email addresses to gain access.\n\n## Evaluation\nThe login interface is user-friendly and designed for efficiency, making it easy for users to access their accounts. However, the page lacks additional information or resources that could enhance user experience, such as links to support or a password recovery option.\n\n## Takeaways\n- The login process is streamlined and user-centric.\n- The absence of additional resources may limit user support.\n- A potential area for improvement includes adding features like password recovery and help links.\n- The design emphasizes simplicity, which can aid user navigation.\n- Future updates could enhance engagement and user retention.\n\n## Keywords\nlogin, user experience, interface design, account access, simplicity, user support, Toolhouse AI"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o-mini",
+                        "default_model_slug": "gpt-4o-mini",
+                        "parent_id": "befa6419-460c-4790-be3c-77d6ff2ada1e",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0c6ec57feee258-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "befa6419-460c-4790-be3c-77d6ff2ada1e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "923b2d08-5112-46e9-9cf3-06b7fb186616",
+        "plugin_ids": null,
+        "conversation_id": "6708b6e7-4eb4-8008-a440-d5f0711290b2",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://app.toolhouse.ai/"
+        ],
+        "default_model_slug": "gpt-4o-mini",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708b6e7-4eb4-8008-a440-d5f0711290b2"
+    },
+    {
+        "title": "Toolhouse AI Login Summary",
+        "create_time": 1728624355.836307,
+        "update_time": 1728624362.028058,
+        "mapping": {
+            "6b48b22c-be40-40ec-94b6-37d2498c0fa7": {
+                "id": "6b48b22c-be40-40ec-94b6-37d2498c0fa7",
+                "message": {
+                    "id": "6b48b22c-be40-40ec-94b6-37d2498c0fa7",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "63deae31-55cd-4400-9d2d-90bb61e45a95",
+                "children": [
+                    "f1f491ed-76ef-4035-ab69-db481ec081c5"
+                ]
+            },
+            "63deae31-55cd-4400-9d2d-90bb61e45a95": {
+                "id": "63deae31-55cd-4400-9d2d-90bb61e45a95",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "6b48b22c-be40-40ec-94b6-37d2498c0fa7"
+                ]
+            },
+            "f1f491ed-76ef-4035-ab69-db481ec081c5": {
+                "id": "f1f491ed-76ef-4035-ab69-db481ec081c5",
+                "message": {
+                    "id": "f1f491ed-76ef-4035-ab69-db481ec081c5",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 32-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6b48b22c-be40-40ec-94b6-37d2498c0fa7",
+                "children": [
+                    "c3e94658-2a58-4b52-840f-6b5bf4aff6f6"
+                ]
+            },
+            "c3e94658-2a58-4b52-840f-6b5bf4aff6f6": {
+                "id": "c3e94658-2a58-4b52-840f-6b5bf4aff6f6",
+                "message": {
+                    "id": "c3e94658-2a58-4b52-840f-6b5bf4aff6f6",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728624355.843348,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " <!-- Begin context block. -->\n\nTitle: Home\n\nURL Source: https://app.toolhouse.ai/\n\nMarkdown Content:\nLogin\n-----\n\nEnter your email below to login to your account\n\n\n<!-- End context block. -->\n\n<!-- begin_system_block -->\n\nPlease act as a researcher who curates content for companies in the AI space. Return a # title, ## summary, ## evaluation, ## takeaways, and ## keywords report in markdown but **NOT in a codeblock**. Your output is being piped directly into a research notebook so please refrain from including any other commentary besides the requested output and exact header formatting requests. Omit <!-- comments --> in your output.\n\nHere is the format:\n\"\"\"\n# Title\n{{title}}\n\n## Summary\n{{summary}}\n\n## Evaluation\n{{Evaluation}}\n\n## Takeaways\n{{takeaways}}\n\n## Keywords\n{{keyword1}}, {{keyword2}}, {{keyword3}}, {{keyword4}}, {{keyword5}}, {{keyword6}}, {{keyword7}}\n\"\"\"\n\n<!-- Aim to include 7 keywords each time. Add or remove placeholders as needed. -->\n\n<!-- end_system_block -->\n\n<!-- begin_assistant_block -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8d0c6eadfe07e258-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f1f491ed-76ef-4035-ab69-db481ec081c5",
+                "children": [
+                    "9b5cb1ba-3df8-48c8-900e-5b7f53558ad5"
+                ]
+            },
+            "9b5cb1ba-3df8-48c8-900e-5b7f53558ad5": {
+                "id": "9b5cb1ba-3df8-48c8-900e-5b7f53558ad5",
+                "message": {
+                    "id": "9b5cb1ba-3df8-48c8-900e-5b7f53558ad5",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728624361.150809,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "c3e94658-2a58-4b52-840f-6b5bf4aff6f6",
+                        "request_id": "8d0c6eadfe07e258-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c3e94658-2a58-4b52-840f-6b5bf4aff6f6",
+                "children": [
+                    "e8672da8-b90d-4ab3-a9c9-af0829459cc4"
+                ]
+            },
+            "e8672da8-b90d-4ab3-a9c9-af0829459cc4": {
+                "id": "e8672da8-b90d-4ab3-a9c9-af0829459cc4",
+                "message": {
+                    "id": "e8672da8-b90d-4ab3-a9c9-af0829459cc4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1728624361.151086,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# Title\nHome - Toolhouse AI Platform\n\n## Summary\nThe Toolhouse AI platform provides a user login interface where users can access their accounts by entering their email. This suggests a system focused on user authentication and access management, likely for a personalized or gated service related to AI tools or resources. The platform is designed to support user-specific actions or tools that require logging in to access specific features.\n\n## Evaluation\nThe simple and direct login interface implies a focus on security and personalized access, which is a critical feature for platforms dealing with AI tools, data, or private company resources. Without additional context, the user flow and overall platform utility remain unclear, but this starting point suggests the presence of robust authentication and potentially custom tools or dashboards for its users.\n\n## Takeaways\n- Emphasis on user authentication through email-based login\n- Likely supports personalized or gated AI services\n- Security focus through login prompts\n- More information is needed to evaluate specific platform features beyond login.\n\n## Keywords\nAI platform, user login, authentication, personalized tools, secure access, email-based login, gated services"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "content_references": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "9b5cb1ba-3df8-48c8-900e-5b7f53558ad5",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8d0c6eadfe07e258-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9b5cb1ba-3df8-48c8-900e-5b7f53558ad5",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e8672da8-b90d-4ab3-a9c9-af0829459cc4",
+        "plugin_ids": null,
+        "conversation_id": "6708b6e3-9838-8008-b5cb-7ca6dce31d9b",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://app.toolhouse.ai/"
+        ],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6708b6e3-9838-8008-b5cb-7ca6dce31d9b"
+    }
+]

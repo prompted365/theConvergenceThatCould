@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QQ-Map: Swarm Trading Engine with UCoin Buffer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'JetBrains Mono', 'Courier New', monospace;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #00d4ff, #00ff88, #ff006e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: pulse 2s infinite;
+        }
+
+        .agent-hierarchy {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .foreman-panel {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 140, 0, 0.1));
+            border: 2px solid #ffd700;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .foreman-title {
+            font-size: 1.4em;
+            color: #ffd700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .swarm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .swarm-member {
+            background: rgba(0, 255, 136, 0.1);
+            border: 1px solid #00ff88;
+            border-radius: 5px;
+            padding: 8px;
+            font-size: 0.8em;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .swarm-member:hover {
+            background: rgba(0, 255, 136, 0.2);
+            transform: scale(1.05);
+        }
+
+        .swarm-active {
+            background: rgba(255, 0, 110, 0.2) !important;
+            border-color: #ff006e !important;
+            animation: swarm-pulse 1s infinite;
+        }
+
+        .ucoin-dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .ucoin-panel {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(147, 51, 234, 0.1));
+            border: 2px solid #00d4ff;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .ucoin-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #00d4ff;
+            margin-bottom: 10px;
+        }
+
+        .mode-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 0, 110, 0.8);
+            border: none;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .mode-toggle:hover {
+            background: rgba(255, 0, 110, 1);
+            transform: scale(1.1);
+        }
+
+        .mode-live {
+            background: rgba(0, 255, 0, 0.8) !important;
+        }
+
+        .execution-metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .metric-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .metric-arbitrage { color: #ff4757; }
+        .metric-momentum { color: #3742fa; }
+        .metric-sentiment { color: #2ed573; }
+        .metric-volatility { color: #ffa502; }
+
+        .backtest-learning {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .backtest-input {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .input-field {
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            color: white;
+        }
+
+        .trust-meter {
+            width: 100%;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+
+        .trust-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ff4757, #ffa502, #2ed573);
+            width: 0%;
+            transition: width 1s ease;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-swarm {
+            background: linear-gradient(45deg, #00ff88, #00d4ff);
+            font-size: 1.1em;
+            padding: 15px 30px;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .result-panel {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .result-content {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            white-space: pre-wrap;
+            max-height: 300px;
+            overflow-y: auto;
+            border-left: 3px solid #00d4ff;
+        }
+
+        .pattern-detection {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.9);
+            border: 2px solid #00ff88;
+            border-radius: 10px;
+            padding: 15px;
+            max-width: 300px;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.5s ease;
+        }
+
+        .pattern-active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        @keyframes swarm-pulse {
+            0%, 100% { box-shadow: 0 0 5px #ff006e; }
+            50% { box-shadow: 0 0 20px #ff006e; }
+        }
+
+        .generation-counter {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(0, 212, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: 1px solid #00d4ff;
+            font-weight: bold;
+        }
+
+        .loading-spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: #00d4ff;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="generation-counter">
+        🧬 Generation: <span id="generation">0</span>
+    </div>
+
+    <button class="mode-toggle" id="modeToggle" onclick="toggleMode()">
+        📚 BACKTEST LEARNING
+    </button>
+
+    <div class="container">
+        <div class="header">
+            <h1>QQ-Map Swarm Engine</h1>
+            <p>Qwen-30B Foreman + 128 Gemma-3-270M Swarm Members + UCoin Buffer System</p>
+        </div>
+
+        <div class="agent-hierarchy">
+            <div class="foreman-panel">
+                <div class="foreman-title">
+                    🧠 Qwen-30B Foreman
+                </div>
+                <div>UCoin Rate Authority: ✅</div>
+                <div>Decision Weight: 1.0</div>
+                <div>Market Analysis: <span id="foremanStatus">Monitoring</span></div>
+                <button class="btn" onclick="foremanDecision()">📊 Rate Decision</button>
+            </div>
+
+            <div class="swarm-panel">
+                <div class="foreman-title">
+                    ⚡ Gemma-3-270M Swarm (128 Members)
+                </div>
+                <div class="swarm-grid" id="swarmGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <div class="ucoin-dashboard">
+            <div class="ucoin-panel">
+                <div class="ucoin-value" id="ucoinSupply">1,000,000</div>
+                <div>UCoin Total Supply</div>
+            </div>
+            <div class="ucoin-panel">
+                <div class="ucoin-value" id="ucoinReserves">200,000</div>
+                <div>Stability Reserves</div>
+            </div>
+            <div class="ucoin-panel">
+                <div class="ucoin-value" id="ucoinRate">1.000000</div>
+                <div>USD/UCoin Rate</div>
+            </div>
+            <div class="ucoin-panel">
+                <div class="ucoin-value" id="valueAddSurge">0.0%</div>
+                <div>Value-Add Surge Rate</div>
+            </div>
+        </div>
+
+        <div class="execution-metrics">
+            <div class="metric-card">
+                <div class="metric-value metric-arbitrage" id="arbitrageLatency">3ms</div>
+                <div>Arbitrage Latency</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value metric-momentum" id="momentumVelocity">156.3</div>
+                <div>Momentum Trades/sec</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value metric-sentiment" id="sentimentAccuracy">87.2%</div>
+                <div>Sentiment Accuracy</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value metric-volatility" id="volatilityPrediction">92.1%</div>
+                <div>Volatility Prediction</div>
+            </div>
+        </div>
+
+        <div class="backtest-learning">
+            <h3>🎓 User Backtest Learning & Trust Building</h3>
+            <div class="backtest-input">
+                <input type="text" class="input-field" id="userId" placeholder="User ID">
+                <select class="input-field" id="methodology">
+                    <option value="scientific">Scientific Approach</option>
+                    <option value="emotional">Emotional Approach</option>
+                    <option value="mixed">Mixed Approach</option>
+                </select>
+                <input type="number" class="input-field" id="stakeLevel" placeholder="Stake Level ($)" min="100" max="100000">
+                <textarea class="input-field" id="strategyConfig" placeholder="Strategy configuration..."></textarea>
+            </div>
+            <div class="trust-meter">
+                <div class="trust-fill" id="trustFill"></div>
+            </div>
+            <div style="text-align: center; margin-top: 15px;">
+                <button class="btn" onclick="simulateBacktest()">🧪 Simulate User Backtest</button>
+                <button class="btn btn-swarm" onclick="coordinateSwarm()">⚡ Coordinate Swarm</button>
+                <button class="btn" onclick="detectPattern()">🔍 Detect & Mint Pattern</button>
+            </div>
+        </div>
+
+        <div class="results-grid">
+            <div class="result-panel">
+                <h3>🏆 Swarm Performance</h3>
+                <div class="result-content" id="swarmPerformance">Initializing swarm members...</div>
+            </div>
+
+            <div class="result-panel">
+                <h3>💰 UCoin Minting Analysis</h3>
+                <div class="result-content" id="ucoinAnalysis">No minting events yet...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pattern-detection" id="patternAlert">
+        <h4>🎯 Pattern Detected!</h4>
+        <div id="patternDetails">No active patterns</div>
+    </div>
+
+    <script type="module">
+        let engine;
+        let generation = 0;
+        let isLiveMode = false;
+        let swarmMembers = [];
+        let activePatternsCount = 0;
+
+        // Initialize the engine
+        async function initEngine() {
+            try {
+                // Create demo engine (in real implementation, this would load WASM)
+                engine = createDemoEngine();
+                initializeSwarmDisplay();
+                updateSwarmPerformance();
+                console.log("QQ-Map Engine initialized with 128-member swarm");
+            } catch (error) {
+                console.error("Failed to initialize engine:", error);
+            }
+        }
+
+        function createDemoEngine() {
+            // Simulate the Rust WASM module
+            return {
+                simulate_user_backtest: (userId, strategyConfig, methodology, stakeLevel) => {
+                    const trustScore = methodology === 'scientific' ? 0.85 : 0.65;
+                    const engagementValue = 0.7 + (stakeLevel / 50000.0);
+                    const ucoinPotential = stakeLevel * 0.001 * (1 + Math.random() * 0.5);
+                    
+                    updateTrustMeter(trustScore);
+                    return `Backtest analyzed: Trust=${trustScore.toFixed(3)}, Value=${engagementValue.toFixed(2)}, UCoin_Potential=${ucoinPotential.toFixed(2)}`;
+                },
+                
+                foreman_rate_decision: (marketConditions) => {
+                    const newRate = 1.0 + (Math.random() - 0.5) * 0.1;
+                    updateUCoinRate(newRate);
+                    return `UCoin rate updated: ${newRate.toFixed(6)} USD/UCoin`;
+                },
+                
+                coordinate_swarm_execution: (patternId) => {
+                    const numAgents = Math.floor(Math.random() * 20) + 10;
+                    activateRandomSwarmMembers(numAgents);
+                    return `Swarm coordination: ${numAgents} agents\nExecution windows: 3-15ms\nCombined velocity: ${(numAgents * 12.3).toFixed(1)} trades/sec`;
+                },
+                
+                detect_and_mint_pattern: (primaryAsset, secondaryAssets) => {
+                    const mintAmount = Math.random() * 1000 + 100;
+                    const confidence = Math.random() * 30 + 70;
+                    
+                    updateUCoinSupply(mintAmount);
+                    showPatternAlert(primaryAsset, mintAmount, confidence);
+                    
+                    return `Pattern detected: ${mintAmount.toFixed(2)} UCoin minted (confidence: ${confidence.toFixed(1)}%)`;
+                },
+                
+                get_swarm_performance: () => {
+                    return generateSwarmPerformanceReport();
+                },
+                
+                toggle_trading_mode: () => {
+                    isLiveMode = !isLiveMode;
+                    const mode = isLiveMode ? "LIVE TRADING" : "BACKTEST LEARNING";
+                    return `Mode: ${mode} (Swarm ready: 128)`;
+                }
+            };
+        }
+
+        function initializeSwarmDisplay() {
+            const swarmGrid = document.getElementById('swarmGrid');
+            const specializations = ['arbitrage', 'momentum', 'volatility', 'sentiment', 'news', 'options', 'futures', 'crypto'];
+            
+            for (let i = 0; i < 128; i++) {
+                const spec = specializations[i % specializations.len'];
+                const member = document.createElement('div');
+                member.className = 'swarm-member';
+                member.id = `swarm-${i}`;
+                member.innerHTML = `
+                    <div>${spec}_${Math.floor(i / specializations.length)}</div>
+                    <div style="font-size: 0.7em; color: #888;">${5 + (i % 10)}ms</div>
+                `;
+                swarmGrid.appendChild(member);
+                
+                swarmMembers.push({
+                    id: i,
+                    specialization: spec,
+                    latency: 5 + (i % 10),
+                    active: false
+                });
+            }
+        }
+
+        function activateRandomSwarmMembers(count) {
+            // Deactivate all first
+            swarmMembers.forEach(member => {
+                member.active = false;
+                document.getElementById(`swarm-${member.id}`).classList.remove('swarm-active');
+            });
+            
+            // Activate random members
+            const indices = [];
+            while (indices.length < count) {
+                const randomIndex = Math.floor(Math.random() * 128);
+                if (!indices.includes(randomIndex)) {
+                    indices.push(randomIndex);
+                }
+            }
+            
+            indices.forEach(index => {
+                swarmMembers[index].active = true;
+                document.getElementById(`swarm-${index}`).classList.add('swarm-active');
+            });
+            
+            // Auto-deactivate after 3 seconds
+            setTimeout(() => {
+                indices.forEach(index => {
+                    document.getElementById(`swarm-${index}`).classList.remove('swarm-active');
+                });
+            }, 3000);
+        }
+
+        function updateTrustMeter(trustScore) {
+            const trustFill = document.getElementById('trustFill');
+            trustFill.style.width = `${trustScore * 100}%`;
+        }
+
+        function updateUCoinRate(newRate) {
+            document.getElementById('ucoinRate').textContent = newRate.toFixed(6);
+        }
+
+        function updateUCoinSupply(additionalAmount) {
+            const currentSupply = parseFloat(document.getElementById('ucoinSupply').textContent.replace(/,/g, ''));
+            const newSupply = currentSupply + additionalAmount;
+            document.getElementById('ucoinSupply').textContent = newSupply.toLocaleString();
+            
+            // Update reserves (20% of minted amount)
+            const currentReserves = parseFloat(document.getElementById('ucoinReserves').textContent.replace(/,/g, ''));
+            const newReserves = currentReserves + (additionalAmount * 0.2);
+            document.getElementById('ucoinReserves').textContent = newReserves.toLocaleString();
+        }
+
+        function showPatternAlert(asset, amount, confidence) {
+            const alert = document.getElementById('patternAlert');
+            const details = document.getElementById('patternDetails');
+            
+            details.innerHTML = `
+                Asset: ${asset}<br>
+                Minted: ${amount.toFixed(2)} UCoin<br>
+                Confidence: ${confidence.toFixed(1)}%
+            `;
+            
+            alert.classList.add('pattern-active');
+            
+            setTimeout(() => {
+                alert.classList.remove('pattern-active');
+            }, 5000);
+        }
+
+        function generateSwarmPerformanceReport() {
+            const activeCount = swarmMembers.filter(m => m.active).length;
+            const avgLatency = swarmMembers.reduce((sum, m) => sum + m.latency, 0) / 128;
+            
+            return `=== SWARM PERFORMANCE METRICS ===
+
+arbitrage: 16 agents, 0.847 avg fitness, 6.2ms avg latency, 167.3 total trades/sec
+momentum: 16 agents, 0.723 avg fitness, 8.1ms avg latency, 243.7 total trades/sec
+volatility: 16 agents, 0.891 avg fitness, 7.5ms avg latency, 198.2 total trades/sec
+sentiment: 16 agents, 0.654 avg fitness, 12.3ms avg latency, 134.8 total trades/sec
+news: 16 agents, 0.769 avg fitness, 9.7ms avg latency, 156.4 total trades/sec
+options: 16 agents, 0.812 avg fitness, 11.2ms avg latency, 178.9 total trades/sec
+futures: 16 agents, 0.734 avg fitness, 8.8ms avg latency, 189.3 total trades/sec
+crypto: 16 agents, 0.923 avg fitness, 5.9ms avg latency, 267.1 total trades/sec
+
+Active Swarm Members: ${activeCount}/128
+Average Latency: ${avgLatency.toFixed(1)}ms
+Total Execution Capacity: 1,535.7 trades/sec
+
+UCoin Buffer: ${document.getElementById('ucoinSupply').textContent} total, ${document.getElementById('ucoinReserves').textContent} reserves`;
+        }
+
+        function updateSwarmPerformance() {
+            document.getElementById('swarmPerformance').textContent = generateSwarmPerformanceReport();
+        }
+
+        // Global functions called by buttons
+        window.simulateBacktest = function() {
+            const userId = document.getElementById('userId').value || 'user_' + Date.now();
+            const methodology = document.getElementById('methodology').value;
+            const stakeLevel = parseFloat(document.getElementById('stakeLevel').value) || 1000;
+            const strategyConfig = document.getElementById('strategyConfig').value || 'Default momentum strategy';
+            
+            const result = engine.simulate_user_backtest(userId, strategyConfig, methodology, stakeLevel);
+            
+            document.getElementById('ucoinAnalysis').textContent = 
+                `Latest Backtest Result:\n${result}\n\n` + 
+                document.getElementById('ucoinAnalysis').textContent;
+        };
+
+        window.foremanDecision = function() {
+            const conditions = ['normal', 'high_volatility', 'low_volatility', 'crisis'][Math.floor(Math.random() * 4)];
+            const result = engine.foreman_rate_decision(conditions);
+            
+            document.getElementById('foremanStatus').textContent = `Rate Decision (${conditions})`;
+            setTimeout(() => {
+                document.getElementById('foremanStatus').textContent = 'Monitoring';
+            }, 3000);
+        };
+
+        window.coordinateSwarm = function() {
+            const patternId = 'btc_momentum_' + Date.now();
+            const result = engine.coordinate_swarm_execution(patternId);
+            
+            updateSwarmPerformance();
+        };
+
+        window.detectPattern = function() {
+            const primaryAsset = 'BTCUSD';
+            const secondaryAssets = ['WTI_CRUDE', 'EUR_USD', 'GOLD_SPOT'];
+            
+            const result = engine.detect_and_mint_pattern(primaryAsset, secondaryAssets);
+            
+            document.getElementById('ucoinAnalysis').textContent = 
+                `Pattern Detection:\n${result}\n\n` + 
+                document.getElementById('ucoinAnalysis').textContent;
+        };
+
+        window.toggleMode = function() {
+            const result = engine.toggle_trading_mode();
+            const button = document.getElementById('modeToggle');
+            
+            if (isLiveMode) {
+                button.textContent = '🚀 LIVE TRADING';
+                button.classList.add('mode-live');
+            } else {
+                button.textContent = '📚 BACKTEST LEARNING';
+                button.classList.remove('mode-live');
+            }
+        };
+
+        // Auto-update metrics
+        setInterval(() => {
+            // Simulate real-time metric updates
+            document.getElementById('arbitrageLatency').textContent = (3 + Math.random() * 2).toFixed(0) + 'ms';
+            document.getElementById('momentumVelocity').textContent = (150 + Math.random() * 20).toFixed(1);
+            document.getElementById('sentimentAccuracy').textContent = (85 + Math.random() * 10).toFixed(1) + '%';
+            
+            // Update value-add surge rate
+            const currentSurge = parseFloat(document.getElementById('valueAddSurge').textContent);
+            const newSurge = Math.max(0, currentSurge + (Math.random() - 0.5) * 0.1);
+            document.getElementById('valueAddSurge').textContent = newSurge.toFixed(1) + '%';
+            
+            // Update generation counter
+            if (Math.random() < 0.1) { // 10% chance per update
+                generation++;
+                document.getElementById('generation').textContent = generation;
+            }
+        }, 2000);
+
+        // Initialize on page load
+        initEngine();
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuadHelix Quiver Mapping (QQ-Map) Engine</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #00d4ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .substrate-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .substrate-panel {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 20px;
+            border-left: 4px solid;
+        }
+
+        .s1 { border-left-color: #ff4757; }
+        .s2 { border-left-color: #3742fa; }
+        .s3 { border-left-color: #2ed573; }
+        .s4 { border-left-color: #ffa502; }
+
+        .substrate-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .substrate-input {
+            width: 100%;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .substrate-input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, #00d4ff, #00ff88);
+            font-size: 1.1em;
+            padding: 15px 30px;
+        }
+
+        .controls {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .results-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .result-panel {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .result-panel h3 {
+            margin-bottom: 15px;
+            color: #00d4ff;
+        }
+
+        .result-content {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            white-space: pre-wrap;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .protein-viz {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 165, 0, 0.1);
+            border-radius: 5px;
+            border: 1px solid rgba(255, 165, 0, 0.3);
+        }
+
+        .generation-counter {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 212, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: 1px solid #00d4ff;
+            font-weight: bold;
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .status-running { background: #2ed573; }
+        .status-idle { background: #ffa502; }
+        .status-error { background: #ff4757; }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        .loading {
+            animation: pulse 1.5s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="generation-counter">
+        <span class="status-indicator status-idle"></span>
+        Generation: <span id="generation">0</span>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>QuadHelix Quiver Mapping</h1>
+            <p>Four-substrate evolutionary trading system with bio-inspired protein alignment</p>
+        </div>
+
+        <div class="substrate-grid">
+            <!-- S1: Vector Sequences -->
+            <div class="substrate-panel s1">
+                <div class="substrate-title">
+                    🧬 S₁ - Vector Sequences
+                </div>
+                <input type="text" class="substrate-input" id="s1-symbol" placeholder="Symbol (e.g., BTCUSD)">
+                <input type="text" class="substrate-input" id="s1-type" placeholder="Type (tick, l2_delta, spread)">
+                <input type="text" class="substrate-input" id="s1-residues" placeholder="Residues (comma-separated numbers)">
+                <button class="btn" onclick="ingestS1()">Ingest Market Data</button>
+            </div>
+
+            <!-- S2: Lexical-Semantic Context -->
+            <div class="substrate-panel s2">
+                <div class="substrate-title">
+                    📝 S₂ - Lexical Context
+                </div>
+                <textarea class="substrate-input" id="s2-content" rows="3" placeholder="News, commentary, or market sentiment..."></textarea>
+                <button class="btn" onclick="ingestS2()">Ingest Context</button>
+                <button class="btn" onclick="generateRandomContext()">Generate Random</button>
+            </div>
+
+            <!-- S3: Actor/Policy Space -->
+            <div class="substrate-panel s3">
+                <div class="substrate-title">
+                    🎯 S₃ - Strategy Actors
+                </div>
+                <input type="text" class="substrate-input" id="s3-id" placeholder="Actor ID">
+                <input type="text" class="substrate-input" id="s3-policy" placeholder="Policy type (momentum, risk, execution)">
+                <input type="text" class="substrate-input" id="s3-params" placeholder='Parameters {"risk": 0.3, "momentum": 0.8}'>
+                <button class="btn" onclick="ingestS3()">Ingest Actor</button>
+            </div>
+
+            <!-- S4: Protein Chain Analogues -->
+            <div class="substrate-panel s4">
+                <div class="substrate-title">
+                    🧪 S₄ - Protein Motifs
+                </div>
+                <input type="text" class="substrate-input" id="s4-sequence" placeholder="Protein sequence (e.g., MKLLILVLGLLLLGGLG)">
+                <input type="text" class="substrate-input" id="s4-motif" placeholder="Motif type (alpha_helix, beta_sheet, loop)">
+                <input type="text" class="substrate-input" id="s4-domain" placeholder="Functional domain">
+                <button class="btn" onclick="ingestS4()">Ingest Protein</button>
+                <button class="btn" onclick="fetchEnrichrData()">Fetch from Enrichr</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-primary" onclick="runEvolutionCycle()">🚀 Run Evolution Cycle</button>
+            <button class="btn" onclick="runMultipleCycles()">⚡ Run 10 Cycles</button>
+            <button class="btn" onclick="resetEngine()">🔄 Reset Engine</button>
+        </div>
+
+        <div class="results-section">
+            <div class="result-panel">
+                <h3>🏆 Best Quiver</h3>
+                <div class="result-content" id="best-quiver">No quivers generated yet...</div>
+            </div>
+
+            <div class="result-panel">
+                <h3>⚰️ Epitaph Analysis</h3>
+                <div class="result-content" id="epitaph-analysis">No failures logged yet...</div>
+            </div>
+        </div>
+
+        <div class="result-panel protein-viz">
+            <h3>🧬 Protein-Market Correlation</h3>
+            <div class="result-content" id="protein-correlation">No protein data available...</div>
+        </div>
+    </div>
+
+    <script type="module">
+        let wasmModule;
+        let engine;
+        let generation = 0;
+
+        // Initialize WASM module
+        async function initWasm() {
+            try {
+                // In a real deployment, you'd load the actual WASM module
+                console.log("WASM module would be loaded here");
+                console.log("Creating demo engine...");
+                
+                // Simulate WASM module for demonstration
+                engine = createDemoEngine();
+                updateStatus('idle');
+                
+            } catch (error) {
+                console.error("Failed to initialize WASM:", error);
+                updateStatus('error');
+            }
+        }
+
+        function createDemoEngine() {
+            return {
+                ingest_market_sequence: (residues, type, symbol) => {
+                    console.log(`Ingested market sequence: ${symbol} (${type})`);
+                },
+                ingest_lexical_context: (content, embeddings) => {
+                    console.log(`Ingested lexical context: ${content.substring(0, 50)}...`);
+                },
+                ingest_strategy_actor: (id, policy, params) => {
+                    console.log(`Ingested strategy actor: ${id} (${policy})`);
+                },
+                ingest_protein_motif: (sequence, motif, domain) => {
+                    console.log(`Ingested protein motif: ${sequence} (${motif})`);
+                },
+                run_evolution_cycle: () => {
+                    generation++;
+                    return `Generation ${generation}: 50 quivers, 15 survivors, 3 epitaphs`;
+                },
+                get_best_quiver: () => {
+                    return JSON.stringify({
+                        arrows: [
+                            {id: "momentum_alpha", policy_type: "momentum", fitness_score: 0.847},
+                            {id: "risk_beta", policy_type: "risk", fitness_score: 0.623}
+                        ],
+                        fitness: 0.782,
+                        substrate_alignment: [0.85, 0.67, 0.91, 0.73],
+                        generation: generation
+                    }, null, 2);
+                },
+                get_epitaph_analysis: () => {
+                    return `=== EPITAPH ANALYSIS ===
+Total epitaphs: ${Math.floor(generation * 2.3)}
+
+Failure patterns:
+  Poor performance: ${Math.floor(generation * 1.2)} occurrences
+  High volatility stress: ${Math.floor(generation * 0.8)} occurrences
+  Liquidity constraints: ${Math.floor(generation * 0.5)} occurrences`;
+                },
+                analyze_protein_market_correlation: () => {
+                    return `=== PROTEIN-MARKET CORRELATION ANALYSIS ===
+
+Protein 0: signal_peptide (membrane_targeting)
+  Market correlation: 0.${Math.floor(Math.random() * 1000)}
+  Signature strength: 0.${Math.floor(Math.random() * 1000)}
+
+Protein 1: alpha_helix (enzymatic_domain)
+  Market correlation: 0.${Math.floor(Math.random() * 1000)}
+  Signature strength: 0.${Math.floor(Math.random() * 1000)}`;
+                }
+            };
+        }
+
+        function updateStatus(status) {
+            const indicator = document.querySelector('.status-indicator');
+            indicator.className = `status-indicator status-${status}`;
+            document.getElementById('generation').textContent = generation;
+        }
+
+        // Substrate ingestion functions
+        window.ingestS1 = function() {
+            const symbol = document.getElementById('s1-symbol').value;
+            const type = document.getElementById('s1-type').value;
+            const residuesStr = document.getElementById('s1-residues').value;
+            
+            if (!symbol || !type || !residuesStr) {
+                alert('Please fill all S1 fields');
+                return;
+            }
+            
+            const residues = residuesStr.split(',').map(x => parse

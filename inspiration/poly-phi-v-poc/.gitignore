@@ -1,0 +1,11 @@
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore Python bytecode
+__pycache__/
+*.pyc
+
+# Ignore log files and local DB
+phi_access_log.db
+token.txt

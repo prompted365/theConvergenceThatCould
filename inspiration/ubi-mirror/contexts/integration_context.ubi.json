@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Mirror",
+  "path": "contexts/integration_context.md",
+  "source": "ubi",
+  "content": "# Integration Context\n\n## Purpose\nTrack component integration status\n\n## Schema\n```json\n{\n  \"integration_status\": {\n    \"components\": {\n      \"crypto\": {\n        \"version\": \"0.1.0\",\n        \"status\": \"pending\",\n        \"dependencies\": [],\n        \"issues\": []\n      },\n      \"network\": {\n        \"version\": \"0.1.0\",\n        \"status\": \"pending\",\n        \"dependencies\": [],\n        \"issues\": []\n      },\n      \"consensus\": {\n        \"version\": \"0.1.0\",\n        \"status\": \"pending\",\n        \"dependencies\": [],\n        \"issues\": []\n      }\n    },\n    \"system_tests\": {\n      \"total\": 0,\n      \"passed\": 0,\n      \"failed\": 0\n    }\n  }\n}\n```\n\n## Update Protocol\n1. Check component versions\n2. Run integration tests\n3. Update test results\n4. Track discovered issues\n\n## Access Patterns\n- Component status check\n- Integration test tracking\n- Issue monitoring\n- Version compatibility"
+}

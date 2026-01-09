@@ -1,0 +1,297 @@
+/* MCP AI-Generated Content Styling
+ * Visual indicators and enhanced styling for AI-generated notes and content
+ */
+
+:root {
+  --mcp-ai-primary: #8b5cf6;
+  --mcp-ai-secondary: #a78bfa;
+  --mcp-ai-accent: #c4b5fd;
+  --mcp-ai-glow: rgba(139, 92, 246, 0.3);
+  --mcp-ai-border: rgba(139, 92, 246, 0.2);
+  --mcp-ai-bg-gradient-start: rgba(139, 92, 246, 0.05);
+  --mcp-ai-bg-gradient-end: rgba(167, 139, 250, 0.05);
+  --mcp-ai-tag-bg: rgba(139, 92, 246, 0.1);
+}
+
+/* AI-generated note indicator */
+.workspace-leaf-content[data-type="markdown"] .view-content {
+  position: relative;
+}
+
+/* AI badge for generated notes */
+.mcp-ai-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: linear-gradient(135deg, var(--mcp-ai-primary), var(--mcp-ai-secondary));
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px var(--mcp-ai-glow);
+  z-index: 10;
+  animation: mcp-ai-pulse 2s ease-in-out infinite;
+}
+
+.mcp-ai-badge::before {
+  content: '✨';
+  font-size: 1rem;
+}
+
+@keyframes mcp-ai-pulse {
+  0%, 100% { opacity: 0.9; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+
+/* AI-generated content wrapper */
+.mcp-ai-content {
+  border: 1px solid var(--mcp-ai-border);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+  background: linear-gradient(135deg, 
+    var(--mcp-ai-bg-gradient-start) 0%, 
+    var(--mcp-ai-bg-gradient-end) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animated border effect */
+.mcp-ai-content::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, 
+    var(--mcp-ai-primary), 
+    var(--mcp-ai-secondary), 
+    var(--mcp-ai-accent), 
+    var(--mcp-ai-secondary), 
+    var(--mcp-ai-primary));
+  background-size: 400% 400%;
+  border-radius: 12px;
+  opacity: 0;
+  z-index: -1;
+  transition: opacity 0.3s ease;
+  animation: mcp-ai-gradient 3s ease infinite;
+}
+
+.mcp-ai-content:hover::before {
+  opacity: 0.5;
+}
+
+@keyframes mcp-ai-gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* AI generation metadata */
+.mcp-ai-metadata {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background: var(--mcp-ai-tag-bg);
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.mcp-ai-metadata > * {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mcp-ai-metadata .model::before {
+  content: '🤖';
+}
+
+.mcp-ai-metadata .timestamp::before {
+  content: '🕐';
+}
+
+.mcp-ai-metadata .context::before {
+  content: '🔗';
+}
+
+/* AI-generated headings */
+.mcp-ai-content h1,
+.mcp-ai-content h2,
+.mcp-ai-content h3 {
+  position: relative;
+  padding-left: 28px;
+}
+
+.mcp-ai-content h1::before,
+.mcp-ai-content h2::before,
+.mcp-ai-content h3::before {
+  content: '✨';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8em;
+  color: var(--mcp-ai-primary);
+  animation: mcp-sparkle 2s ease-in-out infinite;
+}
+
+@keyframes mcp-sparkle {
+  0%, 100% { opacity: 0.6; transform: translateY(-50%) rotate(0deg); }
+  50% { opacity: 1; transform: translateY(-50%) rotate(180deg); }
+}
+
+/* AI-generated lists */
+.mcp-ai-content ul li,
+.mcp-ai-content ol li {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.mcp-ai-content ul li::marker {
+  color: var(--mcp-ai-primary);
+}
+
+/* AI-generated code blocks */
+.mcp-ai-content pre[class*="language-"] {
+  border: 1px solid var(--mcp-ai-border);
+  box-shadow: 0 2px 8px var(--mcp-ai-glow);
+}
+
+.mcp-ai-content pre[class*="language-"]::before {
+  content: 'AI Generated';
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 0.75rem;
+  color: var(--mcp-ai-secondary);
+  font-family: var(--font-ui);
+}
+
+/* AI suggestion callouts */
+.mcp-ai-suggestion {
+  border-left: 4px solid var(--mcp-ai-primary);
+  background: var(--mcp-ai-tag-bg);
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.mcp-ai-suggestion::before {
+  content: '💡 AI Suggestion';
+  display: block;
+  font-weight: 600;
+  color: var(--mcp-ai-primary);
+  margin-bottom: 8px;
+}
+
+/* AI confidence indicator */
+.mcp-ai-confidence {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.mcp-ai-confidence::before {
+  content: '';
+  display: inline-block;
+  width: 60px;
+  height: 6px;
+  background: var(--background-modifier-border);
+  border-radius: 3px;
+  position: relative;
+  overflow: hidden;
+}
+
+.mcp-ai-confidence[data-level="high"]::before {
+  background: linear-gradient(to right, 
+    var(--mcp-ai-primary) 0%, 
+    var(--mcp-ai-primary) 100%);
+}
+
+.mcp-ai-confidence[data-level="medium"]::before {
+  background: linear-gradient(to right, 
+    var(--mcp-ai-primary) 0%, 
+    var(--mcp-ai-primary) 66%, 
+    var(--background-modifier-border) 66%);
+}
+
+.mcp-ai-confidence[data-level="low"]::before {
+  background: linear-gradient(to right, 
+    var(--mcp-ai-primary) 0%, 
+    var(--mcp-ai-primary) 33%, 
+    var(--background-modifier-border) 33%);
+}
+
+/* AI source references */
+.mcp-ai-sources {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--mcp-ai-border);
+}
+
+.mcp-ai-sources h4 {
+  color: var(--mcp-ai-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.mcp-ai-sources ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.mcp-ai-sources li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--background-secondary);
+  border-radius: 6px;
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+}
+
+.mcp-ai-sources li::before {
+  content: '📎';
+  flex-shrink: 0;
+}
+
+/* Dark mode adjustments */
+.theme-dark {
+  --mcp-ai-glow: rgba(139, 92, 246, 0.4);
+  --mcp-ai-border: rgba(139, 92, 246, 0.3);
+  --mcp-ai-bg-gradient-start: rgba(139, 92, 246, 0.08);
+  --mcp-ai-bg-gradient-end: rgba(167, 139, 250, 0.08);
+  --mcp-ai-tag-bg: rgba(139, 92, 246, 0.15);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .mcp-ai-badge {
+    top: 8px;
+    right: 8px;
+    font-size: 0.7rem;
+    padding: 4px 10px;
+  }
+  
+  .mcp-ai-content {
+    padding: 16px;
+  }
+  
+  .mcp-ai-metadata {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

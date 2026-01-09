@@ -1,0 +1,3809 @@
+[
+    {
+        "title": "Avoiding Bad Weather Confirmation",
+        "create_time": 1697234485.545217,
+        "update_time": 1697238341.549983,
+        "mapping": {
+            "7345723b-920b-414d-a939-60346d396011": {
+                "id": "7345723b-920b-414d-a939-60346d396011",
+                "message": {
+                    "id": "7345723b-920b-414d-a939-60346d396011",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1595a-a31e-45fa-89d8-3d2142babd4d",
+                "children": [
+                    "d3066d2f-e949-4311-89ed-cf040d7ed58f"
+                ]
+            },
+            "aaa1595a-a31e-45fa-89d8-3d2142babd4d": {
+                "id": "aaa1595a-a31e-45fa-89d8-3d2142babd4d",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "7345723b-920b-414d-a939-60346d396011"
+                ]
+            },
+            "d3066d2f-e949-4311-89ed-cf040d7ed58f": {
+                "id": "d3066d2f-e949-4311-89ed-cf040d7ed58f",
+                "message": {
+                    "id": "d3066d2f-e949-4311-89ed-cf040d7ed58f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7345723b-920b-414d-a939-60346d396011",
+                "children": [
+                    "aaa22e46-32d4-49fa-8e6f-14571c432733"
+                ]
+            },
+            "aaa22e46-32d4-49fa-8e6f-14571c432733": {
+                "id": "aaa22e46-32d4-49fa-8e6f-14571c432733",
+                "message": {
+                    "id": "aaa22e46-32d4-49fa-8e6f-14571c432733",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697234485.545831,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you please help me with wording for this text:\n\n\"I hope you've been able to dodge the bad weather. I'll have my phone nearby if you want to chat this evening or this weekend. Not sure how much longer youve got on the raod and dont want to assume, but I did want to make sure I didn't misundersand and that you weren't waiting on a call from me!\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d3066d2f-e949-4311-89ed-cf040d7ed58f",
+                "children": [
+                    "ff60b2c4-fd5b-4246-a171-d3909336206a"
+                ]
+            },
+            "ff60b2c4-fd5b-4246-a171-d3909336206a": {
+                "id": "ff60b2c4-fd5b-4246-a171-d3909336206a",
+                "message": {
+                    "id": "ff60b2c4-fd5b-4246-a171-d3909336206a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697234490.164488,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly! Here's a refined version of your text:\n\n\"I hope you've been able to avoid the inclement weather. My phone will be close at hand if you'd like to talk this evening or over the weekend. I'm not sure how much longer you'll be on the road, and I don't want to make assumptions. However, I wanted to clarify that you're not waiting for a call from me.\"\n\nWould this work for you?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa22e46-32d4-49fa-8e6f-14571c432733",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa22e46-32d4-49fa-8e6f-14571c432733",
+                "children": [
+                    "aaa25b04-d340-4d89-87f9-e6df14112566"
+                ]
+            },
+            "aaa25b04-d340-4d89-87f9-e6df14112566": {
+                "id": "aaa25b04-d340-4d89-87f9-e6df14112566",
+                "message": {
+                    "id": "aaa25b04-d340-4d89-87f9-e6df14112566",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697234503.498666,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "He's my (hopefully) future boss"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ff60b2c4-fd5b-4246-a171-d3909336206a",
+                "children": [
+                    "5a0efa58-fe3a-4e35-9883-88bba69b7aaa"
+                ]
+            },
+            "5a0efa58-fe3a-4e35-9883-88bba69b7aaa": {
+                "id": "5a0efa58-fe3a-4e35-9883-88bba69b7aaa",
+                "message": {
+                    "id": "5a0efa58-fe3a-4e35-9883-88bba69b7aaa",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697234508.103795,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Ah, in that case, a more formal tone might be appropriate. Here's a revised version:\n\n\"I hope you've managed to steer clear of any adverse weather conditions. I'll have my phone within reach should you wish to discuss any matters this evening or over the weekend. I'm uncertain about the duration of your travel, so I just wanted to ensure there's no expectation for a call from my end at this time.\"\n\nHow does this version sound to you?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa25b04-d340-4d89-87f9-e6df14112566",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa25b04-d340-4d89-87f9-e6df14112566",
+                "children": [
+                    "aaa299db-a836-48c9-b301-feb7544c2162"
+                ]
+            },
+            "aaa299db-a836-48c9-b301-feb7544c2162": {
+                "id": "aaa299db-a836-48c9-b301-feb7544c2162",
+                "message": {
+                    "id": "aaa299db-a836-48c9-b301-feb7544c2162",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697234853.867811,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hows this:\n\"I hope you've been able to dodge the bad weather. I didn't see a call come trhough from you earlier and assumed you've been busy as hell. But, just wanted to touch base and let you know I'm looking forward to our discussion and can be available whenever convenient.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5a0efa58-fe3a-4e35-9883-88bba69b7aaa",
+                "children": [
+                    "51280d57-20dd-414b-8861-c7177064ebdb"
+                ]
+            },
+            "51280d57-20dd-414b-8861-c7177064ebdb": {
+                "id": "51280d57-20dd-414b-8861-c7177064ebdb",
+                "message": {
+                    "id": "51280d57-20dd-414b-8861-c7177064ebdb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697234860.288151,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Your version captures the essence well, but if this is for a potential future boss, you might want to opt for a slightly more formal tone. Here's a polished version:\n\n\"I hope you've been able to avoid any inclement weather. I haven't received a call from you, so I assume you've had a busy schedule. I just wanted to touch base to say that I'm looking forward to our discussion and can make myself available at your convenience.\"\n\nHow does that look to you?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa299db-a836-48c9-b301-feb7544c2162",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa299db-a836-48c9-b301-feb7544c2162",
+                "children": [
+                    "aaa2e700-ca86-4115-a841-de1642d1bf83"
+                ]
+            },
+            "aaa2e700-ca86-4115-a841-de1642d1bf83": {
+                "id": "aaa2e700-ca86-4115-a841-de1642d1bf83",
+                "message": {
+                    "id": "aaa2e700-ca86-4115-a841-de1642d1bf83",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235042.402859,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Should i add that Im hoping to balance eagerness without being pushy? \n\nThis is a different department in the company that I already work for and I may be moving into a position in which I report to him. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "51280d57-20dd-414b-8861-c7177064ebdb",
+                "children": [
+                    "8ae60ffe-f749-4e79-92c0-91ffe475e577"
+                ]
+            },
+            "8ae60ffe-f749-4e79-92c0-91ffe475e577": {
+                "id": "8ae60ffe-f749-4e79-92c0-91ffe475e577",
+                "message": {
+                    "id": "8ae60ffe-f749-4e79-92c0-91ffe475e577",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235052.278059,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Given that you'll potentially be reporting to this individual and you're already in the same company, transparency can be a good approach. However, you'll want to phrase it in a way that's both professional and genuine. You could add a sentence to convey that you're eager but don't want to come across as pushy:\n\n\"I hope you've been able to avoid any inclement weather. I haven't received a call from you, so I'm assuming your schedule has been quite busy. I just wanted to touch base and say that I'm very much looking forward to our discussion. I'm eager to speak with you but want to respect your time, so I can make myself available at your convenience.\"\n\nWould this version align with your intentions?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2e700-ca86-4115-a841-de1642d1bf83",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2e700-ca86-4115-a841-de1642d1bf83",
+                "children": [
+                    "aaa2f47c-ecee-49ef-9f46-78f2f8b61839"
+                ]
+            },
+            "aaa2f47c-ecee-49ef-9f46-78f2f8b61839": {
+                "id": "aaa2f47c-ecee-49ef-9f46-78f2f8b61839",
+                "message": {
+                    "id": "aaa2f47c-ecee-49ef-9f46-78f2f8b61839",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697238331.228018,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hows this:\n\"Hey Joe! Fingers crossed, you've been able to dodge the bad weather on your drive! \n\nI'm sure you had a thousand things requiring your attention and doubt the roadtrip granted you as much free time as planned. \n\nI am 100% good with talking next week, but also wanted to let you know that I'm available whenever. I know you've got a lot going on (managing teams internationally and simultaneously is no small feat). So, if it works better on your end to connect sooner, don't hesitate to let me know, and I'm open to it.\n\nThanks for leading the IN location through this wild transition period. Hope you get some awesome time with your family this weekend \ud83d\udc4d \""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8ae60ffe-f749-4e79-92c0-91ffe475e577",
+                "children": [
+                    "75a78e6e-a070-432e-b177-47c8a34b0318"
+                ]
+            },
+            "75a78e6e-a070-432e-b177-47c8a34b0318": {
+                "id": "75a78e6e-a070-432e-b177-47c8a34b0318",
+                "message": {
+                    "id": "75a78e6e-a070-432e-b177-47c8a34b0318",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697238341.547656,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Your revised text sounds both personable and professional, striking a good balance. It acknowledges the busy schedule of your potential future boss while also expressing your availability and respect for his time.\n\nHere it is with minor tweaks for clarity and flow:\n\n\"Hey Joe! Fingers crossed that you've been able to dodge the bad weather during your drive!\n\nI can imagine you've been swamped with responsibilities, and the road trip probably didn't offer as much free time as you'd hoped. \n\nI'm completely fine with catching up next week, but I also wanted to let you know that I'm available whenever it suits you. Managing teams across different time zones is no small feat, so if it's more convenient for you to connect sooner, please don't hesitate to let me know.\n\nThank you for guiding the IN location through this challenging transition period. I hope you get some quality time with your family this weekend \ud83d\udc4d\"\n\nWould this work for your needs?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2f47c-ecee-49ef-9f46-78f2f8b61839",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2f47c-ecee-49ef-9f46-78f2f8b61839",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "75a78e6e-a070-432e-b177-47c8a34b0318",
+        "plugin_ids": null,
+        "conversation_id": "4d6a03de-218e-46dc-9d9f-300f25d3ed43",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "4d6a03de-218e-46dc-9d9f-300f25d3ed43"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1697235422.263486,
+        "update_time": 1697235651.343985,
+        "mapping": {
+            "66f6534d-cc11-4ffe-a601-4386beffaf2a": {
+                "id": "66f6534d-cc11-4ffe-a601-4386beffaf2a",
+                "message": {
+                    "id": "66f6534d-cc11-4ffe-a601-4386beffaf2a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7d22faff-43bd-4453-92de-69022b6e67c7",
+                "children": [
+                    "f23e7261-1455-419f-bf52-9596350f6b39"
+                ]
+            },
+            "7d22faff-43bd-4453-92de-69022b6e67c7": {
+                "id": "7d22faff-43bd-4453-92de-69022b6e67c7",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "66f6534d-cc11-4ffe-a601-4386beffaf2a"
+                ]
+            },
+            "f23e7261-1455-419f-bf52-9596350f6b39": {
+                "id": "f23e7261-1455-419f-bf52-9596350f6b39",
+                "message": {
+                    "id": "f23e7261-1455-419f-bf52-9596350f6b39",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "66f6534d-cc11-4ffe-a601-4386beffaf2a",
+                "children": [
+                    "a330e67d-d866-49fe-8e35-22dd9ac3e6b4"
+                ]
+            },
+            "a330e67d-d866-49fe-8e35-22dd9ac3e6b4": {
+                "id": "a330e67d-d866-49fe-8e35-22dd9ac3e6b4",
+                "message": {
+                    "id": "a330e67d-d866-49fe-8e35-22dd9ac3e6b4",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235422.264132,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you help me workshop a message to a potential future boss from a different department at my company?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f23e7261-1455-419f-bf52-9596350f6b39",
+                "children": [
+                    "4a03340f-63fd-4c78-adfb-2118064a6253"
+                ]
+            },
+            "4a03340f-63fd-4c78-adfb-2118064a6253": {
+                "id": "4a03340f-63fd-4c78-adfb-2118064a6253",
+                "message": {
+                    "id": "4a03340f-63fd-4c78-adfb-2118064a6253",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235425.229937,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Of course, Breyden. I'd be happy to help you draft a message. What's the context? Are you looking to switch departments, collaborate on a project, or something else? Knowing the purpose will help tailor the message effectively."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "a330e67d-d866-49fe-8e35-22dd9ac3e6b4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a330e67d-d866-49fe-8e35-22dd9ac3e6b4",
+                "children": [
+                    "e907dc9a-36c5-4c85-8bc4-4b7850acc47d"
+                ]
+            },
+            "e907dc9a-36c5-4c85-8bc4-4b7850acc47d": {
+                "id": "e907dc9a-36c5-4c85-8bc4-4b7850acc47d",
+                "message": {
+                    "id": "e907dc9a-36c5-4c85-8bc4-4b7850acc47d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235449.111306,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "He said he was going to call me on a drive today, and I haven't heard from him. So this is my draft."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4a03340f-63fd-4c78-adfb-2118064a6253",
+                "children": [
+                    "04a257ae-80b5-44e8-8be5-9d4548e8e76e"
+                ]
+            },
+            "04a257ae-80b5-44e8-8be5-9d4548e8e76e": {
+                "id": "04a257ae-80b5-44e8-8be5-9d4548e8e76e",
+                "message": {
+                    "id": "04a257ae-80b5-44e8-8be5-9d4548e8e76e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235450.424684,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Great, let's hear your draft so we can work on refining it together."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "e907dc9a-36c5-4c85-8bc4-4b7850acc47d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e907dc9a-36c5-4c85-8bc4-4b7850acc47d",
+                "children": [
+                    "1570984b-7738-4aa5-8b13-d9ac50d15c68"
+                ]
+            },
+            "1570984b-7738-4aa5-8b13-d9ac50d15c68": {
+                "id": "1570984b-7738-4aa5-8b13-d9ac50d15c68",
+                "message": {
+                    "id": "1570984b-7738-4aa5-8b13-d9ac50d15c68",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235473.103834,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hi I haven't seen a phone call come through from you but I just wanted to touch base and let you know that I'm eager for our discussion and I know how busy you are so it'll be at your convenience."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "04a257ae-80b5-44e8-8be5-9d4548e8e76e",
+                "children": [
+                    "4180a77c-e078-4dae-891a-9a6fa60803d7"
+                ]
+            },
+            "4180a77c-e078-4dae-891a-9a6fa60803d7": {
+                "id": "4180a77c-e078-4dae-891a-9a6fa60803d7",
+                "message": {
+                    "id": "4180a77c-e078-4dae-891a-9a6fa60803d7",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235481.161199,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "The draft is a good start. How about refining it a bit to make it more concise and professional? Here's a suggestion:\n\n\"Hi [Boss's Name],\n\nI haven't received a call from you yet, but I understand how busy you are. I'm looking forward to our discussion and am happy to connect whenever it's convenient for you.\"\n\nWhat do you think? Would you like to make any adjustments?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "1570984b-7738-4aa5-8b13-d9ac50d15c68",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1570984b-7738-4aa5-8b13-d9ac50d15c68",
+                "children": [
+                    "919d2dfe-19b8-4083-9d19-2ed6cfd678b4"
+                ]
+            },
+            "919d2dfe-19b8-4083-9d19-2ed6cfd678b4": {
+                "id": "919d2dfe-19b8-4083-9d19-2ed6cfd678b4",
+                "message": {
+                    "id": "919d2dfe-19b8-4083-9d19-2ed6cfd678b4",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235512.488305,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It's worth noting that I kind of already know the guy so it should be formal but also not robotic"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4180a77c-e078-4dae-891a-9a6fa60803d7",
+                "children": [
+                    "d8cec38e-6158-49e7-b04d-93f61b880757"
+                ]
+            },
+            "d8cec38e-6158-49e7-b04d-93f61b880757": {
+                "id": "d8cec38e-6158-49e7-b04d-93f61b880757",
+                "message": {
+                    "id": "d8cec38e-6158-49e7-b04d-93f61b880757",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235520.035387,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Ah, got it. If you already have a rapport, a slightly more casual tone would work well. How about:\n\n\"Hey [Boss's Name],\n\nI haven't seen a call come through yet, but no rush\u2014I know you're swamped. Really looking forward to catching up and chatting about [Topic/Project]. Feel free to ring me whenever it works for you.\"\n\nDoes that feel more in line with the relationship you have with him?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "919d2dfe-19b8-4083-9d19-2ed6cfd678b4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "919d2dfe-19b8-4083-9d19-2ed6cfd678b4",
+                "children": [
+                    "f0e7382b-eb4e-48c4-8055-61b084085ee3"
+                ]
+            },
+            "f0e7382b-eb4e-48c4-8055-61b084085ee3": {
+                "id": "f0e7382b-eb4e-48c4-8055-61b084085ee3",
+                "message": {
+                    "id": "f0e7382b-eb4e-48c4-8055-61b084085ee3",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235542.917411,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Yes, it does."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d8cec38e-6158-49e7-b04d-93f61b880757",
+                "children": [
+                    "922e3fc4-0d2f-459a-b1bb-8c07e0d31cc8"
+                ]
+            },
+            "922e3fc4-0d2f-459a-b1bb-8c07e0d31cc8": {
+                "id": "922e3fc4-0d2f-459a-b1bb-8c07e0d31cc8",
+                "message": {
+                    "id": "922e3fc4-0d2f-459a-b1bb-8c07e0d31cc8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235545.183907,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Fantastic, I'm glad to hear that it fits the tone you're aiming for. Is there anything else you'd like to tweak or are you ready to send it off?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "f0e7382b-eb4e-48c4-8055-61b084085ee3",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f0e7382b-eb4e-48c4-8055-61b084085ee3",
+                "children": [
+                    "d9d0ad76-0f9c-4093-b5e1-74317597d467"
+                ]
+            },
+            "d9d0ad76-0f9c-4093-b5e1-74317597d467": {
+                "id": "d9d0ad76-0f9c-4093-b5e1-74317597d467",
+                "message": {
+                    "id": "d9d0ad76-0f9c-4093-b5e1-74317597d467",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235568.984054,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Well, I was trying to say that I was double checking that he wasn't expecting a call from me. I don't think I would bother him except that I don't, I want to make sure that he wasn't thinking that I was going to call him."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "922e3fc4-0d2f-459a-b1bb-8c07e0d31cc8",
+                "children": [
+                    "93a29528-b1d0-43de-b09d-67e3dc7feecc"
+                ]
+            },
+            "93a29528-b1d0-43de-b09d-67e3dc7feecc": {
+                "id": "93a29528-b1d0-43de-b09d-67e3dc7feecc",
+                "message": {
+                    "id": "93a29528-b1d0-43de-b09d-67e3dc7feecc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235576.00865,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Ah, I see. It's important to clarify that point then. How about this revised version:\n\n\"Hey [Boss's Name],\n\nI haven't seen a call come through yet. Just wanted to double-check we're on the same page\u2014I'm waiting on your call, right? No rush, of course, I know you're super busy. Eager to catch up and discuss [Topic/Project] when you get a moment.\"\n\nThis version makes it clear you're not the one expected to initiate the call while still being respectful of their time. What do you think?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "d9d0ad76-0f9c-4093-b5e1-74317597d467",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d9d0ad76-0f9c-4093-b5e1-74317597d467",
+                "children": [
+                    "5110fe0d-a1b8-4994-8540-554be622b214"
+                ]
+            },
+            "5110fe0d-a1b8-4994-8540-554be622b214": {
+                "id": "5110fe0d-a1b8-4994-8540-554be622b214",
+                "message": {
+                    "id": "5110fe0d-a1b8-4994-8540-554be622b214",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235609.898327,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you iterate one more time?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "93a29528-b1d0-43de-b09d-67e3dc7feecc",
+                "children": [
+                    "081cdd5f-9d80-48c1-8969-fd80154cb47d"
+                ]
+            },
+            "081cdd5f-9d80-48c1-8969-fd80154cb47d": {
+                "id": "081cdd5f-9d80-48c1-8969-fd80154cb47d",
+                "message": {
+                    "id": "081cdd5f-9d80-48c1-8969-fd80154cb47d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235618.293351,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly, Breyden. Let's refine it a bit more:\n\n\"Hey [Boss's Name],\n\nHaven't seen a call yet and just wanted to make sure I've got it right\u2014that you'll be giving me a ring. No worries if you're swamped; I'm looking forward to catching up and diving into [Topic/Project] whenever you have time.\"\n\nHow does this version feel to you?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "5110fe0d-a1b8-4994-8540-554be622b214",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5110fe0d-a1b8-4994-8540-554be622b214",
+                "children": [
+                    "b4ae694b-f7df-49f4-ba64-c698bf97881a"
+                ]
+            },
+            "b4ae694b-f7df-49f4-ba64-c698bf97881a": {
+                "id": "b4ae694b-f7df-49f4-ba64-c698bf97881a",
+                "message": {
+                    "id": "b4ae694b-f7df-49f4-ba64-c698bf97881a",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235646.416488,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Maybe something about we can circle back next week or I can keep my phone nearby this weekend. Up to you."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "081cdd5f-9d80-48c1-8969-fd80154cb47d",
+                "children": [
+                    "89c6d701-d2fd-40df-9fe3-f40a6f0fac65"
+                ]
+            },
+            "89c6d701-d2fd-40df-9fe3-f40a6f0fac65": {
+                "id": "89c6d701-d2fd-40df-9fe3-f40a6f0fac65",
+                "message": {
+                    "id": "89c6d701-d2fd-40df-9fe3-f40a6f0fac65",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697235651.342501,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Great point, adding a timeframe could set expectations. Here's a revised version:\n\n\"Hey [Boss's Name],\n\nHaven't seen a call yet, just double-checking that you're the one initiating it. Totally get it if you're swamped. I'm eager to catch up and talk about [Topic/Project]. Feel free to ring me this weekend, or we can circle back next week.\"\n\nDoes this capture what you're looking for?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "b4ae694b-f7df-49f4-ba64-c698bf97881a",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b4ae694b-f7df-49f4-ba64-c698bf97881a",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "89c6d701-d2fd-40df-9fe3-f40a6f0fac65",
+        "plugin_ids": null,
+        "conversation_id": "c837bd71-e26c-40bd-9fc1-fc91775bd48b",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "c837bd71-e26c-40bd-9fc1-fc91775bd48b"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1697219023.756522,
+        "update_time": 1697219040.52305,
+        "mapping": {
+            "1e3e64b5-9c98-4728-8586-c77360b5e394": {
+                "id": "1e3e64b5-9c98-4728-8586-c77360b5e394",
+                "message": {
+                    "id": "1e3e64b5-9c98-4728-8586-c77360b5e394",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9069ec8d-4a23-48e9-91d9-00489aa8112b",
+                "children": [
+                    "d557b3b5-cda1-4812-bbc8-7caeba6f3df3"
+                ]
+            },
+            "9069ec8d-4a23-48e9-91d9-00489aa8112b": {
+                "id": "9069ec8d-4a23-48e9-91d9-00489aa8112b",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "1e3e64b5-9c98-4728-8586-c77360b5e394"
+                ]
+            },
+            "d557b3b5-cda1-4812-bbc8-7caeba6f3df3": {
+                "id": "d557b3b5-cda1-4812-bbc8-7caeba6f3df3",
+                "message": {
+                    "id": "d557b3b5-cda1-4812-bbc8-7caeba6f3df3",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1e3e64b5-9c98-4728-8586-c77360b5e394",
+                "children": [
+                    "afbc9606-c0f5-419e-b233-0ac38e91c91e"
+                ]
+            },
+            "afbc9606-c0f5-419e-b233-0ac38e91c91e": {
+                "id": "afbc9606-c0f5-419e-b233-0ac38e91c91e",
+                "message": {
+                    "id": "afbc9606-c0f5-419e-b233-0ac38e91c91e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697219023.757004,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "What is the syntax for a line break in Excel?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d557b3b5-cda1-4812-bbc8-7caeba6f3df3",
+                "children": [
+                    "5a38aa10-f2c8-4ecf-bee2-05aca47405f8"
+                ]
+            },
+            "5a38aa10-f2c8-4ecf-bee2-05aca47405f8": {
+                "id": "5a38aa10-f2c8-4ecf-bee2-05aca47405f8",
+                "message": {
+                    "id": "5a38aa10-f2c8-4ecf-bee2-05aca47405f8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697219027.124599,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "To insert a line break in Excel, you can press `Alt + Enter` while editing"
+                        ]
+                    },
+                    "status": "in_progress",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "afbc9606-c0f5-419e-b233-0ac38e91c91e",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afbc9606-c0f5-419e-b233-0ac38e91c91e",
+                "children": [
+                    "24909d77-bfcb-400a-b0c3-e04ad47d40b8"
+                ]
+            },
+            "24909d77-bfcb-400a-b0c3-e04ad47d40b8": {
+                "id": "24909d77-bfcb-400a-b0c3-e04ad47d40b8",
+                "message": {
+                    "id": "24909d77-bfcb-400a-b0c3-e04ad47d40b8",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697219039.100705,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "What is the syntax for a line break in Microsoft Excel?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5a38aa10-f2c8-4ecf-bee2-05aca47405f8",
+                "children": [
+                    "7f886c3e-80d5-45c6-8ed4-5fad8e9718de"
+                ]
+            },
+            "7f886c3e-80d5-45c6-8ed4-5fad8e9718de": {
+                "id": "7f886c3e-80d5-45c6-8ed4-5fad8e9718de",
+                "message": {
+                    "id": "7f886c3e-80d5-45c6-8ed4-5fad8e9718de",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697219040.522799,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "In Microsoft Excel, the syntax for a line break is `Alt + Enter` when you"
+                        ]
+                    },
+                    "status": "in_progress",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "24909d77-bfcb-400a-b0c3-e04ad47d40b8",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "24909d77-bfcb-400a-b0c3-e04ad47d40b8",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "7f886c3e-80d5-45c6-8ed4-5fad8e9718de",
+        "plugin_ids": null,
+        "conversation_id": "f1ac64f6-1b7b-4680-8024-6f611d921e74",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "f1ac64f6-1b7b-4680-8024-6f611d921e74"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1697213987.579056,
+        "update_time": 1697214097.663571,
+        "mapping": {
+            "1c88552a-ee32-4f4a-bc69-0ad0cfebb9cd": {
+                "id": "1c88552a-ee32-4f4a-bc69-0ad0cfebb9cd",
+                "message": {
+                    "id": "1c88552a-ee32-4f4a-bc69-0ad0cfebb9cd",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "77616061-36ec-4611-b130-fbadb008dadd",
+                "children": [
+                    "d358ff2c-c5ea-4d7b-970b-3c2db04e29af"
+                ]
+            },
+            "77616061-36ec-4611-b130-fbadb008dadd": {
+                "id": "77616061-36ec-4611-b130-fbadb008dadd",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "1c88552a-ee32-4f4a-bc69-0ad0cfebb9cd"
+                ]
+            },
+            "d358ff2c-c5ea-4d7b-970b-3c2db04e29af": {
+                "id": "d358ff2c-c5ea-4d7b-970b-3c2db04e29af",
+                "message": {
+                    "id": "d358ff2c-c5ea-4d7b-970b-3c2db04e29af",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1c88552a-ee32-4f4a-bc69-0ad0cfebb9cd",
+                "children": [
+                    "affaf397-ae40-43d2-a90d-a4c44b05e17a"
+                ]
+            },
+            "affaf397-ae40-43d2-a90d-a4c44b05e17a": {
+                "id": "affaf397-ae40-43d2-a90d-a4c44b05e17a",
+                "message": {
+                    "id": "affaf397-ae40-43d2-a90d-a4c44b05e17a",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697213987.579645,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hi, I'm using a form in Excel that essentially has a bunch of merged cells, and my boss is saying that there are abbreviations after each phrase."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d358ff2c-c5ea-4d7b-970b-3c2db04e29af",
+                "children": [
+                    "f89d2887-b378-40fc-93ac-b776a49ef4e8"
+                ]
+            },
+            "f89d2887-b378-40fc-93ac-b776a49ef4e8": {
+                "id": "f89d2887-b378-40fc-93ac-b776a49ef4e8",
+                "message": {
+                    "id": "f89d2887-b378-40fc-93ac-b776a49ef4e8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697213993.322503,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hey Breyden, merged cells and abbreviations in Excel can sometimes be tricky to work with. Just to clarify, are the abbreviations appearing within the same merged cells as the phrases, or are they showing up somewhere else?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "affaf397-ae40-43d2-a90d-a4c44b05e17a",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "affaf397-ae40-43d2-a90d-a4c44b05e17a",
+                "children": [
+                    "84b84ecb-e1c2-4f6e-86b2-bb4438fb2e61"
+                ]
+            },
+            "84b84ecb-e1c2-4f6e-86b2-bb4438fb2e61": {
+                "id": "84b84ecb-e1c2-4f6e-86b2-bb4438fb2e61",
+                "message": {
+                    "id": "84b84ecb-e1c2-4f6e-86b2-bb4438fb2e61",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697214014.997404,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "They're appearing in the same merged cells, but only on my boss's end, not on my end."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f89d2887-b378-40fc-93ac-b776a49ef4e8",
+                "children": [
+                    "40d2abeb-6e28-4ff5-a2ec-8258b6ddd669"
+                ]
+            },
+            "40d2abeb-6e28-4ff5-a2ec-8258b6ddd669": {
+                "id": "40d2abeb-6e28-4ff5-a2ec-8258b6ddd669",
+                "message": {
+                    "id": "40d2abeb-6e28-4ff5-a2ec-8258b6ddd669",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697214026.493509,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Ah, I see. That's a bit unusual. If the abbreviations are only appearing on your boss's end, it might be an issue related to Excel settings or even a software version difference. You could start by confirming if you both are using the same version of Excel. Also, double-check if any macros or automated processes are running on your boss's end that could be causing this. Would you like some troubleshooting steps to explore this issue further?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "84b84ecb-e1c2-4f6e-86b2-bb4438fb2e61",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "84b84ecb-e1c2-4f6e-86b2-bb4438fb2e61",
+                "children": [
+                    "75c47542-5716-4d36-9d39-198e758a615d"
+                ]
+            },
+            "75c47542-5716-4d36-9d39-198e758a615d": {
+                "id": "75c47542-5716-4d36-9d39-198e758a615d",
+                "message": {
+                    "id": "75c47542-5716-4d36-9d39-198e758a615d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697214058.184622,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can't I just print a PDF and send it to her and then see if she still sees him at that point?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "40d2abeb-6e28-4ff5-a2ec-8258b6ddd669",
+                "children": [
+                    "eeffc277-b7ee-40da-95ff-203203f98132"
+                ]
+            },
+            "eeffc277-b7ee-40da-95ff-203203f98132": {
+                "id": "eeffc277-b7ee-40da-95ff-203203f98132",
+                "message": {
+                    "id": "eeffc277-b7ee-40da-95ff-203203f98132",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697214066.250316,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Absolutely, converting the Excel sheet to a PDF is a quick and effective way to lock in the content. This should eliminate any discrepancies that might be happening due to Excel settings or versions. If the abbreviations still appear on her end when viewing the PDF, then the issue might be something else entirely. Give it a try and see what happens. Would you like guidance on how to convert the Excel sheet to a PDF?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "75c47542-5716-4d36-9d39-198e758a615d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "75c47542-5716-4d36-9d39-198e758a615d",
+                "children": [
+                    "6729d793-d426-4af8-b97a-1f931cffedab"
+                ]
+            },
+            "6729d793-d426-4af8-b97a-1f931cffedab": {
+                "id": "6729d793-d426-4af8-b97a-1f931cffedab",
+                "message": {
+                    "id": "6729d793-d426-4af8-b97a-1f931cffedab",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697214094.612909,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "No thanks, I got it."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "eeffc277-b7ee-40da-95ff-203203f98132",
+                "children": [
+                    "e146106a-0fe7-4e77-86e1-1a446b26c7da"
+                ]
+            },
+            "e146106a-0fe7-4e77-86e1-1a446b26c7da": {
+                "id": "e146106a-0fe7-4e77-86e1-1a446b26c7da",
+                "message": {
+                    "id": "e146106a-0fe7-4e77-86e1-1a446b26c7da",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697214097.662093,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Great, go ahead and give it a try. Let me know how it turns out and if the issue with the abbreviations gets resolved."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "6729d793-d426-4af8-b97a-1f931cffedab",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6729d793-d426-4af8-b97a-1f931cffedab",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e146106a-0fe7-4e77-86e1-1a446b26c7da",
+        "plugin_ids": null,
+        "conversation_id": "bdb3bba1-7daf-445e-88e5-99e03497e56d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "bdb3bba1-7daf-445e-88e5-99e03497e56d"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1697156275.280366,
+        "update_time": 1697156367.012655,
+        "mapping": {
+            "6f71e4ca-182f-44aa-b614-e17a034f7f69": {
+                "id": "6f71e4ca-182f-44aa-b614-e17a034f7f69",
+                "message": {
+                    "id": "6f71e4ca-182f-44aa-b614-e17a034f7f69",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a1078373-78a9-4b2a-93df-916aec4770fc",
+                "children": [
+                    "aef79857-8bab-4534-9c85-c11dd8575fda"
+                ]
+            },
+            "a1078373-78a9-4b2a-93df-916aec4770fc": {
+                "id": "a1078373-78a9-4b2a-93df-916aec4770fc",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "6f71e4ca-182f-44aa-b614-e17a034f7f69"
+                ]
+            },
+            "aef79857-8bab-4534-9c85-c11dd8575fda": {
+                "id": "aef79857-8bab-4534-9c85-c11dd8575fda",
+                "message": {
+                    "id": "aef79857-8bab-4534-9c85-c11dd8575fda",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6f71e4ca-182f-44aa-b614-e17a034f7f69",
+                "children": [
+                    "da881b44-01c5-4b1e-b86b-f4cca3b7d18d"
+                ]
+            },
+            "da881b44-01c5-4b1e-b86b-f4cca3b7d18d": {
+                "id": "da881b44-01c5-4b1e-b86b-f4cca3b7d18d",
+                "message": {
+                    "id": "da881b44-01c5-4b1e-b86b-f4cca3b7d18d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156275.281133,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hi, please tell me what you can do."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aef79857-8bab-4534-9c85-c11dd8575fda",
+                "children": [
+                    "0e8705e6-cdeb-43d2-8f88-78013d04d658"
+                ]
+            },
+            "0e8705e6-cdeb-43d2-8f88-78013d04d658": {
+                "id": "0e8705e6-cdeb-43d2-8f88-78013d04d658",
+                "message": {
+                    "id": "0e8705e6-cdeb-43d2-8f88-78013d04d658",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156278.759889,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello Breyden! I can assist with a wide range of tasks, from answering general questions to offering advice on complex topics. I can help with research, give recommendations for books or movies, and even offer some tips on effective communication and presentation. What would you like to know or discuss today?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "da881b44-01c5-4b1e-b86b-f4cca3b7d18d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "da881b44-01c5-4b1e-b86b-f4cca3b7d18d",
+                "children": [
+                    "9d2fbad0-e3bd-4696-9145-96123cf541ec"
+                ]
+            },
+            "9d2fbad0-e3bd-4696-9145-96123cf541ec": {
+                "id": "9d2fbad0-e3bd-4696-9145-96123cf541ec",
+                "message": {
+                    "id": "9d2fbad0-e3bd-4696-9145-96123cf541ec",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156303.897049,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "How should I lay out my boom beach?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0e8705e6-cdeb-43d2-8f88-78013d04d658",
+                "children": [
+                    "c3d48852-9cf9-42cb-8bdc-07998c9a5452"
+                ]
+            },
+            "c3d48852-9cf9-42cb-8bdc-07998c9a5452": {
+                "id": "c3d48852-9cf9-42cb-8bdc-07998c9a5452",
+                "message": {
+                    "id": "c3d48852-9cf9-42cb-8bdc-07998c9a5452",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156313.246674,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Ah, Boom Beach, a fun strategy game! For an effective layout, you might want to focus on a few key points:\n\n1. Centralize your Headquarters: Place it in the middle, surrounded by your strongest defenses like Boom Cannons and Shock Launchers.\n   \n2. Create Layers: Use non-defensive buildings like Resource Bases as a buffer around defensive structures. This will slow down enemy troops.\n\n3. Anti-Air Coverage: Make sure your Rocket Launchers and Shock Launchers cover most of your base to defend against airborne units.\n\n4. Resource Protection: Place resource storages near defenses but not too close to each other to minimize the impact of area attacks.\n\n5. Use Natural Barriers: Take advantage of trees and rocks as they can help funnel enemy troops into kill zones.\n\nDoes this help, or would you like to go more in-depth?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "9d2fbad0-e3bd-4696-9145-96123cf541ec",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9d2fbad0-e3bd-4696-9145-96123cf541ec",
+                "children": [
+                    "3f288888-0fa0-42a4-a3c8-7c8438fe0080"
+                ]
+            },
+            "3f288888-0fa0-42a4-a3c8-7c8438fe0080": {
+                "id": "3f288888-0fa0-42a4-a3c8-7c8438fe0080",
+                "message": {
+                    "id": "3f288888-0fa0-42a4-a3c8-7c8438fe0080",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156364.073168,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "No, that's good. Thank you."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c3d48852-9cf9-42cb-8bdc-07998c9a5452",
+                "children": [
+                    "ded8c1c9-24a2-4bf8-911c-4b36c38dc2a3"
+                ]
+            },
+            "ded8c1c9-24a2-4bf8-911c-4b36c38dc2a3": {
+                "id": "ded8c1c9-24a2-4bf8-911c-4b36c38dc2a3",
+                "message": {
+                    "id": "ded8c1c9-24a2-4bf8-911c-4b36c38dc2a3",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156367.01101,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "You're welcome, Breyden! If you have any more questions or need further clarification in the future, feel free to ask. Have fun strategizing in Boom Beach!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "3f288888-0fa0-42a4-a3c8-7c8438fe0080",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3f288888-0fa0-42a4-a3c8-7c8438fe0080",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ded8c1c9-24a2-4bf8-911c-4b36c38dc2a3",
+        "plugin_ids": null,
+        "conversation_id": "e1696d22-70d8-4b21-83b0-931e2de127c5",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e1696d22-70d8-4b21-83b0-931e2de127c5"
+    },
+    {
+        "title": "Misunderstood conversation: Girlfriend's assumption",
+        "create_time": 1697156169.637854,
+        "update_time": 1697156229.26683,
+        "mapping": {
+            "ec1b696f-fbcd-4a96-ae32-ef1ebad73858": {
+                "id": "ec1b696f-fbcd-4a96-ae32-ef1ebad73858",
+                "message": {
+                    "id": "ec1b696f-fbcd-4a96-ae32-ef1ebad73858",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c726a578-246a-4693-b01b-8f48be35aa5a",
+                "children": [
+                    "b63b180f-ed8f-4b65-9f29-bd4ed6cde73d"
+                ]
+            },
+            "c726a578-246a-4693-b01b-8f48be35aa5a": {
+                "id": "c726a578-246a-4693-b01b-8f48be35aa5a",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "ec1b696f-fbcd-4a96-ae32-ef1ebad73858"
+                ]
+            },
+            "b63b180f-ed8f-4b65-9f29-bd4ed6cde73d": {
+                "id": "b63b180f-ed8f-4b65-9f29-bd4ed6cde73d",
+                "message": {
+                    "id": "b63b180f-ed8f-4b65-9f29-bd4ed6cde73d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ec1b696f-fbcd-4a96-ae32-ef1ebad73858",
+                "children": [
+                    "9f26561d-f035-46bc-b25f-a368dc45ce17"
+                ]
+            },
+            "9f26561d-f035-46bc-b25f-a368dc45ce17": {
+                "id": "9f26561d-f035-46bc-b25f-a368dc45ce17",
+                "message": {
+                    "id": "9f26561d-f035-46bc-b25f-a368dc45ce17",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156169.63861,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "My significant other here, my girlfriend, thought that we weren't going to have a conversation."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "voice_mode_message": true,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b63b180f-ed8f-4b65-9f29-bd4ed6cde73d",
+                "children": [
+                    "5fcfbc1c-6515-4ff6-8afa-0cb482386d2a"
+                ]
+            },
+            "5fcfbc1c-6515-4ff6-8afa-0cb482386d2a": {
+                "id": "5fcfbc1c-6515-4ff6-8afa-0cb482386d2a",
+                "message": {
+                    "id": "5fcfbc1c-6515-4ff6-8afa-0cb482386d2a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697156173.475779,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Oh, interesting! So, did she think you were busy or just not in the mood to chat? What led to that assumption?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "voice_mode_message": true,
+                        "parent_id": "9f26561d-f035-46bc-b25f-a368dc45ce17",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9f26561d-f035-46bc-b25f-a368dc45ce17",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "5fcfbc1c-6515-4ff6-8afa-0cb482386d2a",
+        "plugin_ids": null,
+        "conversation_id": "a2573f77-6450-45a0-bdb0-05293fdcf6ff",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "a2573f77-6450-45a0-bdb0-05293fdcf6ff"
+    },
+    {
+        "title": "Pantry Ideas and Images",
+        "create_time": 1697152555.167041,
+        "update_time": 1697154055.461667,
+        "mapping": {
+            "560cfcd1-a617-43a4-ae2f-a8bacbe506fe": {
+                "id": "560cfcd1-a617-43a4-ae2f-a8bacbe506fe",
+                "message": {
+                    "id": "560cfcd1-a617-43a4-ae2f-a8bacbe506fe",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1a838-8f4c-4c97-a6d8-25128e9e7b17",
+                "children": [
+                    "4f1f26df-76b5-459e-a17a-d9460e5f2694"
+                ]
+            },
+            "aaa1a838-8f4c-4c97-a6d8-25128e9e7b17": {
+                "id": "aaa1a838-8f4c-4c97-a6d8-25128e9e7b17",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "560cfcd1-a617-43a4-ae2f-a8bacbe506fe"
+                ]
+            },
+            "4f1f26df-76b5-459e-a17a-d9460e5f2694": {
+                "id": "4f1f26df-76b5-459e-a17a-d9460e5f2694",
+                "message": {
+                    "id": "4f1f26df-76b5-459e-a17a-d9460e5f2694",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "560cfcd1-a617-43a4-ae2f-a8bacbe506fe",
+                "children": [
+                    "aaa22cc3-6389-44ec-ac3c-967b800c66c2"
+                ]
+            },
+            "aaa22cc3-6389-44ec-ac3c-967b800c66c2": {
+                "id": "aaa22cc3-6389-44ec-ac3c-967b800c66c2",
+                "message": {
+                    "id": "aaa22cc3-6389-44ec-ac3c-967b800c66c2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697152555.167911,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Generate an image of my pantry presuming I can make these items: \n\n\u201cGiven the items in your pantry, here are a few ideas for dinner:\n\n1. Chicken Noodle Soup:\n   - Ingredients: Campbell's chicken broth, pasta (looks like you have some), chicken (if you have some on hand), and spices.\n   - Instructions:\n     - In a large pot, heat some oil and saut\u00e9 any vegetables you might have (onions, carrots, celery).\n     - Add chicken pieces and brown them.\n     - Pour in the chicken broth and bring to a boil.\n     - Add the pasta and cook till tender.\n     - Season with salt, pepper, and any other preferred spices. Serve hot.\n\n2. Bean and Rice Bowl:\n   - Ingredients: Canned beans (like the ones from Campbell's), rice (if you have some), and seasonings.\n   - Instructions:\n     - Cook rice as per the package instructions.\n     - In a separate pan, heat the beans and season as desired.\n     - Serve the beans over rice. Add any toppings you might like (cheese, sour cream, veggies).\n\n3. Oatmeal with Toppings:\n   - Ingredients: Quick oats, sweeteners (like honey or syrup), and toppings.\n   - Instructions:\n     - Prepare the oatmeal according to the package directions.\n     - Top with honey, syrup, or any other sweeteners you have.\n     - Add toppings like dried fruits, nuts, or any other items you might have.\n\n4. Spicy Tuna Salad:\n   - Ingredients: Canned tuna, mayonnaise, ROTEL tomatoes, and seasonings.\n   - Instructions:\n     - Mix canned tuna with a little mayonnaise.\n     - Add in some ROTEL tomatoes for a spicy kick.\n     - Season with salt and pepper. Serve on bread or lettuce.\u201d"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4f1f26df-76b5-459e-a17a-d9460e5f2694",
+                "children": [
+                    "bf7f1ebf-cab2-4985-9e27-40a7eb588335"
+                ]
+            },
+            "bf7f1ebf-cab2-4985-9e27-40a7eb588335": {
+                "id": "bf7f1ebf-cab2-4985-9e27-40a7eb588335",
+                "message": {
+                    "id": "bf7f1ebf-cab2-4985-9e27-40a7eb588335",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697152583.008365,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "{\n  \"prompts\": [\n    \"Photo of a pantry with shelves stocked with Campbell's chicken broth, a variety of pasta, canned chicken, spices, onions, carrots, celery, oil, canned beans, rice, quick oats, honey, syrup, dried fruits, nuts, canned tuna, mayonnaise, and ROTEL tomatoes.\",\n    \"Illustration of a well-organized pantry highlighting the mentioned items: Campbell's chicken broth, pasta, canned chicken, spices, vegetables like onions and carrots, canned beans, rice, quick oats, sweeteners like honey, canned tuna, mayonnaise, and ROTEL tomatoes.\",\n    \"Photo of a modern kitchen pantry with wooden shelves. On the shelves, there are Campbell's chicken broth, pasta packages, canned chicken, various spices, onions, carrots, celery, canned beans, rice packets, quick oats, bottles of honey and syrup, dried fruits, nuts, canned tuna, mayonnaise, and ROTEL tomatoes.\",\n    \"Illustration of a pantry door opening to reveal shelves filled with Campbell's chicken broth, pasta, canned chicken, spices, fresh vegetables like onions and carrots, canned beans, rice, quick oats, honey, syrup, dried fruits, nuts, canned tuna, mayonnaise, and ROTEL tomatoes.\"\n  ],\n  \"size\": \"1024x1024\"\n}"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": false,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100265
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "aaa22cc3-6389-44ec-ac3c-967b800c66c2",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "dalle.text2im",
+                    "channel": null
+                },
+                "parent": "aaa22cc3-6389-44ec-ac3c-967b800c66c2",
+                "children": [
+                    "a8b790f4-70e3-4e91-a251-c7f9c3fff46d"
+                ]
+            },
+            "a8b790f4-70e3-4e91-a251-c7f9c3fff46d": {
+                "id": "a8b790f4-70e3-4e91-a251-c7f9c3fff46d",
+                "message": {
+                    "id": "a8b790f4-70e3-4e91-a251-c7f9c3fff46d",
+                    "author": {
+                        "role": "tool",
+                        "name": "dalle.text2im",
+                        "metadata": {}
+                    },
+                    "create_time": 1697152583.012164,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "multimodal_text",
+                        "parts": [
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-O5Fy2SQxN92ySSxRcaza83dk",
+                                "size_bytes": 333880,
+                                "width": 1024,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Photo of a pantry with shelves stocked with Campbell's chicken broth, a variety of pasta, canned chicken, spices, onions, carrots, celery, oil, canned beans, rice, quick oats, honey, syrup, dried fruits, nuts, canned tuna, mayonnaise, and ROTEL tomatoes.",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            },
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-vJs13WZWPelhrUMWS8cs00w9",
+                                "size_bytes": 332412,
+                                "width": 1024,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Illustration of a well-organized pantry highlighting the mentioned items: Campbell's chicken broth, pasta, canned chicken, spices, vegetables like onions and carrots, canned beans, rice, quick oats, sweeteners like honey, canned tuna, mayonnaise, and ROTEL tomatoes.",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            },
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-uvp4LVSEpBE0B7XEQ042ZqZR",
+                                "size_bytes": 263140,
+                                "width": 1024,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Photo of a modern kitchen pantry with wooden shelves. On the shelves, there are Campbell's chicken broth, pasta packages, canned chicken, various spices, onions, carrots, celery, canned beans, rice packets, quick oats, bottles of honey and syrup, dried fruits, nuts, canned tuna, mayonnaise, and ROTEL tomatoes.",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            },
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-VkzERYiJpeF8JCF8RxCgGp04",
+                                "size_bytes": 319002,
+                                "width": 1024,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Illustration of a pantry door opening to reveal shelves filled with Campbell's chicken broth, pasta, canned chicken, spices, fresh vegetables like onions and carrots, canned beans, rice, quick oats, honey, syrup, dried fruits, nuts, canned tuna, mayonnaise, and ROTEL tomatoes.",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            }
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "bf7f1ebf-cab2-4985-9e27-40a7eb588335",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bf7f1ebf-cab2-4985-9e27-40a7eb588335",
+                "children": [
+                    "8570c397-b4f6-431b-9b1b-9eaa076e7f12"
+                ]
+            },
+            "8570c397-b4f6-431b-9b1b-9eaa076e7f12": {
+                "id": "8570c397-b4f6-431b-9b1b-9eaa076e7f12",
+                "message": {
+                    "id": "8570c397-b4f6-431b-9b1b-9eaa076e7f12",
+                    "author": {
+                        "role": "tool",
+                        "name": "dalle.text2im",
+                        "metadata": {}
+                    },
+                    "create_time": 1697152583.013188,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "DALL\u00b7E returned some images. They are already displayed to the user. DO NOT UNDER ANY CIRCUMSTANCES list the DALL\u00b7E prompts or images in your response."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "a8b790f4-70e3-4e91-a251-c7f9c3fff46d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a8b790f4-70e3-4e91-a251-c7f9c3fff46d",
+                "children": [
+                    "31147751-39de-4202-9bba-24964530e2dc"
+                ]
+            },
+            "31147751-39de-4202-9bba-24964530e2dc": {
+                "id": "31147751-39de-4202-9bba-24964530e2dc",
+                "message": {
+                    "id": "31147751-39de-4202-9bba-24964530e2dc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697152583.013571,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Here are the images of the pantry based on the items you mentioned you can make. You can choose from photos and illustrations, showcasing a well-stocked and organized pantry. Let me know if there's anything else you'd like to explore!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "8570c397-b4f6-431b-9b1b-9eaa076e7f12",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8570c397-b4f6-431b-9b1b-9eaa076e7f12",
+                "children": [
+                    "aaa20b06-b936-4a92-9e5f-57aee2c6af7e"
+                ]
+            },
+            "aaa20b06-b936-4a92-9e5f-57aee2c6af7e": {
+                "id": "aaa20b06-b936-4a92-9e5f-57aee2c6af7e",
+                "message": {
+                    "id": "aaa20b06-b936-4a92-9e5f-57aee2c6af7e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697154013.461763,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Great! Thanks! Now, can you please design a billboard for an app that helps your organize your pantry and reorder stuff automatically, etc. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "31147751-39de-4202-9bba-24964530e2dc",
+                "children": [
+                    "d8a7c46e-a8d3-4e4e-920d-3869124a0e3e"
+                ]
+            },
+            "d8a7c46e-a8d3-4e4e-920d-3869124a0e3e": {
+                "id": "d8a7c46e-a8d3-4e4e-920d-3869124a0e3e",
+                "message": {
+                    "id": "d8a7c46e-a8d3-4e4e-920d-3869124a0e3e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697154055.457738,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "{\n  \"prompts\": [\n    \"Wide billboard design for an app named 'PantryPro'. Features: 'Organize your pantry effortlessly!', 'Automatic reordering of essentials', 'Never run out of supplies!', and an image of a smartphone displaying the app with a well-organized pantry in the background.\",\n    \"Wide billboard showcasing a before and after image of a pantry. Left: cluttered pantry. Right: organized pantry with app interface overlay. Text: 'PantryPro - From Chaos to Clarity. Auto-reorder & stay organized!' with a download button and app logo.\",\n    \"Wide billboard with a sleek modern design displaying 'PantryPro' logo, a smartphone showcasing the app interface, and a tagline: 'Your pantry, smarter. Auto-reorder essentials. Organize with ease.'\",\n    \"Wide billboard featuring a family happily cooking together in a well-organized kitchen. Overlay text: 'PantryPro - Simplify your kitchen life. Auto-reorder & smart organization.' with a QR code for instant app download.\"\n  ],\n  \"size\": \"1792x1024\"\n}"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": false,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100265
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "aaa20b06-b936-4a92-9e5f-57aee2c6af7e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "dalle.text2im",
+                    "channel": null
+                },
+                "parent": "aaa20b06-b936-4a92-9e5f-57aee2c6af7e",
+                "children": [
+                    "63d1fbd6-50df-48d2-8eaf-4e7dfbd02bfb"
+                ]
+            },
+            "63d1fbd6-50df-48d2-8eaf-4e7dfbd02bfb": {
+                "id": "63d1fbd6-50df-48d2-8eaf-4e7dfbd02bfb",
+                "message": {
+                    "id": "63d1fbd6-50df-48d2-8eaf-4e7dfbd02bfb",
+                    "author": {
+                        "role": "tool",
+                        "name": "dalle.text2im",
+                        "metadata": {}
+                    },
+                    "create_time": 1697154055.459658,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "multimodal_text",
+                        "parts": [
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-1pyYsGHnFwUxVdEe1LdbXDXf",
+                                "size_bytes": 228612,
+                                "width": 1792,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Wide billboard design for an app named 'PantryPro'. Features: 'Organize your pantry effortlessly!', 'Automatic reordering of essentials', 'Never run out of supplies!', and an image of a smartphone displaying the app with a well-organized pantry in the background.",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            },
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-f48RwLzf66cv6VWcS89igL4S",
+                                "size_bytes": 285918,
+                                "width": 1792,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Wide billboard showcasing a before and after image of a pantry. Left: cluttered pantry. Right: organized pantry with app interface overlay. Text: 'PantryPro - From Chaos to Clarity. Auto-reorder & stay organized!' with a download button and app logo.",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            },
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-ufVCv2YUZpfqNK6sUr3HNlhA",
+                                "size_bytes": 234610,
+                                "width": 1792,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Wide billboard with a sleek modern design displaying 'PantryPro' logo, a smartphone showcasing the app interface, and a tagline: 'Your pantry, smarter. Auto-reorder essentials. Organize with ease.'",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            },
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-De211FoMSdtTdLkY3Z6KCvXn",
+                                "size_bytes": 264510,
+                                "width": 1792,
+                                "height": 1024,
+                                "fovea": null,
+                                "metadata": {
+                                    "dalle": {
+                                        "gen_id": null,
+                                        "prompt": "Wide billboard featuring a family happily cooking together in a well-organized kitchen. Overlay text: 'PantryPro - Simplify your kitchen life. Auto-reorder & smart organization.' with a QR code for instant app download.",
+                                        "seed": 5000,
+                                        "parent_gen_id": null,
+                                        "edit_op": null,
+                                        "serialization_title": "DALL-E generation metadata"
+                                    },
+                                    "gizmo": null,
+                                    "emu_omit_glimpse_image": null,
+                                    "emu_patches_override": null,
+                                    "sanitized": false
+                                }
+                            }
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "d8a7c46e-a8d3-4e4e-920d-3869124a0e3e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d8a7c46e-a8d3-4e4e-920d-3869124a0e3e",
+                "children": [
+                    "afea52aa-baaf-4284-96d9-615d178dd35e"
+                ]
+            },
+            "afea52aa-baaf-4284-96d9-615d178dd35e": {
+                "id": "afea52aa-baaf-4284-96d9-615d178dd35e",
+                "message": {
+                    "id": "afea52aa-baaf-4284-96d9-615d178dd35e",
+                    "author": {
+                        "role": "tool",
+                        "name": "dalle.text2im",
+                        "metadata": {}
+                    },
+                    "create_time": 1697154055.460276,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "DALL\u00b7E returned some images. They are already displayed to the user. DO NOT UNDER ANY CIRCUMSTANCES list the DALL\u00b7E prompts or images in your response."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "63d1fbd6-50df-48d2-8eaf-4e7dfbd02bfb",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "63d1fbd6-50df-48d2-8eaf-4e7dfbd02bfb",
+                "children": [
+                    "f19d3966-9a23-4554-b828-6e413f06cb11"
+                ]
+            },
+            "f19d3966-9a23-4554-b828-6e413f06cb11": {
+                "id": "f19d3966-9a23-4554-b828-6e413f06cb11",
+                "message": {
+                    "id": "f19d3966-9a23-4554-b828-6e413f06cb11",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697154055.460502,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Here are the billboard designs for the \"PantryPro\" app. Each design highlights the app's features and benefits in a unique way. Take a look and let me know which one resonates with you or if there are any modifications you'd like to make."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-dalle",
+                        "parent_id": "afea52aa-baaf-4284-96d9-615d178dd35e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "afea52aa-baaf-4284-96d9-615d178dd35e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "f19d3966-9a23-4554-b828-6e413f06cb11",
+        "plugin_ids": null,
+        "conversation_id": "bcafb333-d804-4ff0-84cd-8a27b41eae3a",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "bcafb333-d804-4ff0-84cd-8a27b41eae3a"
+    },
+    {
+        "title": "Reevaluate Extension Request Email",
+        "create_time": 1697150922.332267,
+        "update_time": 1697151055.482754,
+        "mapping": {
+            "93c195d1-3002-4195-91f6-12eb913b74e5": {
+                "id": "93c195d1-3002-4195-91f6-12eb913b74e5",
+                "message": {
+                    "id": "93c195d1-3002-4195-91f6-12eb913b74e5",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa16547-a830-4b0d-9688-5ac1ae3d442d",
+                "children": [
+                    "8fd29ece-b8c0-44f9-9dd9-74c5727a8113"
+                ]
+            },
+            "aaa16547-a830-4b0d-9688-5ac1ae3d442d": {
+                "id": "aaa16547-a830-4b0d-9688-5ac1ae3d442d",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "93c195d1-3002-4195-91f6-12eb913b74e5"
+                ]
+            },
+            "8fd29ece-b8c0-44f9-9dd9-74c5727a8113": {
+                "id": "8fd29ece-b8c0-44f9-9dd9-74c5727a8113",
+                "message": {
+                    "id": "8fd29ece-b8c0-44f9-9dd9-74c5727a8113",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "93c195d1-3002-4195-91f6-12eb913b74e5",
+                "children": [
+                    "aaa2a6d6-b59b-4ecd-95e1-745092bb629f"
+                ]
+            },
+            "aaa2a6d6-b59b-4ecd-95e1-745092bb629f": {
+                "id": "aaa2a6d6-b59b-4ecd-95e1-745092bb629f",
+                "message": {
+                    "id": "aaa2a6d6-b59b-4ecd-95e1-745092bb629f",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697150922.332909,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I rejected a students extension request earlier and now have reevaluated. Can you please help me with my email? I can show you my draft."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8fd29ece-b8c0-44f9-9dd9-74c5727a8113",
+                "children": [
+                    "8eb884d5-3df6-4d7a-bb39-92b64d55796a"
+                ]
+            },
+            "8eb884d5-3df6-4d7a-bb39-92b64d55796a": {
+                "id": "8eb884d5-3df6-4d7a-bb39-92b64d55796a",
+                "message": {
+                    "id": "8eb884d5-3df6-4d7a-bb39-92b64d55796a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697150924.387523,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Of course, I'd be happy to help. Please go ahead and show me your draft email so we can refine it together."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa2a6d6-b59b-4ecd-95e1-745092bb629f",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2a6d6-b59b-4ecd-95e1-745092bb629f",
+                "children": [
+                    "aaa25470-7cbd-4c4a-993f-1e2e03f8ce7a"
+                ]
+            },
+            "aaa25470-7cbd-4c4a-993f-1e2e03f8ce7a": {
+                "id": "aaa25470-7cbd-4c4a-993f-1e2e03f8ce7a",
+                "message": {
+                    "id": "aaa25470-7cbd-4c4a-993f-1e2e03f8ce7a",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697150928.541434,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I\u2019ve reevaluated my decision on this. \n\nI looked at the timeline of presentation slot scheduling and there were slots open next week when you selected tomorrow. \nIn your future career, whatever it may be, you will likely encounter situations in which you set your own deadlines (to an extent). I encounter this daily and often stretch myself thin by picking dates that leave little room for flexibility. It\u2019s obviously a balance (and one of the reasons why I like allowing students to choose their presentation day). \nYou approached me honestly a and demonstrated sound communications skills as well. I think you\u2019re aware of the balance you\u2019ll want to achieve. As such, I think that rejecting the extension request would be redundant as you\u2019ve already demonstrated understanding. \n\n\nIt may be a bit tight, but I\u2019m willing to change your presentation day to Monday. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8eb884d5-3df6-4d7a-bb39-92b64d55796a",
+                "children": [
+                    "948b276f-86f0-44a9-9f43-99a7bffb22f4"
+                ]
+            },
+            "948b276f-86f0-44a9-9f43-99a7bffb22f4": {
+                "id": "948b276f-86f0-44a9-9f43-99a7bffb22f4",
+                "message": {
+                    "id": "948b276f-86f0-44a9-9f43-99a7bffb22f4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697150940.831627,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Your draft is well-thought-out and offers insightful commentary on the importance of self-imposed deadlines. Here's a revised version for your consideration:\n\n---\n\nSubject: Reconsideration of Your Presentation Extension Request\n\nDear [Student's Name],\n\nUpon further reflection, I've decided to reconsider my initial decision regarding your extension request for the presentation.\n\nI reviewed the scheduling timeline and noticed that there were slots open next week when you initially selected tomorrow's date. I understand that in any future career, the ability to manage deadlines effectively is crucial. Balancing the expectations we set for ourselves is a skill that requires constant refinement.\n\nYou've been forthright in your approach and have demonstrated strong communication skills, making me confident that you understand the importance of this balance. In light of this, denying your extension request would serve little purpose, as you've already demonstrated awareness of what's at stake.\n\nTherefore, I am willing to move your presentation to Monday.\n\nPlease confirm this change at your earliest convenience.\n\nBest regards,\n[Your Name]\n\n---\n\nFeel free to adjust as needed. Would this work for you?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa25470-7cbd-4c4a-993f-1e2e03f8ce7a",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa25470-7cbd-4c4a-993f-1e2e03f8ce7a",
+                "children": [
+                    "aaa2b0e9-9c92-43cc-a57f-ceaec7a9bdfd"
+                ]
+            },
+            "aaa2b0e9-9c92-43cc-a57f-ceaec7a9bdfd": {
+                "id": "aaa2b0e9-9c92-43cc-a57f-ceaec7a9bdfd",
+                "message": {
+                    "id": "aaa2b0e9-9c92-43cc-a57f-ceaec7a9bdfd",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697150973.735642,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Slightly less formal and remove AI patterns please "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "948b276f-86f0-44a9-9f43-99a7bffb22f4",
+                "children": [
+                    "03775360-10b2-47ef-9dbe-0e3370efc125"
+                ]
+            },
+            "03775360-10b2-47ef-9dbe-0e3370efc125": {
+                "id": "03775360-10b2-47ef-9dbe-0e3370efc125",
+                "message": {
+                    "id": "03775360-10b2-47ef-9dbe-0e3370efc125",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697150980.321608,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Absolutely, here's a more straightforward and less formal version:\n\n---\n\nSubject: Change of Plans: Presentation Moved to Monday\n\nHey [Student's Name],\n\nI've had a chance to rethink your extension request. Turns out there were open slots next week when you picked tomorrow. We all juggle deadlines and sometimes stretch ourselves thin\u2014I get it.\n\nYou were honest and communicated well when you asked for more time. I think you get the balance we all need to strike. So, rejecting your extension doesn't make much sense.\n\nLong story short, you're good to go for Monday. Let me know if that works for you.\n\nBest,\n[Your Name]\n\n---\n\nHow does that sound?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa2b0e9-9c92-43cc-a57f-ceaec7a9bdfd",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2b0e9-9c92-43cc-a57f-ceaec7a9bdfd",
+                "children": [
+                    "aaa232f2-078b-498a-9487-6976e1ae8b36"
+                ]
+            },
+            "aaa232f2-078b-498a-9487-6976e1ae8b36": {
+                "id": "aaa232f2-078b-498a-9487-6976e1ae8b36",
+                "message": {
+                    "id": "aaa232f2-078b-498a-9487-6976e1ae8b36",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697151000.417433,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Happy middle ground please "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "03775360-10b2-47ef-9dbe-0e3370efc125",
+                "children": [
+                    "f4f8eeb7-7782-4fd5-b150-233aee7ad108"
+                ]
+            },
+            "f4f8eeb7-7782-4fd5-b150-233aee7ad108": {
+                "id": "f4f8eeb7-7782-4fd5-b150-233aee7ad108",
+                "message": {
+                    "id": "f4f8eeb7-7782-4fd5-b150-233aee7ad108",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697151008.180131,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly, here's a version that strikes a balance between formality and a more casual tone:\n\n---\n\nSubject: Update on Your Presentation Extension Request\n\nHi [Student's Name],\n\nI've taken another look at your extension request and the scheduling options. I saw there were slots open for next week when you chose tomorrow. Balancing deadlines is a part of life and work, and it seems like you're getting the hang of it.\n\nYou were upfront and communicated clearly, which tells me you understand what's at stake. So, I've decided to move your presentation to Monday.\n\nPlease confirm this works for you as soon as you can.\n\nBest,\n[Your Name]\n\n---\n\nWould this version be suitable for your needs?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa232f2-078b-498a-9487-6976e1ae8b36",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa232f2-078b-498a-9487-6976e1ae8b36",
+                "children": [
+                    "aaa2f357-6e9e-414d-a342-1340e2479ccc"
+                ]
+            },
+            "aaa2f357-6e9e-414d-a342-1340e2479ccc": {
+                "id": "aaa2f357-6e9e-414d-a342-1340e2479ccc",
+                "message": {
+                    "id": "aaa2f357-6e9e-414d-a342-1340e2479ccc",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697151045.727577,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I don\u2019t like the \u201cwhat\u2019s at stake\u201d. I want it to communicate more that it\u2019s a delicate balance and whatnot"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f4f8eeb7-7782-4fd5-b150-233aee7ad108",
+                "children": [
+                    "105f430b-a3e1-47e8-b886-d11969fb1f6d"
+                ]
+            },
+            "105f430b-a3e1-47e8-b886-d11969fb1f6d": {
+                "id": "105f430b-a3e1-47e8-b886-d11969fb1f6d",
+                "message": {
+                    "id": "105f430b-a3e1-47e8-b886-d11969fb1f6d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697151055.479027,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Understood. Here's a revised version that focuses more on the concept of \"balance\" rather than \"what's at stake\":\n\n---\n\nSubject: Revised Date for Your Presentation\n\nHi [Student's Name],\n\nAfter revisiting your extension request and the schedule, I noticed there were open slots for next week when you initially picked tomorrow. Managing deadlines is a tricky balance that we all navigate in both academic and professional settings.\n\nYou approached the situation honestly and communicated well. This shows me that you're aware of the delicate balance needed when setting your own deadlines.\n\nWith this in mind, I'm happy to move your presentation to Monday.\n\nCould you please confirm that this works for you?\n\nBest,\n[Your Name]\n\n---\n\nI hope this version better captures what you're looking to convey. Let me know your thoughts."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa2f357-6e9e-414d-a342-1340e2479ccc",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2f357-6e9e-414d-a342-1340e2479ccc",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "105f430b-a3e1-47e8-b886-d11969fb1f6d",
+        "plugin_ids": null,
+        "conversation_id": "ff1edc11-faaa-48e0-bb4f-2af0add691a3",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "ff1edc11-faaa-48e0-bb4f-2af0add691a3"
+    },
+    {
+        "title": "Chinese Characters Meaning: Days",
+        "create_time": 1697123603.190791,
+        "update_time": 1697123689.786296,
+        "mapping": {
+            "3277f2f3-f172-4b7c-ac5e-ae834f5a87e9": {
+                "id": "3277f2f3-f172-4b7c-ac5e-ae834f5a87e9",
+                "message": {
+                    "id": "3277f2f3-f172-4b7c-ac5e-ae834f5a87e9",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa161c5-f805-4981-a39e-12d2f742fbdf",
+                "children": [
+                    "dff321f8-ede1-4b64-9ead-e42ae2655586"
+                ]
+            },
+            "aaa161c5-f805-4981-a39e-12d2f742fbdf": {
+                "id": "aaa161c5-f805-4981-a39e-12d2f742fbdf",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3277f2f3-f172-4b7c-ac5e-ae834f5a87e9"
+                ]
+            },
+            "dff321f8-ede1-4b64-9ead-e42ae2655586": {
+                "id": "dff321f8-ede1-4b64-9ead-e42ae2655586",
+                "message": {
+                    "id": "dff321f8-ede1-4b64-9ead-e42ae2655586",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3277f2f3-f172-4b7c-ac5e-ae834f5a87e9",
+                "children": [
+                    "aaa2fd31-d4dd-41ca-a428-ad7eada929a8"
+                ]
+            },
+            "aaa2fd31-d4dd-41ca-a428-ad7eada929a8": {
+                "id": "aaa2fd31-d4dd-41ca-a428-ad7eada929a8",
+                "message": {
+                    "id": "aaa2fd31-d4dd-41ca-a428-ad7eada929a8",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697123603.191316,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "multimodal_text",
+                        "parts": [
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-KddgC3ILtdksYe4OtXro7qvn",
+                                "size_bytes": 3172911,
+                                "width": 4032,
+                                "height": 3024,
+                                "fovea": null,
+                                "metadata": null
+                            },
+                            "Can you please tell me what the chinese characters say on this notev"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "dff321f8-ede1-4b64-9ead-e42ae2655586",
+                "children": [
+                    "104fdb98-6999-4bf5-b620-c223f1fc2be8"
+                ]
+            },
+            "104fdb98-6999-4bf5-b620-c223f1fc2be8": {
+                "id": "104fdb98-6999-4bf5-b620-c223f1fc2be8",
+                "message": {
+                    "id": "104fdb98-6999-4bf5-b620-c223f1fc2be8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697123627.103806,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly! The Chinese characters on the note read \"\u65e5\u5b50\", which translates to \"days\" or \"life\" in English. The context in which it's used can determine its specific meaning. In this case, given the phrase \"Have a good day\" written above, it might be a playful or artistic variation of that sentiment."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa2fd31-d4dd-41ca-a428-ad7eada929a8",
+                        "is_complete": true,
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2fd31-d4dd-41ca-a428-ad7eada929a8",
+                "children": [
+                    "aaa2f2a1-89d3-4575-aa46-e47d24dba731"
+                ]
+            },
+            "aaa2f2a1-89d3-4575-aa46-e47d24dba731": {
+                "id": "aaa2f2a1-89d3-4575-aa46-e47d24dba731",
+                "message": {
+                    "id": "aaa2f2a1-89d3-4575-aa46-e47d24dba731",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697123672.578997,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It looks more like this : \u65e9\u4e0a\u597d"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "104fdb98-6999-4bf5-b620-c223f1fc2be8",
+                "children": [
+                    "53752b16-1f24-426b-85dd-8e5a42973ad4"
+                ]
+            },
+            "53752b16-1f24-426b-85dd-8e5a42973ad4": {
+                "id": "53752b16-1f24-426b-85dd-8e5a42973ad4",
+                "message": {
+                    "id": "53752b16-1f24-426b-85dd-8e5a42973ad4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697123689.784352,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Ah, my apologies for that oversight. \n\nThe characters \"\u65e9\u4e0a\u597d\" translate to \"Good morning\" in English."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa2f2a1-89d3-4575-aa46-e47d24dba731",
+                        "is_complete": true,
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2f2a1-89d3-4575-aa46-e47d24dba731",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "53752b16-1f24-426b-85dd-8e5a42973ad4",
+        "plugin_ids": null,
+        "conversation_id": "71d14a26-4206-487f-b55d-da78e0c3ba3d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "71d14a26-4206-487f-b55d-da78e0c3ba3d"
+    },
+    {
+        "title": "Yard Work Recommendations",
+        "create_time": 1697066656.531263,
+        "update_time": 1697066723.246818,
+        "mapping": {
+            "fce4773e-3739-4948-bdb8-ee3221bc3029": {
+                "id": "fce4773e-3739-4948-bdb8-ee3221bc3029",
+                "message": {
+                    "id": "fce4773e-3739-4948-bdb8-ee3221bc3029",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1499f-2bed-414e-a869-1917dc44ad5d",
+                "children": [
+                    "572ab057-ea79-4cf9-86da-4c3469b1c5ea"
+                ]
+            },
+            "aaa1499f-2bed-414e-a869-1917dc44ad5d": {
+                "id": "aaa1499f-2bed-414e-a869-1917dc44ad5d",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "fce4773e-3739-4948-bdb8-ee3221bc3029"
+                ]
+            },
+            "572ab057-ea79-4cf9-86da-4c3469b1c5ea": {
+                "id": "572ab057-ea79-4cf9-86da-4c3469b1c5ea",
+                "message": {
+                    "id": "572ab057-ea79-4cf9-86da-4c3469b1c5ea",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fce4773e-3739-4948-bdb8-ee3221bc3029",
+                "children": [
+                    "aaa2dee8-394c-4922-92a2-2d9c5f7df69c"
+                ]
+            },
+            "aaa2dee8-394c-4922-92a2-2d9c5f7df69c": {
+                "id": "aaa2dee8-394c-4922-92a2-2d9c5f7df69c",
+                "message": {
+                    "id": "aaa2dee8-394c-4922-92a2-2d9c5f7df69c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697066656.532405,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "multimodal_text",
+                        "parts": [
+                            {
+                                "content_type": "image_asset_pointer",
+                                "asset_pointer": "file-service://file-c588xorMXUM2hfZoRVHoLYRJ",
+                                "size_bytes": 3568813,
+                                "width": 4032,
+                                "height": 3024,
+                                "fovea": null,
+                                "metadata": null
+                            },
+                            "Any yard work recommendations?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "572ab057-ea79-4cf9-86da-4c3469b1c5ea",
+                "children": [
+                    "12818c9e-8e2f-4675-b3f2-8ac5cdce0848"
+                ]
+            },
+            "12818c9e-8e2f-4675-b3f2-8ac5cdce0848": {
+                "id": "12818c9e-8e2f-4675-b3f2-8ac5cdce0848",
+                "message": {
+                    "id": "12818c9e-8e2f-4675-b3f2-8ac5cdce0848",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1697066722.522613,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly! Based on the image you provided, here are some yard work recommendations:\n\n1. **Tree Maintenance**: \n   - Prune any dead or overhanging branches from the trees.\n   - Ensure there's enough mulch around the base of the trees to retain moisture and prevent grass from growing too close, which can compete for nutrients.\n\n2. **Lawn Care**:\n   - Regularly mow the grass to maintain a consistent height. Avoid cutting more than 1/3 of the grass height at once.\n   - Aerate the lawn if the soil is compacted, this will help water, air, and nutrients penetrate the soil better.\n   - Consider applying a fall fertilizer to give the grass nutrients for the upcoming colder months.\n   - Rake and collect fallen leaves regularly to prevent them from suffocating the grass underneath.\n\n3. **General Cleanup**:\n   - Clear any fallen branches or debris from the lawn.\n   - Store or organize items like the hose reel seen in the image to maintain a tidy appearance.\n   - Clean and organize the area around your garbage cans.\n\n4. **Landscaping**:\n   - Consider adding flower beds or shrubbery to empty spaces for added color and visual interest.\n   - Edge the lawn near sidewalks or driveways for a neat and clean appearance.\n\n5. **Pest Control**:\n   - Check the trees and lawn for signs of pests or diseases and treat as necessary.\n\nRemember, regular maintenance is key to keeping your yard looking its best. Consider setting up a schedule to tackle different tasks each week."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa2dee8-394c-4922-92a2-2d9c5f7df69c",
+                        "is_complete": true,
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2dee8-394c-4922-92a2-2d9c5f7df69c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "12818c9e-8e2f-4675-b3f2-8ac5cdce0848",
+        "plugin_ids": null,
+        "conversation_id": "ab9fdc18-5895-4fec-814d-76c09bb9ead1",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "ab9fdc18-5895-4fec-814d-76c09bb9ead1"
+    }
+]

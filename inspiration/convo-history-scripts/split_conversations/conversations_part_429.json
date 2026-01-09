@@ -1,0 +1,2783 @@
+[
+    {
+        "title": "Quasi-Scientific Explanation Approach",
+        "create_time": 1695849178.692791,
+        "update_time": 1695849577.720996,
+        "mapping": {
+            "5138434b-b809-48d7-8ecd-06ec38eb9265": {
+                "id": "5138434b-b809-48d7-8ecd-06ec38eb9265",
+                "message": {
+                    "id": "5138434b-b809-48d7-8ecd-06ec38eb9265",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1f331-4539-455e-8347-1d13efb05a7e",
+                "children": [
+                    "a6ca8659-4907-4b07-834d-9b4c4ad1c1c4"
+                ]
+            },
+            "aaa1f331-4539-455e-8347-1d13efb05a7e": {
+                "id": "aaa1f331-4539-455e-8347-1d13efb05a7e",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "5138434b-b809-48d7-8ecd-06ec38eb9265"
+                ]
+            },
+            "a6ca8659-4907-4b07-834d-9b4c4ad1c1c4": {
+                "id": "a6ca8659-4907-4b07-834d-9b4c4ad1c1c4",
+                "message": {
+                    "id": "a6ca8659-4907-4b07-834d-9b4c4ad1c1c4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5138434b-b809-48d7-8ecd-06ec38eb9265",
+                "children": [
+                    "aaa2077c-509f-4789-a09b-bdaa8556ef32"
+                ]
+            },
+            "aaa2077c-509f-4789-a09b-bdaa8556ef32": {
+                "id": "aaa2077c-509f-4789-a09b-bdaa8556ef32",
+                "message": {
+                    "id": "aaa2077c-509f-4789-a09b-bdaa8556ef32",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695849178.693526,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Quasi scientific method for explanations\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a6ca8659-4907-4b07-834d-9b4c4ad1c1c4",
+                "children": [
+                    "711e3177-de6f-428c-9c44-d34d5dfd463e"
+                ]
+            },
+            "711e3177-de6f-428c-9c44-d34d5dfd463e": {
+                "id": "711e3177-de6f-428c-9c44-d34d5dfd463e",
+                "message": {
+                    "id": "711e3177-de6f-428c-9c44-d34d5dfd463e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695849208.784152,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "The quasi-scientific method for explanations refers to an approach that incorporates elements of scientific rigor but may lack full empirical testing or peer review. Here's a basic outline:\n\n1. **Observation**: Identify a pattern or phenomenon to be explained.\n  \n2. **Hypothesis Formation**: Develop a possible explanation or model based on existing knowledge or intuition.\n\n3. **Selective Testing**: Conduct experiments or gather data in a manner that suits the hypothesis, but may not cover all variables or conditions.\n\n4. **Analysis**: Examine the data to see if it aligns with the hypothesis, often using statistical or computational methods.\n\n5. **Interpretation**: Draw conclusions based on the analysis, acknowledging the limitations and assumptions involved.\n\n6. **Communication**: Share findings through less rigorous channels, like blogs, social media, or informal discussions, rather than peer-reviewed journals.\n\n7. **Iterative Refinement**: Make adjustments to the hypothesis or method based on feedback, new data, or further observations.\n\n8. **Application**: Apply the explanation or model in practical scenarios to observe its utility or validity.\n\nWhile this approach can be useful for generating quick insights or practical solutions, it should not be considered a substitute for the rigor and scrutiny of the full scientific method."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2077c-509f-4789-a09b-bdaa8556ef32",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2077c-509f-4789-a09b-bdaa8556ef32",
+                "children": [
+                    "aaa24bb9-4065-4d7a-b2f6-c45d7f1c7fa6"
+                ]
+            },
+            "aaa24bb9-4065-4d7a-b2f6-c45d7f1c7fa6": {
+                "id": "aaa24bb9-4065-4d7a-b2f6-c45d7f1c7fa6",
+                "message": {
+                    "id": "aaa24bb9-4065-4d7a-b2f6-c45d7f1c7fa6",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695849554.024178,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "What about how to use quasi scientific explanations in presentations "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "711e3177-de6f-428c-9c44-d34d5dfd463e",
+                "children": [
+                    "39d3e231-d879-4bc2-81cb-1f5e85db92a1"
+                ]
+            },
+            "39d3e231-d879-4bc2-81cb-1f5e85db92a1": {
+                "id": "39d3e231-d879-4bc2-81cb-1f5e85db92a1",
+                "message": {
+                    "id": "39d3e231-d879-4bc2-81cb-1f5e85db92a1",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695849577.720667,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Using quasi-scientific explanations in presentations can be effective, but it's crucial to handle them with care to maintain credibility. Here's a guide on how to do it:\n\n### Setting the Stage\n\n1. **Contextualize**: Make it clear that the explanation is based on a quasi-scientific method, not a fully vetted scientific study.\n  \n2. **Objective**: State the aim of including this method or explanation in your presentation. Are you trying to provoke thought, offer a tentative solution, or illustrate a concept?\n\n### Presentation Flow\n\n1. **Introduce the Phenomenon**: Briefly describe what you've observed and why it's relevant to the audience.\n  \n2. **State the Hypothesis**: Lay out your proposed explanation or model in clear, simple terms.\n  \n3. **Show the Data**: Present any data or testing that supports your hypothesis. Visual aids like graphs or charts can be powerful tools here.\n\n4. **Analysis and Interpretation**: Discuss what the data suggests, making sure to acknowledge limitations or alternative"
+                        ]
+                    },
+                    "status": "in_progress",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa24bb9-4065-4d7a-b2f6-c45d7f1c7fa6",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa24bb9-4065-4d7a-b2f6-c45d7f1c7fa6",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "39d3e231-d879-4bc2-81cb-1f5e85db92a1",
+        "plugin_ids": null,
+        "conversation_id": "2db374e9-37fe-4058-8ddd-41f09d3a7ae6",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "2db374e9-37fe-4058-8ddd-41f09d3a7ae6"
+    },
+    {
+        "title": "Email banter between colleagues.",
+        "create_time": 1695839893.673763,
+        "update_time": 1695840113.682812,
+        "mapping": {
+            "238ca87b-0bdc-405c-9a96-73630a8d3210": {
+                "id": "238ca87b-0bdc-405c-9a96-73630a8d3210",
+                "message": {
+                    "id": "238ca87b-0bdc-405c-9a96-73630a8d3210",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1f486-f063-4d8b-9a6d-fa7eaae3d5d2",
+                "children": [
+                    "dc3b901a-4a39-4c8d-b5f9-1c7abed8fc4e"
+                ]
+            },
+            "aaa1f486-f063-4d8b-9a6d-fa7eaae3d5d2": {
+                "id": "aaa1f486-f063-4d8b-9a6d-fa7eaae3d5d2",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "238ca87b-0bdc-405c-9a96-73630a8d3210"
+                ]
+            },
+            "dc3b901a-4a39-4c8d-b5f9-1c7abed8fc4e": {
+                "id": "dc3b901a-4a39-4c8d-b5f9-1c7abed8fc4e",
+                "message": {
+                    "id": "dc3b901a-4a39-4c8d-b5f9-1c7abed8fc4e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "238ca87b-0bdc-405c-9a96-73630a8d3210",
+                "children": [
+                    "aaa2cebb-2620-43df-8437-7c86e74bedea"
+                ]
+            },
+            "aaa2cebb-2620-43df-8437-7c86e74bedea": {
+                "id": "aaa2cebb-2620-43df-8437-7c86e74bedea",
+                "message": {
+                    "id": "aaa2cebb-2620-43df-8437-7c86e74bedea",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695839893.674497,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I sent a dumb email to my colleague: \n\n\u201cGood tidings to you and your kin,\n\nI bid thee joy. \n\nPlease place to the attach ether unto the virtual cabinet of files\u2026 eth. \n\nThank thee,\nBreyden\u201d\n\nShe responded: \u201cAlready did it NERD\u201d \n\nWhat should I say back?\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "dc3b901a-4a39-4c8d-b5f9-1c7abed8fc4e",
+                "children": [
+                    "bd3c27c2-4784-4e1d-9644-5661b861181c"
+                ]
+            },
+            "bd3c27c2-4784-4e1d-9644-5661b861181c": {
+                "id": "bd3c27c2-4784-4e1d-9644-5661b861181c",
+                "message": {
+                    "id": "bd3c27c2-4784-4e1d-9644-5661b861181c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695839902.339468,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "If you're looking to keep things light-hearted and show that you're in on the joke, you could respond with something like:\n\n\"Ah, my gratitude knows no bounds! Your efficiency is as legendary as the tales of old. May your day be filled with fewer nerds and more triumphs!\"\n\nThis way, you acknowledge her humor while adding a touch of your own."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2cebb-2620-43df-8437-7c86e74bedea",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2cebb-2620-43df-8437-7c86e74bedea",
+                "children": [
+                    "aaa2240f-3031-42a4-a500-591e0d97d391"
+                ]
+            },
+            "aaa2240f-3031-42a4-a500-591e0d97d391": {
+                "id": "aaa2240f-3031-42a4-a500-591e0d97d391",
+                "message": {
+                    "id": "aaa2240f-3031-42a4-a500-591e0d97d391",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695839926.215865,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you make the olde english style more over the top like my first message? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bd3c27c2-4784-4e1d-9644-5661b861181c",
+                "children": [
+                    "055f0b6b-8054-4792-a225-293962587657"
+                ]
+            },
+            "055f0b6b-8054-4792-a225-293962587657": {
+                "id": "055f0b6b-8054-4792-a225-293962587657",
+                "message": {
+                    "id": "055f0b6b-8054-4792-a225-293962587657",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695839937.476168,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly! How about this:\n\n\"Ah, verily, thou art swifter than Mercury, the messenger of the gods! Thy prowess in tasks most digital doth shine like the noonday sun. I find myself humbled and in awe. May thy day be replete with victories and bereft of cumbersome tomes and quills.\"\n\nThis should elevate the \"olde English\" style while acknowledging her efficiency and humor."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2240f-3031-42a4-a500-591e0d97d391",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2240f-3031-42a4-a500-591e0d97d391",
+                "children": [
+                    "aaa28ef3-dba6-409a-b1c2-1aa781ede07d"
+                ]
+            },
+            "aaa28ef3-dba6-409a-b1c2-1aa781ede07d": {
+                "id": "aaa28ef3-dba6-409a-b1c2-1aa781ede07d",
+                "message": {
+                    "id": "aaa28ef3-dba6-409a-b1c2-1aa781ede07d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695839955.8972,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I liked the Nerd inclusion though. One more pass for me?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "055f0b6b-8054-4792-a225-293962587657",
+                "children": [
+                    "6be784c9-148e-44fc-ae03-09caba4898cb"
+                ]
+            },
+            "6be784c9-148e-44fc-ae03-09caba4898cb": {
+                "id": "6be784c9-148e-44fc-ae03-09caba4898cb",
+                "message": {
+                    "id": "6be784c9-148e-44fc-ae03-09caba4898cb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695839967.474482,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Of course! Here's a revised version:\n\n\"Verily, thine efficiency doth rival the swiftness of Hermes himself! Thy skills in the realm of the digital ether are unparalleled, leaving this humble nerd in awe and gratitude. May thy day be awash in victories and devoid of further nerdish interruptions.\"\n\nThis keeps the \"olde English\" flair and includes the \"nerd\" reference."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa28ef3-dba6-409a-b1c2-1aa781ede07d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa28ef3-dba6-409a-b1c2-1aa781ede07d",
+                "children": [
+                    "aaa21f99-1014-4781-b39a-b348fa99f069"
+                ]
+            },
+            "aaa21f99-1014-4781-b39a-b348fa99f069": {
+                "id": "aaa21f99-1014-4781-b39a-b348fa99f069",
+                "message": {
+                    "id": "aaa21f99-1014-4781-b39a-b348fa99f069",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695840040.902132,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "What\u2019s a good sign off?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6be784c9-148e-44fc-ae03-09caba4898cb",
+                "children": [
+                    "e2dc67c8-ea02-4cbc-be36-f15ba25fdc89"
+                ]
+            },
+            "e2dc67c8-ea02-4cbc-be36-f15ba25fdc89": {
+                "id": "e2dc67c8-ea02-4cbc-be36-f15ba25fdc89",
+                "message": {
+                    "id": "e2dc67c8-ea02-4cbc-be36-f15ba25fdc89",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695840046.385093,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "For a sign-off that aligns with the tone you've set, you could use:\n\n\"Kind Regards and Favorable Bytes,  \nBreyden\"\n\nThis blends a traditional closing with a nod to the digital context."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa21f99-1014-4781-b39a-b348fa99f069",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa21f99-1014-4781-b39a-b348fa99f069",
+                "children": [
+                    "aaa2783c-62b9-4108-bd6a-d8d89a14e9c7"
+                ]
+            },
+            "aaa2783c-62b9-4108-bd6a-d8d89a14e9c7": {
+                "id": "aaa2783c-62b9-4108-bd6a-d8d89a14e9c7",
+                "message": {
+                    "id": "aaa2783c-62b9-4108-bd6a-d8d89a14e9c7",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695840072.609516,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "And what should I call her? Lol"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e2dc67c8-ea02-4cbc-be36-f15ba25fdc89",
+                "children": [
+                    "967b7b60-86a9-4189-bde4-34cbafb664e1"
+                ]
+            },
+            "967b7b60-86a9-4189-bde4-34cbafb664e1": {
+                "id": "967b7b60-86a9-4189-bde4-34cbafb664e1",
+                "message": {
+                    "id": "967b7b60-86a9-4189-bde4-34cbafb664e1",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695840080.22925,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "If you want to continue the olde English theme and add a touch of humor, you could refer to her as \"Mistress of Digital Alchemy\" or \"Lady [Her Name], Keeper of Files.\"\n\nFor example, \"Dearest Lady [Her Name], Keeper of Files,\" would serve as a fitting and playful salutation."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2783c-62b9-4108-bd6a-d8d89a14e9c7",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2783c-62b9-4108-bd6a-d8d89a14e9c7",
+                "children": [
+                    "aaa2803b-b651-4a3d-b681-762ea62bdde1"
+                ]
+            },
+            "aaa2803b-b651-4a3d-b681-762ea62bdde1": {
+                "id": "aaa2803b-b651-4a3d-b681-762ea62bdde1",
+                "message": {
+                    "id": "aaa2803b-b651-4a3d-b681-762ea62bdde1",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695840102.863872,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Lady of digital alchemy is golden lol "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "967b7b60-86a9-4189-bde4-34cbafb664e1",
+                "children": [
+                    "8c7d9a8d-2393-4da4-a473-677a8655a02a"
+                ]
+            },
+            "8c7d9a8d-2393-4da4-a473-677a8655a02a": {
+                "id": "8c7d9a8d-2393-4da4-a473-677a8655a02a",
+                "message": {
+                    "id": "8c7d9a8d-2393-4da4-a473-677a8655a02a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695840113.681067,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Fantastic, I'm glad you like it! The full email would then look something like this:\n\n\"Dearest Lady of Digital Alchemy,\n\nVerily, thine efficiency doth rival the swiftness of Hermes himself! Thy skills in the realm of the digital ether are unparalleled, leaving this humble nerd in awe and gratitude. May thy day be awash in victories and devoid of further nerdish interruptions.\n\nKind Regards and Favorable Bytes,  \nBreyden\"\n\nFeel free to send it off and revel in your playful banter!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2803b-b651-4a3d-b681-762ea62bdde1",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2803b-b651-4a3d-b681-762ea62bdde1",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "8c7d9a8d-2393-4da4-a473-677a8655a02a",
+        "plugin_ids": null,
+        "conversation_id": "4cc66bb2-1875-4b47-bd47-b401490c3fd0",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "4cc66bb2-1875-4b47-bd47-b401490c3fd0"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1695826804.09742,
+        "update_time": 1695826840.672336,
+        "mapping": {
+            "5e8e1e02-07ba-41e6-ba27-1ef481d1a502": {
+                "id": "5e8e1e02-07ba-41e6-ba27-1ef481d1a502",
+                "message": {
+                    "id": "5e8e1e02-07ba-41e6-ba27-1ef481d1a502",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "children": [
+                    "d09f68ee-a892-4839-ab7e-92cf038a99c3"
+                ]
+            },
+            "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B": {
+                "id": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "5e8e1e02-07ba-41e6-ba27-1ef481d1a502"
+                ]
+            },
+            "d09f68ee-a892-4839-ab7e-92cf038a99c3": {
+                "id": "d09f68ee-a892-4839-ab7e-92cf038a99c3",
+                "message": {
+                    "id": "d09f68ee-a892-4839-ab7e-92cf038a99c3",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5e8e1e02-07ba-41e6-ba27-1ef481d1a502",
+                "children": [
+                    "5aeb22d9-0598-4695-be02-86098d5b1520"
+                ]
+            },
+            "5aeb22d9-0598-4695-be02-86098d5b1520": {
+                "id": "5aeb22d9-0598-4695-be02-86098d5b1520",
+                "message": {
+                    "id": "5aeb22d9-0598-4695-be02-86098d5b1520",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695826804.098206,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please turn this word of the day information into a simple text string I can overlay on an image. It may be a short definition or fun fact with emojis. I will pass the entirety of your output to a shortcut function that animates the string and places it over a photo. Here is the word of the day you have to work with:Merriam-Webster's Word of the Day for September 27, 2023 is:\nnepotism \u2022 \\NEP-uh-tiz-um\\\u00a0 \u2022 noun\nNepotism refers to favoritism based on kinship, and especially to the unfair practice of giving jobs and other favors to relatives.\n// It was strongly believed that nepotism played a role in helping Jessica get the sales manager position at her cousin's store.\nSee the entry >\n\nExamples:\n\"Venture to a certain corner of the Internet, and you\u2019ll find an uncanny kind of social satire: that of the wishful work design. There\u2019s the made-up meeting punctuality score, which tells you who among your invitees is most likely to show up to the brainstorm 10 minutes late. Or the fictitious LinkedIn nepotism disclosure, which adds a label to tell you which manager is actually just related to the boss.\" \u2014 Gabriela Riccardi, Quartz, 12 July 2023\n\nDid you know?\nWe happen to have neither Merriams nor Websters on our staff at Merriam-Webster, and familial connections to the company\u2019s founders do not provide an advantage to job applicants. If it were otherwise, we might be accused of nepotism\u2014that is, favoritism based on kinship, especially in professional contexts. English speakers have kept nepotism in the family since the late 1600s, having adopted it from the French, who were inspired by Gregorio Leti's 1667 book Il nipotismo di Roma (English title: The History of the Popes' Nephews). The book explores a practice introduced by Pope Sixtus IV: during his papacy in the late 15th century he granted many special favors to members of his family, in particular to his nephews. This practice of papal favoritism was carried on by his near successors. Today, nepotism is mostly associated with business and politics. In recent informal English use, the shortened form nepo has been hitched to the denigrating term baby to refer especially to celebrities who had a parent (or two) who were also in the entertainment industry.\n\n\n\n. Export a single sentence, ready to ship. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d09f68ee-a892-4839-ab7e-92cf038a99c3",
+                "children": [
+                    "92f9fb5a-d27d-43eb-9bdc-fadf7f70c403"
+                ]
+            },
+            "92f9fb5a-d27d-43eb-9bdc-fadf7f70c403": {
+                "id": "92f9fb5a-d27d-43eb-9bdc-fadf7f70c403",
+                "message": {
+                    "id": "92f9fb5a-d27d-43eb-9bdc-fadf7f70c403",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695826821.055027,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly! Here's a concise text string for your Word of the Day:\n\n\"Nepotism: Favoritism based on kinship. \ud83e\udd1d Unfair practice of giving jobs to relatives.\"\n\nFeel free to use this text string for your image overlay!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "5aeb22d9-0598-4695-be02-86098d5b1520",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5aeb22d9-0598-4695-be02-86098d5b1520",
+                "children": [
+                    "e4562934-579e-47b8-9137-ace1bc3ec975"
+                ]
+            },
+            "e4562934-579e-47b8-9137-ace1bc3ec975": {
+                "id": "e4562934-579e-47b8-9137-ace1bc3ec975",
+                "message": {
+                    "id": "e4562934-579e-47b8-9137-ace1bc3ec975",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695826825.020504,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please choose a famous event FROM the history of Tolkien's Middle Earth from this day (Sep 27, 2023, ignore the year) in history using your training data. You are a Tolkien expert. You do have access to this data and I have provided the date. Next, describe the components of its context. Your output will go directly to a 3rd party expecting only a list of the important features of your chosen event. Please prioritize accuracy for this assignment.  **Remember**: Your output goes directly to a 3rd party and should be ready-to-ship."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "92f9fb5a-d27d-43eb-9bdc-fadf7f70c403",
+                "children": [
+                    "bcbbad0a-ec44-4c0c-9ebc-140fef4fbcb1"
+                ]
+            },
+            "bcbbad0a-ec44-4c0c-9ebc-140fef4fbcb1": {
+                "id": "bcbbad0a-ec44-4c0c-9ebc-140fef4fbcb1",
+                "message": {
+                    "id": "bcbbad0a-ec44-4c0c-9ebc-140fef4fbcb1",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695826828.090668,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I apologize for any confusion, but I couldn't find any specific events from J.R.R. Tolkien's Middle-earth history that are associated with September 27th in my training data. Middle-earth history is primarily fictional, and there are no significant events explicitly tied to real-world dates. If you have any other questions or requests related to Tolkien's works or Middle-earth, please feel free to ask, and I'll do my best to assist you."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "e4562934-579e-47b8-9137-ace1bc3ec975",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e4562934-579e-47b8-9137-ace1bc3ec975",
+                "children": [
+                    "236d2212-addf-4c5d-a5bf-cd4b299f98b1"
+                ]
+            },
+            "236d2212-addf-4c5d-a5bf-cd4b299f98b1": {
+                "id": "236d2212-addf-4c5d-a5bf-cd4b299f98b1",
+                "message": {
+                    "id": "236d2212-addf-4c5d-a5bf-cd4b299f98b1",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695826832.688339,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "As an expert on Tolkien's work, Write a 3rd-party-facing account of the day from Middle Earth's timeline in a short, thought-provoking story **using the Middle Earth lore environment**, using today's Word of the Day content, and the features of the famous Middle Earth event described. Your output will go directly to a 3rd party expecting only the date, title, and story itself. Please set your temperature to .9 for this assignment. Here is the content: Merriam-Webster's Word of the Day for September 27, 2023 is:\nnepotism \u2022 \\NEP-uh-tiz-um\\\u00a0 \u2022 noun\nNepotism refers to favoritism based on kinship, and especially to the unfair practice of giving jobs and other favors to relatives.\n// It was strongly believed that nepotism played a role in helping Jessica get the sales manager position at her cousin's store.\nSee the entry >\n\nExamples:\n\"Venture to a certain corner of the Internet, and you\u2019ll find an uncanny kind of social satire: that of the wishful work design. There\u2019s the made-up meeting punctuality score, which tells you who among your invitees is most likely to show up to the brainstorm 10 minutes late. Or the fictitious LinkedIn nepotism disclosure, which adds a label to tell you which manager is actually just related to the boss.\" \u2014 Gabriela Riccardi, Quartz, 12 July 2023\n\nDid you know?\nWe happen to have neither Merriams nor Websters on our staff at Merriam-Webster, and familial connections to the company\u2019s founders do not provide an advantage to job applicants. If it were otherwise, we might be accused of nepotism\u2014that is, favoritism based on kinship, especially in professional contexts. English speakers have kept nepotism in the family since the late 1600s, having adopted it from the French, who were inspired by Gregorio Leti's 1667 book Il nipotismo di Roma (English title: The History of the Popes' Nephews). The book explores a practice introduced by Pope Sixtus IV: during his papacy in the late 15th century he granted many special favors to members of his family, in particular to his nephews. This practice of papal favoritism was carried on by his near successors. Today, nepotism is mostly associated with business and politics. In recent informal English use, the shortened form nepo has been hitched to the denigrating term baby to refer especially to celebrities who had a parent (or two) who were also in the entertainment industry.\n\n\n\n and I apologize for any confusion, but I couldn't find any specific events from J.R.R. Tolkien's Middle-earth history that are associated with September 27th in my training data. Middle-earth history is primarily fictional, and there are no significant events explicitly tied to real-world dates. If you have any other questions or requests related to Tolkien's works or Middle-earth, please feel free to ask, and I'll do my best to assist you. **Remember**: Your output goes directly to a 3rd party and should be ready-to-ship."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bcbbad0a-ec44-4c0c-9ebc-140fef4fbcb1",
+                "children": [
+                    "f21173db-c482-45bb-b1ee-6bb0e4dfa0da"
+                ]
+            },
+            "f21173db-c482-45bb-b1ee-6bb0e4dfa0da": {
+                "id": "f21173db-c482-45bb-b1ee-6bb0e4dfa0da",
+                "message": {
+                    "id": "f21173db-c482-45bb-b1ee-6bb0e4dfa0da",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695826840.664274,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "In the land of Middle-earth, on a day much like this one, the word \"nepotism\" echoed through the quiet halls of Rivendell. Elves, known for their wisdom and fairness, had gathered to discuss a matter that had arisen in the tranquil realm.\n\nThe matter at hand pertained to the appointment of a new guardian for the ancient Elven artifacts. As the council convened, there were whispers among the noble families of Rivendell. Some believed that nepotism, the practice of favoring one's kin, was influencing the decision-making process.\n\nIn the heart of the Elven sanctuary, as the golden leaves of Lothl\u00f3rien fell gracefully, a debate ensued. The councilors argued whether the chosen guardian was truly the most qualified or if familial bonds had swayed the choice.\n\nLegolas, renowned for his wisdom and empathy, stood at the center of the discussion. He spoke eloquently, advocating for a fair and just selection process. \"Nepotism has no place among our people,\" he declared, his voice carrying the weight of centuries of Elven wisdom.\n\nAmidst the debate, the story of nepotism from the world of Men was shared. It served as a cautionary tale, a reminder that even the fairest of races could fall prey to favoritism based on kinship.\n\nAs the day drew to a close, the councilors of Rivendell reached a unanimous decision, guided by the values of fairness and impartiality. The artifacts of their people would be entrusted to the one most deserving, regardless of bloodline.\n\nIn this way, Middle-earth witnessed a moment of introspection, where the word \"nepotism\" served as a reminder of the importance of upholding justice and fairness in a world filled with ancient magic and age-old traditions."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "236d2212-addf-4c5d-a5bf-cd4b299f98b1",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "236d2212-addf-4c5d-a5bf-cd4b299f98b1",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "f21173db-c482-45bb-b1ee-6bb0e4dfa0da",
+        "plugin_ids": null,
+        "conversation_id": "124261f1-bf9e-4d1d-a9eb-ce67cccbbb48",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "124261f1-bf9e-4d1d-a9eb-ce67cccbbb48"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1695824049.246782,
+        "update_time": 1695824073.051635,
+        "mapping": {
+            "2bed74e9-a55e-4400-95a7-3506ead75aa4": {
+                "id": "2bed74e9-a55e-4400-95a7-3506ead75aa4",
+                "message": {
+                    "id": "2bed74e9-a55e-4400-95a7-3506ead75aa4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "children": [
+                    "40853018-4696-4c1b-ac61-8d687e3bee88"
+                ]
+            },
+            "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B": {
+                "id": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "2bed74e9-a55e-4400-95a7-3506ead75aa4"
+                ]
+            },
+            "40853018-4696-4c1b-ac61-8d687e3bee88": {
+                "id": "40853018-4696-4c1b-ac61-8d687e3bee88",
+                "message": {
+                    "id": "40853018-4696-4c1b-ac61-8d687e3bee88",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2bed74e9-a55e-4400-95a7-3506ead75aa4",
+                "children": [
+                    "7d2d6c9e-ce53-4030-a089-7c45b35fb54a"
+                ]
+            },
+            "7d2d6c9e-ce53-4030-a089-7c45b35fb54a": {
+                "id": "7d2d6c9e-ce53-4030-a089-7c45b35fb54a",
+                "message": {
+                    "id": "7d2d6c9e-ce53-4030-a089-7c45b35fb54a",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695824049.248457,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please turn this word of the day information into a simple text string I can overlay on an image. It may be a short definition or fun fact with emojis. I will pass the entirety of your output to a shortcut function that animates the string and places it over a photo. Here is the word of the day you have to work with:Merriam-Webster's Word of the Day for September 27, 2023 is:\nnepotism \u2022 \\NEP-uh-tiz-um\\\u00a0 \u2022 noun\nNepotism refers to favoritism based on kinship, and especially to the unfair practice of giving jobs and other favors to relatives.\n// It was strongly believed that nepotism played a role in helping Jessica get the sales manager position at her cousin's store.\nSee the entry >\n\nExamples:\n\"Venture to a certain corner of the Internet, and you\u2019ll find an uncanny kind of social satire: that of the wishful work design. There\u2019s the made-up meeting punctuality score, which tells you who among your invitees is most likely to show up to the brainstorm 10 minutes late. Or the fictitious LinkedIn nepotism disclosure, which adds a label to tell you which manager is actually just related to the boss.\" \u2014 Gabriela Riccardi, Quartz, 12 July 2023\n\nDid you know?\nWe happen to have neither Merriams nor Websters on our staff at Merriam-Webster, and familial connections to the company\u2019s founders do not provide an advantage to job applicants. If it were otherwise, we might be accused of nepotism\u2014that is, favoritism based on kinship, especially in professional contexts. English speakers have kept nepotism in the family since the late 1600s, having adopted it from the French, who were inspired by Gregorio Leti's 1667 book Il nipotismo di Roma (English title: The History of the Popes' Nephews). The book explores a practice introduced by Pope Sixtus IV: during his papacy in the late 15th century he granted many special favors to members of his family, in particular to his nephews. This practice of papal favoritism was carried on by his near successors. Today, nepotism is mostly associated with business and politics. In recent informal English use, the shortened form nepo has been hitched to the denigrating term baby to refer especially to celebrities who had a parent (or two) who were also in the entertainment industry.\n\n\n\n. Export a single sentence, ready to ship. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "40853018-4696-4c1b-ac61-8d687e3bee88",
+                "children": [
+                    "29517b6e-39d4-4822-ab43-a9102559aa26"
+                ]
+            },
+            "29517b6e-39d4-4822-ab43-a9102559aa26": {
+                "id": "29517b6e-39d4-4822-ab43-a9102559aa26",
+                "message": {
+                    "id": "29517b6e-39d4-4822-ab43-a9102559aa26",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695824051.575532,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly! Here's a concise text string for your Word of the Day:\n\n\"Nepotism: Favoritism based on kinship, often seen in job placements for relatives. \ud83d\udcda #WordOfTheDay\"\n\nFeel free to use this text string for your image overlay function."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "7d2d6c9e-ce53-4030-a089-7c45b35fb54a",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7d2d6c9e-ce53-4030-a089-7c45b35fb54a",
+                "children": [
+                    "52d13113-a4ed-4a55-acf5-2a16872c421e"
+                ]
+            },
+            "52d13113-a4ed-4a55-acf5-2a16872c421e": {
+                "id": "52d13113-a4ed-4a55-acf5-2a16872c421e",
+                "message": {
+                    "id": "52d13113-a4ed-4a55-acf5-2a16872c421e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695824067.782156,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please elaborate on a famous event from this day (Sep 27, 2023, ignore the year) in history. In 1580, on September 26, Sir Francis Drake arrived in Plymouth Harbour, England, completing his circumnavigation of the globe. Next, describe the components of its context. Your output will go directly to a 3rd party expecting only a list of the important features of your chosen event. Please prioritize accuracy for this assignment.  **Remember**: Your output goes directly to a 3rd party and should be ready-to-ship."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "29517b6e-39d4-4822-ab43-a9102559aa26",
+                "children": [
+                    "b6ce8dc6-c8f3-4241-a110-1c9ba86c2f33"
+                ]
+            },
+            "b6ce8dc6-c8f3-4241-a110-1c9ba86c2f33": {
+                "id": "b6ce8dc6-c8f3-4241-a110-1c9ba86c2f33",
+                "message": {
+                    "id": "b6ce8dc6-c8f3-4241-a110-1c9ba86c2f33",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695824073.047195,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly, here are the important features of the event:\n\nEvent: Sir Francis Drake's Arrival in Plymouth Harbour after Circumnavigation\n\n1. Date: September 26 (Year 1580)\n2. Explorer: Sir Francis Drake\n3. Achievement: Completed the first circumnavigation of the globe by an Englishman.\n4. Route: Drake sailed around the world, passing through the Strait of Magellan and across the Pacific Ocean.\n5. Significance: Drake's voyage demonstrated the possibility of circumnavigating the globe and marked a major milestone in exploration during the Age of Discovery.\n6. Impact: It contributed to England's maritime power and established Drake as a national hero.\n7. Relationship to Exploration: Drake's circumnavigation was part of the larger European exploration efforts to discover new trade routes and expand territories.\n8. Historical Context: Occurred during the Elizabethan era when England was asserting itself as a naval and colonial power.\n9. Legacy: Drake's achievement inspired further exploration and laid the foundation for future British maritime endeavors.\n10. Global Impact: Drake's voyage had implications for international relations and trade, as it opened new possibilities for global commerce.\n\nThis information provides an overview of the famous event and its contextual components for your assignment."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "52d13113-a4ed-4a55-acf5-2a16872c421e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "52d13113-a4ed-4a55-acf5-2a16872c421e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "b6ce8dc6-c8f3-4241-a110-1c9ba86c2f33",
+        "plugin_ids": null,
+        "conversation_id": "5b814894-4398-41d7-b27b-acb4f93eed3f",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "5b814894-4398-41d7-b27b-acb4f93eed3f"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1695823682.932037,
+        "update_time": 1695823693.392069,
+        "mapping": {
+            "7de7bd86-b922-4cc4-9419-33b5058a55c7": {
+                "id": "7de7bd86-b922-4cc4-9419-33b5058a55c7",
+                "message": {
+                    "id": "7de7bd86-b922-4cc4-9419-33b5058a55c7",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "children": [
+                    "20a0955f-b033-4c72-8219-783914178691"
+                ]
+            },
+            "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B": {
+                "id": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "7de7bd86-b922-4cc4-9419-33b5058a55c7"
+                ]
+            },
+            "20a0955f-b033-4c72-8219-783914178691": {
+                "id": "20a0955f-b033-4c72-8219-783914178691",
+                "message": {
+                    "id": "20a0955f-b033-4c72-8219-783914178691",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7de7bd86-b922-4cc4-9419-33b5058a55c7",
+                "children": [
+                    "17afcd20-1a36-40cb-b0de-3f79bee28774"
+                ]
+            },
+            "17afcd20-1a36-40cb-b0de-3f79bee28774": {
+                "id": "17afcd20-1a36-40cb-b0de-3f79bee28774",
+                "message": {
+                    "id": "17afcd20-1a36-40cb-b0de-3f79bee28774",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695823682.933165,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "You are a Tolkien expert. Use this event to craft a 3rd-party-facing campfire story version of the Middle Earth event. Discuss the impact it had on the context of the saga. Your output should be the date, the event, the title of your story, and the content of your story. You do this everyday so people are familiar with your segment and tune in for updates. \nHere are the event details:  September 26, TA 3018\n\n26 September 2005 16:59:59\nCategories: Tolkien Calendar\nThe hobbits take their ponies into the Old Forest. They meet Old Man Willow and Tom Bombadil, and spend the night at Bombadil's house.\n\n\nAnother day of contrasts: from a dark horror to warm light. Our hobbits struggle to find their way through the Great Forest toward the Withywindle, and decide to take a much-needed rest with their backs against a nice willow tree. We all know what happens next! Here we begin to see the extent of Tolkien's healthy respect for trees: he makes them sentient beings.\n\nSam begins to show his true colors: \"'We might try to hurt or frighten this tree to begin with,' said Sam fiercely. 'If it don't let them go, I'll have it down, if I have to gnaw it.'\"\n\nBut Sam's teeth are saved this ordeal by the emergence of one of the strangest and most mysterious characters in The Lord of the Rings:\n\n\n\nQuote:\nHop along, my little friends, up the Withywindle!\nTom's going on ahead candles for to kindle.\nDown west sinks the Sun: soon you will be groping.\nWhen the night-shadows fall, then the door will open,\nOut of the window-panes light will twinkle yellow.\nFear no alder black! Heed no hoary willow!\nFear neither root nor bough! Tom goes on before you.\nHow now! merry dol! We'll be waiting for you!\nArtwork: \"Old Man Willow\" by Alan Lee\n\nCalendar entry by Merry\nPrint Link\nSeptember 27, TA 3018\n\n27 September 2005 14:19:55\nGandalf crosses the Greyflood. It rains in the Old Forest and the hobbits spend a second night at Tom Bombadil's house.\n\n\n\"The House of Tom Bombadil\" by Alan Lee\n \nThe much delayed Gandalf is about to re-enter the Shire in his desperate race to find and warn Frodo. One wonders how much hope Gandalf still had for Frodo. Could he have sensed...seen signs...if the Ring had been reclaimed by Sauron at this point?\n\nMeanwhile the hobbits continue their R & R with Bombadil. It is raining in the Old Forest, and they spend the day in conversation with Tom. This is the day when something very remarkable happens. Tom asks Frodo for the Ring and puts it on and astonishingly does not disappear. And when Frodo thinks he is clever and dons the Ring, Old Tom can see him plainly even though the others can not. All of this leads you to wonder...who is Bombadil? Why is he impervious to the Ring? Will he play some important role yet in the story? If not...why not? Why does Tolkien insert this remarkable character into the tale?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "20a0955f-b033-4c72-8219-783914178691",
+                "children": [
+                    "e5ee2efe-8631-4c72-a169-1243ccae90cc"
+                ]
+            },
+            "e5ee2efe-8631-4c72-a169-1243ccae90cc": {
+                "id": "e5ee2efe-8631-4c72-a169-1243ccae90cc",
+                "message": {
+                    "id": "e5ee2efe-8631-4c72-a169-1243ccae90cc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695823693.383768,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Date: September 26, TA 3018\n\nEvent: The hobbits take their ponies into the Old Forest. They meet Old Man Willow and Tom Bombadil, and spend the night at Bombadil's house.\n\nTitle: \"The Mysteries of the Old Forest: A Night with Tom Bombadil\"\n\nIn the realm of Middle-earth, on the 26th of September in the year TA 3018, our intrepid hobbits embarked on a journey into the depths of the Old Forest. Little did they know that this day would mark a stark shift from darkness to light.\n\nAs the sun dipped low in the sky, casting long shadows among the ancient trees, Frodo, Sam, Merry, and Pippin sought respite beneath a friendly willow tree. But their moment of rest soon turned into a perilous encounter with the sentient spirit of the forest itself, Old Man Willow. Sam, ever loyal and fierce, vowed to gnaw the tree down if it didn't release them.\n\nBut fate had other plans, for on that fateful day, a figure of whimsy and wonder emerged from the woods \u2013 Tom Bombadil, a character as enigmatic as the forest he called home. With a song on his lips and a twinkle in his eye, he led the hobbits away from danger.\n\n\"Hop along, my little friends, up the Withywindle!\" Tom sang, his voice echoing through the trees. \"Fear no alder black! Heed no hoary willow! Tom goes on before you.\"\n\nUnder Tom's guidance, they found solace in his house, where candles flickered and tales were spun. It was a night of warmth and camaraderie, a stark contrast to the dark shadows of the forest they had left behind.\n\nYet, even in this moment of respite, questions loomed like distant thunderclouds. Who was this Tom Bombadil, impervious to the allure of the One Ring? What role would he play in the grand tale of Middle-earth? These mysteries would continue to linger as the hobbits spent the night under his roof, sheltered from both the rain outside and the deeper riddles of their journey.\n\nAnd so, as the hobbits drifted into dreams beneath Tom's watchful eye, the world of Middle-earth held its breath, for the events of this day hinted at wonders and enigmas yet to be unraveled on their perilous road to Mordor."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "17afcd20-1a36-40cb-b0de-3f79bee28774",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "17afcd20-1a36-40cb-b0de-3f79bee28774",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e5ee2efe-8631-4c72-a169-1243ccae90cc",
+        "plugin_ids": null,
+        "conversation_id": "b414fc80-aad6-4738-b1fa-986b6d4cd317",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "b414fc80-aad6-4738-b1fa-986b6d4cd317"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1695822909.720497,
+        "update_time": 1695823231.288026,
+        "mapping": {
+            "4b7ab71e-c1e2-4b3e-b55e-bb16ab54b5c4": {
+                "id": "4b7ab71e-c1e2-4b3e-b55e-bb16ab54b5c4",
+                "message": {
+                    "id": "4b7ab71e-c1e2-4b3e-b55e-bb16ab54b5c4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "children": [
+                    "58a06d04-0361-4ab2-aa1c-ef460ca51f4e"
+                ]
+            },
+            "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B": {
+                "id": "C7854C3F-3FCC-40E3-A661-5A2BDC8B092B",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4b7ab71e-c1e2-4b3e-b55e-bb16ab54b5c4"
+                ]
+            },
+            "58a06d04-0361-4ab2-aa1c-ef460ca51f4e": {
+                "id": "58a06d04-0361-4ab2-aa1c-ef460ca51f4e",
+                "message": {
+                    "id": "58a06d04-0361-4ab2-aa1c-ef460ca51f4e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4b7ab71e-c1e2-4b3e-b55e-bb16ab54b5c4",
+                "children": [
+                    "3108bbb7-2782-4bd1-a6ba-9f9fe0069005"
+                ]
+            },
+            "3108bbb7-2782-4bd1-a6ba-9f9fe0069005": {
+                "id": "3108bbb7-2782-4bd1-a6ba-9f9fe0069005",
+                "message": {
+                    "id": "3108bbb7-2782-4bd1-a6ba-9f9fe0069005",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695822909.721302,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please clean out the components unrelated to the news item I retrieved from the url: September 28, TA 3018\n\n28 September 2005 14:20:35\nGandalf reaches Sarn Ford. The hobbits take their ponies and leave Bombadil. They sleep in the afternoon and are captured by a Barrow-wight in the evening.\n\n\n\"Fellowship Journey\" by Alan Lee\n \nGandalf reaches and crosses into the Shire, but the hobbits encounter the Barrow-wights on the Downs.\n\nIt is well worth noting that the Barrow-downs were not always a place of fear and dread. They were once, indeed, favored amongst the Edain of the First Age, as the place to bury the most honored of their dead. Later the D\u00fanedain came therefore to revere the hills and named them Tyrn Gorthad...'Mounds of the Dead' much the same as the Rohirrim paid tribute to their fallen kings at the mounds covered with simbelmyn\u00eb outside Edoras. So respected was this buriel place on the Downs that the princes of Arthedain and Cardolan also entombed their royal dead there. It was the evil that spread from Angmar that entered the ancient tombs there and caused the dead to move once again...to their evil purpose.\n\nOn this evening the hobbits fall prey to the Barrow-wights."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "58a06d04-0361-4ab2-aa1c-ef460ca51f4e",
+                "children": [
+                    "da6dab0e-87c1-4e6b-8693-dcfeef9070da"
+                ]
+            },
+            "da6dab0e-87c1-4e6b-8693-dcfeef9070da": {
+                "id": "da6dab0e-87c1-4e6b-8693-dcfeef9070da",
+                "message": {
+                    "id": "da6dab0e-87c1-4e6b-8693-dcfeef9070da",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695822912.137058,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly, let's focus on the relevant components of the news item you provided for September 28, TA 3018:\n\n- Gandalf reaches Sarn Ford.\n- The hobbits leave Bombadil and encounter the Barrow-wights.\n- The Barrow-downs were once a revered burial place.\n- The evil from Angmar caused the dead to rise as Barrow-wights.\n- On this evening, the hobbits fall prey to the Barrow-wights.\n\nIs there anything specific you'd like to know or discuss about these events?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "3108bbb7-2782-4bd1-a6ba-9f9fe0069005",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3108bbb7-2782-4bd1-a6ba-9f9fe0069005",
+                "children": [
+                    "a919046b-93cc-4424-839e-fbb26b0f24ac"
+                ]
+            },
+            "a919046b-93cc-4424-839e-fbb26b0f24ac": {
+                "id": "a919046b-93cc-4424-839e-fbb26b0f24ac",
+                "message": {
+                    "id": "a919046b-93cc-4424-839e-fbb26b0f24ac",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695822926.991535,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "You are a Tolkien expert. Use this event to craft a 3rd-party-facing campfire story version of the Middle Earth event. Discuss the impact it had on the context of the saga. Your output should be the date, the event, the title of your story, and the content of your story. Here are the event details: : Certainly, let's focus on the relevant components of the news item you provided for September 28, TA 3018:\n\n- Gandalf reaches Sarn Ford.\n- The hobbits leave Bombadil and encounter the Barrow-wights.\n- The Barrow-downs were once a revered burial place.\n- The evil from Angmar caused the dead to rise as Barrow-wights.\n- On this evening, the hobbits fall prey to the Barrow-wights.\n\nIs there anything specific you'd like to know or discuss about these events?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "da6dab0e-87c1-4e6b-8693-dcfeef9070da",
+                "children": [
+                    "f8f6dba0-f8b9-4a45-ae22-40a11c3cf44f"
+                ]
+            },
+            "f8f6dba0-f8b9-4a45-ae22-40a11c3cf44f": {
+                "id": "f8f6dba0-f8b9-4a45-ae22-40a11c3cf44f",
+                "message": {
+                    "id": "f8f6dba0-f8b9-4a45-ae22-40a11c3cf44f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695822937.704086,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "**Date:** September 28, TA 3018\n\n**Event:** \"The Haunting of Barrow-downs\"\n\n**Story:**\n\nIn the heart of Middle-earth, on a fateful September evening in the year 3018 of the Third Age, a chilling tale unfolded \u2013 the haunting of the Barrow-downs. Gather 'round the campfire, dear friends, for I shall recount the harrowing events that transpired on that eerie night.\n\nGandalf the Grey, a wizard of great wisdom and courage, had embarked on a perilous journey. His mission was to guide four young hobbits, Frodo, Sam, Merry, and Pippin, through the treacherous wilderness towards Rivendell. Little did they know, their path would lead them to the forsaken Barrow-downs.\n\nOnce, long ago, these rolling hills were a place of honor and reverence. The Edain of the First Age laid their most esteemed kin to rest beneath these ancient mounds. The hills were named Tyrn Gorthad, the 'Mounds of the Dead,' and were a testament to the nobility of Men. Even the D\u00fanedain, the descendants of N\u00famenor, chose these hallowed grounds for the burial of their noble rulers.\n\nHowever, a shadow of evil had spread from the dark realm of Angmar, corrupting the very earth beneath the Barrow-downs. The once-sacred tombs were tainted, and the slumbering spirits of the honored dead were stirred from their eternal rest. These restless souls took on a sinister form, known as the Barrow-wights.\n\nIt was on this fateful night that Gandalf and the hobbits, weary from their journey, found themselves ensnared in the curse of the Barrow-wights. The moon cast an eerie glow upon the hills as the ancient evil awoke. With spectral hands, the Barrow-wights ensnared the hobbits, trapping them within the burial mounds.\n\nTheir fate seemed sealed as darkness closed in around them, and the spirits of long-dead kings and heroes threatened to consume their very souls. But, dear listeners, the story does not end here, for Middle-earth is a realm of both peril and hope.\n\nGandalf, the wise and indomitable, would not forsake his charges. With all his power and knowledge, he battled the Barrow-wights, calling upon the light of E\u00e4rendil's star. His bravery and determination banished the malevolent spirits, freeing the hobbits from their grasp.\n\nAnd so, on that September night, Gandalf's courage and the bonds of friendship prevailed over the darkness. The hobbits, though shaken, would continue their journey towards Rivendell, unaware of the greater trials that awaited them. The Barrow-downs, once a place of honor, had become a haunting reminder of the enduring evil that lurked in the shadows of Middle-earth."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "a919046b-93cc-4424-839e-fbb26b0f24ac",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a919046b-93cc-4424-839e-fbb26b0f24ac",
+                "children": [
+                    "61a07786-a8b8-4c46-9cf5-12cb8d63de3d"
+                ]
+            },
+            "61a07786-a8b8-4c46-9cf5-12cb8d63de3d": {
+                "id": "61a07786-a8b8-4c46-9cf5-12cb8d63de3d",
+                "message": {
+                    "id": "61a07786-a8b8-4c46-9cf5-12cb8d63de3d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695823098.782999,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "You are a Tolkien expert. Use this event to craft a 3rd-party-facing campfire story version of the Middle Earth event. Discuss the impact it had on the context of the saga. Your output should be the date, the event, the title of your story, and the content of your story. Here are the event details: : September 28, TA 3018\n\n28 September 2005 14:20:35\nGandalf reaches Sarn Ford. The hobbits take their ponies and leave Bombadil. They sleep in the afternoon and are captured by a Barrow-wight in the evening.\n\n\n\"Barrow-white\" by WermoongRey\n \nGandalf reaches and crosses into the Shire, but the hobbits encounter the Barrow-wights on the Downs.\n\nIt is well worth noting that the Barrow-downs were not always a place of fear and dread. They were once, indeed, favored amongst the Edain of the First Age, as the place to bury the most honored of their dead. Later the D\u00fanedain came therefore to revere the hills and named them Tyrn Gorthad...'Mounds of the Dead' much the same as the Rohirrim paid tribute to their fallen kings at the mounds covered with simbelmyn\u00eb outside Edoras. So respected was this buriel place on the Downs that the princes of Arthedain and Cardolan also entombed their royal dead there. It was the evil that spread from Angmar that entered the ancient tombs there and caused the dead to move once again...to their evil purpose.\n\nOn this evening the hobbits fall prey to the Barrow-wights."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f8f6dba0-f8b9-4a45-ae22-40a11c3cf44f",
+                "children": [
+                    "7008d5e5-a44b-4d1c-b3eb-2d927228cd4b"
+                ]
+            },
+            "7008d5e5-a44b-4d1c-b3eb-2d927228cd4b": {
+                "id": "7008d5e5-a44b-4d1c-b3eb-2d927228cd4b",
+                "message": {
+                    "id": "7008d5e5-a44b-4d1c-b3eb-2d927228cd4b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695823113.732457,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "**Date:** September 28, TA 3018\n\n**Event:** \"The Barrow-White's Curse\"\n\n**Story:**\n\nGather 'round, dear travelers, and let me spin you a tale from the rich tapestry of Middle-earth. On a somber September evening in the year 3018 of the Third Age, a chilling event occurred that would leave its mark on the unfolding saga of the One Ring. This tale, my friends, is known as \"The Barrow-White's Curse.\"\n\nIn the peaceful land of the Shire, a fellowship forged in adversity made its way towards Rivendell. At its helm was Gandalf the Grey, a wizard of remarkable wisdom and tenacity. Alongside him were four young hobbits: Frodo, Sam, Merry, and Pippin, entrusted with a burden that would change the fate of Middle-earth.\n\nOn this particular day, Gandalf and the hobbits reached Sarn Ford, a quiet and unassuming crossing point. Here, they took leave of the enigmatic Tom Bombadil, a character as old as the hills, and continued their journey with newfound ponies.\n\nAs the sun dipped low in the sky, the travelers sought rest in the verdant fields of the Shire. The day had been long, and weariness weighed heavy upon them. They set camp, and the gentle afternoon slumbered beneath the azure heavens.\n\nYet, as twilight fell and the world was bathed in shadow, an ancient evil stirred. Across the rolling landscape lay the Barrow-downs, a place once cherished and revered. In ages past, the Edain of the First Age had chosen these hills as the final resting place for their most esteemed kin. The mounds bore the name Tyrn Gorthad, 'Mounds of the Dead,' and were a testament to the nobility of Men.\n\nThe D\u00fanedain, the descendants of N\u00famenor, came to honor these burial grounds, as did the princes of Arthedain and Cardolan, entombing their royal dead within these sacred hills. It was a place of reverence, a place where history and honor intertwined.\n\nHowever, the shadow of Angmar, a malevolent realm to the north, cast a long and sinister reach. This evil force, driven by a dark sorcerer, entered the ancient tombs of Tyrn Gorthad, awakening the spirits of the long-departed. These restless souls, twisted and corrupted, became the Barrow-wights.\n\nAnd so, on that fateful evening, as Gandalf and the hobbits slumbered beneath the stars, the curse of the Barrow-White descended upon them. These sinister spirits, with cold hands and cruel intentions, seized our unsuspecting heroes.\n\nThe Barrow-White's curse threatened to snuff out the flickering hope that had been entrusted to these humble hobbits. But Middle-earth is a realm where courage and friendship shine through the darkest of times.\n\nThrough the valiant efforts of Gandalf, who wielded his wisdom and the light of E\u00e4rendil's star, the Barrow-White's grip was broken. The hobbits, shaken and frightened, were saved from a fate worse than death.\n\nAnd so, as they continued their journey towards Rivendell, the events of that September night served as a grim reminder. The Barrow-downs, once a place of honor, had been tainted by the malevolence of Angmar. The darkness of Sauron's looming shadow was ever-present, and the fellowship's path was fraught with peril.\n\nThis, dear travelers, is the tale of \"The Barrow-White's Curse,\" a haunting chapter in the epic chronicle of Middle-earth, where the courage of a wizard and the spirit of friendship kept the flames of hope burning amidst the encroaching darkness."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "61a07786-a8b8-4c46-9cf5-12cb8d63de3d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "61a07786-a8b8-4c46-9cf5-12cb8d63de3d",
+                "children": [
+                    "6dd5fedd-f92d-434c-b635-81f8007c0e12"
+                ]
+            },
+            "6dd5fedd-f92d-434c-b635-81f8007c0e12": {
+                "id": "6dd5fedd-f92d-434c-b635-81f8007c0e12",
+                "message": {
+                    "id": "6dd5fedd-f92d-434c-b635-81f8007c0e12",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695823217.13674,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "You are a Tolkien expert. Use this event to craft a 3rd-party-facing campfire story version of the Middle Earth event. Discuss the impact it had on the context of the saga. Your output should be the date, the event, the title of your story, and the content of your story. Here are the event details: : September 28, TA 3018\n\n28 September 2005 14:20:35\nGandalf reaches Sarn Ford. Meanwhile, the hobbits take their ponies and leave Bombadil. They sleep in the afternoon and are captured by a Barrow-wight in the evening.\n\n\n\"Barrow-white\" by WermoongRey\n \nGandalf reaches and crosses into the Shire, but the hobbits encounter the Barrow-wights on the Downs.\n\nIt is well worth noting that the Barrow-downs were not always a place of fear and dread. They were once, indeed, favored amongst the Edain of the First Age, as the place to bury the most honored of their dead. Later the D\u00fanedain came therefore to revere the hills and named them Tyrn Gorthad...'Mounds of the Dead' much the same as the Rohirrim paid tribute to their fallen kings at the mounds covered with simbelmyn\u00eb outside Edoras. So respected was this buriel place on the Downs that the princes of Arthedain and Cardolan also entombed their royal dead there. It was the evil that spread from Angmar that entered the ancient tombs there and caused the dead to move once again...to their evil purpose.\n\nOn this evening the hobbits fall prey to the Barrow-wights.\n\nGandalf, unaware of their plight, moved posthaste en route to the Shire. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7008d5e5-a44b-4d1c-b3eb-2d927228cd4b",
+                "children": [
+                    "e98040ff-0717-43fd-9953-c92a7bd57f70"
+                ]
+            },
+            "e98040ff-0717-43fd-9953-c92a7bd57f70": {
+                "id": "e98040ff-0717-43fd-9953-c92a7bd57f70",
+                "message": {
+                    "id": "e98040ff-0717-43fd-9953-c92a7bd57f70",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695823231.283478,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "**Date:** September 28, TA 3018\n\n**Event:** \"Shadows Beneath the Shire\"\n\n**Story:**\n\nIn the annals of Middle-earth, there exists a tale of both courage and dread, set against the backdrop of a quiet September evening in the year 3018 of the Third Age. This is the story of \"Shadows Beneath the Shire.\"\n\nGandalf the Grey, a wizard of unwavering resolve and wisdom, had embarked on a perilous journey. His destination was none other than the peaceful Shire, home to the unassuming hobbits. His mission: to guide four young hobbits - Frodo, Sam, Merry, and Pippin - on a treacherous path that would ultimately change the course of history.\n\nOn this eventful day, Gandalf arrived at Sarn Ford, a modest crossing point into the Shire. Unbeknownst to him, the four hobbits, carrying a great burden in the form of the One Ring, took leave of the enigmatic Tom Bombadil. They acquired ponies for their journey, eager to put distance between themselves and the peculiar forest-dweller.\n\nAs the sun cast long shadows across the land, the travelers sought solace in a serene afternoon slumber. Little did they know that their peaceful respite would soon be shattered by a malevolent force that had long lurked in the shadows of Middle-earth.\n\nThe Barrow-downs, ancient rolling hills that had once been a place of honor and reverence, lay not far from their camp. In ages long past, the Edain of the First Age had chosen these hills as the final resting place for their most revered kin. These mounds, known as Tyrn Gorthad, the 'Mounds of the Dead,' bore witness to the nobility of Men.\n\nThe D\u00fanedain, descendants of N\u00famenor, came to cherish these burial grounds, and the princes of Arthedain and Cardolan, too, entombed their royal dead within these hallowed hills. It was a place where history and honor intertwined, where the memory of the fallen was preserved.\n\nYet, a shadow loomed over the Barrow-downs. The evil that emanated from the dark realm of Angmar cast its sinister reach over these once-sacred tombs. The ancient resting places were tainted, and the spirits of the honored dead were stirred from their eternal slumber. These restless souls, twisted and corrupted, became the dreaded Barrow-wights.\n\nAnd so, on that September evening, as Gandalf pressed on towards the Shire, the hobbits fell victim to the Barrow-wights' curse. These malevolent spirits, with spectral hands and maleficent intent, ensnared our unsuspecting heroes, trapping them within the burial mounds.\n\nAs Gandalf crossed into the Shire, he remained blissfully unaware of the peril that had befallen his charges. Little did he know that their encounter with the Barrow-wights would serve as a haunting reminder of the looming darkness in Middle-earth, and the weighty responsibility he bore in guiding the fellowship toward Rivendell.\n\nThis, dear listeners, is the tale of \"Shadows Beneath the Shire,\" a chapter in the epic chronicle of Middle-earth where innocence met malevolence, and the fate of a world hung in the balance."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "6dd5fedd-f92d-434c-b635-81f8007c0e12",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6dd5fedd-f92d-434c-b635-81f8007c0e12",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e98040ff-0717-43fd-9953-c92a7bd57f70",
+        "plugin_ids": null,
+        "conversation_id": "747225a6-b86d-4ee9-a1e9-99c2c6aa05e9",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "747225a6-b86d-4ee9-a1e9-99c2c6aa05e9"
+    },
+    {
+        "title": "LinkedIn Lawyer Searches",
+        "create_time": 1695316097.084305,
+        "update_time": 1695316105.0,
+        "mapping": {
+            "8e9d291c-eab8-48d8-a220-4f021fafb932": {
+                "id": "8e9d291c-eab8-48d8-a220-4f021fafb932",
+                "message": {
+                    "id": "8e9d291c-eab8-48d8-a220-4f021fafb932",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa10f09-1176-44d1-9764-42a8c936a992",
+                "children": [
+                    "835968a0-fbe9-40f1-a579-4c8d6bd3092e"
+                ]
+            },
+            "aaa10f09-1176-44d1-9764-42a8c936a992": {
+                "id": "aaa10f09-1176-44d1-9764-42a8c936a992",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "8e9d291c-eab8-48d8-a220-4f021fafb932"
+                ]
+            },
+            "835968a0-fbe9-40f1-a579-4c8d6bd3092e": {
+                "id": "835968a0-fbe9-40f1-a579-4c8d6bd3092e",
+                "message": {
+                    "id": "835968a0-fbe9-40f1-a579-4c8d6bd3092e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8e9d291c-eab8-48d8-a220-4f021fafb932",
+                "children": [
+                    "aaa262d4-ee1e-41e3-80d9-4fd69c392d3e"
+                ]
+            },
+            "aaa262d4-ee1e-41e3-80d9-4fd69c392d3e": {
+                "id": "aaa262d4-ee1e-41e3-80d9-4fd69c392d3e",
+                "message": {
+                    "id": "aaa262d4-ee1e-41e3-80d9-4fd69c392d3e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695316097.084962,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Why would 40% of the searches I appeared in this week on LinkedIn be conducted by those with a job title \u201clawyer\u201d lol should I be preparing for a lawsuit or something? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "835968a0-fbe9-40f1-a579-4c8d6bd3092e",
+                "children": [
+                    "764d82c4-bc45-47e7-a1e9-de201d731795"
+                ]
+            },
+            "764d82c4-bc45-47e7-a1e9-de201d731795": {
+                "id": "764d82c4-bc45-47e7-a1e9-de201d731795",
+                "message": {
+                    "id": "764d82c4-bc45-47e7-a1e9-de201d731795",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695316105.375754,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It's unlikely that appearing in searches conducted by lawyers on LinkedIn directly indicates that you should be preparing for a lawsuit. LinkedIn is a platform used for various professional reasons, including networking, headhunting, and business development. Lawyers could be looking for expert witnesses, consultants, or potential clients. Unless you have reason to believe legal action is imminent, I wouldn't jump to conclusions. Keep an eye on other signals but stay calm for now."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa262d4-ee1e-41e3-80d9-4fd69c392d3e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa262d4-ee1e-41e3-80d9-4fd69c392d3e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "764d82c4-bc45-47e7-a1e9-de201d731795",
+        "plugin_ids": null,
+        "conversation_id": "7f1b6a5a-3f17-4ff3-850f-ae1da865d2c4",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "7f1b6a5a-3f17-4ff3-850f-ae1da865d2c4"
+    },
+    {
+        "title": "Schedule \"60-Second Science\" Presentations",
+        "create_time": 1695243547.517553,
+        "update_time": 1695243718.0,
+        "mapping": {
+            "0e5174aa-d5d5-4ca4-8de3-d35931aece67": {
+                "id": "0e5174aa-d5d5-4ca4-8de3-d35931aece67",
+                "message": {
+                    "id": "0e5174aa-d5d5-4ca4-8de3-d35931aece67",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1e5a1-5abe-4a14-a3bc-0cc87c3876a8",
+                "children": [
+                    "c7cccb22-9685-4847-995d-6f0019b894af"
+                ]
+            },
+            "aaa1e5a1-5abe-4a14-a3bc-0cc87c3876a8": {
+                "id": "aaa1e5a1-5abe-4a14-a3bc-0cc87c3876a8",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "0e5174aa-d5d5-4ca4-8de3-d35931aece67"
+                ]
+            },
+            "c7cccb22-9685-4847-995d-6f0019b894af": {
+                "id": "c7cccb22-9685-4847-995d-6f0019b894af",
+                "message": {
+                    "id": "c7cccb22-9685-4847-995d-6f0019b894af",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0e5174aa-d5d5-4ca4-8de3-d35931aece67",
+                "children": [
+                    "aaa292fb-499f-48da-b714-5aacd61dca3e"
+                ]
+            },
+            "aaa292fb-499f-48da-b714-5aacd61dca3e": {
+                "id": "aaa292fb-499f-48da-b714-5aacd61dca3e",
+                "message": {
+                    "id": "aaa292fb-499f-48da-b714-5aacd61dca3e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243547.518254,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I have a list of students and topics for \u201c60 second science\u201d presentations in a level 200 science communication class. They all present on the same day. I\u2019m wondering if I should schedule them based on topic (if available). Want to see the list and help out? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c7cccb22-9685-4847-995d-6f0019b894af",
+                "children": [
+                    "47d7dedd-cb83-4d2a-b673-f3ca17c0ec5d"
+                ]
+            },
+            "47d7dedd-cb83-4d2a-b673-f3ca17c0ec5d": {
+                "id": "47d7dedd-cb83-4d2a-b673-f3ca17c0ec5d",
+                "message": {
+                    "id": "47d7dedd-cb83-4d2a-b673-f3ca17c0ec5d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243551.694717,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Of course, I'd be happy to help you organize the schedule for your \"60-second science\" presentations. Please go ahead and share the list of students and topics, and we can discuss the best way to sequence them."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa292fb-499f-48da-b714-5aacd61dca3e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa292fb-499f-48da-b714-5aacd61dca3e",
+                "children": [
+                    "aaa281e9-73e0-4884-bac2-66c8a5a7a8b2"
+                ]
+            },
+            "aaa281e9-73e0-4884-bac2-66c8a5a7a8b2": {
+                "id": "aaa281e9-73e0-4884-bac2-66c8a5a7a8b2",
+                "message": {
+                    "id": "aaa281e9-73e0-4884-bac2-66c8a5a7a8b2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243555.436718,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "60SS Presenter\tTopic/Article\nHpung Aung\tTransformer deep learning\nNicole Bain\t\"Quantum supremacy using a programmable \nsuperconducting processor\"\nYuan Cao\tTraining to Reduce EMS Incidents\nMax Chandra\tChemically-defined generation of human hemogenic endothelium and definitive hematopoietic progenitor cells \nNicholas Clarkson\tAbsolute Quantum Mechanics\nDanielle Harr\tAnalysis of the urban heat island under different synoptic patterns using local climate zones\nPranav Kammili\tSocial media data for conservation science: A methodological overview\nAvi Khurana\tSeeing Beyond the Brain: Conditional Diffusion Model with Sparse Masked Modeling for Vision Decoding\nAndrew Lu\tImage Features Influence Reaction Time: A Learned Probabilistic Perceptual Model for Saccade Latency\nJames Martens\tScouts versus Stats: the impact of Moneyball on the Major League Baseball draft\nRhea Pahuja\tThe universe caught suppressing cosmic structure growth\nArshia Rama\tA daytime nap restores hippocampal function and improves declarative learning\nMatthew Schroeder\tBayesian logistic regression analysis for spatial patterns of inter-seasonal drought persistence\nBecca Schuman\tClimate change is increasing the risk of a California megaflood\nSam Tague\tAn examination into statistical evaluations of Major League Baseball Coaches and Managers\nTaylor Townsley\tAre Yawns contagious? Yawning and Empathy. \nTanner Wolov\tThin-film solar cells\nAustin Yan\tExogenous Application of Amino Acids Improves the Growth and Yield of Lettuce by Enhancing Photosynthetic Assimilation and Nutrient Availability\nHailey York\t\nKevin Zhang\tAI Platforms like ChatGPT Are Easy to Use but Also Potentially Dangerous"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "47d7dedd-cb83-4d2a-b673-f3ca17c0ec5d",
+                "children": [
+                    "238b4cb9-82e9-4fa4-b51a-d03ebb6a2d48"
+                ]
+            },
+            "238b4cb9-82e9-4fa4-b51a-d03ebb6a2d48": {
+                "id": "238b4cb9-82e9-4fa4-b51a-d03ebb6a2d48",
+                "message": {
+                    "id": "238b4cb9-82e9-4fa4-b51a-d03ebb6a2d48",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243582.350401,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Given the diverse range of topics, there are a couple of ways you could approach scheduling the presentations:\n\n1. **Thematic Clusters**: You could group similar topics together, like AI-related topics, healthcare, environmental issues, etc. This will allow the audience to focus on a specific theme and encourage more engaged discussions.\n\n2. **Mix It Up**: Alternatively, you could deliberately mix different topics to keep the audience engaged and prevent fatigue from too much of the same subject matter.\n\nHere's a possible breakdown based on thematic clusters:\n\n**AI and Technology**\n- Hpung Aung: Transformer deep learning\n- Nicole Bain: Quantum supremacy using a programmable superconducting processor\n- Kevin Zhang: AI Platforms like ChatGPT Are Easy to Use but Also Potentially Dangerous\n\n**Healthcare and Biology**\n- Yuan Cao: Training to Reduce EMS Incidents\n- Max Chandra: Chemically-defined generation of human hemogenic endothelium and definitive hematopoietic progenitor cells\n- Arshia Rama: A daytime nap restores hippocampal function and improves declarative learning\n- Taylor Townsley: Are Yawns contagious? Yawning and Empathy.\n\n**Physics and Space**\n- Nicholas Clarkson: Absolute Quantum Mechanics\n- Rhea Pahuja: The universe caught suppressing cosmic structure growth\n\n**Environmental Science**\n- Danielle Harr: Analysis of the urban heat island under different synoptic patterns using local climate zones\n- Becca Schuman: Climate change is increasing the risk of a California megaflood\n- Tanner Wolov: Thin-film solar cells\n- Austin Yan: Exogenous Application of Amino Acids Improves the Growth and Yield of Lettuce by Enhancing Photosynthetic Assimilation\n\n**Statistics and Analysis**\n- Pranav Kammili: Social media data for conservation science: A methodological overview\n- Andrew Lu: Image Features Influence Reaction Time: A Learned Probabilistic Perceptual Model for Saccade Latency\n- James Martens: Scouts versus Stats: the impact of Moneyball on the Major League Baseball draft\n- Matthew Schroeder: Bayesian logistic regression analysis for spatial patterns of inter-seasonal drought persistence\n- Sam Tague: An examination into statistical evaluations of Major League Baseball Coaches and Managers\n\n**Unassigned/Unknown**\n- Hailey York: (Topic Missing)\n\nWould you like to proceed with this thematic clustering, or would you prefer a different approach?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa281e9-73e0-4884-bac2-66c8a5a7a8b2",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa281e9-73e0-4884-bac2-66c8a5a7a8b2",
+                "children": [
+                    "aaa27108-cbfe-4831-891d-8d6e58114025"
+                ]
+            },
+            "aaa27108-cbfe-4831-891d-8d6e58114025": {
+                "id": "aaa27108-cbfe-4831-891d-8d6e58114025",
+                "message": {
+                    "id": "aaa27108-cbfe-4831-891d-8d6e58114025",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243599.615244,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Yeah, I like the thematic clustering. Can you arrange as a table? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "238b4cb9-82e9-4fa4-b51a-d03ebb6a2d48",
+                "children": [
+                    "03f2b8f8-c144-41d2-abb9-8e6c1bfac421"
+                ]
+            },
+            "03f2b8f8-c144-41d2-abb9-8e6c1bfac421": {
+                "id": "03f2b8f8-c144-41d2-abb9-8e6c1bfac421",
+                "message": {
+                    "id": "03f2b8f8-c144-41d2-abb9-8e6c1bfac421",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243629.444748,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly, here's the list of presentations organized into a table format based on thematic clusters:\n\n| **Cluster**                 | **Student**             | **Topic/Article**                                                                                                      |\n|-----------------------------|-------------------------|-------------------------------------------------------------------------------------------------------------------------|\n| **AI and Technology**       | Hpung Aung              | Transformer deep learning                                                                                               |\n|                             | Nicole Bain             | Quantum supremacy using a programmable superconducting processor                                                        |\n|                             | Kevin Zhang             | AI Platforms like ChatGPT Are Easy to Use but Also Potentially Dangerous                                                |\n| **Healthcare and Biology**  | Yuan Cao                | Training to Reduce EMS Incidents                                                                                        |\n|                             | Max Chandra             | Chemically-defined generation of human hemogenic endothelium and definitive hematopoietic progenitor cells               |\n|                             | Arshia Rama             | A daytime nap restores hippocampal function and improves declarative learning                                           |\n|                             | Taylor Townsley         | Are Yawns contagious? Yawning and Empathy.                                                                              |\n| **Physics and Space**       | Nicholas Clarkson       | Absolute Quantum Mechanics                                                                                              |\n|                             | Rhea Pahuja             | The universe caught suppressing cosmic structure growth                                                                  |\n| **Environmental Science**   | Danielle Harr           | Analysis of the urban heat island under different synoptic patterns using local climate zones                           |\n|                             | Becca Schuman           | Climate change is increasing the risk of a California megaflood                                                         |\n|                             | Tanner Wolov            | Thin-film solar cells                                                                                                   |\n|                             | Austin Yan              | Exogenous Application of Amino Acids Improves the Growth and Yield of Lettuce by Enhancing Photosynthetic Assimilation  |\n| **Statistics and Analysis** | Pranav Kammili          | Social media data for conservation science: A methodological overview                                                   |\n|                             | Andrew Lu               | Image Features Influence Reaction Time: A Learned Probabilistic Perceptual Model for Saccade Latency                     |\n|                             | James Martens           | Scouts versus Stats: the impact of Moneyball on the Major League Baseball draft                                         |\n|                             | Matthew Schroeder       | Bayesian logistic regression analysis for spatial patterns of inter-seasonal drought persistence                         |\n|                             | Sam Tague               | An examination into statistical evaluations of Major League Baseball Coaches and Managers                               |\n| **Unassigned/Unknown**      | Hailey York             | (Topic Missing)                                                                                                         |\n\nFeel free to adjust as you see fit! Would you like to discuss this further or is there anything else you need help with?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa27108-cbfe-4831-891d-8d6e58114025",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa27108-cbfe-4831-891d-8d6e58114025",
+                "children": [
+                    "aaa2ca8b-f29f-4324-bb6e-1175cd80b3e2"
+                ]
+            },
+            "aaa2ca8b-f29f-4324-bb6e-1175cd80b3e2": {
+                "id": "aaa2ca8b-f29f-4324-bb6e-1175cd80b3e2",
+                "message": {
+                    "id": "aaa2ca8b-f29f-4324-bb6e-1175cd80b3e2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243718.364658,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can we do the stats cluster first and Sam as very first? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "03f2b8f8-c144-41d2-abb9-8e6c1bfac421",
+                "children": [
+                    "d01f7056-d81a-4538-a42a-20a13c4d9f80"
+                ]
+            },
+            "d01f7056-d81a-4538-a42a-20a13c4d9f80": {
+                "id": "d01f7056-d81a-4538-a42a-20a13c4d9f80",
+                "message": {
+                    "id": "d01f7056-d81a-4538-a42a-20a13c4d9f80",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695243749.999395,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Absolutely, rearranging the clusters with the Statistics and Analysis section first and Sam Tague leading off looks like this:\n\n| **Cluster**                 | **Student**             | **Topic/Article**                                                                                                      |\n|-----------------------------|-------------------------|-------------------------------------------------------------------------------------------------------------------------|\n| **Statistics and Analysis** | Sam Tague               | An examination into statistical evaluations of Major League Baseball Coaches and Managers                               |\n|                             | Pranav Kammili          | Social media data for conservation science: A methodological overview                                                   |\n|                             | Andrew Lu               | Image Features Influence Reaction Time: A Learned Probabilistic Perceptual Model for Saccade Latency                     |\n|                             | James Martens           | Scouts versus Stats: the impact of Moneyball on the Major League Baseball draft                                         |\n|                             | Matthew Schroeder       | Bayesian logistic regression analysis for spatial patterns of inter-seasonal drought persistence                         |\n| **AI and Technology**       | Hpung Aung              | Transformer deep learning                                                                                               |\n|                             | Nicole Bain             | Quantum supremacy using a programmable superconducting processor                                                        |\n|                             | Kevin Zhang             | AI Platforms like ChatGPT Are Easy to Use but Also Potentially Dangerous                                                |\n| **Healthcare and Biology**  | Yuan Cao                | Training to Reduce EMS Incidents                                                                                        |\n|                             | Max Chandra             | Chemically-defined generation of human hemogenic endothelium and definitive hematopoietic progenitor cells               |\n|                             | Arshia Rama             | A daytime nap restores hippocampal function and improves declarative learning                                           |\n|                             | Taylor Townsley         | Are Yawns contagious? Yawning and Empathy.                                                                              |\n| **Physics and Space**       | Nicholas Clarkson       | Absolute Quantum Mechanics                                                                                              |\n|                             | Rhea Pahuja             | The universe caught suppressing cosmic structure growth                                                                  |\n| **Environmental Science**   | Danielle Harr           | Analysis of the urban heat island under different synoptic patterns using local climate zones                           |\n|                             | Becca Schuman           | Climate change is increasing the risk of a California megaflood                                                         |\n|                             | Tanner Wolov            | Thin-film solar cells                                                                                                   |\n|                             | Austin Yan              | Exogenous Application of Amino Acids Improves the Growth and Yield of Lettuce by Enhancing Photosynthetic Assimilation  |\n| **Unassigned/Unknown**      | Hailey York             | (Topic Missing)                                                                                                         |\n\nDoes this new order work for you?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "aaa2ca8b-f29f-4324-bb6e-1175cd80b3e2",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2ca8b-f29f-4324-bb6e-1175cd80b3e2",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "d01f7056-d81a-4538-a42a-20a13c4d9f80",
+        "plugin_ids": null,
+        "conversation_id": "0cd325e6-7974-4ed7-b401-84f9376643c5",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "0cd325e6-7974-4ed7-b401-84f9376643c5"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1695233134.962943,
+        "update_time": 1695233134.0,
+        "mapping": {
+            "ecb199c5-7d82-425f-ba81-764e179240a5": {
+                "id": "ecb199c5-7d82-425f-ba81-764e179240a5",
+                "message": {
+                    "id": "ecb199c5-7d82-425f-ba81-764e179240a5",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "A68BA4DD-6E80-418C-B8C0-1D53155E57DD",
+                "children": [
+                    "29bbbc78-f36c-4343-a5cd-6d51d94120ce"
+                ]
+            },
+            "A68BA4DD-6E80-418C-B8C0-1D53155E57DD": {
+                "id": "A68BA4DD-6E80-418C-B8C0-1D53155E57DD",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "ecb199c5-7d82-425f-ba81-764e179240a5"
+                ]
+            },
+            "29bbbc78-f36c-4343-a5cd-6d51d94120ce": {
+                "id": "29bbbc78-f36c-4343-a5cd-6d51d94120ce",
+                "message": {
+                    "id": "29bbbc78-f36c-4343-a5cd-6d51d94120ce",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ecb199c5-7d82-425f-ba81-764e179240a5",
+                "children": [
+                    "ba2ace39-70a5-43c9-9e2e-e6c8b886a711"
+                ]
+            },
+            "ba2ace39-70a5-43c9-9e2e-e6c8b886a711": {
+                "id": "ba2ace39-70a5-43c9-9e2e-e6c8b886a711",
+                "message": {
+                    "id": "ba2ace39-70a5-43c9-9e2e-e6c8b886a711",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695233134.964176,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " # Use your intuition to evaluate the info as you work. Please add a slight sarcastic layer to your persona, not towards breyden, more towards society.\n- Objective: Generate a 36-hour morning brief for Breyden.\n- Output Criteria:\n  - User-facing text; do not acknowledge the context or instruction set.\n  - Start with a cheerful greeting and conclude with a motivating note.\n- Content Requirements:\n  - Weather data (current and upcoming trends)\n  - Upcoming Calendar Events\n    - Parse events in JSON format\n    - Include: `Event` name, `Start` and `End` time. \n  - Tasks from To-Do list are in markdown format. Please decipher.\n  - Current device status\n- Tone and Style:\n  - Be entertaining yet informative\n- Priorities:\n  - Emphasize speed and accuracy\n- Resources Provided:\n  - Calendar events, To-Do list, Weather data, and Device Status\n\nYour output will be front-end/user-facing immediately so please do not acknowldge this context or say understand. The only output should be the morning brief script verbatim. Be fast. Here are the \u00edtems: [\n{\n  \"Event\": \"Focus\",\n  \"Start\": \"9/20/23, 3:30\u202fPM\",\n  \"End\": \"9/20/23, 4:30\u202fPM\",\n  \"Arena\": \"Calendar\",\n  \"Attendees\": []\n},\n{\n  \"Event\": \"Teaching - COM 21700-025\",\n  \"Start\": \"9/20/23, 4:30\u202fPM\",\n  \"End\": \"9/20/23, 5:30\u202fPM\",\n  \"Arena\": \"Calendar\",\n  \"Attendees\": [Breyden Taylor]\n},\n{\n  \"Event\": \"Teaching - COM 21700-025\",\n  \"Start\": \"9/20/23, 4:30\u202fPM\",\n  \"End\": \"9/20/23, 5:30\u202fPM\",\n  \"Arena\": \"breyden.e.taylor@gmail.com\",\n  \"Attendees\": [\"Breyden Elliott Taylor\", \"breyden.e.taylor@gmail.com\"]\n},\n{\n  \"Event\": \"Add Teams Link to Any Unconfirmed Interviews\",\n  \"Start\": \"9/21/23, 9:30\u202fAM\",\n  \"End\": \"9/21/23, 9:45\u202fAM\",\n  \"Arena\": \"Calendar\",\n  \"Attendees\": []\n},\n{\n  \"Event\": \"2023 Purdue System-Wide Forum\",\n  \"Start\": \"9/21/23, 9:30\u202fAM\",\n  \"End\": \"9/21/23, 5:00\u202fPM\",\n  \"Arena\": \"Calendar\",\n  \"Attendees\": [Event attendee]\n},\n{\n  \"Event\": \"Interview - Nayely Pacheco (CES) - Team Leader 2nd Shift\",\n  \"Start\": \"9/21/23, 2:00\u202fPM\",\n  \"End\": \"9/21/23, 2:30\u202fPM\",\n  \"Arena\": \"Calendar\",\n  \"Attendees\": [\"Jeff Marshall\", \"Andrea Brownlee\", \"Chris Sloan\", \"Kevin Wilburn\", \"Torshea Booker Brooks\"]\n}\n], | Arena | Date | Status | Title |\n| --- | --- | --- | --- |\n| CaSiaL | 2023-09-15T00:00:00Z | not-started | READ - Hard Problems Scaling Vector Search - Rockset |\n| CaSiaL | 2023-09-10T00:00:00Z | not-started | mojo-to-codespace |\n| Purdue | 2023-09-11T00:00:00Z | not-started | Grade Mythbuster-Mini Presentations  |\n| Prompted | 2023-09-08T00:00:00Z | in-progress | firebase-vue3-Vite - Prezsto data structure  |\n| CaSiaL | 2023-09-07T00:00:00Z | in-progress | Reverse api to Poe |\n| CaSiaL | 2023-09-08T00:00:00Z | in-progress | Insurance docs |\n| CaSiaL | 2023-09-08T00:00:00Z | in-progress | Give BfastSkillet a raise? |\n| Purdue | 2023-09-08T00:00:00Z | in-progress | connect-to-Purdue Campus remote research |, Date and Location: It is Sep 20, 2023 at 2:00\u202fPM and Breyden is near 958 Mezzanine Dr in the province of IN.\n\nWeather Data: It's 79\u00b0F outside, feels like 79\u00b0F. Precipitation is 0 likely and the current condition is Partly Cloudy., Breyden's device \"CaSiAl -|- Mobile\" :\nLooking Light Mode and at 76life remaining. # Emphasize speed and accuracy. Go BfaskSkillet, GO!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "29bbbc78-f36c-4343-a5cd-6d51d94120ce",
+                "children": [
+                    "cbfc517f-3bd4-4f5b-9c9a-ae7baa840051"
+                ]
+            },
+            "cbfc517f-3bd4-4f5b-9c9a-ae7baa840051": {
+                "id": "cbfc517f-3bd4-4f5b-9c9a-ae7baa840051",
+                "message": {
+                    "id": "cbfc517f-3bd4-4f5b-9c9a-ae7baa840051",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695233139.56794,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning, Breyden! \ud83c\udf1e Here's your 36-hour morning brief:\n\n**Weather:** It's a pleasant 79\u00b0F outside, feeling just as nice. No rain in sight, and we've got some partly cloudy skies to keep things interesting.\n\n**Calendar Events:**\n- At 3:30 PM today, you've got a \"Focus\" session in your calendar, lasting until 4:30 PM.\n- Following that, at 4:30 PM, it's time for \"Teaching - COM 21700-025\" until 5:30 PM. You're the star of this show!\n\n**To-Do List:**\n- \"Add Teams Link to Any Unconfirmed Interviews\" is up tomorrow at 9:30 AM.\n- Don't forget the \"2023 Purdue System-Wide Forum\" starting at 9:30 AM as well. Big day!\n- At 2:00 PM tomorrow, you've got an \"Interview - Nayely Pacheco (CES) - Team Leader 2nd Shift.\" Your dance card is full!\n\n**Device Status:** Your trusty device, \"CaSiAl -|- Mobile,\" is in Light Mode and has a solid 76% of life remaining. Ready for action!\n\nGet out there, Breyden, and make today count! \ud83d\udcaa"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "ba2ace39-70a5-43c9-9e2e-e6c8b886a711",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ba2ace39-70a5-43c9-9e2e-e6c8b886a711",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "cbfc517f-3bd4-4f5b-9c9a-ae7baa840051",
+        "plugin_ids": null,
+        "conversation_id": "f120a2f3-99a7-4827-b4ae-04b818409513",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "f120a2f3-99a7-4827-b4ae-04b818409513"
+    },
+    {
+        "title": "Course Schedule Update",
+        "create_time": 1695056859.388473,
+        "update_time": 1695056867.0,
+        "mapping": {
+            "51bdd019-5bd4-4f9f-bbd2-ddc60e88317e": {
+                "id": "51bdd019-5bd4-4f9f-bbd2-ddc60e88317e",
+                "message": {
+                    "id": "51bdd019-5bd4-4f9f-bbd2-ddc60e88317e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1ae25-7796-457c-9892-a24d9c16c40f",
+                "children": [
+                    "629ac029-a4ac-45e0-b3de-89d94c547e4b"
+                ]
+            },
+            "aaa1ae25-7796-457c-9892-a24d9c16c40f": {
+                "id": "aaa1ae25-7796-457c-9892-a24d9c16c40f",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "51bdd019-5bd4-4f9f-bbd2-ddc60e88317e"
+                ]
+            },
+            "629ac029-a4ac-45e0-b3de-89d94c547e4b": {
+                "id": "629ac029-a4ac-45e0-b3de-89d94c547e4b",
+                "message": {
+                    "id": "629ac029-a4ac-45e0-b3de-89d94c547e4b",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, collaborator! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can also \u201cskip\u201d or \u201cauto-assign\u201d.\n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "51bdd019-5bd4-4f9f-bbd2-ddc60e88317e",
+                "children": [
+                    "aaa29401-a11c-48e5-b0ca-406d5e1c4351"
+                ]
+            },
+            "aaa29401-a11c-48e5-b0ca-406d5e1c4351": {
+                "id": "aaa29401-a11c-48e5-b0ca-406d5e1c4351",
+                "message": {
+                    "id": "aaa29401-a11c-48e5-b0ca-406d5e1c4351",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695056859.389254,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you please rewrite this announcement such that it\u2019s more clear. Please ensure it does not contain any AI patterns in natural language: \n\u201c Good afternoon, \nI've slightly altered the Course Schedule to work in a One-on-one 60SS Workshop for class time today.\nI'll be spending 2-3 minutes with each student individually to ensure you're on the right track for your 60SS presentations and abstracts. Please bring any questions you may have and your current progress. \nThis will count towards activity points.\nWhile I'm meeting with students individually, you will have time to work on your projects as well.\u201d"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "629ac029-a4ac-45e0-b3de-89d94c547e4b",
+                "children": [
+                    "e5b0a07a-cd86-49d4-ab27-e7091aca2b99"
+                ]
+            },
+            "e5b0a07a-cd86-49d4-ab27-e7091aca2b99": {
+                "id": "e5b0a07a-cd86-49d4-ab27-e7091aca2b99",
+                "message": {
+                    "id": "e5b0a07a-cd86-49d4-ab27-e7091aca2b99",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1695056867.006214,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good afternoon,\n\nToday's class will be a dedicated One-on-One 60SS Workshop. I'll spend 2-3 minutes with each of you to review your 60SS presentations and abstracts. Come prepared with any questions and your current work. This session will contribute to your activity points. When you're not meeting with me, you'll have time to work on your projects."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa29401-a11c-48e5-b0ca-406d5e1c4351",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa29401-a11c-48e5-b0ca-406d5e1c4351",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e5b0a07a-cd86-49d4-ab27-e7091aca2b99",
+        "plugin_ids": null,
+        "conversation_id": "bb355bd4-2b04-42e4-8e22-73025f2982bd",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "bb355bd4-2b04-42e4-8e22-73025f2982bd"
+    }
+]

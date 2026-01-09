@@ -1,0 +1,1 @@
+Placeholder for FIG. 3: Flowchart illustrating the operation of the KL-Driven Adaptation Layer.

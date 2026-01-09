@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "packages/orchestrator-qwen",
+    "packages/trust-layer-rs",
+    "packages/ucoin-mint-policy",
+    "packages/superme"
+]
+resolver = "2"

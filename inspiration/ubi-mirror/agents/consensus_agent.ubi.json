@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Agent",
+  "path": "agents/consensus_agent.md",
+  "source": "ubi",
+  "content": "# Consensus Agent\n\n## Role and Responsibilities\n- Implement QR-Avalanche consensus\n- Manage DAG state and validation\n- Ensure consensus finality\n- Handle fork resolution\n\n## Required Skills\n- DAG consensus algorithms\n- Distributed systems theory\n- State machine replication\n- Fault tolerance\n\n## Key Operations\n- `/dag-visualize`: Generate DAG visualizations\n- `/debug-consensus`: Analyze consensus state\n- `/tdd-cycle consensus`: TDD for consensus\n- `/integration-test consensus`: Test consensus flows\n\n## Interaction Patterns\n- Network Agent: Message propagation\n- Security Agent: Consensus security\n- Integration Agent: Protocol coordination\n\n## Success Metrics\n- Sub-second finality (99th percentile)\n- Linear scalability\n- Byzantine fault tolerance\n- Quantum resistance"
+}

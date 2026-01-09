@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "PerceptionChain",
+  "path": "workflow/tdd_workflow.md",
+  "source": "ubi",
+  "content": "# TDD Workflow\n\n## Steps\n\n### 1. RED Phase\n- Write failing test first\n- Test must compile but fail\n- Document expected behavior\n- Run test to verify failure\n\n### 2. GREEN Phase \n- Write minimal code to pass test\n- Focus on functionality, not elegance\n- Run test to verify pass\n- No premature optimization\n\n### 3. REFACTOR Phase\n- Improve code structure\n- Maintain test passing\n- Apply coding standards\n- Optimize if needed\n\n## Decision Gates\n- RED: Test compiles and fails\n- GREEN: Test passes, code works\n- REFACTOR: Tests pass, code clean\n\n## Success Criteria\n- All tests pass\n- Code meets standards\n- Coverage targets met\n- Performance acceptable\n\n## Example\n```rust\n// RED: Write failing test\n#[test]\nfn test_ml_kem_keygen() {\n    let keypair = MlKem::keygen();\n    assert!(keypair.is_valid());\n}\n\n// GREEN: Minimal implementation\nimpl MlKem {\n    pub fn keygen() -> Keypair {\n        Keypair::generate()\n    }\n}\n\n// REFACTOR: Improve implementation\nimpl MlKem {\n    pub fn keygen() -> Result<Keypair, CryptoError> {\n        let mut rng = ChaCha20Rng::from_entropy();\n        Keypair::generate_with_rng(&mut rng)\n    }\n}"
+}

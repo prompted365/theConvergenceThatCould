@@ -1,0 +1,10 @@
+[package]
+name = "ubiquity-functors"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+ndarray = "0.15"
+ubiquity-kernel = { path = "../ubiquity-kernel" }
+ubiquity-quiver = { path = "../ubiquity-quiver" }

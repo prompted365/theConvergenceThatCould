@@ -1,0 +1,21 @@
+syntax = "proto3";
+package ubiq.qqmap;
+
+message TrustMetrics {
+  double engagement_value = 1;
+  double trust_score = 2;
+  double lifetime_value = 3;
+  string verification_approach = 4;
+}
+
+message BacktestSnapshot {
+  string user_id = 1;
+  string methodology = 2;
+  string strategy_config = 3; // JSON
+  double stake_level = 4;
+  TrustMetrics trust = 5;
+  repeated string secondary_assets = 6;
+  double ucoin_mint_opportunity = 7;
+  string anchor = 8;
+  int64 ts_unix = 9;
+}

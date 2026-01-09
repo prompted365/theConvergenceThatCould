@@ -1,0 +1,18 @@
+[workspace]
+members = [
+    "crates/ubiquity-kernel",
+    "crates/ubiquity-quiver",
+    "crates/ubiquity-functors",
+    "crates/ubiquity-equiv",
+    "crates/ubiquity-hyperquiver",
+    "crates/ubiquity-tn",
+    "crates/ubiquity-bridge",
+    "crates/ubiquity-security",
+    "crates/ubiquity-steward",
+    "crates/ubiquity-omega",
+    "crates/ubiquity-contracts",
+    "crates/ubiquity-bench",
+    "examples/ubiquity-examples"
+]
+
+resolver = "2"

@@ -1,0 +1,57 @@
+version: "3.8"
+services:
+  postgres:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: triplet
+      POSTGRES_PASSWORD: triplet
+      POSTGRES_DB: triplet
+    ports: ["5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    restart: unless-stopped
+    ports: ["6379:6379"]
+
+  indexer:
+    image: node:20
+    working_dir: /app
+    depends_on:
+      - postgres
+      - redis
+    environment:
+      - RPC_URL=${RPC_URL-http://host.docker.internal:8899}
+      - WS_URL=${WS_URL-ws://host.docker.internal:8900}
+      - PROGRAM_ID=${PROGRAM_ID-TRiPLet111111111111111111111111111111111111}
+      - IDL_PATH=/app/anchor/target/idl/triplet_engine.json
+      - DATABASE_URL=postgres://triplet:triplet@postgres:5432/triplet
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./anchor:/app/anchor
+      - ./services/triplet-indexer:/app/svc
+    command: /bin/bash -lc "cd svc && npm i && npm run build && node dist/migrate.js && node dist/index.js"
+
+  worker:
+    image: node:20
+    working_dir: /app
+    depends_on:
+      - redis
+    environment:
+      - RPC_URL=${RPC_URL-http://host.docker.internal:8899}
+      - WS_URL=${WS_URL-ws://host.docker.internal:8900}
+      - PROGRAM_ID=${PROGRAM_ID-TRiPLet111111111111111111111111111111111111}
+      - IDL_PATH=/app/svc-indexer/src/idl/triplet_engine.json
+      - ENGINE_ADMIN_PUBKEY=${ENGINE_ADMIN_PUBKEY}
+      - ENGINE_PDA=${ENGINE_PDA}
+      - ATTESTOR_KEYPAIR=${ATTESTOR_KEYPAIR}
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./services/triplet-indexer:/app/svc-indexer
+      - ./services/triplet-worker:/app/svc
+    command: /bin/bash -lc "cd svc && npm i && npm run build && node dist/index.js"
+
+volumes:
+  pgdata:

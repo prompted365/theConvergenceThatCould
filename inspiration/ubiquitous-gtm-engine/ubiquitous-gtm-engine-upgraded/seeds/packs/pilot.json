@@ -1,0 +1,38 @@
+{
+  "name": "Pilot",
+  "kpis": [
+    {
+      "key": "conversion_lift_pct",
+      "value": 16.0
+    }
+  ],
+  "events": [
+    {
+      "kind": "api_integration_completed",
+      "tags": [
+        "enterprise"
+      ],
+      "props": {
+        "partner": "PartnerA"
+      }
+    },
+    {
+      "kind": "api_integration_completed",
+      "tags": [
+        "enterprise"
+      ],
+      "props": {
+        "partner": "PartnerB"
+      }
+    },
+    {
+      "kind": "api_integration_completed",
+      "tags": [
+        "enterprise"
+      ],
+      "props": {
+        "partner": "PartnerC"
+      }
+    }
+  ]
+}

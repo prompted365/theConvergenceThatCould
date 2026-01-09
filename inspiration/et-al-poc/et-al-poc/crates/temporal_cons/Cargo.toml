@@ -1,0 +1,11 @@
+[package]
+name = "temporal_cons"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+typed-arena = { workspace = true }
+ndarray = { workspace = true }
+etlon_core = { path = "../etlon_core" }
+stdp_lib = { path = "../stdp_lib" }
+ubiquity_harpoon = { path = "../ubiquity_harpoon" }

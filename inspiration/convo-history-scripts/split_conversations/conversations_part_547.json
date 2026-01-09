@@ -1,0 +1,2309 @@
+[
+    {
+        "title": "Outlook calendar file format.",
+        "create_time": 1679955934.213979,
+        "update_time": 1679957194.0,
+        "mapping": {
+            "0bafbdb0-c547-4cc1-861f-571943290496": {
+                "id": "0bafbdb0-c547-4cc1-861f-571943290496",
+                "message": {
+                    "id": "0bafbdb0-c547-4cc1-861f-571943290496",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679955934.213979,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5bc3b579-9656-4ff5-84fc-6885e03bb4f7",
+                "children": [
+                    "a8158a47-e283-47a3-9045-851a78345db2"
+                ]
+            },
+            "5bc3b579-9656-4ff5-84fc-6885e03bb4f7": {
+                "id": "5bc3b579-9656-4ff5-84fc-6885e03bb4f7",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "0bafbdb0-c547-4cc1-861f-571943290496"
+                ]
+            },
+            "a8158a47-e283-47a3-9045-851a78345db2": {
+                "id": "a8158a47-e283-47a3-9045-851a78345db2",
+                "message": {
+                    "id": "a8158a47-e283-47a3-9045-851a78345db2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679955934.215848,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "What file type are outlook calendar events saved in?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0bafbdb0-c547-4cc1-861f-571943290496",
+                "children": [
+                    "c7b455eb-ffb6-4ba3-b822-9b6faca22ed2"
+                ]
+            },
+            "c7b455eb-ffb6-4ba3-b822-9b6faca22ed2": {
+                "id": "c7b455eb-ffb6-4ba3-b822-9b6faca22ed2",
+                "message": {
+                    "id": "c7b455eb-ffb6-4ba3-b822-9b6faca22ed2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679955947.692879,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Outlook calendar events are typically saved in the iCalendar format, which uses the .ics file extension. The iCalendar format is a widely used standard for exchanging calendar information between different applications and platforms. When you export or share a calendar event from Outlook, it's usually provided as an .ics file."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a8158a47-e283-47a3-9045-851a78345db2",
+                "children": [
+                    "6f7dd360-0a30-49c4-bdad-bfb77c927a9c"
+                ]
+            },
+            "6f7dd360-0a30-49c4-bdad-bfb77c927a9c": {
+                "id": "6f7dd360-0a30-49c4-bdad-bfb77c927a9c",
+                "message": {
+                    "id": "6f7dd360-0a30-49c4-bdad-bfb77c927a9c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679955983.700258,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I would like to write a python script that scrapes my work outlook calendar and delivers them to Notion. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c7b455eb-ffb6-4ba3-b822-9b6faca22ed2",
+                "children": [
+                    "6e2b865c-b10e-48c4-b1f8-890fe8711cbe"
+                ]
+            },
+            "6e2b865c-b10e-48c4-b1f8-890fe8711cbe": {
+                "id": "6e2b865c-b10e-48c4-b1f8-890fe8711cbe",
+                "message": {
+                    "id": "6e2b865c-b10e-48c4-b1f8-890fe8711cbe",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679956138.87682,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "To create a Python script that scrapes your Outlook calendar events and delivers them to Notion, you'll need to use the Microsoft Graph API to access your calendar events and the Notion API to create or update the data in Notion. Here's a step-by-step guide:\n\n1. Register an application with Microsoft:\n   - Go to the Azure portal (https://portal.azure.com/) and sign in with your Microsoft account.\n   - Register a new application by following the instructions here: https://docs.microsoft.com/en-us/graph/auth-register-app-v2\n\n2. Set up API permissions for Microsoft Graph:\n   - Add the necessary permissions (e.g., `Calendars.Read`) to your registered application.\n   - Follow the instructions here: https://docs.microsoft.com/en-us/graph/auth-v2-user#2-configure-permissions\n\n3. Obtain an access token:\n   - Follow the instructions here to obtain an access token: https://docs.microsoft.com/en-us/graph/auth-v2-user#3-get-an-access-token\n\n4. Set up a Notion integration:\n   - Follow the instructions here to set up a Notion integration and obtain an API key: https://developers.notion.com/docs/getting-started#step-2-share-a-database-with-your-integration\n\n5. Install required Python packages:\n   - Run the following commands to install the required packages:\n     ```\n     pip install microsoft-graph-client\n     pip install notion-client\n     ```\n\n6. Implement the Python script:\n```python\nimport os\nfrom microsoft_graph_client import GraphClient\nfrom notion_client import Client as NotionClient\nfrom datetime import datetime\n\n# Initialize Microsoft Graph client\nclient_id = os.environ[\"CLIENT_ID\"]\nclient_secret = os.environ[\"CLIENT_SECRET\"]\nrefresh_token = os.environ[\"REFRESH_TOKEN\"]\ngraph_client = GraphClient(client_id, client_secret, refresh_token)\n\n# Initialize Notion client\nnotion_api_key = os.environ[\"NOTION_API_KEY\"]\nnotion_client = NotionClient(auth=notion_api_key)\n\n# Get the database ID\nnotion_database_id = os.environ[\"NOTION_DATABASE_ID\"]\n\n# Get calendar events from Outlook\nevents = graph_client.get_calendar_events()\n\n# Format events and add them to Notion\nfor event in events:\n    start_time = datetime.fromisoformat(event[\"start\"][\"dateTime\"])\n    end_time = datetime.fromisoformat(event[\"end\"][\"dateTime\"])\n\n    new_page = {\n        \"Event\": {\"title\": [{\"text\": {\"content\": event[\"subject\"]}}]},\n        \"Start Time\": {\"date\": {\"start\": start_time.isoformat()}},\n        \"End Time\": {\"date\": {\"start\": end_time.isoformat()}},\n    }\n    \n    notion_client.pages.create(parent={\"database_id\": notion_database_id}, properties=new_page)\n```\n\nPlease make sure to replace the placeholder values with your actual API keys, tokens, and database ID. This script assumes you have a Notion database with \"Event\" (title), \"Start Time\" (date), and \"End Time\" (date) properties.\n\nNow, when you run this script, it will fetch your Outlook calendar events and create corresponding pages in your Notion database."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6f7dd360-0a30-49c4-bdad-bfb77c927a9c",
+                "children": [
+                    "10fafdd5-32de-416e-abc2-c5eadf972128"
+                ]
+            },
+            "10fafdd5-32de-416e-abc2-c5eadf972128": {
+                "id": "10fafdd5-32de-416e-abc2-c5eadf972128",
+                "message": {
+                    "id": "10fafdd5-32de-416e-abc2-c5eadf972128",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679956736.361839,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Will the python script work from my home computer?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6e2b865c-b10e-48c4-b1f8-890fe8711cbe",
+                "children": [
+                    "b7d8e038-5608-43cc-b09d-e14c00f0102a"
+                ]
+            },
+            "b7d8e038-5608-43cc-b09d-e14c00f0102a": {
+                "id": "b7d8e038-5608-43cc-b09d-e14c00f0102a",
+                "message": {
+                    "id": "b7d8e038-5608-43cc-b09d-e14c00f0102a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679956770.427117,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Yes, the Python script can work from your home computer, as long as you have an internet connection and have the necessary permissions to access your work Outlook calendar and Notion account.\n\nHowever, you should be aware of the following considerations:\n\n1. If your work has implemented network restrictions, you might need to use a VPN or another method to access your work resources.\n2. Make sure you have the required Python packages installed on your home computer, as mentioned in the previous response.\n3. Store your API keys, tokens, and other credentials securely. Do not hard-code them into the script or expose them to others. You can use environment variables to store sensitive information.\n\nOnce you've addressed these considerations, you should be able to run the Python script from your home computer to scrape your work Outlook calendar events and deliver them to Notion."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "10fafdd5-32de-416e-abc2-c5eadf972128",
+                "children": [
+                    "3a1648a6-face-4d6c-b0f5-bcda4852c576"
+                ]
+            },
+            "3a1648a6-face-4d6c-b0f5-bcda4852c576": {
+                "id": "3a1648a6-face-4d6c-b0f5-bcda4852c576",
+                "message": {
+                    "id": "3a1648a6-face-4d6c-b0f5-bcda4852c576",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679956866.865789,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I should be able to store the items from #3 on my local home computer, set up my conda env with aliases using .zrshc and call them that way? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b7d8e038-5608-43cc-b09d-e14c00f0102a",
+                "children": [
+                    "47f0350d-f619-4eed-ba14-49486e8c4594"
+                ]
+            },
+            "47f0350d-f619-4eed-ba14-49486e8c4594": {
+                "id": "47f0350d-f619-4eed-ba14-49486e8c4594",
+                "message": {
+                    "id": "47f0350d-f619-4eed-ba14-49486e8c4594",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679956951.355175,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Yes, you can store the sensitive information (API keys, tokens, and other credentials) in environment variables on your home computer and access them in your Python script. Using a `.zshrc` file (assuming you are using Zsh as your shell) is one way to set up these environment variables.\n\nHere's how you can set up the environment variables using the `.zshrc` file:\n\n1. Open the `.zshrc` file in your home directory (create it if it doesn't exist):\n\n   ```\n   nano ~/.zshrc\n   ```\n\n2. Add your environment variables at the end of the file:\n\n   ```\n   export CLIENT_ID=\"your_client_id\"\n   export CLIENT_SECRET=\"your_client_secret\"\n   export REFRESH_TOKEN=\"your_refresh_token\"\n   export NOTION_API_KEY=\"your_notion_api_key\"\n   export NOTION_DATABASE_ID=\"your_notion_database_id\"\n   ```\n\n   Replace the placeholder values with your actual credentials.\n\n3. Save the file and exit the text editor.\n\n4. Restart your terminal or run `source ~/.zshrc` to load the updated environment variables.\n\n5. In your Python script, you can now access these environment variables using `os.environ`:\n\n   ```python\n   import os\n\n   client_id = os.environ[\"CLIENT_ID\"]\n   client_secret = os.environ[\"CLIENT_SECRET\"]\n   refresh_token = os.environ[\"REFRESH_TOKEN\"]\n   notion_api_key = os.environ[\"NOTION_API_KEY\"]\n   notion_database_id = os.environ[\"NOTION_DATABASE_ID\"]\n   ```\n\nNow, your sensitive information is stored securely in environment variables, and your Python script can access them. Remember to keep your `.zshrc` file private and don't share it with others, as it contains sensitive information."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3a1648a6-face-4d6c-b0f5-bcda4852c576",
+                "children": [
+                    "556e9bde-64cd-4238-9dea-8393351f3802"
+                ]
+            },
+            "556e9bde-64cd-4238-9dea-8393351f3802": {
+                "id": "556e9bde-64cd-4238-9dea-8393351f3802",
+                "message": {
+                    "id": "556e9bde-64cd-4238-9dea-8393351f3802",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679957044.031816,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Is there a better way to set env variables in a conda env? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "47f0350d-f619-4eed-ba14-49486e8c4594",
+                "children": [
+                    "1f03c2d1-ce4e-4309-98a2-3535ce2700b9"
+                ]
+            },
+            "1f03c2d1-ce4e-4309-98a2-3535ce2700b9": {
+                "id": "1f03c2d1-ce4e-4309-98a2-3535ce2700b9",
+                "message": {
+                    "id": "1f03c2d1-ce4e-4309-98a2-3535ce2700b9",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679957176.927615,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Yes, Conda provides a built-in way to set environment variables for a specific Conda environment using an \"environment.yml\" file or an \"activate\" script. This method keeps environment variables isolated within the Conda environment and helps you maintain a cleaner and more organized setup. Here's how you can set environment variables within a Conda environment:\n\n**Option 1: Using an environment.yml file**\n\n1. Create an `environment.yml` file in your project directory with the following content:\n\n   ```yaml\n   name: my_project_env\n   dependencies:\n     - python\n     - pip\n     - pip:\n       - microsoft-graph-client\n       - notion-client\n   variables:\n     CLIENT_ID: \"your_client_id\"\n     CLIENT_SECRET: \"your_client_secret\"\n     REFRESH_TOKEN: \"your_refresh_token\"\n     NOTION_API_KEY: \"your_notion_api_key\"\n     NOTION_DATABASE_ID: \"your_notion_database_id\"\n   ```\n\n   Replace the placeholder values with your actual credentials and adjust the dependencies according to your project's requirements.\n\n2. Create the Conda environment using the `environment.yml` file:\n\n   ```\n   conda env create -f environment.yml\n   ```\n\n3. Activate the new environment:\n\n   ```\n   conda activate my_project_env\n   ```\n\nNow, the environment variables are available within the activated Conda environment.\n\n**Option 2: Using an activate script**\n\n1. Create a new Conda environment:\n\n   ```\n   conda create -n my_project_env python\n   ```\n\n2. Activate the new environment:\n\n   ```\n   conda activate my_project_env\n   ```\n\n3. Navigate to the Conda environment's directory:\n\n   ```\n   cd $CONDA_PREFIX\n   ```\n\n4. Create a directory named `etc` (if it doesn't exist) and navigate to it:\n\n   ```\n   mkdir -p etc/conda/activate.d\n   cd etc/conda/activate.d\n   ```\n\n5. Create a new script named `env_vars.sh`:\n\n   ```\n   nano env_vars.sh\n   ```\n\n6. Add your environment variables to the `env_vars.sh` script:\n\n   ```bash\n   #!/bin/sh\n\n   export CLIENT_ID=\"your_client_id\"\n   export CLIENT_SECRET=\"your_client_secret\"\n   export REFRESH_TOKEN=\"your_refresh_token\"\n   export NOTION_API_KEY=\"your_notion_api_key\"\n   export NOTION_DATABASE_ID=\"your_notion_database_id\"\n   ```\n\n   Replace the placeholder values with your actual credentials.\n\n7. Save the file and exit the text editor.\n\n8. Make the script executable:\n\n   ```\n   chmod +x env_vars.sh\n   ```\n\nNow, when you activate the Conda environment, the `env_vars.sh` script will automatically run, setting the environment variables.\n\nIn both options, you can access the environment variables in your Python script as before, using `os.environ`. The environment variables are now isolated within the specific Conda environment."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "556e9bde-64cd-4238-9dea-8393351f3802",
+                "children": [
+                    "9c3f1515-8aa6-4108-a256-ac7333b29faf"
+                ]
+            },
+            "9c3f1515-8aa6-4108-a256-ac7333b29faf": {
+                "id": "9c3f1515-8aa6-4108-a256-ac7333b29faf",
+                "message": {
+                    "id": "9c3f1515-8aa6-4108-a256-ac7333b29faf",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679957194.629336,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I don\u2019t use bash. Oh my zsh on max "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1f03c2d1-ce4e-4309-98a2-3535ce2700b9",
+                "children": [
+                    "373a7767-3e65-4d60-97c4-669626d03de8"
+                ]
+            },
+            "373a7767-3e65-4d60-97c4-669626d03de8": {
+                "id": "373a7767-3e65-4d60-97c4-669626d03de8",
+                "message": {
+                    "id": "373a7767-3e65-4d60-97c4-669626d03de8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679957277.364618,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "No problem! The method of setting environment variables for a specific Conda environment using an activate script works for Zsh as well. The steps are similar to those for Bash, but you'll create a Zsh script instead.\n\n1. Create a new Conda environment:\n\n   ```\n   conda create -n my_project_env python\n   ```\n\n2. Activate the new environment:\n\n   ```\n   conda activate my_project_env\n   ```\n\n3. Navigate to the Conda environment's directory:\n\n   ```\n   cd $CONDA_PREFIX\n   ```\n\n4. Create a directory named `etc` (if it doesn't exist) and navigate to it:\n\n   ```\n   mkdir -p etc/conda/activate.d\n   cd etc/conda/activate.d\n   ```\n\n5. Create a new script named `env_vars.zsh`:\n\n   ```\n   nano env_vars.zsh\n   ```\n\n6. Add your environment variables to the `env_vars.zsh` script:\n\n   ```zsh\n   #!/bin/zsh\n\n   export CLIENT_ID=\"your_client_id\"\n   export CLIENT_SECRET=\"your_client_secret\"\n   export REFRESH_TOKEN=\"your_refresh_token\"\n   export NOTION_API_KEY=\"your_notion_api_key\"\n   export NOTION_DATABASE_ID=\"your_notion_database_id\"\n   ```\n\n   Replace the placeholder values with your actual credentials.\n\n7. Save the file and exit the text editor.\n\n8. Make the script executable:\n\n   ```\n   chmod +x env_vars.zsh\n   ```\n\nNow, when you activate the Conda environment, the `env_vars.zsh` script will automatically run, setting the environment variables.\n\nYou can access the environment variables in your Python script as before, using `os.environ`. The environment variables are now isolated within the specific Conda environment."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9c3f1515-8aa6-4108-a256-ac7333b29faf",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "373a7767-3e65-4d60-97c4-669626d03de8",
+        "plugin_ids": null,
+        "conversation_id": "b1929fc0-8189-4407-ad4f-d4aa0c9f2a73",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://docs.microsoft.com/en-us/graph/auth-v2-user#3-get-an-access-token",
+            "https://docs.microsoft.com/en-us/graph/auth-v2-user#2-configure-permissions",
+            "https://docs.microsoft.com/en-us/graph/auth-register-app-v2",
+            "https://portal.azure.com/"
+        ],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "b1929fc0-8189-4407-ad4f-d4aa0c9f2a73"
+    },
+    {
+        "title": "Cannot Do Your Taxes.",
+        "create_time": 1679955234.11197,
+        "update_time": 1679955237.0,
+        "mapping": {
+            "f74772bc-e356-4e7f-a05d-65a57f415ed0": {
+                "id": "f74772bc-e356-4e7f-a05d-65a57f415ed0",
+                "message": {
+                    "id": "f74772bc-e356-4e7f-a05d-65a57f415ed0",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679955234.11197,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f7ae32e8-f463-4801-b330-a8222835175b",
+                "children": [
+                    "88a1e5e4-7475-4ff4-be67-4f77dfef5b63"
+                ]
+            },
+            "f7ae32e8-f463-4801-b330-a8222835175b": {
+                "id": "f7ae32e8-f463-4801-b330-a8222835175b",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "f74772bc-e356-4e7f-a05d-65a57f415ed0"
+                ]
+            },
+            "88a1e5e4-7475-4ff4-be67-4f77dfef5b63": {
+                "id": "88a1e5e4-7475-4ff4-be67-4f77dfef5b63",
+                "message": {
+                    "id": "88a1e5e4-7475-4ff4-be67-4f77dfef5b63",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679955234.11348,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Wanna go ahead and do my taxes for me, Homeskillet? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f74772bc-e356-4e7f-a05d-65a57f415ed0",
+                "children": [
+                    "dbf87555-b981-4d49-8e48-3baf428a2d81"
+                ]
+            },
+            "dbf87555-b981-4d49-8e48-3baf428a2d81": {
+                "id": "dbf87555-b981-4d49-8e48-3baf428a2d81",
+                "message": {
+                    "id": "dbf87555-b981-4d49-8e48-3baf428a2d81",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679955237.085741,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I'm sorry, but as an artificial intelligence language model, I'm not capable of filing taxes or providing tax advice. Tax laws and regulations can be complex and vary by country and state, so it's best to consult with a qualified tax professional or use a reputable tax preparation software to ensure your taxes are done correctly."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "88a1e5e4-7475-4ff4-be67-4f77dfef5b63",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "dbf87555-b981-4d49-8e48-3baf428a2d81",
+        "plugin_ids": null,
+        "conversation_id": "39de5067-fa51-499b-98ba-3f8ed48c15ff",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "39de5067-fa51-499b-98ba-3f8ed48c15ff"
+    },
+    {
+        "title": "Notion Project Dashboard",
+        "create_time": 1679948270.698814,
+        "update_time": 1679948564.0,
+        "mapping": {
+            "bee90c34-0bd3-43e1-86fb-b2c26d11aff3": {
+                "id": "bee90c34-0bd3-43e1-86fb-b2c26d11aff3",
+                "message": {
+                    "id": "bee90c34-0bd3-43e1-86fb-b2c26d11aff3",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679948270.698814,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d3b6854d-e6ba-4ca3-9332-7ce3486c3fdf",
+                "children": [
+                    "d663fd94-d804-442a-901d-9f9d7db95a7b"
+                ]
+            },
+            "d3b6854d-e6ba-4ca3-9332-7ce3486c3fdf": {
+                "id": "d3b6854d-e6ba-4ca3-9332-7ce3486c3fdf",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "bee90c34-0bd3-43e1-86fb-b2c26d11aff3"
+                ]
+            },
+            "d663fd94-d804-442a-901d-9f9d7db95a7b": {
+                "id": "d663fd94-d804-442a-901d-9f9d7db95a7b",
+                "message": {
+                    "id": "d663fd94-d804-442a-901d-9f9d7db95a7b",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679948270.700418,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "How should I set up a notion project list. I have 2 jobs so I need one for Teaching and one for Work. Then 1 that has life stuff. I\u2019d like them all in the same database so I can view all from my dashboard"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bee90c34-0bd3-43e1-86fb-b2c26d11aff3",
+                "children": [
+                    "962c9309-5db5-4373-8efd-f37090fd0623"
+                ]
+            },
+            "962c9309-5db5-4373-8efd-f37090fd0623": {
+                "id": "962c9309-5db5-4373-8efd-f37090fd0623",
+                "message": {
+                    "id": "962c9309-5db5-4373-8efd-f37090fd0623",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679948391.073388,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Setting up a Notion project list that incorporates your teaching job, work job, and personal life is a great way to stay organized. Here's a step-by-step guide to create a database and dashboard to manage your tasks efficiently:\n\n1. Create a new page in Notion:\n   - Click on the \"+\" button in the sidebar or open Notion and click on \"New Page\".\n   - Give your page a title, for example, \"My Dashboard\".\n\n2. Create a database for your tasks:\n   - In your new page, type \"/table\" and click on \"Table - Full Page\" to create a new table database.\n   - Give your database a name, like \"Tasks\".\n\n3. Customize your database columns:\n   - Add columns for relevant information, such as \"Title\", \"Description\", \"Priority\", \"Status\", \"Due Date\", \"Category\" and any other information you'd like to track.\n   - For the \"Category\" column, change the column type to \"Select\" and add options like \"Teaching\", \"Work\", and \"Life\".\n\n4. Add tasks to your database:\n   - Input tasks into the database and assign them to the appropriate categories (Teaching, Work, or Life).\n\n5. Create a dashboard view for your tasks:\n   - Go back to your \"My Dashboard\" page.\n   - Type \"/linked\" and click on \"Create Linked Database\".\n  "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d663fd94-d804-442a-901d-9f9d7db95a7b",
+                "children": [
+                    "a84010ee-c260-4c99-930a-2ec0b1af1b1a"
+                ]
+            },
+            "a84010ee-c260-4c99-930a-2ec0b1af1b1a": {
+                "id": "a84010ee-c260-4c99-930a-2ec0b1af1b1a",
+                "message": {
+                    "id": "a84010ee-c260-4c99-930a-2ec0b1af1b1a",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679948408.845276,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Continue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "962c9309-5db5-4373-8efd-f37090fd0623",
+                "children": [
+                    "43a1bfc5-6307-462c-a508-f88fb10f6598"
+                ]
+            },
+            "43a1bfc5-6307-462c-a508-f88fb10f6598": {
+                "id": "43a1bfc5-6307-462c-a508-f88fb10f6598",
+                "message": {
+                    "id": "43a1bfc5-6307-462c-a508-f88fb10f6598",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679948540.999183,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "6. Link the Tasks database:\n   - Search for the \"Tasks\" database you created earlier and select it. This will create a linked database on your \"My Dashboard\" page, which will display all tasks.\n\n7. Create filtered views for each category:\n   - Click on the \"Add a view\" button at the top of the linked database.\n   - Name the first view \"Teaching\" and choose the \"Table\" format. Repeat this process to create views named \"Work\" and \"Life\".\n   - For each new view, click on the three-dot menu (\u2022\u2022\u2022) on the right side, then click \"Filter\". Add a filter to each view based on the \"Category\" column:\n      - For the \"Teaching\" view, set the filter as \"Category\" \"is\" \"Teaching\".\n      - For the \"Work\" view, set the filter as \"Category\" \"is\" \"Work\".\n      - For the \"Life\" view, set the filter as \"Category\" \"is\" \"Life\".\n\n8. Customize your dashboard:\n   - You can add other elements to your dashboard, such as a calendar, notes, or bookmarks. To add a calendar, type \"/calendar\" and select \"Inline\" to create an inline calendar view of your tasks.\n   - You can also add text, headings, or images to your dashboard to personalize it.\n\nNow"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a84010ee-c260-4c99-930a-2ec0b1af1b1a",
+                "children": [
+                    "6b2d35fc-0470-468c-b02d-55c65b3d6b4c"
+                ]
+            },
+            "6b2d35fc-0470-468c-b02d-55c65b3d6b4c": {
+                "id": "6b2d35fc-0470-468c-b02d-55c65b3d6b4c",
+                "message": {
+                    "id": "6b2d35fc-0470-468c-b02d-55c65b3d6b4c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679948564.209746,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Continue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "43a1bfc5-6307-462c-a508-f88fb10f6598",
+                "children": [
+                    "1d2ef61e-f7dc-4d28-a565-643f23684d45"
+                ]
+            },
+            "1d2ef61e-f7dc-4d28-a565-643f23684d45": {
+                "id": "1d2ef61e-f7dc-4d28-a565-643f23684d45",
+                "message": {
+                    "id": "1d2ef61e-f7dc-4d28-a565-643f23684d45",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679948689.86478,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "you have a Notion dashboard with separate views for your Teaching, Work, and Life tasks. All tasks are stored in the same database, making it easy to view and manage them from your dashboard. \n\nSome additional tips to enhance your dashboard:\n\n9. Sort tasks by due date or priority:\n   - In each view (Teaching, Work, and Life), click on the three-dot menu (\u2022\u2022\u2022) on the right side, then click \"Sort\".\n   - Add sorting rules based on your preferences, such as sorting by \"Due Date\" in ascending order or by \"Priority\" in descending order.\n\n10. Customize the appearance of your dashboard:\n    - Click on the three-dot menu (\u2022\u2022\u2022) at the top right of your dashboard page, and select \"Page settings & styles\" to customize the font, color, and other visual elements.\n\n11. Add useful widgets:\n    - Use widgets like the \"Quick Notes\" block, which allows you to jot down ideas or reminders quickly. Type \"/callout\" and select \"Callout\" to create a visually distinct block for your notes.\n\n12. Utilize reminders:\n    - For tasks with a specific due date, you can add reminders by clicking on the task, then clicking on the \"Remind\" button within the \"Due Date\" property. You can choose to be reminded at a specific time, or a certain period before the due date.\n\nBy following these steps and incorporating the additional tips, you can create a comprehensive and functional dashboard in Notion that helps you manage your tasks efficiently across your two jobs"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6b2d35fc-0470-468c-b02d-55c65b3d6b4c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1d2ef61e-f7dc-4d28-a565-643f23684d45",
+        "plugin_ids": null,
+        "conversation_id": "9cc5e909-63da-411a-bca0-24a73fed7059",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "9cc5e909-63da-411a-bca0-24a73fed7059"
+    },
+    {
+        "title": "Models overview.",
+        "create_time": 1679940620.520297,
+        "update_time": 1679944373.0,
+        "mapping": {
+            "e7a31558-f96b-4d1b-862a-3182b675bf75": {
+                "id": "e7a31558-f96b-4d1b-862a-3182b675bf75",
+                "message": {
+                    "id": "e7a31558-f96b-4d1b-862a-3182b675bf75",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940620.520297,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9b50c0a1-8a8b-426e-a9e6-f59981acc9aa",
+                "children": [
+                    "c3660d66-0516-47aa-8cf8-af647ca0fb77"
+                ]
+            },
+            "9b50c0a1-8a8b-426e-a9e6-f59981acc9aa": {
+                "id": "9b50c0a1-8a8b-426e-a9e6-f59981acc9aa",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "e7a31558-f96b-4d1b-862a-3182b675bf75"
+                ]
+            },
+            "c3660d66-0516-47aa-8cf8-af647ca0fb77": {
+                "id": "c3660d66-0516-47aa-8cf8-af647ca0fb77",
+                "message": {
+                    "id": "c3660d66-0516-47aa-8cf8-af647ca0fb77",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940620.526537,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "breyden.e.taylor@gmail.com\nHey Homeskillet,\nElaboration likelihood model | Extended Parallel Processing Model | Monroe\u2019s motivated sequence | Deductive reasoning\n\nR1 Key terms\nR2 Steps (if applicable)\nR3 Example case\nR4 Strengths\nR5 Weaknesses\n\nPlease provide the information for rows 1-5 as specified. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e7a31558-f96b-4d1b-862a-3182b675bf75",
+                "children": [
+                    "06ace09c-f9cb-4f4c-89b3-0440cd1c8a72"
+                ]
+            },
+            "06ace09c-f9cb-4f4c-89b3-0440cd1c8a72": {
+                "id": "06ace09c-f9cb-4f4c-89b3-0440cd1c8a72",
+                "message": {
+                    "id": "06ace09c-f9cb-4f4c-89b3-0440cd1c8a72",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940740.603532,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Subject: Elaboration Likelihood Model, Extended Parallel Processing Model, Monroe's Motivated Sequence, and Deductive Reasoning Overview\n\nHey Homeskillet,\n\nI've got you covered! Here's an overview of the concepts you mentioned with the requested information for rows 1-5.\n\n1. Elaboration Likelihood Model (ELM)\n\nR1 Key terms:\n- Central route\n- Peripheral route\n- Cognitive processing\n- Persuasion\n\nR2 Steps (if applicable): N/A\n\nR3 Example case: A company is trying to persuade consumers to buy their new product. They use a celebrity endorsement (peripheral route) and detailed product specifications (central route).\n\nR4 Strengths:\n- Explains how persuasion occurs through different routes\n- Addresses both high and low cognitive processing involvement\n- Useful for understanding and designing persuasive messages\n\nR5 Weaknesses:\n- Limited applicability to non-persuasion contexts\n- Doesn't address individual differences in persuasion susceptibility\n- Assumes a binary distinction between central and peripheral routes\n\n2. Extended Parallel Processing Model (EPPM)\n\nR1 Key terms:\n- Threat appraisal\n- Efficacy appraisal\n- Fear appeal\n- Fear control\n- Danger control\n\nR2 Steps (if applicable): N/A\n\nR3 Example case: A public health campaign uses a graphic image of lung damage to encourage smokers to quit. The campaign also provides resources to help them quit (e"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c3660d66-0516-47aa-8cf8-af647ca0fb77",
+                "children": [
+                    "7866c28f-ab46-4943-9c31-b203f41b5a1c"
+                ]
+            },
+            "7866c28f-ab46-4943-9c31-b203f41b5a1c": {
+                "id": "7866c28f-ab46-4943-9c31-b203f41b5a1c",
+                "message": {
+                    "id": "7866c28f-ab46-4943-9c31-b203f41b5a1c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679941203.317108,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Continue"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "06ace09c-f9cb-4f4c-89b3-0440cd1c8a72",
+                "children": [
+                    "d541b270-7970-4870-84ac-87f04fb085bc"
+                ]
+            },
+            "d541b270-7970-4870-84ac-87f04fb085bc": {
+                "id": "d541b270-7970-4870-84ac-87f04fb085bc",
+                "message": {
+                    "id": "d541b270-7970-4870-84ac-87f04fb085bc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679941354.36382,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "fficacy).\n\nR4 Strengths:\n- Considers both threat and efficacy in understanding fear appeals\n- Can be used to design more effective health messages\n- Explains why some fear appeals are more successful than others\n\nR5 Weaknesses:\n- Focused primarily on fear-based messages\n- Doesn't account for other emotions or individual differences in processing fear\n- Assumes that threat and efficacy are independent constructs\n\n3. Monroe's Motivated Sequence (MMS)\n\nR1 Key terms:\n- Attention\n- Need\n- Satisfaction\n- Visualization\n- Action\n\nR2 Steps:\n1. Attention: Capture the audience's attention\n2. Need: Establish the problem or need\n3. Satisfaction: Propose a solution to the problem\n4. Visualization: Help the audience visualize the benefits of the solution\n5. Action: Call the audience to take action\n\nR3 Example case: A speaker persuades the audience to support a local environmental initiative. They grab attention with a shocking fact, establish the need for change, propose the initiative, visualize the benefits, and ask for support.\n\nR4 Strengths:\n- Provides a structured framework for persuasive messages\n- Effective in various settings (e.g., speeches, marketing, activism)\n- Appeals to both emotions and logic\n\nR5 Weaknesses:\n- Assumes a linear progression of steps\n- May not be applicable to all persuasion contexts\n- Can be seen as formulaic or manipulative if not used genuinely\n\n4. Deductive Reasoning\n\nR1 Key terms:\n- Premise\n- Conclusion\n- Logical argument\n- Syllogism\n\nR2 Steps (if applicable): N/A\n\nR3 Example case: All humans are mortal (premise 1). Socrates is human (premise 2). Therefore, Socrates is mortal (conclusion).\n\nR4 Strengths:\n- Provides clear, logically valid conclusions based on given premises\n- Can be used to analyze arguments for logical consistency\n- Widely applicable across various fields (e.g., philosophy, mathematics, science)\n\nR5 Weaknesses:\n- Conclusions are only as reliable as the premises\n- Cannot account for new information or nuance\n- Doesn't consider emotional or psychological aspects of reasoning\n\nI hope you find this information helpful. Let me know if you need any more details or explanations!\n\nBest regards,"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7866c28f-ab46-4943-9c31-b203f41b5a1c",
+                "children": [
+                    "0afb071c-9f90-4b33-af60-55057be9d395"
+                ]
+            },
+            "0afb071c-9f90-4b33-af60-55057be9d395": {
+                "id": "0afb071c-9f90-4b33-af60-55057be9d395",
+                "message": {
+                    "id": "0afb071c-9f90-4b33-af60-55057be9d395",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679941856.305929,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Define all key terms in R1 for each"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d541b270-7970-4870-84ac-87f04fb085bc",
+                "children": [
+                    "298fc455-5eff-49a7-9e92-3d84393e886f"
+                ]
+            },
+            "298fc455-5eff-49a7-9e92-3d84393e886f": {
+                "id": "298fc455-5eff-49a7-9e92-3d84393e886f",
+                "message": {
+                    "id": "298fc455-5eff-49a7-9e92-3d84393e886f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679942008.795626,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Sure, here are the definitions for the key terms in R1 for each concept:\n\n1. Elaboration Likelihood Model (ELM)\n\n- Central route: A cognitive processing route in which a person carefully evaluates the content and quality of persuasive messages, leading to attitude change based on the strength of the arguments.\n- Peripheral route: A cognitive processing route in which a person relies on cues unrelated to the message content, such as source credibility, attractiveness, or other peripheral factors, leading to attitude change based on these cues.\n- Cognitive processing: The mental process of acquiring, organizing, and interpreting information.\n- Persuasion: The process of influencing someone's attitudes, beliefs, or behaviors through communication.\n\n2. Extended Parallel Processing Model (EPPM)\n\n- Threat appraisal: The evaluation of the perceived severity of and susceptibility to a threat, which influences an individual's response to fear appeal messages.\n- Efficacy appraisal: The evaluation of one's ability to perform a recommended action (self-efficacy) and the effectiveness of the action in averting the threat (response efficacy).\n- Fear appeal: A persuasive message that attempts to arouse fear in order to motivate protective action.\n- Fear control: A coping response in which an individual focuses on reducing fear rather than addressing the actual threat.\n- Danger control: A coping response in which an individual takes action to reduce the threat itself.\n\n3. Monroe's Motivated Sequence (MMS)\n\n- Attention: The first step in MMS, where the speaker captures the audience's attention through a captivating opening, such as a startling statement, question, or anecdote.\n- Need: The second step in MMS, where the speaker establishes a problem or need that requires a solution, creating a sense of urgency.\n- Satisfaction: The third step in MMS, where the speaker proposes a solution to the identified problem or need.\n- Visualization: The fourth step in MMS, where the speaker helps the audience imagine the positive outcomes of adopting the proposed solution or the negative consequences of not doing so.\n- Action: The final step in MMS, where the speaker calls the audience to take specific actions in support of the proposed solution.\n\n4. Deductive Reasoning\n\n- Premise: A statement or proposition that serves as the basis for drawing a conclusion in a logical argument.\n- Conclusion: The result or outcome of a logical argument, derived from the premises.\n- Logical argument: A series of statements (premises) that are connected in a way that supports a specific claim or conclusion.\n- Syllogism: A form of deductive reasoning consisting of two premises and a conclusion, where the conclusion necessarily follows from the premises."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0afb071c-9f90-4b33-af60-55057be9d395",
+                "children": [
+                    "e20cf8af-9662-4921-93fa-a5def9c534c3"
+                ]
+            },
+            "e20cf8af-9662-4921-93fa-a5def9c534c3": {
+                "id": "e20cf8af-9662-4921-93fa-a5def9c534c3",
+                "message": {
+                    "id": "e20cf8af-9662-4921-93fa-a5def9c534c3",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679944373.58917,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "R1-R5 for new category: Inductive reasoning "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "298fc455-5eff-49a7-9e92-3d84393e886f",
+                "children": [
+                    "c94215a6-ead8-44b5-b279-05183949aba3"
+                ]
+            },
+            "c94215a6-ead8-44b5-b279-05183949aba3": {
+                "id": "c94215a6-ead8-44b5-b279-05183949aba3",
+                "message": {
+                    "id": "c94215a6-ead8-44b5-b279-05183949aba3",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679944466.173955,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Subject: Inductive Reasoning Overview\n\nHey Homeskillet,\n\nHere's an overview of Inductive Reasoning with the requested information for rows R1-R5.\n\n1. Inductive Reasoning\n\nR1 Key terms:\n- Generalization\n- Specific observation\n- Probability\n- Inference\n\nR2 Steps (if applicable): N/A\n\nR3 Example case: After observing that the sun has risen every day for as long as you can remember, you conclude that the sun will rise again tomorrow.\n\nR4 Strengths:\n- Allows for the generation of new hypotheses and theories based on observed patterns\n- Can be applied to a wide range of situations and disciplines\n- Encourages creative and flexible thinking\n\nR5 Weaknesses:\n- Conclusions are not guaranteed to be true, only probable\n- Vulnerable to biases and errors in observation or reasoning\n- Strength of conclusions depends on the quality and quantity of observations\n\nI hope this information on inductive reasoning is helpful! Let me know if you need any more details or explanations.\n\nBest regards,"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e20cf8af-9662-4921-93fa-a5def9c534c3",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "c94215a6-ead8-44b5-b279-05183949aba3",
+        "plugin_ids": null,
+        "conversation_id": "56c19272-8676-4214-96ee-b469c4d144df",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "56c19272-8676-4214-96ee-b469c4d144df"
+    },
+    {
+        "title": "Model Responses for Persuasion.",
+        "create_time": 1679940180.309978,
+        "update_time": 1679940580.0,
+        "mapping": {
+            "e651247c-4242-400a-8447-b79e3fdb858e": {
+                "id": "e651247c-4242-400a-8447-b79e3fdb858e",
+                "message": {
+                    "id": "e651247c-4242-400a-8447-b79e3fdb858e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940180.309978,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6dc63819-31c1-488d-920c-0fcc71f7a0e7",
+                "children": [
+                    "9b6f0931-b784-478a-a32c-c0bc31be0815"
+                ]
+            },
+            "6dc63819-31c1-488d-920c-0fcc71f7a0e7": {
+                "id": "6dc63819-31c1-488d-920c-0fcc71f7a0e7",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "e651247c-4242-400a-8447-b79e3fdb858e"
+                ]
+            },
+            "9b6f0931-b784-478a-a32c-c0bc31be0815": {
+                "id": "9b6f0931-b784-478a-a32c-c0bc31be0815",
+                "message": {
+                    "id": "9b6f0931-b784-478a-a32c-c0bc31be0815",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940180.31383,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hey Homeskillet,\nElaboration likelihood model | Extended Parallel Processing Model | Monroe\u2019s motivated sequence | Deductive reasoning\n\nR1 Key terms\nR2 Steps (if applicable)\nR3 Example case\nR4 Strengths\nR5 Weaknesses\n\nPlease provide the information for rows 1-5 as specified. \n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e651247c-4242-400a-8447-b79e3fdb858e",
+                "children": [
+                    "64bd10b0-52ea-4003-845b-604c966fb257"
+                ]
+            },
+            "64bd10b0-52ea-4003-845b-604c966fb257": {
+                "id": "64bd10b0-52ea-4003-845b-604c966fb257",
+                "message": {
+                    "id": "64bd10b0-52ea-4003-845b-604c966fb257",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940240.417058,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hey there! Sure thing, I'll provide information on the Elaboration Likelihood Model, Extended Parallel Processing Model, Monroe's Motivated Sequence, and Deductive Reasoning as per the rows you've specified.\n\nElaboration Likelihood Model (ELM)\nR1: Key terms - Central route, peripheral route, persuasion, attitude change\nR2: Not applicable (model rather than a step-by-step process)\nR3: Example case - An advertisement for a phone that uses both factual information (e.g., battery life, camera quality) and emotional appeal (e.g., celebrity endorsement, attractive design)\nR4: Strengths - Accounts for different ways people process persuasive messages, can explain why some messages are more effective than others\nR5: Weaknesses - Simplistic view of persuasion,"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9b6f0931-b784-478a-a32c-c0bc31be0815",
+                "children": [
+                    "47c2375c-5bae-4a57-8f1d-e2de3e1d1236"
+                ]
+            },
+            "47c2375c-5bae-4a57-8f1d-e2de3e1d1236": {
+                "id": "47c2375c-5bae-4a57-8f1d-e2de3e1d1236",
+                "message": {
+                    "id": "47c2375c-5bae-4a57-8f1d-e2de3e1d1236",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940265.457496,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "breyden.e.taylor@gmail.com\nHey Homeskillet,\nElaboration likelihood model | Extended Parallel Processing Model | Monroe\u2019s motivated sequence | Deductive reasoning\n\nR1 Key terms\nR2 Steps (if applicable)\nR3 Example case\nR4 Strengths\nR5 Weaknesses\n\nPlease provide the information for rows 1-5 as specified and complete in table format"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "64bd10b0-52ea-4003-845b-604c966fb257",
+                "children": [
+                    "50b5944e-ffde-4526-a93c-611e34bdb4b9"
+                ]
+            },
+            "50b5944e-ffde-4526-a93c-611e34bdb4b9": {
+                "id": "50b5944e-ffde-4526-a93c-611e34bdb4b9",
+                "message": {
+                    "id": "50b5944e-ffde-4526-a93c-611e34bdb4b9",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940534.552275,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hey there! I apologize for the previous incomplete response. Here's the information in a table format:\n\n| Model/Concept                         | R"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "47c2375c-5bae-4a57-8f1d-e2de3e1d1236",
+                "children": [
+                    "6abee0ce-a6a6-474a-abfd-dee4856bae09"
+                ]
+            },
+            "6abee0ce-a6a6-474a-abfd-dee4856bae09": {
+                "id": "6abee0ce-a6a6-474a-abfd-dee4856bae09",
+                "message": {
+                    "id": "6abee0ce-a6a6-474a-abfd-dee4856bae09",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940547.951762,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I liked your first format better actually"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "50b5944e-ffde-4526-a93c-611e34bdb4b9",
+                "children": [
+                    "c503a406-d04c-4863-b259-6afcdc6eab8a"
+                ]
+            },
+            "c503a406-d04c-4863-b259-6afcdc6eab8a": {
+                "id": "c503a406-d04c-4863-b259-6afcdc6eab8a",
+                "message": {
+                    "id": "c503a406-d04c-4863-b259-6afcdc6eab8a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940561.09164,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6abee0ce-a6a6-474a-abfd-dee4856bae09",
+                "children": [
+                    "93b61383-e52f-4eb9-a3af-f2a6d045b7db"
+                ]
+            },
+            "93b61383-e52f-4eb9-a3af-f2a6d045b7db": {
+                "id": "93b61383-e52f-4eb9-a3af-f2a6d045b7db",
+                "message": {
+                    "id": "93b61383-e52f-4eb9-a3af-f2a6d045b7db",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940580.145391,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "breyden.e.taylor@gmail.com\nHey Homeskillet,\nElaboration likelihood model | Extended Parallel Processing Model | Monroe\u2019s motivated sequence | Deductive reasoning\n\nR1 Key terms\nR2 Steps (if applicable)\nR3 Example case\nR4 Strengths\nR5 Weaknesses\n\nPlease provide the information for rows 1-5 as specified. The first format from above is good"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c503a406-d04c-4863-b259-6afcdc6eab8a",
+                "children": [
+                    "bb64b688-496f-4660-9dfa-95b844c9b206"
+                ]
+            },
+            "bb64b688-496f-4660-9dfa-95b844c9b206": {
+                "id": "bb64b688-496f-4660-9dfa-95b844c9b206",
+                "message": {
+                    "id": "bb64b688-496f-4660-9dfa-95b844c9b206",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679940705.810919,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hey there! No problem, I'll provide the information in the original format for Elaboration Likelihood Model, Extended Parallel Processing Model, Monroe's Motivated Sequence, and Deductive Reasoning as per the rows you've specified.\n\nElaboration Likelihood Model (ELM)\nR1: Key terms - Central route, peripheral route, persuasion, attitude change\nR2: Not applicable (model rather than a step-by-step process)\nR3: Example case - An advertisement for a phone that uses both factual information (e.g., battery life, camera quality) and emotional appeal (e.g., celebrity endorsement, attractive design)\nR4: Strengths - Accounts for different ways people process persuasive messages, can explain why some messages are more effective than others\nR5: Weaknesses - Simplistic view of persuasion, doesn't consider individual differences\n\nExtended Parallel Processing Model (EPPM)\nR1: Key terms - Fear appeal, threat, efficacy, danger control, fear control\nR2: Not applicable (model rather than a step-by-step process)\nR3: Example case - A public health campaign that highlights the dangers of smoking and provides resources to quit, such as a helpline and support groups\nR4: Strengths - Explains how fear appeals work, can guide the design of persuasive messages, considers both cognitive and emotional aspects\nR5: Weak"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "93b61383-e52f-4eb9-a3af-f2a6d045b7db",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "bb64b688-496f-4660-9dfa-95b844c9b206",
+        "plugin_ids": null,
+        "conversation_id": "d55d7371-587f-4d7c-b297-8f6b02360e30",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "d55d7371-587f-4d7c-b297-8f6b02360e30"
+    },
+    {
+        "title": "3 Failures Theory.",
+        "create_time": 1679880401.159989,
+        "update_time": 1679880483.0,
+        "mapping": {
+            "21e4d18f-5bc4-46e4-a556-7a98d68b9085": {
+                "id": "21e4d18f-5bc4-46e4-a556-7a98d68b9085",
+                "message": {
+                    "id": "21e4d18f-5bc4-46e4-a556-7a98d68b9085",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679880401.159989,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "55d5f704-9a73-4cb1-b629-009b99e471e1",
+                "children": [
+                    "edbf7692-0014-4e68-bddf-9a441638f73f"
+                ]
+            },
+            "55d5f704-9a73-4cb1-b629-009b99e471e1": {
+                "id": "55d5f704-9a73-4cb1-b629-009b99e471e1",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "21e4d18f-5bc4-46e4-a556-7a98d68b9085"
+                ]
+            },
+            "edbf7692-0014-4e68-bddf-9a441638f73f": {
+                "id": "edbf7692-0014-4e68-bddf-9a441638f73f",
+                "message": {
+                    "id": "edbf7692-0014-4e68-bddf-9a441638f73f",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679880401.161579,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Explain three failures theory (Richard Steinberg) "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "21e4d18f-5bc4-46e4-a556-7a98d68b9085",
+                "children": [
+                    "1a1d6d17-f8a7-4eb5-b954-86a8474eae26"
+                ]
+            },
+            "1a1d6d17-f8a7-4eb5-b954-86a8474eae26": {
+                "id": "1a1d6d17-f8a7-4eb5-b954-86a8474eae26",
+                "message": {
+                    "id": "1a1d6d17-f8a7-4eb5-b954-86a8474eae26",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679880483.959742,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Richard Steinberg's \"Three Failures Theory\" is a framework that analyzes the reasons behind government failures in providing public goods or services. It emphasizes three distinct but interrelated failures: market failure, government failure, and voluntary failure. By understanding these failures, the theory aims to guide policymakers and organizations in improving the provision of public goods and services. \n\n1. Market Failure: Market failure occurs when the private sector is unable or unwilling to provide certain goods or services efficiently. This can happen for a variety of reasons, such as externalities, public goods, or information asymmetry. For instance, private firms may not invest in public goods like clean air or national defense because they cannot profit directly from them. In these cases, the government may need to step in and provide the goods or services to ensure their availability.\n\n2. Government Failure: Government failure refers to situations where the government is unable to provide public goods or services efficiently or effectively. This can occur due to a lack of resources, mismanagement, corruption, or bureaucratic inefficiencies. Government failure may result in a suboptimal allocation of resources, inadequate provision of public goods, or even exacerbate existing problems. Recognizing these failures helps identify areas where the government can improve or where alternative solutions may be more effective.\n\n3. Voluntary Failure: Voluntary failure occurs when non-profit organizations or community groups fail to adequately provide public goods or services. Despite their noble intentions, these organizations may suffer from inefficiencies, insufficient resources, or coordination problems. In some cases, voluntary organizations might not have the necessary expertise or capacity to address complex social issues. By identifying voluntary failures, stakeholders can work to improve the effectiveness of these organizations or explore alternative solutions.\n\nThe Three Failures Theory highlights the challenges that can arise when trying to provide public goods and services, emphasizing the importance of understanding and addressing these failures to improve outcomes."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "edbf7692-0014-4e68-bddf-9a441638f73f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1a1d6d17-f8a7-4eb5-b954-86a8474eae26",
+        "plugin_ids": null,
+        "conversation_id": "0de9496f-bb1e-4e9c-b8c9-6ba0c864a4d7",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "0de9496f-bb1e-4e9c-b8c9-6ba0c864a4d7"
+    },
+    {
+        "title": "Non-Profit Sector Theory",
+        "create_time": 1679878612.663206,
+        "update_time": 1679878741.0,
+        "mapping": {
+            "3074dcdf-33f8-4718-88bc-6715acd4df70": {
+                "id": "3074dcdf-33f8-4718-88bc-6715acd4df70",
+                "message": {
+                    "id": "3074dcdf-33f8-4718-88bc-6715acd4df70",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679878612.663206,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7c41b706-f136-41d4-a0ee-edb4ac5ad16b",
+                "children": [
+                    "7389a0f8-9375-43d9-aa17-79df0ae667be"
+                ]
+            },
+            "7c41b706-f136-41d4-a0ee-edb4ac5ad16b": {
+                "id": "7c41b706-f136-41d4-a0ee-edb4ac5ad16b",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3074dcdf-33f8-4718-88bc-6715acd4df70"
+                ]
+            },
+            "7389a0f8-9375-43d9-aa17-79df0ae667be": {
+                "id": "7389a0f8-9375-43d9-aa17-79df0ae667be",
+                "message": {
+                    "id": "7389a0f8-9375-43d9-aa17-79df0ae667be",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679878612.66471,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please describe the tenants of non-profit sector theory, it\u2019s prevalence over time, and the changes it underwent through the Information Age."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3074dcdf-33f8-4718-88bc-6715acd4df70",
+                "children": [
+                    "9b3cb67b-57b5-4f9a-b5cd-2fbc10d6f0a4"
+                ]
+            },
+            "9b3cb67b-57b5-4f9a-b5cd-2fbc10d6f0a4": {
+                "id": "9b3cb67b-57b5-4f9a-b5cd-2fbc10d6f0a4",
+                "message": {
+                    "id": "9b3cb67b-57b5-4f9a-b5cd-2fbc10d6f0a4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679878741.434365,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Non-profit sector theory is a framework that seeks to understand the role, function, and impact of non-profit organizations within society. Non-profit organizations are entities that use their resources for public or social benefit, rather than the financial gain of their stakeholders. They typically operate in areas where there is a gap in services provided by the government or the for-profit sector.\n\nTenets of non-profit sector theory:\n\n1. Market failure theory: This suggests that non-profits emerge to address market failures, where the for-profit sector is unable to provide certain goods or services due to insufficient demand or other market constraints.\n\n2. Government failure theory: Non-profits arise to fill the gaps left by the government when it is unable or unwilling to provide adequate public goods or services.\n\n3. Voluntary spirit: Non-profits are characterized by a sense of altruism and voluntary participation, which fosters social cohesion and community engagement.\n\n4. Pluralism and diversity: The non-profit sector contributes to a more diverse and pluralistic society by allowing for a variety of perspectives, values, and approaches to social issues.\n\n5. Social innovation: Non-profits are often seen as incubators for social innovation, creating new and effective solutions to complex social problems.\n\nPrevalence over time:\n\nThe prevalence of non-profit sector theory has increased over time, especially since the mid-20th century. As societies have grown more complex, the need for specialized organizations that can address social issues and gaps in services has become more apparent. In many developed countries, the non-profit sector has expanded significantly, becoming an important part of the overall economy and providing a range of services and support to individuals and communities.\n\nChanges through the Information Age:\n\nThe Information Age, marked by rapid advancements in information technology and digital communication, has had a profound impact on the non-profit sector. Some of the key changes include:\n\n1. Access to information: The Internet has provided non-profits with greater access to information, enabling them to be more informed and responsive to the needs of their constituents.\n\n2. Communication and collaboration: Digital communication tools have facilitated communication and collaboration within and across non-profit organizations, fostering partnerships and resource-sharing.\n\n3. Fundraising and resource mobilization: Online platforms and social media have revolutionized fundraising, allowing non-profits to reach a wider audience and mobilize resources more effectively.\n\n4. Transparency and accountability: Technology has increased the transparency and accountability of non-profit organizations, as they can more easily share information about their activities and demonstrate their impact to donors and other stakeholders.\n\n5. Innovation and service delivery: The Information Age has led to new ways of providing services and addressing social issues, with non-profits leveraging technology to create innovative solutions and improve their reach and effectiveness.\n\nOverall, the non-profit sector theory has evolved and adapted to the changes brought about by the Information Age, and non-profit organizations have been able to harness these advancements to improve their effectiveness and better serve their communities."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7389a0f8-9375-43d9-aa17-79df0ae667be",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "9b3cb67b-57b5-4f9a-b5cd-2fbc10d6f0a4",
+        "plugin_ids": null,
+        "conversation_id": "02a1b97f-efc0-46b5-9b92-872a0ff52063",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "02a1b97f-efc0-46b5-9b92-872a0ff52063"
+    },
+    {
+        "title": "Sectors of society.",
+        "create_time": 1679874434.031321,
+        "update_time": 1679874443.0,
+        "mapping": {
+            "4c89a08b-8c40-4531-85e5-b3293badc3fa": {
+                "id": "4c89a08b-8c40-4531-85e5-b3293badc3fa",
+                "message": {
+                    "id": "4c89a08b-8c40-4531-85e5-b3293badc3fa",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679874434.031321,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9d864cbc-e9d9-412b-bea8-63c0dca14f4c",
+                "children": [
+                    "0527797e-49cd-43e6-a98b-71e39db76e55"
+                ]
+            },
+            "9d864cbc-e9d9-412b-bea8-63c0dca14f4c": {
+                "id": "9d864cbc-e9d9-412b-bea8-63c0dca14f4c",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4c89a08b-8c40-4531-85e5-b3293badc3fa"
+                ]
+            },
+            "0527797e-49cd-43e6-a98b-71e39db76e55": {
+                "id": "0527797e-49cd-43e6-a98b-71e39db76e55",
+                "message": {
+                    "id": "0527797e-49cd-43e6-a98b-71e39db76e55",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679874434.033538,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "What are the four sectors of society"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4c89a08b-8c40-4531-85e5-b3293badc3fa",
+                "children": [
+                    "5d9ceb1c-f9f7-430b-ac71-0398016b7b70"
+                ]
+            },
+            "5d9ceb1c-f9f7-430b-ac71-0398016b7b70": {
+                "id": "5d9ceb1c-f9f7-430b-ac71-0398016b7b70",
+                "message": {
+                    "id": "5d9ceb1c-f9f7-430b-ac71-0398016b7b70",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679874443.376441,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "The four sectors of society are commonly referred to as the public sector, the private sector, the voluntary sector, and the academic sector.\n\n1. Public sector: This sector includes government organizations, agencies, and institutions that are funded and operated by the state. The primary objective of the public sector is to provide essential services and infrastructure to citizens, such as healthcare, education, transportation, public safety, and social welfare.\n\n2. Private sector: This sector includes businesses and companies that are owned and operated by individuals or groups of individuals. The primary objective of the private sector is to generate profits by producing goods and services that meet the needs and wants of consumers.\n\n3. Voluntary sector: This sector includes non-profit organizations and charities that are established to support social, cultural, or environmental causes. The primary objective of the voluntary sector is to provide assistance to individuals or communities in need, often through the provision of services and programs that are not provided by the public or private sectors.\n\n4. Academic sector: This sector includes educational institutions such as schools, colleges, and universities that are established to provide formal education and training to individuals. The primary objective of the academic sector is to develop and disseminate knowledge through research and teaching."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0527797e-49cd-43e6-a98b-71e39db76e55",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "5d9ceb1c-f9f7-430b-ac71-0398016b7b70",
+        "plugin_ids": null,
+        "conversation_id": "5bb48136-f9dc-4727-8cb0-0e2b5f5d889d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "5bb48136-f9dc-4727-8cb0-0e2b5f5d889d"
+    },
+    {
+        "title": "SVG Code for Circle.",
+        "create_time": 1679872499.09456,
+        "update_time": 1679872580.0,
+        "mapping": {
+            "b11e7e7d-74bd-4110-9aa8-c003a7e25d07": {
+                "id": "b11e7e7d-74bd-4110-9aa8-c003a7e25d07",
+                "message": {
+                    "id": "b11e7e7d-74bd-4110-9aa8-c003a7e25d07",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679872499.09456,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bacfa882-868e-4523-835c-27f849c02c25",
+                "children": [
+                    "5f59f96a-6882-4016-8b50-e1238c31d17d"
+                ]
+            },
+            "bacfa882-868e-4523-835c-27f849c02c25": {
+                "id": "bacfa882-868e-4523-835c-27f849c02c25",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "b11e7e7d-74bd-4110-9aa8-c003a7e25d07"
+                ]
+            },
+            "5f59f96a-6882-4016-8b50-e1238c31d17d": {
+                "id": "5f59f96a-6882-4016-8b50-e1238c31d17d",
+                "message": {
+                    "id": "5f59f96a-6882-4016-8b50-e1238c31d17d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679872499.096057,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "write vector art code for a circle"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b11e7e7d-74bd-4110-9aa8-c003a7e25d07",
+                "children": [
+                    "5e26105d-215c-48f6-95da-8e4baec1f7dc"
+                ]
+            },
+            "5e26105d-215c-48f6-95da-8e4baec1f7dc": {
+                "id": "5e26105d-215c-48f6-95da-8e4baec1f7dc",
+                "message": {
+                    "id": "5e26105d-215c-48f6-95da-8e4baec1f7dc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679872507.038669,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Here's an example of vector art code for a circle in Scalable Vector Graphics (SVG) format:\n\n```\n<svg viewBox=\"0 0 100 100\">\n  <circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"none\" stroke=\"black\"/>\n</svg>\n```\n\nThe `cx` and `cy` attributes define the x and y coordinates of the center of the circle, respectively. The `r` attribute defines the radius of the circle. The `fill` attribute is set to `none` so that the interior of the circle is transparent, and the `stroke` attribute is set to `black` so that the outline of the circle is drawn in black. The `viewBox` attribute defines the dimensions of the SVG canvas."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5f59f96a-6882-4016-8b50-e1238c31d17d",
+                "children": [
+                    "d21dd0fa-7267-4579-9671-54ef4406b091"
+                ]
+            },
+            "d21dd0fa-7267-4579-9671-54ef4406b091": {
+                "id": "d21dd0fa-7267-4579-9671-54ef4406b091",
+                "message": {
+                    "id": "d21dd0fa-7267-4579-9671-54ef4406b091",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679872544.003807,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please write the vector art code for a logo with the company name \"Logo\" in a stylized cursive"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5e26105d-215c-48f6-95da-8e4baec1f7dc",
+                "children": [
+                    "5963e623-96cd-4908-be2b-53954a906238"
+                ]
+            },
+            "5963e623-96cd-4908-be2b-53954a906238": {
+                "id": "5963e623-96cd-4908-be2b-53954a906238",
+                "message": {
+                    "id": "5963e623-96cd-4908-be2b-53954a906238",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679872564.983056,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Here's an example of vector art code for a stylized cursive \"Logo\" using Scalable Vector Graphics (SVG) format:\n\n```\n<svg viewBox=\"0 0 500 500\">\n  <path d=\"M100 200 Q 200 100 300 200 T 400 300 Q 350 400 300 400 Q 250 400 200 300 T 100 200 Z\" fill=\"#FFC107\"/>\n  <path d=\"M150 220 Q 220 170 300 220 T 375 270 Q 340 300 300 300 Q 260 300 220 270 T 150 220 Z\" fill=\"#fff\"/>\n  <path d=\"M200 230 Q 260 200 340 230 T 420 270 Q 380 300 340 300 Q 300 300 260 270 T 200 230 Z\" fill=\"#333\"/>\n  <path d=\"M225,250 Q 250,225 300,250 Q 350,275 375,250 Q 400,225 400,200 Q 400,175 375,150 Q 350,125 300,150 Q 250,175 225,150 Q 200,125 200,150 Q 200,175 225,200 Z\" fill=\"#333\"/>\n  <text x=\"250\" y=\"350\" font-size=\"80\" font-family=\"cursive\" fill=\"#fff\" text-anchor=\"middle\">Logo</text>\n</svg>\n```\n\nIn this code, I have used the `path` element to create the stylized lettering for \"Logo\" using a combination of quadratic and cubic B\u00e9zier curves (`Q` and `T` respectively in the `d` attribute). The `fill` attribute sets the color for each path. The `text` element is used to add the company name \"Logo\" in a cursive font. The `font-size`, `font-family`, `fill`, and `text-anchor` attributes are used to format the text. The `viewBox` attribute defines the dimensions of the SVG canvas.\n\nNote: The above code is just an example and you can modify it to fit your specific requirements."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d21dd0fa-7267-4579-9671-54ef4406b091",
+                "children": [
+                    "22b4faba-77d3-4a0c-a8fe-0adcc39b694a"
+                ]
+            },
+            "22b4faba-77d3-4a0c-a8fe-0adcc39b694a": {
+                "id": "22b4faba-77d3-4a0c-a8fe-0adcc39b694a",
+                "message": {
+                    "id": "22b4faba-77d3-4a0c-a8fe-0adcc39b694a",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679872580.689281,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "can you wrap html around it?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5963e623-96cd-4908-be2b-53954a906238",
+                "children": [
+                    "8a82b0a3-8eca-4cfb-9e12-6cc6b0ab28a5"
+                ]
+            },
+            "8a82b0a3-8eca-4cfb-9e12-6cc6b0ab28a5": {
+                "id": "8a82b0a3-8eca-4cfb-9e12-6cc6b0ab28a5",
+                "message": {
+                    "id": "8a82b0a3-8eca-4cfb-9e12-6cc6b0ab28a5",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679872599.571519,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Sure! Here's an example of the vector art code for a stylized cursive \"Logo\" with HTML wrapping around it:\n\n```\n<!DOCTYPE html>\n<html>\n  <head>\n    <title>Logo</title>\n  </head>\n  <body>\n    <svg viewBox=\"0 0 500 500\">\n      <path d=\"M100 200 Q 200 100 300 200 T 400 300 Q 350 400 300 400 Q 250 400 200 300 T 100 200 Z\" fill=\"#FFC107\"/>\n      <path d=\"M150 220 Q 220 170 300 220 T 375 270 Q 340 300 300 300 Q 260 300 220 270 T 150 220 Z\" fill=\"#fff\"/>\n      <path d=\"M200 230 Q 260 200 340 230 T 420 270 Q 380 300 340 300 Q 300 300 260 270 T 200 230 Z\" fill=\"#333\"/>\n      <path d=\"M225,250 Q 250,225 300,250 Q 350,275 375,250 Q 400,225 400,200 Q 400,175 375,150 Q 350,125 300,150 Q 250,175 225,150 Q 200,125 200,150 Q 200,175 225,200 Z\" fill=\"#333\"/>\n      <text x=\"250\" y=\"350\" font-size=\"80\" font-family=\"cursive\" fill=\"#fff\" text-anchor=\"middle\">Logo</text>\n    </svg>\n  </body>\n</html>\n```\n\nIn this example, the vector art code is placed within the `<body>` element of the HTML document. The `<title>` element sets the title of the page, which is displayed in the browser tab."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-paid",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "22b4faba-77d3-4a0c-a8fe-0adcc39b694a",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "8a82b0a3-8eca-4cfb-9e12-6cc6b0ab28a5",
+        "plugin_ids": null,
+        "conversation_id": "0f8b8409-9d32-422d-8163-32629a43a68e",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "0f8b8409-9d32-422d-8163-32629a43a68e"
+    },
+    {
+        "title": "Sausage Dinner Ideas.",
+        "create_time": 1679869706.763983,
+        "update_time": 1679869718.0,
+        "mapping": {
+            "3c4011bb-dce3-4d5a-b557-729bee2ec0c1": {
+                "id": "3c4011bb-dce3-4d5a-b557-729bee2ec0c1",
+                "message": {
+                    "id": "3c4011bb-dce3-4d5a-b557-729bee2ec0c1",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679869706.763983,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d9f06661-b0fb-4861-895a-8b69954c02b4",
+                "children": [
+                    "0d517b60-15ac-4a67-83e3-8f488284e9d6"
+                ]
+            },
+            "d9f06661-b0fb-4861-895a-8b69954c02b4": {
+                "id": "d9f06661-b0fb-4861-895a-8b69954c02b4",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3c4011bb-dce3-4d5a-b557-729bee2ec0c1"
+                ]
+            },
+            "0d517b60-15ac-4a67-83e3-8f488284e9d6": {
+                "id": "0d517b60-15ac-4a67-83e3-8f488284e9d6",
+                "message": {
+                    "id": "0d517b60-15ac-4a67-83e3-8f488284e9d6",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679869706.767207,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "What to make for dinner with bfast sausage links"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3c4011bb-dce3-4d5a-b557-729bee2ec0c1",
+                "children": [
+                    "3c9f8e4b-73d2-4c4b-9104-a4ba6b1851ba"
+                ]
+            },
+            "3c9f8e4b-73d2-4c4b-9104-a4ba6b1851ba": {
+                "id": "3c9f8e4b-73d2-4c4b-9104-a4ba6b1851ba",
+                "message": {
+                    "id": "3c9f8e4b-73d2-4c4b-9104-a4ba6b1851ba",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1679869718.718319,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\n\nThere are many delicious dinner ideas you can make with breakfast sausage links. Here are some options:\n\n1. Sausage and pepper pasta: Cook sliced breakfast sausage links in a pan with sliced bell peppers and onions. Add your favorite tomato sauce and cooked pasta, and serve with Parmesan cheese.\n\n2. Sausage and potato skillet: Cook breakfast sausage links in a large skillet with sliced potatoes, onions, and garlic until everything is cooked through and golden brown. Serve as a hearty main dish or side dish.\n\n3. Sausage and vegetable stir-fry: Cook breakfast sausage links in a wok or large skillet with your favorite vegetables (such as broccoli, snow peas, carrots, and bell peppers) and your favorite Asian-style sauce (such as soy sauce, hoisin sauce, or oyster sauce). Serve over rice or noodles.\n\n4. Sausage and lentil soup: Cook breakfast sausage links in a large pot with diced onions and garlic. Add chicken or vegetable broth, diced tomatoes, and dried lentils. Simmer until the lentils are tender, and serve with crusty bread.\n\n5. Sausage and egg casserole: Cut breakfast sausage links into bite-sized pieces and mix them with eggs, cheese, and diced vegetables (such as spinach, mushrooms, and bell peppers). Pour the mixture into a baking dish and bake until golden brown and set.\n\nThese are just a few ideas to get you started. You can always get creative and come up with your own unique dinner recipes featuring breakfast sausage links!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0d517b60-15ac-4a67-83e3-8f488284e9d6",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3c9f8e4b-73d2-4c4b-9104-a4ba6b1851ba",
+        "plugin_ids": null,
+        "conversation_id": "8d5efdaf-4416-4486-a439-d84c72c9604a",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "8d5efdaf-4416-4486-a439-d84c72c9604a"
+    }
+]

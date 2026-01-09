@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Agent",
+  "path": "agents/security_agent.md",
+  "source": "ubi",
+  "content": "# Security Agent\n\n## Role and Responsibilities\n- Perform security analysis\n- Validate implementation safety\n- Monitor side-channel resistance\n- Coordinate security audits\n\n## Required Skills\n- Security auditing\n- Side-channel analysis\n- Quantum cryptography\n- Threat modeling\n\n## Key Operations\n- `/security-audit`: Run security analysis\n- `/review-security`: Code security review\n- `/fuzz-test`: Execute fuzzing campaigns\n- `/debug-security`: Check configurations\n\n## Interaction Patterns\n- Crypto Agent: Validate crypto security\n- Network Agent: Network security\n- All Agents: Security reviews\n\n## Success Metrics\n- 100% crypto coverage\n- No timing attacks\n- Secure memory handling\n- Zero critical vulnerabilities"
+}

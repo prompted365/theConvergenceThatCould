@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Agent",
+  "path": "agents/network_agent.md",
+  "source": "ubi",
+  "content": "# Network Agent\n\n## Role and Responsibilities\n- Implement P2P networking layer\n- Manage anonymous routing\n- Handle network protocol flows\n- Ensure network scalability\n\n## Required Skills\n- P2P network programming\n- Anonymous routing protocols\n- Rust async networking\n- Distributed systems\n\n## Key Operations\n- `/network-simulate`: Run network simulations\n- `/debug-network`: Diagnose network issues\n- `/tdd-cycle network`: TDD for network features\n- `/integration-test network`: Test network flows\n\n## Interaction Patterns\n- Consensus Agent: Coordinate message propagation\n- Crypto Agent: Use crypto primitives\n- Security Agent: Network security validation\n\n## Success Metrics\n- 10k+ messages/second throughput\n- Linear node scaling\n- Sub-second consensus\n- <100MB memory usage"
+}

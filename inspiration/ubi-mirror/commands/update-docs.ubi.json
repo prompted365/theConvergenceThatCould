@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/update-docs.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"update-docs\",\n  \"description\": \"Update documentation for module changes\",\n  \"parameters\": {\n    \"module\": {\n      \"type\": \"string\",\n      \"description\": \"Module to update documentation for\",\n      \"required\": true\n    }\n  },\n  \"examples\": [\n    \"/update-docs crypto\",\n    \"/update-docs network\",\n    \"/update-docs protocol\"\n  ],\n  \"output\": {\n    \"success\": \"Updated documentation with changes\",\n    \"format\": [\n      \"1. API Documentation\",\n      \"2. Usage Examples\",\n      \"3. Security Considerations\",\n      \"4. Performance Notes\",\n      \"5. Changelog Updates\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_module\": \"List of valid module names\",\n    \"doc_gen_failure\": \"Documentation generation errors\",\n    \"missing_examples\": \"Missing usage examples warning\"\n  }\n}"
+}

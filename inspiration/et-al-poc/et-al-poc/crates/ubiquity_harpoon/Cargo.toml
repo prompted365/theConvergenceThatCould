@@ -1,0 +1,13 @@
+[package]
+name = "ubiquity_harpoon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+regex = { workspace = true }
+hex = { workspace = true }
+ndarray = { workspace = true }
+corr_tracker = { path = "../corr_tracker" }
+stdp_lib = { path = "../stdp_lib" }
+hygiene_engine = { path = "../hygiene_engine" }
+anyhow = { workspace = true }

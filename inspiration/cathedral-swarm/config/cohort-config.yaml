@@ -1,0 +1,14 @@
+
+cohort_mode: harmonic
+fallback_policy: trip_on_silence
+resonance_tolerance: 0.05
+memory_persistence: true
+pulse_interval_sec: 7
+agent_health:
+  thresholds:
+    - label: silent
+      response_lag_ms: 12000
+    - label: erratic
+      divergence: 0.18
+    - label: invalid
+      hallucination_score: 0.9

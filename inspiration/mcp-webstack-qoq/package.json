@@ -1,0 +1,11 @@
+{
+  "name": "mcp-webstack",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {
+    "pnpm": "9.7.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "qwen3-rag-orchestrator",
+  "description": "Qwen3 RAG Orchestrator - Semantic search and retrieval augmented generation",
+  "version": "0.1.0",
+  "protocol_version": "2025-06-18",
+  "vendor": {
+    "name": "Qwen3 RAG Project",
+    "contact": "support@example.com"
+  },
+  "capabilities": {
+    "tools": {
+      "supported": true,
+      "available": [
+        {
+          "name": "semantic_search",
+          "description": "Perform semantic search using Qwen3-Embedding"
+        }
+      ]
+    },
+    "resources": {
+      "supported": true
+    },
+    "prompts": {
+      "supported": true
+    },
+    "sampling": {
+      "supported": false
+    }
+  },
+  "runtime": {
+    "type": "node",
+    "version": ">=18.0.0",
+    "command": "node dist/server.js"
+  },
+  "configuration": {
+    "env_file": ".env",
+    "required_services": [
+      "qdrant",
+      "redis",
+      "ollama"
+    ],
+    "models": {
+      "llm": "qwen3:30b-a3b",
+      "embedding": "qwen3-embedding:8b"
+    }
+  },
+  "performance": {
+    "max_concurrent_requests": 50,
+    "context_window": {
+      "native": 32768,
+      "extended_with_yarn": 262144
+    },
+    "target_cost_per_retrieval": 0.001
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/debug-security.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"debug-security\",\n  \"description\": \"Check security configurations\",\n  \"parameters\": {\n    \"scope\": {\n      \"type\": \"string\",\n      \"description\": \"Optional security scope to check\",\n      \"required\": false\n    },\n    \"verbose\": {\n      \"type\": \"boolean\",\n      \"description\": \"Enable verbose logging\",\n      \"required\": false,\n      \"default\": false\n    }\n  },\n  \"examples\": [\n    \"/debug-security\",\n    \"/debug-security --scope crypto\",\n    \"/debug-security --verbose\"\n  ],\n  \"output\": {\n    \"success\": \"Security configuration analysis\",\n    \"format\": [\n      \"1. Security Settings\",\n      \"2. Configuration Issues\",\n      \"3. Risk Assessment\",\n      \"4. Compliance Status\",\n      \"5. Recommendations\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_scope\": \"Scope validation error\",\n    \"check_failure\": \"Security check failure\",\n    \"critical_issue\": \"Critical security issue found\"\n  }\n}"
+}

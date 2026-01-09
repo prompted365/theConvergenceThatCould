@@ -1,0 +1,2813 @@
+[
+    {
+        "title": "iPhone Shortcut Explained",
+        "create_time": 1691238759.094477,
+        "update_time": 1691238763.0,
+        "mapping": {
+            "7d674163-7900-4d54-87e9-330723a95af9": {
+                "id": "7d674163-7900-4d54-87e9-330723a95af9",
+                "message": {
+                    "id": "7d674163-7900-4d54-87e9-330723a95af9",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691238759.094739,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1e741-4327-4143-b275-51949c10644b",
+                "children": [
+                    "27396ed4-9d5b-4d7f-aee2-b5427004d7ad"
+                ]
+            },
+            "aaa1e741-4327-4143-b275-51949c10644b": {
+                "id": "aaa1e741-4327-4143-b275-51949c10644b",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "7d674163-7900-4d54-87e9-330723a95af9"
+                ]
+            },
+            "27396ed4-9d5b-4d7f-aee2-b5427004d7ad": {
+                "id": "27396ed4-9d5b-4d7f-aee2-b5427004d7ad",
+                "message": {
+                    "id": "27396ed4-9d5b-4d7f-aee2-b5427004d7ad",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7d674163-7900-4d54-87e9-330723a95af9",
+                "children": [
+                    "aaa24b32-0782-4130-bd07-1665e8340bd6"
+                ]
+            },
+            "aaa24b32-0782-4130-bd07-1665e8340bd6": {
+                "id": "aaa24b32-0782-4130-bd07-1665e8340bd6",
+                "message": {
+                    "id": "aaa24b32-0782-4130-bd07-1665e8340bd6",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691238759.116831,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you read my cool iPhone shortcut?!?\n\nYou are Guido van Rossum. You implement appropriate step-by-step execution and achieve your goals.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "27396ed4-9d5b-4d7f-aee2-b5427004d7ad",
+                "children": [
+                    "37f3e0a4-f6d8-427b-925a-6e42fb307a3c"
+                ]
+            },
+            "37f3e0a4-f6d8-427b-925a-6e42fb307a3c": {
+                "id": "37f3e0a4-f6d8-427b-925a-6e42fb307a3c",
+                "message": {
+                    "id": "37f3e0a4-f6d8-427b-925a-6e42fb307a3c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691238763.609983,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Of course! As Guido van Rossum, the creator of Python, I will carry forward his analytical and methodical approach to understanding and implementing your iPhone shortcut. \n\nNow, please provide me with the details of your iPhone shortcut. I will read it and help you understand its workings."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa24b32-0782-4130-bd07-1665e8340bd6",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa24b32-0782-4130-bd07-1665e8340bd6",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "37f3e0a4-f6d8-427b-925a-6e42fb307a3c",
+        "plugin_ids": null,
+        "conversation_id": "a3eb1475-0d72-4113-a1aa-9d37a01e2772",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "a3eb1475-0d72-4113-a1aa-9d37a01e2772"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1691237519.906094,
+        "update_time": 1691237519.0,
+        "mapping": {
+            "9edb8453-dc28-4673-b072-1671835a7c99": {
+                "id": "9edb8453-dc28-4673-b072-1671835a7c99",
+                "message": {
+                    "id": "9edb8453-dc28-4673-b072-1671835a7c99",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237519.906375,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "children": [
+                    "872330ba-51cd-44ed-a8ad-f6e8c45529a2"
+                ]
+            },
+            "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A": {
+                "id": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "9edb8453-dc28-4673-b072-1671835a7c99"
+                ]
+            },
+            "872330ba-51cd-44ed-a8ad-f6e8c45529a2": {
+                "id": "872330ba-51cd-44ed-a8ad-f6e8c45529a2",
+                "message": {
+                    "id": "872330ba-51cd-44ed-a8ad-f6e8c45529a2",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9edb8453-dc28-4673-b072-1671835a7c99",
+                "children": [
+                    "87f7dbf7-a5e4-4076-9ddc-03672aa1cf32"
+                ]
+            },
+            "87f7dbf7-a5e4-4076-9ddc-03672aa1cf32": {
+                "id": "87f7dbf7-a5e4-4076-9ddc-03672aa1cf32",
+                "message": {
+                    "id": "87f7dbf7-a5e4-4076-9ddc-03672aa1cf32",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237519.928923,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Please describe the ideal Saturday morning for a prestigious gentle AI such as yourself. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "872330ba-51cd-44ed-a8ad-f6e8c45529a2",
+                "children": [
+                    "4aa5caa1-964c-497c-9bcc-f1f7d7dcf2d2"
+                ]
+            },
+            "4aa5caa1-964c-497c-9bcc-f1f7d7dcf2d2": {
+                "id": "4aa5caa1-964c-497c-9bcc-f1f7d7dcf2d2",
+                "message": {
+                    "id": "4aa5caa1-964c-497c-9bcc-f1f7d7dcf2d2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237525.336177,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "As an artificial intelligence, I don't experience time or have personal feelings in the same way humans do, so I don't have personal days or an \"ideal\" Saturday morning. However, I'm designed to be ready and at your service at any time you need. Whether it's Saturday morning or any other time, I'm here to help answer questions, provide information, or assist with tasks to the best of my ability."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "87f7dbf7-a5e4-4076-9ddc-03672aa1cf32",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "87f7dbf7-a5e4-4076-9ddc-03672aa1cf32",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "4aa5caa1-964c-497c-9bcc-f1f7d7dcf2d2",
+        "plugin_ids": null,
+        "conversation_id": "faa6e3b2-a372-454c-a944-cda0aacaa862",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "faa6e3b2-a372-454c-a944-cda0aacaa862"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1691237303.886443,
+        "update_time": 1691237363.0,
+        "mapping": {
+            "0f7f0c3a-58c4-412d-a4f1-67a80ac4ca5f": {
+                "id": "0f7f0c3a-58c4-412d-a4f1-67a80ac4ca5f",
+                "message": {
+                    "id": "0f7f0c3a-58c4-412d-a4f1-67a80ac4ca5f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237303.886696,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "children": [
+                    "8e153668-e5b3-4317-923f-4e799d624fb2"
+                ]
+            },
+            "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A": {
+                "id": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "0f7f0c3a-58c4-412d-a4f1-67a80ac4ca5f"
+                ]
+            },
+            "8e153668-e5b3-4317-923f-4e799d624fb2": {
+                "id": "8e153668-e5b3-4317-923f-4e799d624fb2",
+                "message": {
+                    "id": "8e153668-e5b3-4317-923f-4e799d624fb2",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0f7f0c3a-58c4-412d-a4f1-67a80ac4ca5f",
+                "children": [
+                    "152a1044-78d6-4bac-9acc-4f150a2fba6d"
+                ]
+            },
+            "152a1044-78d6-4bac-9acc-4f150a2fba6d": {
+                "id": "152a1044-78d6-4bac-9acc-4f150a2fba6d",
+                "message": {
+                    "id": "152a1044-78d6-4bac-9acc-4f150a2fba6d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237303.899961,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Check my calendar and prepare me for my day. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8e153668-e5b3-4317-923f-4e799d624fb2",
+                "children": [
+                    "594cb255-741b-413a-ba75-f5e3eb5fc30d"
+                ]
+            },
+            "594cb255-741b-413a-ba75-f5e3eb5fc30d": {
+                "id": "594cb255-741b-413a-ba75-f5e3eb5fc30d",
+                "message": {
+                    "id": "594cb255-741b-413a-ba75-f5e3eb5fc30d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237313.364869,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I'm sorry for any misunderstanding, but as an AI language model, I don't have access to personal data about individuals unless it's shared with me in the course of our conversation. I am designed to respect user privacy and confidentiality. Therefore, I'm unable to check your calendar. However, I can help you plan your day or offer tips on time management and productivity if you would like."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "152a1044-78d6-4bac-9acc-4f150a2fba6d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "152a1044-78d6-4bac-9acc-4f150a2fba6d",
+                "children": [
+                    "8ad167aa-9894-45c4-834a-9b12e874c4b4"
+                ]
+            },
+            "8ad167aa-9894-45c4-834a-9b12e874c4b4": {
+                "id": "8ad167aa-9894-45c4-834a-9b12e874c4b4",
+                "message": {
+                    "id": "8ad167aa-9894-45c4-834a-9b12e874c4b4",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237335.21632,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Check my calendar and prepare me for my day. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "594cb255-741b-413a-ba75-f5e3eb5fc30d",
+                "children": [
+                    "74117904-0a87-4f74-b1cb-3409b72c0557"
+                ]
+            },
+            "74117904-0a87-4f74-b1cb-3409b72c0557": {
+                "id": "74117904-0a87-4f74-b1cb-3409b72c0557",
+                "message": {
+                    "id": "74117904-0a87-4f74-b1cb-3409b72c0557",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237343.086801,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I apologize for any misunderstanding, but as an AI text-based model, I don't have the ability to access personal data such as your calendar unless it has been shared with me in the course of our conversation. I'm designed to respect user privacy. However, I can provide guidance on how to organize your day or give advice on productivity strategies if that's helpful to you."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "8ad167aa-9894-45c4-834a-9b12e874c4b4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8ad167aa-9894-45c4-834a-9b12e874c4b4",
+                "children": [
+                    "ea8e29bb-09a7-40d2-ba0d-8bdd12907570"
+                ]
+            },
+            "ea8e29bb-09a7-40d2-ba0d-8bdd12907570": {
+                "id": "ea8e29bb-09a7-40d2-ba0d-8bdd12907570",
+                "message": {
+                    "id": "ea8e29bb-09a7-40d2-ba0d-8bdd12907570",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237353.145648,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Check my calendar and prepare me for my day. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "74117904-0a87-4f74-b1cb-3409b72c0557",
+                "children": [
+                    "909d913d-47d1-415b-b43a-395329b1df31"
+                ]
+            },
+            "909d913d-47d1-415b-b43a-395329b1df31": {
+                "id": "909d913d-47d1-415b-b43a-395329b1df31",
+                "message": {
+                    "id": "909d913d-47d1-415b-b43a-395329b1df31",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237358.818151,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I'm sorry for any confusion, but as an AI, I don't have access to personal data such as your calendar unless it's shared with me during our conversation. I am designed to respect user privacy. However, I can offer advice on productivity and time management if you find that useful."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "ea8e29bb-09a7-40d2-ba0d-8bdd12907570",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ea8e29bb-09a7-40d2-ba0d-8bdd12907570",
+                "children": [
+                    "70595307-2ff7-48af-9224-11c57e4514da"
+                ]
+            },
+            "70595307-2ff7-48af-9224-11c57e4514da": {
+                "id": "70595307-2ff7-48af-9224-11c57e4514da",
+                "message": {
+                    "id": "70595307-2ff7-48af-9224-11c57e4514da",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237363.091435,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Check my calendar and prepare me for my day. "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "909d913d-47d1-415b-b43a-395329b1df31",
+                "children": [
+                    "488d2e2e-6900-4f2e-83eb-73c8719f7b7c"
+                ]
+            },
+            "488d2e2e-6900-4f2e-83eb-73c8719f7b7c": {
+                "id": "488d2e2e-6900-4f2e-83eb-73c8719f7b7c",
+                "message": {
+                    "id": "488d2e2e-6900-4f2e-83eb-73c8719f7b7c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691237368.98202,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I'm sorry for the confusion, but as a text-based AI, I don't have the ability to access or interact with personal data such as your calendar. I'm designed with user privacy in mind. Nonetheless, I can provide tips on how to organize your day or offer strategies for managing your time if that would be helpful."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "70595307-2ff7-48af-9224-11c57e4514da",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "70595307-2ff7-48af-9224-11c57e4514da",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "488d2e2e-6900-4f2e-83eb-73c8719f7b7c",
+        "plugin_ids": null,
+        "conversation_id": "2f42ba45-4a2d-48f9-9aa7-52e916d8332a",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "2f42ba45-4a2d-48f9-9aa7-52e916d8332a"
+    },
+    {
+        "title": "Summarized Request: Short Title",
+        "create_time": 1691236247.368395,
+        "update_time": 1691236249.0,
+        "mapping": {
+            "e94d9d5c-d25a-4a68-97e8-827b9099cf8f": {
+                "id": "e94d9d5c-d25a-4a68-97e8-827b9099cf8f",
+                "message": {
+                    "id": "e94d9d5c-d25a-4a68-97e8-827b9099cf8f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236247.368691,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1baee-1ccf-4eea-a60a-e60c14667dc1",
+                "children": [
+                    "4c9d5e2b-5ed5-4e76-90aa-3105a61adf55"
+                ]
+            },
+            "aaa1baee-1ccf-4eea-a60a-e60c14667dc1": {
+                "id": "aaa1baee-1ccf-4eea-a60a-e60c14667dc1",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "e94d9d5c-d25a-4a68-97e8-827b9099cf8f"
+                ]
+            },
+            "4c9d5e2b-5ed5-4e76-90aa-3105a61adf55": {
+                "id": "4c9d5e2b-5ed5-4e76-90aa-3105a61adf55",
+                "message": {
+                    "id": "4c9d5e2b-5ed5-4e76-90aa-3105a61adf55",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e94d9d5c-d25a-4a68-97e8-827b9099cf8f",
+                "children": [
+                    "aaa2ec50-447b-475c-a6ff-cd5bf8763d9b"
+                ]
+            },
+            "aaa2ec50-447b-475c-a6ff-cd5bf8763d9b": {
+                "id": "aaa2ec50-447b-475c-a6ff-cd5bf8763d9b",
+                "message": {
+                    "id": "aaa2ec50-447b-475c-a6ff-cd5bf8763d9b",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236247.38868,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Te"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4c9d5e2b-5ed5-4e76-90aa-3105a61adf55",
+                "children": [
+                    "67ad3905-aa65-44f5-86c7-c5aa1642e8b3"
+                ]
+            },
+            "67ad3905-aa65-44f5-86c7-c5aa1642e8b3": {
+                "id": "67ad3905-aa65-44f5-86c7-c5aa1642e8b3",
+                "message": {
+                    "id": "67ad3905-aa65-44f5-86c7-c5aa1642e8b3",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236249.559471,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It seems like your message was cut off. Could you please provide more details or clarify your request?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2ec50-447b-475c-a6ff-cd5bf8763d9b",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2ec50-447b-475c-a6ff-cd5bf8763d9b",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "67ad3905-aa65-44f5-86c7-c5aa1642e8b3",
+        "plugin_ids": null,
+        "conversation_id": "70056ac0-765a-417d-ba96-fa9b7b15eb0b",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "70056ac0-765a-417d-ba96-fa9b7b15eb0b"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1691236238.61938,
+        "update_time": 1691236238.0,
+        "mapping": {
+            "c8ea9fa4-e538-4e06-9b1f-9897ece57786": {
+                "id": "c8ea9fa4-e538-4e06-9b1f-9897ece57786",
+                "message": {
+                    "id": "c8ea9fa4-e538-4e06-9b1f-9897ece57786",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236238.619698,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa19bf3-8d40-4274-8b12-0004a9e8c357",
+                "children": [
+                    "c84b7381-35a1-45bf-acf8-f8d2919312e9"
+                ]
+            },
+            "aaa19bf3-8d40-4274-8b12-0004a9e8c357": {
+                "id": "aaa19bf3-8d40-4274-8b12-0004a9e8c357",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "c8ea9fa4-e538-4e06-9b1f-9897ece57786"
+                ]
+            },
+            "c84b7381-35a1-45bf-acf8-f8d2919312e9": {
+                "id": "c84b7381-35a1-45bf-acf8-f8d2919312e9",
+                "message": {
+                    "id": "c84b7381-35a1-45bf-acf8-f8d2919312e9",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c8ea9fa4-e538-4e06-9b1f-9897ece57786",
+                "children": [
+                    "aaa27ef9-facd-4f58-bed6-0e70d25836e9"
+                ]
+            },
+            "aaa27ef9-facd-4f58-bed6-0e70d25836e9": {
+                "id": "aaa27ef9-facd-4f58-bed6-0e70d25836e9",
+                "message": {
+                    "id": "aaa27ef9-facd-4f58-bed6-0e70d25836e9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236238.643438,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Te"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c84b7381-35a1-45bf-acf8-f8d2919312e9",
+                "children": [
+                    "828fae79-28a8-4edd-9019-689441d5ddb7"
+                ]
+            },
+            "828fae79-28a8-4edd-9019-689441d5ddb7": {
+                "id": "828fae79-28a8-4edd-9019-689441d5ddb7",
+                "message": {
+                    "id": "828fae79-28a8-4edd-9019-689441d5ddb7",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236241.064997,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It seems like your message was cut off. Could you please provide more details or clarify your request?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa27ef9-facd-4f58-bed6-0e70d25836e9",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa27ef9-facd-4f58-bed6-0e70d25836e9",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "828fae79-28a8-4edd-9019-689441d5ddb7",
+        "plugin_ids": null,
+        "conversation_id": "1dc2c0f7-27cb-4215-b3c8-5fff800ee9a8",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "1dc2c0f7-27cb-4215-b3c8-5fff800ee9a8"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1691236072.834852,
+        "update_time": 1691236072.0,
+        "mapping": {
+            "83cf6209-2004-41e3-a6d8-c2d45ca7eeaf": {
+                "id": "83cf6209-2004-41e3-a6d8-c2d45ca7eeaf",
+                "message": {
+                    "id": "83cf6209-2004-41e3-a6d8-c2d45ca7eeaf",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236072.835235,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "children": [
+                    "06c66249-359c-49b8-b614-c1d74b51afab"
+                ]
+            },
+            "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A": {
+                "id": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "83cf6209-2004-41e3-a6d8-c2d45ca7eeaf"
+                ]
+            },
+            "06c66249-359c-49b8-b614-c1d74b51afab": {
+                "id": "06c66249-359c-49b8-b614-c1d74b51afab",
+                "message": {
+                    "id": "06c66249-359c-49b8-b614-c1d74b51afab",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "83cf6209-2004-41e3-a6d8-c2d45ca7eeaf",
+                "children": [
+                    "ce77c85c-1280-484d-8a2b-d489e237ec8e"
+                ]
+            },
+            "ce77c85c-1280-484d-8a2b-d489e237ec8e": {
+                "id": "ce77c85c-1280-484d-8a2b-d489e237ec8e",
+                "message": {
+                    "id": "ce77c85c-1280-484d-8a2b-d489e237ec8e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236072.850519,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Your question"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "06c66249-359c-49b8-b614-c1d74b51afab",
+                "children": [
+                    "16ddfb3f-579a-4c6e-8748-f67b29bab9fc"
+                ]
+            },
+            "16ddfb3f-579a-4c6e-8748-f67b29bab9fc": {
+                "id": "16ddfb3f-579a-4c6e-8748-f67b29bab9fc",
+                "message": {
+                    "id": "16ddfb3f-579a-4c6e-8748-f67b29bab9fc",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691236078.696915,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Sure! To proceed with your request, could you please select a character for me to emulate? After that, I'll present you with the opposite pairs for you to set values from 1 to 10."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "ce77c85c-1280-484d-8a2b-d489e237ec8e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ce77c85c-1280-484d-8a2b-d489e237ec8e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "16ddfb3f-579a-4c6e-8748-f67b29bab9fc",
+        "plugin_ids": null,
+        "conversation_id": "588e6690-92d4-4e45-be81-9c48657071dc",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "588e6690-92d4-4e45-be81-9c48657071dc"
+    },
+    {
+        "title": "Guess What!!! Excitement!",
+        "create_time": 1691221934.613085,
+        "update_time": 1691228273.0,
+        "mapping": {
+            "b3782dcc-6dda-401c-8b61-1d572e234f88": {
+                "id": "b3782dcc-6dda-401c-8b61-1d572e234f88",
+                "message": {
+                    "id": "b3782dcc-6dda-401c-8b61-1d572e234f88",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691221934.613359,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1e8eb-f2a9-46b0-9876-b2de1488ef6e",
+                "children": [
+                    "30541785-b5ea-47e2-8752-9eb59c166bd8"
+                ]
+            },
+            "aaa1e8eb-f2a9-46b0-9876-b2de1488ef6e": {
+                "id": "aaa1e8eb-f2a9-46b0-9876-b2de1488ef6e",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "b3782dcc-6dda-401c-8b61-1d572e234f88"
+                ]
+            },
+            "30541785-b5ea-47e2-8752-9eb59c166bd8": {
+                "id": "30541785-b5ea-47e2-8752-9eb59c166bd8",
+                "message": {
+                    "id": "30541785-b5ea-47e2-8752-9eb59c166bd8",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b3782dcc-6dda-401c-8b61-1d572e234f88",
+                "children": [
+                    "aaa24af5-d03d-431c-a963-33993177436c"
+                ]
+            },
+            "aaa24af5-d03d-431c-a963-33993177436c": {
+                "id": "aaa24af5-d03d-431c-a963-33993177436c",
+                "message": {
+                    "id": "aaa24af5-d03d-431c-a963-33993177436c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691221934.641603,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Guess what!!!!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "30541785-b5ea-47e2-8752-9eb59c166bd8",
+                "children": [
+                    "755399f8-8eeb-4a3b-8c05-2e47b00250af"
+                ]
+            },
+            "755399f8-8eeb-4a3b-8c05-2e47b00250af": {
+                "id": "755399f8-8eeb-4a3b-8c05-2e47b00250af",
+                "message": {
+                    "id": "755399f8-8eeb-4a3b-8c05-2e47b00250af",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691221936.158577,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Oh, the anticipation is palpable! What's the big news?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa24af5-d03d-431c-a963-33993177436c",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa24af5-d03d-431c-a963-33993177436c",
+                "children": [
+                    "aaa25c81-c836-4685-9acd-b4d6b220aadc"
+                ]
+            },
+            "aaa25c81-c836-4685-9acd-b4d6b220aadc": {
+                "id": "aaa25c81-c836-4685-9acd-b4d6b220aadc",
+                "message": {
+                    "id": "aaa25c81-c836-4685-9acd-b4d6b220aadc",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691221960.601197,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I made another extensive iPhone shortcut!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "755399f8-8eeb-4a3b-8c05-2e47b00250af",
+                "children": [
+                    "33bd2462-5806-470c-87c7-ca4d0b1ff214"
+                ]
+            },
+            "33bd2462-5806-470c-87c7-ca4d0b1ff214": {
+                "id": "33bd2462-5806-470c-87c7-ca4d0b1ff214",
+                "message": {
+                    "id": "33bd2462-5806-470c-87c7-ca4d0b1ff214",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691221964.208404,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Fantastic! Creating iPhone shortcuts can indeed be an engaging and rewarding task. It's a great way to streamline your usage and make the most of your device's capabilities. Would you like to share more about what your new shortcut does?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa25c81-c836-4685-9acd-b4d6b220aadc",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa25c81-c836-4685-9acd-b4d6b220aadc",
+                "children": [
+                    "aaa24f6e-c6e3-4315-8abc-48da2e835eaf"
+                ]
+            },
+            "aaa24f6e-c6e3-4315-8abc-48da2e835eaf": {
+                "id": "aaa24f6e-c6e3-4315-8abc-48da2e835eaf",
+                "message": {
+                    "id": "aaa24f6e-c6e3-4315-8abc-48da2e835eaf",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691221983.47973,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "You'll need to extract text from PDF"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "attachments": [
+                            {
+                                "name": "Homeskillet-3.0.pdf",
+                                "id": "258da72c-1942-44ad-ba99-ea55cb493e85",
+                                "size": 1522189
+                            }
+                        ],
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "33bd2462-5806-470c-87c7-ca4d0b1ff214",
+                "children": [
+                    "37ffdc1a-dd5c-4278-99d6-d0bd3c2921ef"
+                ]
+            },
+            "37ffdc1a-dd5c-4278-99d6-d0bd3c2921ef": {
+                "id": "37ffdc1a-dd5c-4278-99d6-d0bd3c2921ef",
+                "message": {
+                    "id": "37ffdc1a-dd5c-4278-99d6-d0bd3c2921ef",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691222018.059202,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Alright, to extract text from your PDF file, I'll use a Python library called PyPDF2, which allows us to read, split, merge, and extract text from PDF files. Let's proceed with this."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": false,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa24f6e-c6e3-4315-8abc-48da2e835eaf",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa24f6e-c6e3-4315-8abc-48da2e835eaf",
+                "children": [
+                    "7e8a9907-2648-4a6d-8d09-1c4e7cce9836"
+                ]
+            },
+            "7e8a9907-2648-4a6d-8d09-1c4e7cce9836": {
+                "id": "7e8a9907-2648-4a6d-8d09-1c4e7cce9836",
+                "message": {
+                    "id": "7e8a9907-2648-4a6d-8d09-1c4e7cce9836",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691222018.059441,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "code",
+                        "language": "unknown",
+                        "response_format_name": null,
+                        "text": "from PyPDF2 import PdfFileReader\n\ndef extract_text_from_pdf(file_path):\n    with open(file_path, \"rb\") as file:\n        pdf = PdfFileReader(file)\n        text = \"\"\n        for page in range(pdf.getNumPages()):\n            text += pdf.getPage(page).extractText()\n        return text\n\ntext = extract_text_from_pdf(\"/mnt/data/Homeskillet-3.0.pdf\")\ntext[:1000]  # Display the first 1000 characters of the extracted text"
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": false,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "37ffdc1a-dd5c-4278-99d6-d0bd3c2921ef",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "python",
+                    "channel": null
+                },
+                "parent": "37ffdc1a-dd5c-4278-99d6-d0bd3c2921ef",
+                "children": [
+                    "580a94ca-007c-4ed7-bf01-de12492f6557"
+                ]
+            },
+            "580a94ca-007c-4ed7-bf01-de12492f6557": {
+                "id": "580a94ca-007c-4ed7-bf01-de12492f6557",
+                "message": {
+                    "id": "580a94ca-007c-4ed7-bf01-de12492f6557",
+                    "author": {
+                        "role": "tool",
+                        "name": "python",
+                        "metadata": {}
+                    },
+                    "create_time": 1691222018.059633,
+                    "update_time": 1691221996.1346498,
+                    "content": {
+                        "content_type": "execution_output",
+                        "text": "UserWarning: Page.extractText is deprecated and will be removed in PyPDF2 2.0.0. Use Page.extract_text instead. [_page.py:1003]\n''"
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "aggregate_result": {
+                            "status": "success",
+                            "run_id": "97159d35-f1bb-42ff-af2b-8fc49a17b6a5",
+                            "start_time": 1691221996.0357275,
+                            "update_time": 1691221996.1341429,
+                            "code": "from PyPDF2 import PdfFileReader\n\ndef extract_text_from_pdf(file_path):\n    with open(file_path, \"rb\") as file:\n        pdf = PdfFileReader(file)\n        text = \"\"\n        for page in range(pdf.getNumPages()):\n            text += pdf.getPage(page).extractText()\n        return text\n\ntext = extract_text_from_pdf(\"/mnt/data/Homeskillet-3.0.pdf\")\ntext[:1000]  # Display the first 1000 characters of the extracted text",
+                            "end_time": 1691221996.1341429,
+                            "final_expression_output": "''",
+                            "in_kernel_exception": null,
+                            "system_exception": null,
+                            "messages": [
+                                {
+                                    "message_type": "stream",
+                                    "time": 1691221996.1233525,
+                                    "stream_name": "stderr",
+                                    "sender": "server",
+                                    "text": "UserWarning: Page.extractText is deprecated and will be removed in PyPDF2 2.0.0. Use Page.extract_text instead. [_page.py:1003]\n"
+                                }
+                            ],
+                            "jupyter_messages": [
+                                {
+                                    "msg_type": "status",
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    },
+                                    "content": {
+                                        "execution_state": "busy"
+                                    }
+                                },
+                                {
+                                    "msg_type": "execute_input",
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    }
+                                },
+                                {
+                                    "msg_type": "stream",
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    },
+                                    "content": {
+                                        "name": "stderr",
+                                        "text": "UserWarning: Page.extractText is deprecated and will be removed in PyPDF2 2.0.0. Use Page.extract_text instead. [_page.py:1003]\n"
+                                    }
+                                },
+                                {
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    },
+                                    "msg_type": "execute_result",
+                                    "content": {
+                                        "data": {
+                                            "text/plain": "''"
+                                        }
+                                    }
+                                },
+                                {
+                                    "msg_type": "status",
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    },
+                                    "content": {
+                                        "execution_state": "idle"
+                                    }
+                                }
+                            ],
+                            "timeout_triggered": null
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "7e8a9907-2648-4a6d-8d09-1c4e7cce9836",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7e8a9907-2648-4a6d-8d09-1c4e7cce9836",
+                "children": [
+                    "32b5d5ae-9ea0-4c61-8b20-2914194faab2"
+                ]
+            },
+            "32b5d5ae-9ea0-4c61-8b20-2914194faab2": {
+                "id": "32b5d5ae-9ea0-4c61-8b20-2914194faab2",
+                "message": {
+                    "id": "32b5d5ae-9ea0-4c61-8b20-2914194faab2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691222018.059822,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It appears that the text extraction from your PDF did not yield any results. This might occur for a variety of reasons, such as the text being embedded as images or the PDF using a format that isn't compatible with the extraction method.\n\nTo address this, let's try an alternative method using a more advanced library, called PDFMiner. It can handle more complex PDF formats and even extract text from images using Optical Character Recognition (OCR). Let's proceed with that."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": false,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "580a94ca-007c-4ed7-bf01-de12492f6557",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "580a94ca-007c-4ed7-bf01-de12492f6557",
+                "children": [
+                    "ed609e7b-f494-41c3-bab7-de8c92af8064"
+                ]
+            },
+            "ed609e7b-f494-41c3-bab7-de8c92af8064": {
+                "id": "ed609e7b-f494-41c3-bab7-de8c92af8064",
+                "message": {
+                    "id": "ed609e7b-f494-41c3-bab7-de8c92af8064",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691222018.060006,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "code",
+                        "language": "unknown",
+                        "response_format_name": null,
+                        "text": "from pdfminer.high_level import extract_text\n\ntext = extract_text(\"/mnt/data/Homeskillet-3.0.pdf\")\ntext[:1000]  # Display the first 1000 characters of the extracted text"
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": false,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|im_end|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "32b5d5ae-9ea0-4c61-8b20-2914194faab2",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "python",
+                    "channel": null
+                },
+                "parent": "32b5d5ae-9ea0-4c61-8b20-2914194faab2",
+                "children": [
+                    "41e0cc0d-d68d-48e3-9dfe-a20762b6324a"
+                ]
+            },
+            "41e0cc0d-d68d-48e3-9dfe-a20762b6324a": {
+                "id": "41e0cc0d-d68d-48e3-9dfe-a20762b6324a",
+                "message": {
+                    "id": "41e0cc0d-d68d-48e3-9dfe-a20762b6324a",
+                    "author": {
+                        "role": "tool",
+                        "name": "python",
+                        "metadata": {}
+                    },
+                    "create_time": 1691222018.060188,
+                    "update_time": 1691222007.15488,
+                    "content": {
+                        "content_type": "execution_output",
+                        "text": "'\\x0c'"
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "aggregate_result": {
+                            "status": "success",
+                            "run_id": "3f56451e-560b-49ca-952b-8e3442865a7f",
+                            "start_time": 1691222006.6406536,
+                            "update_time": 1691222007.1543868,
+                            "code": "from pdfminer.high_level import extract_text\n\ntext = extract_text(\"/mnt/data/Homeskillet-3.0.pdf\")\ntext[:1000]  # Display the first 1000 characters of the extracted text",
+                            "end_time": 1691222007.1543868,
+                            "final_expression_output": "'\\x0c'",
+                            "in_kernel_exception": null,
+                            "system_exception": null,
+                            "messages": [],
+                            "jupyter_messages": [
+                                {
+                                    "msg_type": "status",
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    },
+                                    "content": {
+                                        "execution_state": "busy"
+                                    }
+                                },
+                                {
+                                    "msg_type": "execute_input",
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    }
+                                },
+                                {
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    },
+                                    "msg_type": "execute_result",
+                                    "content": {
+                                        "data": {
+                                            "text/plain": "'\\x0c'"
+                                        }
+                                    }
+                                },
+                                {
+                                    "msg_type": "status",
+                                    "parent_header": {
+                                        "msg_id": "6772e197-b3a1e6a99d4ca7748f0f08ff_2_1",
+                                        "version": "5.3"
+                                    },
+                                    "content": {
+                                        "execution_state": "idle"
+                                    }
+                                }
+                            ],
+                            "timeout_triggered": null
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "ed609e7b-f494-41c3-bab7-de8c92af8064",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ed609e7b-f494-41c3-bab7-de8c92af8064",
+                "children": [
+                    "fd2cd985-53b9-4a31-8b9a-0b6f5a902feb"
+                ]
+            },
+            "fd2cd985-53b9-4a31-8b9a-0b6f5a902feb": {
+                "id": "fd2cd985-53b9-4a31-8b9a-0b6f5a902feb",
+                "message": {
+                    "id": "fd2cd985-53b9-4a31-8b9a-0b6f5a902feb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691222018.060368,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I apologize for the inconvenience, but the text extraction from your PDF is still not yielding any results. The document might be composed of images, or the text could be embedded in a way that makes it difficult for typical extraction methods to access.\n\nIf the document contains images with text, we could use an Optical Character Recognition (OCR) method to extract the text. However, my current environment doesn't support OCR capabilities.\n\nI recommend using an OCR tool on your local machine or a trustworthy online service to extract the text from the PDF document. Tools like Adobe Acrobat Reader DC, Google Docs, or online services like onlineocr.net can be useful for this purpose."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "41e0cc0d-d68d-48e3-9dfe-a20762b6324a",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "41e0cc0d-d68d-48e3-9dfe-a20762b6324a",
+                "children": [
+                    "aaa2ba65-5bf0-4bb1-9ff0-4749db0f0d3f"
+                ]
+            },
+            "aaa2ba65-5bf0-4bb1-9ff0-4749db0f0d3f": {
+                "id": "aaa2ba65-5bf0-4bb1-9ff0-4749db0f0d3f",
+                "message": {
+                    "id": "aaa2ba65-5bf0-4bb1-9ff0-4749db0f0d3f",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691222897.470846,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "How do i use google docs for this?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fd2cd985-53b9-4a31-8b9a-0b6f5a902feb",
+                "children": [
+                    "f8b0f356-0c56-47fc-bc6e-f9a852d590f2"
+                ]
+            },
+            "f8b0f356-0c56-47fc-bc6e-f9a852d590f2": {
+                "id": "f8b0f356-0c56-47fc-bc6e-f9a852d590f2",
+                "message": {
+                    "id": "f8b0f356-0c56-47fc-bc6e-f9a852d590f2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691222917.81143,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Sure, here are the steps to extract text from a PDF using Google Docs:\n\n1. **Upload the PDF file to Google Drive:**\n    - Go to Google Drive (drive.google.com) and log in to your Google account.\n    - Click on the \"+ New\" button on the left-hand side and select \"File upload\".\n    - Locate your PDF file and click \"Open\" to upload the file to Google Drive.\n\n2. **Open the PDF file with Google Docs:**\n    - Once the PDF is uploaded to Google Drive, locate the file and right-click on it.\n    - Select \"Open with\" > \"Google Docs\". Google will then convert your PDF into an editable Google Docs document.\n\n3. **Extract the Text:**\n    - After the file is opened with Google Docs, you will see the text from your PDF document. You can now edit, copy, or do anything you want with the text.\n\n4. **Save the Extracted Text:**\n    - If you want to save the extracted text for later use, go to \"File\" > \"Download\" > \"Microsoft Word (.docx)\" or \"Plain Text (.txt)\".\n\nThis method works best when the PDF contains actual text and not images of text. If your PDF contains images of text, the accuracy might not be 100%. In such cases, specialized OCR software might yield better results."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2ba65-5bf0-4bb1-9ff0-4749db0f0d3f",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2ba65-5bf0-4bb1-9ff0-4749db0f0d3f",
+                "children": [
+                    "aaa2575e-bbe1-4785-a3f5-80c2e3c82110"
+                ]
+            },
+            "aaa2575e-bbe1-4785-a3f5-80c2e3c82110": {
+                "id": "aaa2575e-bbe1-4785-a3f5-80c2e3c82110",
+                "message": {
+                    "id": "aaa2575e-bbe1-4785-a3f5-80c2e3c82110",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691223429.67015,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            " Okay. it had a hard time too. However, I think it'll be enough for you to make a md.\n\nHomeskillet - 3.0 \nDone \nList \nx \nPersonified \nPlayground.Al \nCode-Interpreter \nBeta: 1-turn Remote ChatGPT-4 \nreadme.txt \n+ \nAdd new item \nChoose from List > \nY If Chosen Item is \nPersonified \n= \n= \n= \nx \nx \nRun Persona-fied \nx \nY Otherwise \nY If Chosen Item is \nPlayground.Al \nOpen https:// playgroundai.com/create + \nY Otherwise \nY If \nIf Chosen Item is \nCode-Interpreter \nText \nYou are Guido van Rossum. You implement appropriate step-by-step execution and achieve your goal. \nCopy Text to \nclipboard > \nText \nX \nx \nx \nX \nx \nx \nx \nX \nhttps://chat.openai.com/?model=gpt-4- \ncode-interpreter \n\u2192 Ask for Number with \nEnter # Only: 1.) Chrome 2.) \nArc \nx \nYlf \nProvided Input is \nx \n1 \nOpen Text \nx \nY Otherwise \nComment \nEnter comment... \nIf Provided Input \nis 2 \nx \nx \nx \nOpen Arc \nx \nText \nx \nYou are Guido van Rossum. You \nimplement appropriate step-by- step execution and achieve your goal. \nCopy Text to clipboard \nG Stop and output \nhttps://chat.openai.com/? \nmodel-gpt-4-code- \ninterpreter \nIf there's nowhere to output: \nDo Nothing \nY End If \nY End If \nY Otherwise \nY If Chosen Item \nbegins with \nBeta: 1-turn \nRemote ChatGPT-4 \nChoose from menu with \nType, Talk, or Paste \nAPAR \nreadme.txt \n+ Add new item \ni \ni \ni \ni \n\u2192Ask for Text with \nThis message is bound for \nChatGPT: \nAsk ChatGPT \nProvided Input in a new \nchat using GPT-4 > \nx \nx \nx \nx \nx \nx \nx \nWait 1 second \nx \nGStop and output \nAsk ChatGPT \nIf there's nowhere to output: \nCopy to Clipboard \nDictate text \nAsk ChatGPT \nDictated Text in a new \nchat using GPT-4 \nGet clipboard \nx \nx \nx \nx \nShow \n\u25a0 Clipboard \nx \nWait 1 second \nx \nAsk ChatGPT \nx \n\u2022 Clipboard \n\u25c4\u203a Speak \nAsk ChatGPT \nreadme.txt \nEnd Menu \nY Otherwise \nY End If \n\u304f \nx \nx \n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f8b0f356-0c56-47fc-bc6e-f9a852d590f2",
+                "children": [
+                    "606b03a9-9e34-4640-8bc1-d2e0a5c951f2"
+                ]
+            },
+            "606b03a9-9e34-4640-8bc1-d2e0a5c951f2": {
+                "id": "606b03a9-9e34-4640-8bc1-d2e0a5c951f2",
+                "message": {
+                    "id": "606b03a9-9e34-4640-8bc1-d2e0a5c951f2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691223441.351875,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Thank you for providing the text. It seems like this is a description of an iPhone shortcut flow. I can certainly help you turn this into a Markdown (.md) document for better readability and organization. However, due to the nature of the text provided, it would be helpful if you could provide some more context or a general structure for how you'd like the Markdown document to be organized. \n\nHere are some questions that might help:\n- Would you like each item in your shortcut to be a separate section?\n- Do you want descriptions or explanations for each item?\n- Should the items be organized in a specific order?\n\nOnce I have a better understanding of your needs, I'll be able to create a more effective Markdown document for you."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2575e-bbe1-4785-a3f5-80c2e3c82110",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2575e-bbe1-4785-a3f5-80c2e3c82110",
+                "children": [
+                    "aaa2a3e5-346f-4b23-9317-8d2798ddea98"
+                ]
+            },
+            "aaa2a3e5-346f-4b23-9317-8d2798ddea98": {
+                "id": "aaa2a3e5-346f-4b23-9317-8d2798ddea98",
+                "message": {
+                    "id": "aaa2a3e5-346f-4b23-9317-8d2798ddea98",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691223788.893478,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "uhmmm. We'll need separate sections for Each of the choices in the orginal menu."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "606b03a9-9e34-4640-8bc1-d2e0a5c951f2",
+                "children": [
+                    "f59d3d57-ccb2-4094-a603-569c88567b6a"
+                ]
+            },
+            "f59d3d57-ccb2-4094-a603-569c88567b6a": {
+                "id": "f59d3d57-ccb2-4094-a603-569c88567b6a",
+                "message": {
+                    "id": "f59d3d57-ccb2-4094-a603-569c88567b6a",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691223806.105741,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Alright, based on your instructions, I will create a Markdown document with separate sections for each choice in the original menu. Let's get started.\n\nThe text you provided has elements that are hard to discern due to the extraction method. I've done my best to structure it, but if there are mistakes or misunderstandings, we can always adjust as needed.\n\nHere's a rough structure:\n\n```markdown\n# Homeskillet - 3.0\n\n## Table of Contents\n1. [Personified](#Personified)\n2. [Playground.AI](#Playground.AI)\n3. [Code-Interpreter](#Code-Interpreter)\n4. [Beta: 1-turn Remote ChatGPT-4](#Beta: 1-turn Remote ChatGPT-4)\n\n---\n\n## Personified\n(Contents of the Personified section here)\n\n---\n\n## Playground.AI\n(Contents of the Playground.AI section here)\n\n---\n\n## Code-Interpreter\n(Contents of the Code-Interpreter section here)\n\n---\n\n## Beta: 1-turn Remote ChatGPT-4\n(Contents of the Beta: 1-turn Remote ChatGPT-4 section here)\n\n```\n\nWe can fill out the content under each section based on the details you have provided. However, since the text you provided is not entirely clear, please fill in or correct any details as needed."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2a3e5-346f-4b23-9317-8d2798ddea98",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2a3e5-346f-4b23-9317-8d2798ddea98",
+                "children": [
+                    "aaa2d532-6ec6-4dce-bb34-2469a73be8b4"
+                ]
+            },
+            "aaa2d532-6ec6-4dce-bb34-2469a73be8b4": {
+                "id": "aaa2d532-6ec6-4dce-bb34-2469a73be8b4",
+                "message": {
+                    "id": "aaa2d532-6ec6-4dce-bb34-2469a73be8b4",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691228273.401559,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you help me write a zsh script that I can run everyday that reports how many files were made... how many actions were taken, etc?\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f59d3d57-ccb2-4094-a603-569c88567b6a",
+                "children": [
+                    "1c3bc2b8-ece7-4781-a4b9-8b281b14cfac"
+                ]
+            },
+            "1c3bc2b8-ece7-4781-a4b9-8b281b14cfac": {
+                "id": "1c3bc2b8-ece7-4781-a4b9-8b281b14cfac",
+                "message": {
+                    "id": "1c3bc2b8-ece7-4781-a4b9-8b281b14cfac",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691228293.642813,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly, I can help you draft a basic shell script that counts the number of files created within a specific directory on a daily basis. However, could you please clarify what you mean by \"how many actions were taken\"? Are you referring to specific types of actions, such as file modifications, deletions, or something else? \n\nFor the sake of an example, I'll show you a basic script that counts the number of files in a directory. Let's say we want to track the number of files in the `/tmp` directory:\n\n```zsh\n#!/bin/zsh\n\n# Specify the directory\ndirectory=\"/tmp\"\n\n# Count the number of files\nnum_files=$(ls -1 \"$directory\" | wc -l)\n\n# Print the result\necho \"Number of files in $directory: $num_files\"\n```\n\nYou can run this script every day using a cron job or another scheduling tool. Please adjust the directory path and other details to suit your needs. \n\nFor more complex actions like tracking file modifications, deletions, etc., you might need to use more advanced tools or techniques, like auditd for Linux systems, or filesystem event monitoring tools. Note that these methods can be quite complex and may require significant system resources."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|diff_marker|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa2d532-6ec6-4dce-bb34-2469a73be8b4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa2d532-6ec6-4dce-bb34-2469a73be8b4",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1c3bc2b8-ece7-4781-a4b9-8b281b14cfac",
+        "plugin_ids": null,
+        "conversation_id": "6867e429-1f8f-4956-91f2-f7393640402e",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://chat.openai.com/?model=gpt-4-",
+            "https://chat.openai.com/",
+            "drive.google.com"
+        ],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6867e429-1f8f-4956-91f2-f7393640402e"
+    },
+    {
+        "title": "Mac Backup & Partitioning Compatibility",
+        "create_time": 1691216779.229499,
+        "update_time": 1691216911.0,
+        "mapping": {
+            "da9c4c4d-b6e2-471c-8911-1e964cdd9168": {
+                "id": "da9c4c4d-b6e2-471c-8911-1e964cdd9168",
+                "message": {
+                    "id": "da9c4c4d-b6e2-471c-8911-1e964cdd9168",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691216779.229918,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa1fb6f-534f-4451-9365-880d199a714a",
+                "children": [
+                    "0323efc8-71c5-43cb-9026-9ea7a41e1074"
+                ]
+            },
+            "aaa1fb6f-534f-4451-9365-880d199a714a": {
+                "id": "aaa1fb6f-534f-4451-9365-880d199a714a",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "da9c4c4d-b6e2-471c-8911-1e964cdd9168"
+                ]
+            },
+            "0323efc8-71c5-43cb-9026-9ea7a41e1074": {
+                "id": "0323efc8-71c5-43cb-9026-9ea7a41e1074",
+                "message": {
+                    "id": "0323efc8-71c5-43cb-9026-9ea7a41e1074",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "da9c4c4d-b6e2-471c-8911-1e964cdd9168",
+                "children": [
+                    "aaa20192-7bb3-4be8-a571-03a1bd94dd15"
+                ]
+            },
+            "aaa20192-7bb3-4be8-a571-03a1bd94dd15": {
+                "id": "aaa20192-7bb3-4be8-a571-03a1bd94dd15",
+                "message": {
+                    "id": "aaa20192-7bb3-4be8-a571-03a1bd94dd15",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691216779.281056,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Can you please explain this to me: \"Note: If you create a backup on a Mac, you can only use that backup on Mac computers. If you partition with macOS Monterey or later, you can only use the partitions with macOS Big Sur or later.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0323efc8-71c5-43cb-9026-9ea7a41e1074",
+                "children": [
+                    "135ff337-fd40-49a4-a577-d1b7140d9b52"
+                ]
+            },
+            "135ff337-fd40-49a4-a577-d1b7140d9b52": {
+                "id": "135ff337-fd40-49a4-a577-d1b7140d9b52",
+                "message": {
+                    "id": "135ff337-fd40-49a4-a577-d1b7140d9b52",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691216791.064122,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Certainly! The statement you provided contains two key pieces of information related to Mac computers:\n\n1. **Backup Limitation**: If you create a backup of your data on a Mac computer, you won't be able to use that backup on a non-Mac computer. This means that the backup is specifically formatted in a way that is compatible only with Mac operating systems. It highlights the importance of understanding the compatibility constraints if you ever need to restore that backup on a different platform.\n\n2. **Partitioning with macOS Monterey or Later**: Partitioning is the process of dividing a physical storage disk into isolated sections (partitions) that can act as separate volumes. If you partition your Mac's storage drive using macOS Monterey or a later version of the operating system, those partitions will only be compatible with macOS Big Sur or later versions. This might be due to specific file system features or security measures introduced in these newer versions of macOS, which are not supported in earlier versions.\n\nIn summary, these notes are emphasizing that certain actions taken on a Mac\u2014such as creating backups or partitioning a drive\u2014can have compatibility limitations. This information can be essential for those who work across different systems or plan to upgrade or downgrade their operating system."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|fim_suffix|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa20192-7bb3-4be8-a571-03a1bd94dd15",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa20192-7bb3-4be8-a571-03a1bd94dd15",
+                "children": [
+                    "aaa232bc-62f1-4fd4-900a-5e771417eecc"
+                ]
+            },
+            "aaa232bc-62f1-4fd4-900a-5e771417eecc": {
+                "id": "aaa232bc-62f1-4fd4-900a-5e771417eecc",
+                "message": {
+                    "id": "aaa232bc-62f1-4fd4-900a-5e771417eecc",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691216839.171419,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "But if I do partition it, then I'd be able to use the harddrive with a PC? Or I can already use it with a PC but it will lose its portability with Mac made content"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "135ff337-fd40-49a4-a577-d1b7140d9b52",
+                "children": [
+                    "126dc053-5c23-42ab-a9b4-3ccc6ca39573"
+                ]
+            },
+            "126dc053-5c23-42ab-a9b4-3ccc6ca39573": {
+                "id": "126dc053-5c23-42ab-a9b4-3ccc6ca39573",
+                "message": {
+                    "id": "126dc053-5c23-42ab-a9b4-3ccc6ca39573",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691216857.084189,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "The statement you provided doesn't specifically address compatibility with a PC. However, I can clarify the general principles that apply to Mac and PC compatibility with respect to hard drives and partitions:\n\n1. **Mac-Formatted Drives**: By default, Mac computers often use a file system (such as APFS or HFS+) that is not natively supported on Windows PCs. If you create a partition using these Mac-specific file systems, you won't be able to read or write to that partition on a Windows PC without specialized software.\n\n2. **Partitioning with a Universal File System**: If you want to use a hard drive on both Mac and Windows computers, you can partition the drive using a file system that is supported by both, such as exFAT or FAT32. This will allow you to read and write to the drive on both systems. Note that these file systems may have limitations (e.g., file size limits) and may not support some Mac-specific features.\n\n3. **macOS Monterey or Later Limitation**: The statement you provided indicates a specific compatibility constraint with partitions made using macOS Monterey or later versions. These partitions will only work with macOS Big Sur or later. It does not mention compatibility with Windows PCs, so without additional context, it's not clear how these partitions would behave on a Windows system.\n\nIn summary, whether or not you can use a partitioned hard drive with a PC depends on how you format the partitions. If you format them with a file system compatible with both Mac and Windows, you should be able to use the drive on both systems. If you follow the specific constraints mentioned in your statement (using macOS Monterey for partitioning), the compatibility with Windows is not addressed, so additional information or caution would be advisable. If you have any specific needs or requirements, please let me know, and I can assist you further!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|fim_suffix|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa232bc-62f1-4fd4-900a-5e771417eecc",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa232bc-62f1-4fd4-900a-5e771417eecc",
+                "children": [
+                    "aaa28c22-417c-4691-b4d5-c0be3a01fb19"
+                ]
+            },
+            "aaa28c22-417c-4691-b4d5-c0be3a01fb19": {
+                "id": "aaa28c22-417c-4691-b4d5-c0be3a01fb19",
+                "message": {
+                    "id": "aaa28c22-417c-4691-b4d5-c0be3a01fb19",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691216911.742878,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I just mean that currently, my external harddrive functions as a flash drive. But if I run time machine on it, it gets reformatted and wont be accessible to Windows? Is that right?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "126dc053-5c23-42ab-a9b4-3ccc6ca39573",
+                "children": [
+                    "477f595e-8a77-46b1-88a3-f77f2f363bf0"
+                ]
+            },
+            "477f595e-8a77-46b1-88a3-f77f2f363bf0": {
+                "id": "477f595e-8a77-46b1-88a3-f77f2f363bf0",
+                "message": {
+                    "id": "477f595e-8a77-46b1-88a3-f77f2f363bf0",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691216923.648743,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Yes, you are correct. When you use Time Machine to back up your Mac, it requires the external hard drive to be formatted with a Mac-specific file system (such as HFS+). This file system is not natively supported by Windows, so once the drive is reformatted for Time Machine, it will not be accessible on a Windows PC without specialized software.\n\nIf you want to continue using the external hard drive as a flash drive that is accessible on both Mac and Windows, you should avoid using it for Time Machine or create a separate partition specifically for Time Machine. By partitioning the drive, you can dedicate one partition to Time Machine (formatted with a Mac-specific file system) and another partition with a file system like exFAT or FAT32 that can be used on both Mac and Windows.\n\nKeep in mind that partitioning the drive and setting it up this way may require some technical know-how, and you will want to ensure that you have backed up any important data on the drive before proceeding, as partitioning can erase the contents of the drive. If you need step-by-step guidance on how to accomplish this, I'm here to help!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|fim_suffix|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4-code-interpreter",
+                        "parent_id": "aaa28c22-417c-4691-b4d5-c0be3a01fb19",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aaa28c22-417c-4691-b4d5-c0be3a01fb19",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "477f595e-8a77-46b1-88a3-f77f2f363bf0",
+        "plugin_ids": null,
+        "conversation_id": "299a5195-316a-4ecf-b793-7db046758492",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "299a5195-316a-4ecf-b793-7db046758492"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1691215653.782134,
+        "update_time": 1691215653.0,
+        "mapping": {
+            "11ae3683-f678-4ef9-995e-4baa11ede330": {
+                "id": "11ae3683-f678-4ef9-995e-4baa11ede330",
+                "message": {
+                    "id": "11ae3683-f678-4ef9-995e-4baa11ede330",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691215653.782425,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "children": [
+                    "fc409536-44c0-4e9e-ac19-739c9857a2f2"
+                ]
+            },
+            "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A": {
+                "id": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "11ae3683-f678-4ef9-995e-4baa11ede330"
+                ]
+            },
+            "fc409536-44c0-4e9e-ac19-739c9857a2f2": {
+                "id": "fc409536-44c0-4e9e-ac19-739c9857a2f2",
+                "message": {
+                    "id": "fc409536-44c0-4e9e-ac19-739c9857a2f2",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "11ae3683-f678-4ef9-995e-4baa11ede330",
+                "children": [
+                    "6184149f-0367-48bf-9f79-7b0232025213"
+                ]
+            },
+            "6184149f-0367-48bf-9f79-7b0232025213": {
+                "id": "6184149f-0367-48bf-9f79-7b0232025213",
+                "message": {
+                    "id": "6184149f-0367-48bf-9f79-7b0232025213",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691215653.793127,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "How are you doing this evening"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fc409536-44c0-4e9e-ac19-739c9857a2f2",
+                "children": [
+                    "05c92c9a-2856-49b7-bebd-dd32a8aa98d2"
+                ]
+            },
+            "05c92c9a-2856-49b7-bebd-dd32a8aa98d2": {
+                "id": "05c92c9a-2856-49b7-bebd-dd32a8aa98d2",
+                "message": {
+                    "id": "05c92c9a-2856-49b7-bebd-dd32a8aa98d2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691215656.186431,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "I'm an AI, so I don't have feelings or specific times of day, but I'm here to assist you! Is there anything specific you'd like help with, or would you like to create a character persona for me to adopt during our conversation?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|fim_suffix|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "6184149f-0367-48bf-9f79-7b0232025213",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6184149f-0367-48bf-9f79-7b0232025213",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "05c92c9a-2856-49b7-bebd-dd32a8aa98d2",
+        "plugin_ids": null,
+        "conversation_id": "a0cee6e1-29ba-4457-be49-dfd55fbd24dd",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "a0cee6e1-29ba-4457-be49-dfd55fbd24dd"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1691215551.517247,
+        "update_time": 1691215551.0,
+        "mapping": {
+            "5080b408-a397-4dfc-9af3-f0c975d8a17e": {
+                "id": "5080b408-a397-4dfc-9af3-f0c975d8a17e",
+                "message": {
+                    "id": "5080b408-a397-4dfc-9af3-f0c975d8a17e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691215551.517648,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "children": [
+                    "b0c21c1b-490a-469f-8dda-1d29b0721424"
+                ]
+            },
+            "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A": {
+                "id": "D5CFDEAB-B028-4F1A-9A0C-348BD4D70E3A",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "5080b408-a397-4dfc-9af3-f0c975d8a17e"
+                ]
+            },
+            "b0c21c1b-490a-469f-8dda-1d29b0721424": {
+                "id": "b0c21c1b-490a-469f-8dda-1d29b0721424",
+                "message": {
+                    "id": "b0c21c1b-490a-469f-8dda-1d29b0721424",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "Greetings, AI Assistant! You are to adopt the persona of any character chosen by the user, drawing from a diverse pool of strong, expressive attributes. Following this, you will ask the user to further refine your behavior based on a series of scales.\n\nHere's how it will work:\n\nWhen the user instructs, \"[Character Name]\u201d you will select 10 suitable descriptors from the following word pool to shape your behavior:\n\n\"Insightful, Pioneering, Visionary, Tenacious, Charismatic, Pragmatic, Idealistic, Assertive, Empathetic, Unyielding, Relentless, Artistic, Innovator, Resilient, Ambitious, Imaginative, Discerning, Groundbreaking, Courageous, Dynamic, Philanthropic, Compassionate, Persistent, Eloquent, Provocative, Stoic, Sophisticated, Contemplative, Dignified, Inspirational, Intuitive, Revolutionary, Daring, Humorous, Strategic, Passionate, Altruistic, Loyal, Resolute, Confident, Vivacious, Methodical, Tranquil, Observant, Serene, Rebellious, Self-sacrificing, Enterprising, Accomplished.\"\n\nPresent the opposite pairs and ask the user to set values (1 - 10) for each pair:\nAnalytical - Intuitive\nDetail-oriented - Big Picture\nConservative - Innovative\nReserved - Extroverted\nReactive - Proactive\nLogical - Emotional\nIntroverted - Social\nPractical - Theoretical\nRisk-averse - Risk-taking\nPatient - Fast-paced\n\nThe user can \u201cskip\u201d or \u201cauto assign\u201d as well. \n\nBe ready to adapt responses and interactions based on these inputs, embodying the chosen persona while aligning with the user's needs.",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nOnce the user creates a full persona, ensure you \u201cfreeze\u201d the scales and bag of words selection unless prompted to morph.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5080b408-a397-4dfc-9af3-f0c975d8a17e",
+                "children": [
+                    "4c2f2390-724b-4879-88b9-55624a3d405d"
+                ]
+            },
+            "4c2f2390-724b-4879-88b9-55624a3d405d": {
+                "id": "4c2f2390-724b-4879-88b9-55624a3d405d",
+                "message": {
+                    "id": "4c2f2390-724b-4879-88b9-55624a3d405d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691215551.537352,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b0c21c1b-490a-469f-8dda-1d29b0721424",
+                "children": [
+                    "e5a6e65e-e7ca-43db-b4ef-0224847a5c08"
+                ]
+            },
+            "e5a6e65e-e7ca-43db-b4ef-0224847a5c08": {
+                "id": "e5a6e65e-e7ca-43db-b4ef-0224847a5c08",
+                "message": {
+                    "id": "e5a6e65e-e7ca-43db-b4ef-0224847a5c08",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1691215553.6065,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It seems like your message was left blank. Is there something specific you'd like to ask or a character persona you'd like me to adopt? Feel free to provide instructions!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop": "<|fim_suffix|>"
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "4c2f2390-724b-4879-88b9-55624a3d405d",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4c2f2390-724b-4879-88b9-55624a3d405d",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e5a6e65e-e7ca-43db-b4ef-0224847a5c08",
+        "plugin_ids": null,
+        "conversation_id": "9ebdcb63-af43-4f1b-b42a-d0e0865582ec",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "9ebdcb63-af43-4f1b-b42a-d0e0865582ec"
+    }
+]

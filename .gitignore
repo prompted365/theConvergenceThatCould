@@ -9,3 +9,34 @@ webhook-logs/service-stdout.log
 
 # Date-stamped session files
 2026-*.txt
+
+# Inspiration folder build artifacts
+inspiration/*/node_modules/
+inspiration/*/*/node_modules/
+inspiration/*/*/*/node_modules/
+inspiration/*/dist/
+inspiration/*/build/
+inspiration/*/target/
+inspiration/*/*/target/
+
+# Large media files (>10MB)
+*.wav
+inspiration/*.wav
+inspiration/**/*.wav
+
+# Large PDF files (keep smaller reference PDFs)
+inspiration/The_Oregon_Trail_to_Distributed_Intelligence_A_Learning_Framework_for_the_Agentic_AI_Era.pdf
+
+# Compiled Rust artifacts in inspiration
+inspiration/**/target/
+inspiration/**/*.rlib
+inspiration/**/*.so
+inspiration/**/*.dylib
+inspiration/**/*.dll
+
+# Git repos within inspiration (keep code, not history)
+inspiration/**/.git/
+
+# Large conversation history files (>100MB)
+inspiration/convo-history-scripts/conversations.json
+inspiration/**/conversations.json

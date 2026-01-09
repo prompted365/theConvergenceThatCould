@@ -1,0 +1,262 @@
+{
+  "project": "Ubiquity Harpoon - Complete Analysis",
+  "analysis_date": "2025-09-24T19:50:38.987114",
+  "overview": {
+    "description": "Enterprise AI infrastructure with compliance automation",
+    "primary_languages": [
+      "Rust",
+      "Python",
+      "TypeScript"
+    ],
+    "architecture": "Microservices with Rust core and Python/TS frontends"
+  },
+  "file_counts": {
+    "rust": {
+      "files": 92,
+      "lines": 14867
+    },
+    "python": {
+      "files": 5963,
+      "lines": 2834044
+    },
+    "typescript": {
+      "files": 27,
+      "lines": 1155
+    },
+    "javascript": {
+      "files": 10,
+      "lines": 1449
+    },
+    "shell": {
+      "files": 10,
+      "lines": 670
+    },
+    "markdown": {
+      "files": 89,
+      "lines": 37697,
+      "gtm_docs": 68
+    },
+    "yaml": {
+      "files": 19,
+      "lines": 1559
+    },
+    "toml": {
+      "files": 25,
+      "lines": 671
+    },
+    "json": {
+      "files": 15,
+      "lines": 40598
+    }
+  },
+  "components": {
+    "rust_crates": {
+      "harpoon-core": {
+        "files": 1,
+        "lines": 748,
+        "path": "crates/harpoon-core"
+      },
+      "wasm_classifier": {
+        "files": 1,
+        "lines": 89,
+        "path": "crates/wasm_classifier"
+      },
+      "pyffi": {
+        "files": 1,
+        "lines": 69,
+        "path": "crates/pyffi"
+      },
+      "resources": {
+        "files": 17,
+        "lines": 1469,
+        "path": "crates/resources"
+      },
+      "engine_pymlx": {
+        "files": 1,
+        "lines": 71,
+        "path": "crates/engine_pymlx"
+      },
+      "service": {
+        "files": 5,
+        "lines": 513,
+        "path": "crates/service"
+      },
+      "mcp_server": {
+        "files": 8,
+        "lines": 1307,
+        "path": "crates/mcp_server"
+      },
+      "harpoon_bridge": {
+        "files": 4,
+        "lines": 737,
+        "path": "crates/harpoon_bridge"
+      },
+      "orchestrator": {
+        "files": 9,
+        "lines": 2572,
+        "path": "crates/orchestrator"
+      }
+    },
+    "python_components": {
+      "ubiquity-harpoon": {
+        "files": 52,
+        "lines": 3165,
+        "modules": 10
+      },
+      "scripts": {
+        "files": 14,
+        "lines": 7765
+      }
+    },
+    "web_components": {
+      "web-ui": {
+        "typescript_files": 11,
+        "javascript_files": 3,
+        "total_files": 14
+      },
+      "mcp-webstack_qoq_patched/apps/web": {
+        "typescript_files": 14,
+        "javascript_files": 1,
+        "total_files": 15
+      }
+    },
+    "gtm_documentation": {
+      "gtm": {
+        "files": 2,
+        "lines": 289
+      },
+      "sales": {
+        "files": 1,
+        "lines": 457
+      },
+      "compliance": {
+        "files": 1,
+        "lines": 187
+      },
+      "pitch-deck": {
+        "files": 4,
+        "lines": 1448
+      },
+      "support": {
+        "files": 2,
+        "lines": 1114
+      },
+      "prompts": {
+        "files": 3,
+        "lines": 3209
+      },
+      "legal": {
+        "files": 2,
+        "lines": 722
+      },
+      "pricing": {
+        "files": 3,
+        "lines": 974
+      },
+      "onboarding": {
+        "files": 4,
+        "lines": 1768
+      },
+      "ai-agents": {
+        "files": 4,
+        "lines": 2440
+      },
+      "walkthroughs": {
+        "files": 4,
+        "lines": 4299
+      },
+      "hipaa": {
+        "files": 1,
+        "lines": 881
+      },
+      "iso27001": {
+        "files": 1,
+        "lines": 743
+      },
+      "gdpr": {
+        "files": 1,
+        "lines": 665
+      },
+      "soc2": {
+        "files": 1,
+        "lines": 610
+      },
+      "pci-dss": {
+        "files": 1,
+        "lines": 679
+      }
+    },
+    "ai_agents": [
+      {
+        "name": "Compliance Officer Agent",
+        "file": "docs/gtm/compliance/ai-agents/compliance-officer-agent.md",
+        "type": "compliance"
+      },
+      {
+        "name": "Risk Analyzer Agent",
+        "file": "docs/gtm/compliance/ai-agents/risk-analyzer-agent.md",
+        "type": "compliance"
+      },
+      {
+        "name": "Audit Assistant Agent",
+        "file": "docs/gtm/compliance/ai-agents/audit-assistant-agent.md",
+        "type": "compliance"
+      },
+      {
+        "name": "Policy Generator Agent",
+        "file": "docs/gtm/compliance/ai-agents/policy-generator-agent.md",
+        "type": "compliance"
+      }
+    ],
+    "infrastructure": {
+      "docker": {
+        "dockerfiles": 3,
+        "compose_files": 3
+      },
+      "kubernetes": {
+        "yaml_files": 1
+      },
+      "config": {
+        "yaml_files": 8,
+        "toml_files": 25,
+        "json_files": 15
+      }
+    }
+  },
+  "compliance_frameworks": [
+    "HIPAA",
+    "SOC2",
+    "GDPR",
+    "PCI-DSS",
+    "ISO27001",
+    "NIST"
+  ],
+  "automation_tools": {
+    "compliance_scanner": "scripts/compliance/compliance-scanner.py",
+    "audit_trail_generator": "scripts/compliance/audit-trail-generator.py",
+    "policy_generator": "scripts/compliance/generate-policy-templates.py",
+    "compliance_dashboard": "scripts/compliance/compliance-dashboard.py",
+    "analysis_tools": [
+      "scripts/analyze_codebase.py",
+      "scripts/generate_unified_analysis.py",
+      "scripts/generate_network_graph.py"
+    ]
+  },
+  "key_features": [
+    "Multi-tenant architecture with GPU resource management",
+    "Comprehensive compliance automation framework",
+    "AI-powered compliance agents",
+    "Real-time metrics and monitoring",
+    "Enterprise-grade authentication and authorization",
+    "Automated audit trail generation",
+    "Policy template generation",
+    "Network visualization and analysis tools"
+  ],
+  "totals": {
+    "total_files": 6250,
+    "total_lines_of_code": 2932710,
+    "documentation_pages": 89,
+    "rust_crates": 9,
+    "ai_agents": 4
+  }
+}

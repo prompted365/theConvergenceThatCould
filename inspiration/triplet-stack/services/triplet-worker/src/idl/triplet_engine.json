@@ -1,0 +1,761 @@
+{
+  "version": "0.2.0",
+  "name": "triplet_engine",
+  "instructions": [
+    {
+      "name": "initializeEngine",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "payer",
+          "isMut": true,
+          "isSigner": true
+        },
+        {
+          "name": "admin",
+          "isMut": false,
+          "isSigner": true
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false
+        }
+      ],
+      "args": [
+        {
+          "name": "params",
+          "type": {
+            "defined": "EngineParams"
+          }
+        }
+      ]
+    },
+    {
+      "name": "updateEngine",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "admin",
+          "isMut": false,
+          "isSigner": true
+        }
+      ],
+      "args": [
+        {
+          "name": "params",
+          "type": {
+            "defined": "EngineParamsUpdate"
+          }
+        }
+      ]
+    },
+    {
+      "name": "registerSource",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "source",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "authority",
+          "isMut": true,
+          "isSigner": true
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false
+        }
+      ],
+      "args": [
+        {
+          "name": "did",
+          "type": "string"
+        },
+        {
+          "name": "metaUri",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "submitAttestation",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "source",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "attestation",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "authority",
+          "isMut": true,
+          "isSigner": true
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false
+        }
+      ],
+      "args": [
+        {
+          "name": "schemaId",
+          "type": "u16"
+        },
+        {
+          "name": "claimHash",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "uri",
+          "type": "string"
+        },
+        {
+          "name": "stakeLamports",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "verifyAttestation",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "source",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "attestation",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "verification",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "verifier",
+          "isMut": true,
+          "isSigner": true
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false
+        }
+      ],
+      "args": [
+        {
+          "name": "verdict",
+          "type": "bool"
+        },
+        {
+          "name": "weight",
+          "type": "u32"
+        },
+        {
+          "name": "notesHash",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "depositLamports",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "finalizeAttestation",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "attestation",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "source",
+          "isMut": false,
+          "isSigner": false
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claimAttestor",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "attestation",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "source",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "attestorSigner",
+          "isMut": true,
+          "isSigner": true
+        },
+        {
+          "name": "adminFeeReceiver",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claimChallenger",
+      "accounts": [
+        {
+          "name": "engine",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "attestation",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "source",
+          "isMut": false,
+          "isSigner": false
+        },
+        {
+          "name": "verification",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "verifierSigner",
+          "isMut": true,
+          "isSigner": true
+        },
+        {
+          "name": "adminFeeReceiver",
+          "isMut": true,
+          "isSigner": false
+        },
+        {
+          "name": "systemProgram",
+          "isMut": false,
+          "isSigner": false
+        }
+      ],
+      "args": []
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Engine",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "admin",
+            "type": "publicKey"
+          },
+          {
+            "name": "minAttestorStake",
+            "type": "u64"
+          },
+          {
+            "name": "minChallengeDeposit",
+            "type": "u64"
+          },
+          {
+            "name": "challengeWindowSlots",
+            "type": "u64"
+          },
+          {
+            "name": "verifyWeightThreshold",
+            "type": "u32"
+          },
+          {
+            "name": "feeBps",
+            "type": "u16"
+          },
+          {
+            "name": "perSourceWindowSlots",
+            "type": "u64"
+          },
+          {
+            "name": "perSourceMaxAttestations",
+            "type": "u16"
+          },
+          {
+            "name": "paused",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Source",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "engine",
+            "type": "publicKey"
+          },
+          {
+            "name": "authority",
+            "type": "publicKey"
+          },
+          {
+            "name": "did",
+            "type": "string"
+          },
+          {
+            "name": "metaUri",
+            "type": "string"
+          },
+          {
+            "name": "reputation",
+            "type": "u64"
+          },
+          {
+            "name": "slashCount",
+            "type": "u32"
+          },
+          {
+            "name": "windowStartSlot",
+            "type": "u64"
+          },
+          {
+            "name": "windowCount",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Attestation",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "engine",
+            "type": "publicKey"
+          },
+          {
+            "name": "source",
+            "type": "publicKey"
+          },
+          {
+            "name": "attestor",
+            "type": "publicKey"
+          },
+          {
+            "name": "schemaId",
+            "type": "u16"
+          },
+          {
+            "name": "claimHash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "uri",
+            "type": "string"
+          },
+          {
+            "name": "createdSlot",
+            "type": "u64"
+          },
+          {
+            "name": "finalizationSlot",
+            "type": "u64"
+          },
+          {
+            "name": "status",
+            "type": {
+              "defined": "AttestationStatus"
+            }
+          },
+          {
+            "name": "stakeLamports",
+            "type": "u64"
+          },
+          {
+            "name": "totalChallengerDeposit",
+            "type": "u64"
+          },
+          {
+            "name": "verifiedWeight",
+            "type": "u32"
+          },
+          {
+            "name": "disputedWeight",
+            "type": "u32"
+          },
+          {
+            "name": "attestorClaimed",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Verification",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "attestation",
+            "type": "publicKey"
+          },
+          {
+            "name": "verifier",
+            "type": "publicKey"
+          },
+          {
+            "name": "verdict",
+            "type": {
+              "defined": "Verdict"
+            }
+          },
+          {
+            "name": "weight",
+            "type": "u32"
+          },
+          {
+            "name": "notesHash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "depositLamports",
+            "type": "u64"
+          },
+          {
+            "name": "createdSlot",
+            "type": "u64"
+          },
+          {
+            "name": "claimed",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ],
+  "types": [
+    {
+      "name": "EngineParams",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "minAttestorStake",
+            "type": "u64"
+          },
+          {
+            "name": "minChallengeDeposit",
+            "type": "u64"
+          },
+          {
+            "name": "challengeWindowSlots",
+            "type": "u64"
+          },
+          {
+            "name": "verifyWeightThreshold",
+            "type": "u32"
+          },
+          {
+            "name": "feeBps",
+            "type": "u16"
+          },
+          {
+            "name": "perSourceWindowSlots",
+            "type": "u64"
+          },
+          {
+            "name": "perSourceMaxAttestations",
+            "type": "u16"
+          }
+        ]
+      }
+    },
+    {
+      "name": "EngineParamsUpdate",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "minAttestorStake",
+            "type": {
+              "option": "u64"
+            }
+          },
+          {
+            "name": "minChallengeDeposit",
+            "type": {
+              "option": "u64"
+            }
+          },
+          {
+            "name": "challengeWindowSlots",
+            "type": {
+              "option": "u64"
+            }
+          },
+          {
+            "name": "verifyWeightThreshold",
+            "type": {
+              "option": "u32"
+            }
+          },
+          {
+            "name": "feeBps",
+            "type": {
+              "option": "u16"
+            }
+          },
+          {
+            "name": "perSourceWindowSlots",
+            "type": {
+              "option": "u64"
+            }
+          },
+          {
+            "name": "perSourceMaxAttestations",
+            "type": {
+              "option": "u16"
+            }
+          },
+          {
+            "name": "paused",
+            "type": {
+              "option": "bool"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "AttestationStatus",
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "Pending"
+          },
+          {
+            "name": "FinalizedValid"
+          },
+          {
+            "name": "FinalizedSlashed"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Verdict",
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "Support"
+          },
+          {
+            "name": "Challenge"
+          }
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "AttestationSubmitted",
+      "fields": [
+        {
+          "name": "attestation",
+          "type": "publicKey",
+          "index": false
+        },
+        {
+          "name": "source",
+          "type": "publicKey",
+          "index": false
+        },
+        {
+          "name": "attestor",
+          "type": "publicKey",
+          "index": false
+        },
+        {
+          "name": "schemaId",
+          "type": "u16",
+          "index": false
+        },
+        {
+          "name": "claimHash",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          },
+          "index": false
+        },
+        {
+          "name": "stakeLamports",
+          "type": "u64",
+          "index": false
+        },
+        {
+          "name": "createdSlot",
+          "type": "u64",
+          "index": false
+        },
+        {
+          "name": "finalizationSlot",
+          "type": "u64",
+          "index": false
+        }
+      ]
+    },
+    {
+      "name": "AttestationVerified",
+      "fields": [
+        {
+          "name": "attestation",
+          "type": "publicKey",
+          "index": false
+        },
+        {
+          "name": "verifier",
+          "type": "publicKey",
+          "index": false
+        },
+        {
+          "name": "verdict",
+          "type": "u8",
+          "index": false
+        },
+        {
+          "name": "weight",
+          "type": "u32",
+          "index": false
+        },
+        {
+          "name": "depositLamports",
+          "type": "u64",
+          "index": false
+        }
+      ]
+    },
+    {
+      "name": "AttestationFinalized",
+      "fields": [
+        {
+          "name": "attestation",
+          "type": "publicKey",
+          "index": false
+        },
+        {
+          "name": "status",
+          "type": "u8",
+          "index": false
+        },
+        {
+          "name": "verifiedWeight",
+          "type": "u32",
+          "index": false
+        },
+        {
+          "name": "disputedWeight",
+          "type": "u32",
+          "index": false
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "address": "TRiPLet111111111111111111111111111111111111"
+  }
+}

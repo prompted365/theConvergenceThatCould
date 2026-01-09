@@ -1,0 +1,1 @@
+Placeholder for FIG. 5: Diagram illustrating inter-agent communication alignment through KL divergence minimization.

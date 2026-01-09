@@ -1,0 +1,13 @@
+[package]
+name = "ubiquity-bench"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+ndarray = "0.15"
+rand = "0.8"
+ubiquity-quiver = { path = "../ubiquity-quiver" }
+ubiquity-equiv = { path = "../ubiquity-equiv" }
+ubiquity-tn = { path = "../ubiquity-tn" }
+ubiquity-bridge = { path = "../ubiquity-bridge" }

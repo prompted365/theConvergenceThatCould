@@ -1,0 +1,1 @@
+Placeholder for FIG. 2: Block diagram of the Ubiquity system architecture showing the PORI (Perception, Orientation, Reasoning, Implementation) structure.

@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/security-audit.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"security-audit\",\n  \"description\": \"Perform comprehensive security analysis and testing\",\n  \"parameters\": {\n    \"module\": {\n      \"type\": \"string\",\n      \"description\": \"Optional module name to audit specifically\",\n      \"required\": false\n    }\n  },\n  \"examples\": [\n    \"/security-audit\",\n    \"/security-audit crypto\",\n    \"/security-audit network\"\n  ],\n  \"output\": {\n    \"success\": \"Security audit report with findings and recommendations\",\n    \"format\": [\n      \"1. Code Analysis Results\",\n      \"2. Vulnerability Scan Results\",\n      \"3. Cryptographic Validation\",\n      \"4. Side-Channel Analysis\",\n      \"5. Recommendations\"\n    ]\n  },\n  \"error_handling\": {\n    \"scan_failure\": \"Error details from security scanning tools\",\n    \"invalid_module\": \"List of valid module names\",\n    \"audit_timeout\": \"Partial results and retry suggestions\"\n  }\n}"
+}

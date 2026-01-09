@@ -1,0 +1,13 @@
+[phases]
+phase1_active = true
+phase2_active = true
+phase3_active = true
+phase4_active = false
+
+[hygiene]
+threshold = 0.7
+cycle_interval_ms = 500
+
+[harpoon]
+max_neurons = 2048
+buffer_capacity = 256

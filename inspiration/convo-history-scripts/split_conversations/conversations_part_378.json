@@ -1,0 +1,1838 @@
+[
+    {
+        "title": "New chat",
+        "create_time": 1701488816.97843,
+        "update_time": 1701488818.359221,
+        "mapping": {
+            "38acc73b-04f1-456c-95e8-f8b50c091f0a": {
+                "id": "38acc73b-04f1-456c-95e8-f8b50c091f0a",
+                "message": {
+                    "id": "38acc73b-04f1-456c-95e8-f8b50c091f0a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "f02839d8-1fe6-4bee-9205-a62be442a74f"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "38acc73b-04f1-456c-95e8-f8b50c091f0a"
+                ]
+            },
+            "f02839d8-1fe6-4bee-9205-a62be442a74f": {
+                "id": "f02839d8-1fe6-4bee-9205-a62be442a74f",
+                "message": {
+                    "id": "f02839d8-1fe6-4bee-9205-a62be442a74f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "38acc73b-04f1-456c-95e8-f8b50c091f0a",
+                "children": [
+                    "bcd49d6d-222b-40d6-8771-bab2c3177a19"
+                ]
+            },
+            "bcd49d6d-222b-40d6-8771-bab2c3177a19": {
+                "id": "bcd49d6d-222b-40d6-8771-bab2c3177a19",
+                "message": {
+                    "id": "bcd49d6d-222b-40d6-8771-bab2c3177a19",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701488816.979653,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nLet's go to the bank tomorrow after lunch and then drop off the library books. I'll make dinner if you can hang the Christmas lights!\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f02839d8-1fe6-4bee-9205-a62be442a74f",
+                "children": [
+                    "c0228153-8c70-44d7-8fa4-9eab30ddb4d6"
+                ]
+            },
+            "c0228153-8c70-44d7-8fa4-9eab30ddb4d6": {
+                "id": "c0228153-8c70-44d7-8fa4-9eab30ddb4d6",
+                "message": {
+                    "id": "c0228153-8c70-44d7-8fa4-9eab30ddb4d6",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701488818.358224,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Go to Bank after Lunch, Drop off Library Books, Make Dinner, Hang Christmas Lights"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "bcd49d6d-222b-40d6-8771-bab2c3177a19",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bcd49d6d-222b-40d6-8771-bab2c3177a19",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "c0228153-8c70-44d7-8fa4-9eab30ddb4d6",
+        "plugin_ids": null,
+        "conversation_id": "ff81427c-c818-4d2f-a4b6-a9a763710f64",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "ff81427c-c818-4d2f-a4b6-a9a763710f64"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701488778.199612,
+        "update_time": 1701488779.384825,
+        "mapping": {
+            "4fc1340b-d83e-4304-b5d8-cfb5e149a0fc": {
+                "id": "4fc1340b-d83e-4304-b5d8-cfb5e149a0fc",
+                "message": {
+                    "id": "4fc1340b-d83e-4304-b5d8-cfb5e149a0fc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "6f4c0a59-7f2f-4e36-b208-644b59c3a395"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4fc1340b-d83e-4304-b5d8-cfb5e149a0fc"
+                ]
+            },
+            "6f4c0a59-7f2f-4e36-b208-644b59c3a395": {
+                "id": "6f4c0a59-7f2f-4e36-b208-644b59c3a395",
+                "message": {
+                    "id": "6f4c0a59-7f2f-4e36-b208-644b59c3a395",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4fc1340b-d83e-4304-b5d8-cfb5e149a0fc",
+                "children": [
+                    "513d95b5-807c-4ecc-868d-6ab4f67816da"
+                ]
+            },
+            "513d95b5-807c-4ecc-868d-6ab4f67816da": {
+                "id": "513d95b5-807c-4ecc-868d-6ab4f67816da",
+                "message": {
+                    "id": "513d95b5-807c-4ecc-868d-6ab4f67816da",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701488778.200962,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nLet's go to the bank tomorrow after lunch and then drop off the library books. I'll make dinner if you can hang the Christmas lights!\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6f4c0a59-7f2f-4e36-b208-644b59c3a395",
+                "children": [
+                    "d38708c5-ba3d-4794-972e-5635929bec74"
+                ]
+            },
+            "d38708c5-ba3d-4794-972e-5635929bec74": {
+                "id": "d38708c5-ba3d-4794-972e-5635929bec74",
+                "message": {
+                    "id": "d38708c5-ba3d-4794-972e-5635929bec74",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701488779.383842,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Go to Bank after Lunch, Drop off Library Books, Make Dinner, Hang Christmas Lights"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "513d95b5-807c-4ecc-868d-6ab4f67816da",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "513d95b5-807c-4ecc-868d-6ab4f67816da",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "d38708c5-ba3d-4794-972e-5635929bec74",
+        "plugin_ids": null,
+        "conversation_id": "8d4a80ff-401a-47d6-b8f0-094de4227d37",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "8d4a80ff-401a-47d6-b8f0-094de4227d37"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701488013.377969,
+        "update_time": 1701488014.765093,
+        "mapping": {
+            "d67ff1a1-dc9b-469f-ad78-fe410904a7aa": {
+                "id": "d67ff1a1-dc9b-469f-ad78-fe410904a7aa",
+                "message": {
+                    "id": "d67ff1a1-dc9b-469f-ad78-fe410904a7aa",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "be023be4-8c7f-4e20-a6cb-f3496b8bfa8d"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "d67ff1a1-dc9b-469f-ad78-fe410904a7aa"
+                ]
+            },
+            "be023be4-8c7f-4e20-a6cb-f3496b8bfa8d": {
+                "id": "be023be4-8c7f-4e20-a6cb-f3496b8bfa8d",
+                "message": {
+                    "id": "be023be4-8c7f-4e20-a6cb-f3496b8bfa8d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d67ff1a1-dc9b-469f-ad78-fe410904a7aa",
+                "children": [
+                    "f95d88b5-cc0f-46f1-b75d-8164d12a892b"
+                ]
+            },
+            "f95d88b5-cc0f-46f1-b75d-8164d12a892b": {
+                "id": "f95d88b5-cc0f-46f1-b75d-8164d12a892b",
+                "message": {
+                    "id": "f95d88b5-cc0f-46f1-b75d-8164d12a892b",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701488013.379251,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nLet's go to the bank tomorrow after lunch and then drop off the library books. I'll make dinner if you can hang the Christmas lights!\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "be023be4-8c7f-4e20-a6cb-f3496b8bfa8d",
+                "children": [
+                    "3265e424-0375-4873-8f39-b8215551f94d"
+                ]
+            },
+            "3265e424-0375-4873-8f39-b8215551f94d": {
+                "id": "3265e424-0375-4873-8f39-b8215551f94d",
+                "message": {
+                    "id": "3265e424-0375-4873-8f39-b8215551f94d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701488014.763815,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Go to Bank After Lunch, Drop Off Library Books, Make Dinner, Hang Christmas Lights"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "f95d88b5-cc0f-46f1-b75d-8164d12a892b",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f95d88b5-cc0f-46f1-b75d-8164d12a892b",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3265e424-0375-4873-8f39-b8215551f94d",
+        "plugin_ids": null,
+        "conversation_id": "875b769f-838d-44c5-bb28-a3cf4a7f29ea",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "875b769f-838d-44c5-bb28-a3cf4a7f29ea"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701487989.317935,
+        "update_time": 1701487990.582063,
+        "mapping": {
+            "a8a5164a-0ab9-4a8a-b442-14f478f99955": {
+                "id": "a8a5164a-0ab9-4a8a-b442-14f478f99955",
+                "message": {
+                    "id": "a8a5164a-0ab9-4a8a-b442-14f478f99955",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "401fff9f-bd44-4e42-9426-06c11e058167"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "a8a5164a-0ab9-4a8a-b442-14f478f99955"
+                ]
+            },
+            "401fff9f-bd44-4e42-9426-06c11e058167": {
+                "id": "401fff9f-bd44-4e42-9426-06c11e058167",
+                "message": {
+                    "id": "401fff9f-bd44-4e42-9426-06c11e058167",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a8a5164a-0ab9-4a8a-b442-14f478f99955",
+                "children": [
+                    "34fb07ab-0479-4ca7-8510-1e89bc4f36eb"
+                ]
+            },
+            "34fb07ab-0479-4ca7-8510-1e89bc4f36eb": {
+                "id": "34fb07ab-0479-4ca7-8510-1e89bc4f36eb",
+                "message": {
+                    "id": "34fb07ab-0479-4ca7-8510-1e89bc4f36eb",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701487989.31954,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nLet's go to the bank tomorrow after lunch and then drop off the library books. I'll make dinner if you can hang the Christmas lights!\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "401fff9f-bd44-4e42-9426-06c11e058167",
+                "children": [
+                    "39e65cf5-5162-4278-88d1-2361306ab1dd"
+                ]
+            },
+            "39e65cf5-5162-4278-88d1-2361306ab1dd": {
+                "id": "39e65cf5-5162-4278-88d1-2361306ab1dd",
+                "message": {
+                    "id": "39e65cf5-5162-4278-88d1-2361306ab1dd",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701487990.579514,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Go to Bank Tomorrow After Lunch, Drop Off Library Books, Make Dinner, Hang Christmas Lights"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "34fb07ab-0479-4ca7-8510-1e89bc4f36eb",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "34fb07ab-0479-4ca7-8510-1e89bc4f36eb",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "39e65cf5-5162-4278-88d1-2361306ab1dd",
+        "plugin_ids": null,
+        "conversation_id": "cd105cc4-dd1c-43f7-ab8c-c335ad5b23dc",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "cd105cc4-dd1c-43f7-ab8c-c335ad5b23dc"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701487888.095787,
+        "update_time": 1701487893.294454,
+        "mapping": {
+            "b92efedc-8a12-4577-8ad9-d26f52925159": {
+                "id": "b92efedc-8a12-4577-8ad9-d26f52925159",
+                "message": {
+                    "id": "b92efedc-8a12-4577-8ad9-d26f52925159",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "a6041954-bb39-432f-8bcd-d298340013c7"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "b92efedc-8a12-4577-8ad9-d26f52925159"
+                ]
+            },
+            "a6041954-bb39-432f-8bcd-d298340013c7": {
+                "id": "a6041954-bb39-432f-8bcd-d298340013c7",
+                "message": {
+                    "id": "a6041954-bb39-432f-8bcd-d298340013c7",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b92efedc-8a12-4577-8ad9-d26f52925159",
+                "children": [
+                    "2d630ec6-9f40-4c9a-8b73-68e902aa1e91"
+                ]
+            },
+            "2d630ec6-9f40-4c9a-8b73-68e902aa1e91": {
+                "id": "2d630ec6-9f40-4c9a-8b73-68e902aa1e91",
+                "message": {
+                    "id": "2d630ec6-9f40-4c9a-8b73-68e902aa1e91",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701487888.097572,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nLet's go to the bank tomorrow after lunch and then drop off the library books. I'll make dinner if you can hang the Christmas lights!\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a6041954-bb39-432f-8bcd-d298340013c7",
+                "children": [
+                    "d7ceb471-50c9-45e8-b661-54618397607c"
+                ]
+            },
+            "d7ceb471-50c9-45e8-b661-54618397607c": {
+                "id": "d7ceb471-50c9-45e8-b661-54618397607c",
+                "message": {
+                    "id": "d7ceb471-50c9-45e8-b661-54618397607c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701487893.293404,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Go to Bank Tomorrow After Lunch, Drop Off Library Books, Make Dinner, Hang Christmas Lights"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "2d630ec6-9f40-4c9a-8b73-68e902aa1e91",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2d630ec6-9f40-4c9a-8b73-68e902aa1e91",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "d7ceb471-50c9-45e8-b661-54618397607c",
+        "plugin_ids": null,
+        "conversation_id": "3725594b-c665-4482-89fc-49d720530222",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "3725594b-c665-4482-89fc-49d720530222"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701481158.807335,
+        "update_time": 1701482880.22354,
+        "mapping": {
+            "15f1fc2b-eb79-4670-9472-f66823fad5df": {
+                "id": "15f1fc2b-eb79-4670-9472-f66823fad5df",
+                "message": {
+                    "id": "15f1fc2b-eb79-4670-9472-f66823fad5df",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "77dde64a-631e-47f9-bdca-bd34007691e2"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "15f1fc2b-eb79-4670-9472-f66823fad5df"
+                ]
+            },
+            "77dde64a-631e-47f9-bdca-bd34007691e2": {
+                "id": "77dde64a-631e-47f9-bdca-bd34007691e2",
+                "message": {
+                    "id": "77dde64a-631e-47f9-bdca-bd34007691e2",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "15f1fc2b-eb79-4670-9472-f66823fad5df",
+                "children": [
+                    "70872cad-53fc-4e65-8593-6c00091d9f89"
+                ]
+            },
+            "70872cad-53fc-4e65-8593-6c00091d9f89": {
+                "id": "70872cad-53fc-4e65-8593-6c00091d9f89",
+                "message": {
+                    "id": "70872cad-53fc-4e65-8593-6c00091d9f89",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701481158.809129,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nJust a reminder: you need to email the client proposal by noon, order new laptops for the team, and schedule the quarterly review meeting for next week.\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "77dde64a-631e-47f9-bdca-bd34007691e2",
+                "children": [
+                    "504e4716-cb44-4b58-806b-4350610ae9c0"
+                ]
+            },
+            "504e4716-cb44-4b58-806b-4350610ae9c0": {
+                "id": "504e4716-cb44-4b58-806b-4350610ae9c0",
+                "message": {
+                    "id": "504e4716-cb44-4b58-806b-4350610ae9c0",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701481160.058734,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Email Client Proposal by Noon, Order New Laptops for Team, Schedule Quarterly Review Meeting for Next Week"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "70872cad-53fc-4e65-8593-6c00091d9f89",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "70872cad-53fc-4e65-8593-6c00091d9f89",
+                "children": [
+                    "f901cac4-af7f-4120-8fbd-ee08533d4986"
+                ]
+            },
+            "f901cac4-af7f-4120-8fbd-ee08533d4986": {
+                "id": "f901cac4-af7f-4120-8fbd-ee08533d4986",
+                "message": {
+                    "id": "f901cac4-af7f-4120-8fbd-ee08533d4986",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701482871.401619,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Awesome. Now I split those by comma. The database we\u2019re headed to has 4 properties: Title, Due Date, Label, and Status. What will an array look like according to the instructions below? (Let\u2019s assume Im entering the Due Date of tomorrow, adding a Label of \u201cimport\u201d, and the Status is \u201cNot started\u201d. \n\nThis action allows you to add new entries to an existing database.\n\nChoose the database you want to add value to or enter its ID.\n\nThe 'values' field accepts an array or dictionaries or JSON-formatted text. Each item in the array will be a new entry.\n\nThe keys of the dictionary should match the names of the database properties exactly (case-sensitive). The value needs to match the expected type in the database. For example a checkbox needs to be a bool (true or false), a number needs to be a number and everything else needs to be text.\n\nDate values should be formatted as ISO 8601, with or without time values. For example: '2020-12-08T12:00:00Z' or just '2020-12-08'.\n\nIf you need a start and end date, set the value to both dates separated by a comma.\n\nMulti-select values should be a comma-separated string of values.\n\nDatabase values with the following types aren't currently supported: formula, relation, people & rollup.\n\nYou can optionally add content blocks to the page (created using the 'Create X Block' actions) as well as change the entry's icon and cover image."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "504e4716-cb44-4b58-806b-4350610ae9c0",
+                "children": [
+                    "6af6b662-319a-4d31-af8c-20c2476f4916"
+                ]
+            },
+            "6af6b662-319a-4d31-af8c-20c2476f4916": {
+                "id": "6af6b662-319a-4d31-af8c-20c2476f4916",
+                "message": {
+                    "id": "6af6b662-319a-4d31-af8c-20c2476f4916",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701482880.221861,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Given the instructions and the information you've provided, the array to add new entries to your database would look something like this:\n\n```json\n[\n    {\n        \"Title\": \"Email Client Proposal by Noon\",\n        \"Due Date\": \"2023-12-03\",\n        \"Label\": \"import\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Laptops for Team\",\n        \"Due Date\": \"2023-12-03\",\n        \"Label\": \"import\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Quarterly Review Meeting for Next Week\",\n        \"Due Date\": \"2023-12-03\",\n        \"Label\": \"import\",\n        \"Status\": \"Not started\"\n    }\n]\n```\n\nThis array consists of dictionaries, each representing a task with its properties matching your database schema. The due date is set as tomorrow's date, formatted as per ISO 8601 standards."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "f901cac4-af7f-4120-8fbd-ee08533d4986",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f901cac4-af7f-4120-8fbd-ee08533d4986",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "6af6b662-319a-4d31-af8c-20c2476f4916",
+        "plugin_ids": null,
+        "conversation_id": "e64775d5-aba6-4d12-9169-b620161cd83f",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e64775d5-aba6-4d12-9169-b620161cd83f"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701481041.501897,
+        "update_time": 1701481042.833315,
+        "mapping": {
+            "3cea8716-062a-4742-bcdb-c97157de91d5": {
+                "id": "3cea8716-062a-4742-bcdb-c97157de91d5",
+                "message": {
+                    "id": "3cea8716-062a-4742-bcdb-c97157de91d5",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "883323a5-0a55-494e-b0be-5dba64820dcc"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3cea8716-062a-4742-bcdb-c97157de91d5"
+                ]
+            },
+            "883323a5-0a55-494e-b0be-5dba64820dcc": {
+                "id": "883323a5-0a55-494e-b0be-5dba64820dcc",
+                "message": {
+                    "id": "883323a5-0a55-494e-b0be-5dba64820dcc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3cea8716-062a-4742-bcdb-c97157de91d5",
+                "children": [
+                    "7a9c6157-f3cd-4a14-b1ee-8856dddea1c4"
+                ]
+            },
+            "7a9c6157-f3cd-4a14-b1ee-8856dddea1c4": {
+                "id": "7a9c6157-f3cd-4a14-b1ee-8856dddea1c4",
+                "message": {
+                    "id": "7a9c6157-f3cd-4a14-b1ee-8856dddea1c4",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701481041.502948,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nJust a reminder: you need to email the client proposal by noon, order new laptops for the team, and schedule the quarterly review meeting for next week.\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "883323a5-0a55-494e-b0be-5dba64820dcc",
+                "children": [
+                    "353a2b87-9b98-4dcb-a4eb-bc3366266bd8"
+                ]
+            },
+            "353a2b87-9b98-4dcb-a4eb-bc3366266bd8": {
+                "id": "353a2b87-9b98-4dcb-a4eb-bc3366266bd8",
+                "message": {
+                    "id": "353a2b87-9b98-4dcb-a4eb-bc3366266bd8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701481042.832185,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Email Client Proposal by Noon, Order New Laptops for the Team, Schedule Quarterly Review Meeting for Next Week"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "7a9c6157-f3cd-4a14-b1ee-8856dddea1c4",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7a9c6157-f3cd-4a14-b1ee-8856dddea1c4",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "353a2b87-9b98-4dcb-a4eb-bc3366266bd8",
+        "plugin_ids": null,
+        "conversation_id": "e9925d17-5077-4fa3-90eb-59b1fb12550d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e9925d17-5077-4fa3-90eb-59b1fb12550d"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701480947.494734,
+        "update_time": 1701480948.686899,
+        "mapping": {
+            "ac81c8db-691c-4b38-81f3-6c5985dc0aa3": {
+                "id": "ac81c8db-691c-4b38-81f3-6c5985dc0aa3",
+                "message": {
+                    "id": "ac81c8db-691c-4b38-81f3-6c5985dc0aa3",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "11e0d858-c4a6-48da-b037-5a0a7e3dd29f"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "ac81c8db-691c-4b38-81f3-6c5985dc0aa3"
+                ]
+            },
+            "11e0d858-c4a6-48da-b037-5a0a7e3dd29f": {
+                "id": "11e0d858-c4a6-48da-b037-5a0a7e3dd29f",
+                "message": {
+                    "id": "11e0d858-c4a6-48da-b037-5a0a7e3dd29f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ac81c8db-691c-4b38-81f3-6c5985dc0aa3",
+                "children": [
+                    "cf991d80-e6f5-4b49-80d6-d427b034adde"
+                ]
+            },
+            "cf991d80-e6f5-4b49-80d6-d427b034adde": {
+                "id": "cf991d80-e6f5-4b49-80d6-d427b034adde",
+                "message": {
+                    "id": "cf991d80-e6f5-4b49-80d6-d427b034adde",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480947.496106,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nJust a reminder: you need to email the client proposal by noon, order new laptops for the team, and schedule the quarterly review meeting for next week.\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "11e0d858-c4a6-48da-b037-5a0a7e3dd29f",
+                "children": [
+                    "4af59fac-e311-4246-9b68-e2251305a0de"
+                ]
+            },
+            "4af59fac-e311-4246-9b68-e2251305a0de": {
+                "id": "4af59fac-e311-4246-9b68-e2251305a0de",
+                "message": {
+                    "id": "4af59fac-e311-4246-9b68-e2251305a0de",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480948.685982,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Email Client Proposal by Noon, Order New Laptops for Team, Schedule Quarterly Review Meeting for Next Week"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "cf991d80-e6f5-4b49-80d6-d427b034adde",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "cf991d80-e6f5-4b49-80d6-d427b034adde",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "4af59fac-e311-4246-9b68-e2251305a0de",
+        "plugin_ids": null,
+        "conversation_id": "e156039c-df4b-49d7-afa6-decbf72bc9c0",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e156039c-df4b-49d7-afa6-decbf72bc9c0"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701480891.072888,
+        "update_time": 1701480894.772016,
+        "mapping": {
+            "4471bcc6-959e-4276-9d89-06924d0f0aa3": {
+                "id": "4471bcc6-959e-4276-9d89-06924d0f0aa3",
+                "message": {
+                    "id": "4471bcc6-959e-4276-9d89-06924d0f0aa3",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "children": [
+                    "09510e9a-7b61-4ac3-b70d-9a3361d1b7f6"
+                ]
+            },
+            "C42A540F-B752-4853-BF05-D75F85D5691D": {
+                "id": "C42A540F-B752-4853-BF05-D75F85D5691D",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4471bcc6-959e-4276-9d89-06924d0f0aa3"
+                ]
+            },
+            "09510e9a-7b61-4ac3-b70d-9a3361d1b7f6": {
+                "id": "09510e9a-7b61-4ac3-b70d-9a3361d1b7f6",
+                "message": {
+                    "id": "09510e9a-7b61-4ac3-b70d-9a3361d1b7f6",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4471bcc6-959e-4276-9d89-06924d0f0aa3",
+                "children": [
+                    "26ea6627-b374-49ed-8e83-eda0e02dc81c"
+                ]
+            },
+            "26ea6627-b374-49ed-8e83-eda0e02dc81c": {
+                "id": "26ea6627-b374-49ed-8e83-eda0e02dc81c",
+                "message": {
+                    "id": "26ea6627-b374-49ed-8e83-eda0e02dc81c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480891.075772,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nJust a reminder: you need to email the client proposal by noon, order new laptops for the team, and schedule the quarterly review meeting for next week.\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "09510e9a-7b61-4ac3-b70d-9a3361d1b7f6",
+                "children": [
+                    "7496e721-d3e3-4931-9c6a-8157fe3bd02d"
+                ]
+            },
+            "7496e721-d3e3-4931-9c6a-8157fe3bd02d": {
+                "id": "7496e721-d3e3-4931-9c6a-8157fe3bd02d",
+                "message": {
+                    "id": "7496e721-d3e3-4931-9c6a-8157fe3bd02d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480894.77081,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Email Client Proposal by Noon, Order New Laptops for the Team, Schedule Quarterly Review Meeting for Next Week"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "26ea6627-b374-49ed-8e83-eda0e02dc81c",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "26ea6627-b374-49ed-8e83-eda0e02dc81c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "7496e721-d3e3-4931-9c6a-8157fe3bd02d",
+        "plugin_ids": null,
+        "conversation_id": "b072c68b-3d1b-4dca-999f-5661bd09ac1a",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "b072c68b-3d1b-4dca-999f-5661bd09ac1a"
+    },
+    {
+        "title": "Extracted Action Items: String",
+        "create_time": 1701480427.365421,
+        "update_time": 1701480792.971488,
+        "mapping": {
+            "1e76d422-4cdd-437c-9ae8-b73252fb0e14": {
+                "id": "1e76d422-4cdd-437c-9ae8-b73252fb0e14",
+                "message": {
+                    "id": "1e76d422-4cdd-437c-9ae8-b73252fb0e14",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1BD2C799-A144-401B-838E-43FD82A05373",
+                "children": [
+                    "ad08eefc-78b8-44bf-8597-a6f7a98eeaf7"
+                ]
+            },
+            "1BD2C799-A144-401B-838E-43FD82A05373": {
+                "id": "1BD2C799-A144-401B-838E-43FD82A05373",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "1e76d422-4cdd-437c-9ae8-b73252fb0e14"
+                ]
+            },
+            "ad08eefc-78b8-44bf-8597-a6f7a98eeaf7": {
+                "id": "ad08eefc-78b8-44bf-8597-a6f7a98eeaf7",
+                "message": {
+                    "id": "ad08eefc-78b8-44bf-8597-a6f7a98eeaf7",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "1e76d422-4cdd-437c-9ae8-b73252fb0e14",
+                "children": [
+                    "edbaf310-4024-4179-b361-d5b9bde8d816"
+                ]
+            },
+            "edbaf310-4024-4179-b361-d5b9bde8d816": {
+                "id": "edbaf310-4024-4179-b361-d5b9bde8d816",
+                "message": {
+                    "id": "edbaf310-4024-4179-b361-d5b9bde8d816",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480427.366542,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nLet's go to the bank tomorrow after lunch and then drop off the library books. I'll make dinner if you can hang the Christmas lights!\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ad08eefc-78b8-44bf-8597-a6f7a98eeaf7",
+                "children": [
+                    "5fb0b7dc-f73a-47a6-b822-9df4c8dd9821"
+                ]
+            },
+            "5fb0b7dc-f73a-47a6-b822-9df4c8dd9821": {
+                "id": "5fb0b7dc-f73a-47a6-b822-9df4c8dd9821",
+                "message": {
+                    "id": "5fb0b7dc-f73a-47a6-b822-9df4c8dd9821",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480428.897028,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Go to Bank After Lunch, Drop Off Library Books, Make Dinner, Hang Christmas Lights"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "edbaf310-4024-4179-b361-d5b9bde8d816",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "edbaf310-4024-4179-b361-d5b9bde8d816",
+                "children": [
+                    "ab7dc1c2-1ae4-4d1e-99be-0be77ffc6f7c"
+                ]
+            },
+            "ab7dc1c2-1ae4-4d1e-99be-0be77ffc6f7c": {
+                "id": "ab7dc1c2-1ae4-4d1e-99be-0be77ffc6f7c",
+                "message": {
+                    "id": "ab7dc1c2-1ae4-4d1e-99be-0be77ffc6f7c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480440.704174,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "unsynced\n------\n\n<!-- block system -->\nYou are a helpful few-shot completion bot.\nToday is 12/1/23. \n<!-- endblock -->\n\n<!-- block user -->\n# Review the examples:\n\n\t1.\tExample 1 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\t\u2022\tAction Items: \u201cSchedule a Meeting with the Marketing Team, Buy Office Supplies, Send Monthly Report by Friday\u201d\n\t2.\tExample 2 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cRemind me to call the supplier tomorrow, update the project timeline, and review the new applications.\u201d\n\t\u2022\tAction Items: \u201cCall Supplier Tomorrow, Update Project Timeline, Review New Applications\u201d\n\t3.\tExample 3 (User Input \u2192 Extracted Action Items)\n\t\u2022\tUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\t\u2022\tAction Items: \u201cFinalize Budget Report, Attend Workshop, Respond to Client Emails\u201d\n\nThe string should be the ONLY object you return. \n\nPlease extract the action items from the following user input and return them as a comma-separated string. Use the format demonstrated in the examples above.\n\nLet's go to the bank tomorrow after lunch and then drop off the library books. I'll make dinner if you can hang the Christmas lights!\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5fb0b7dc-f73a-47a6-b822-9df4c8dd9821",
+                "children": [
+                    "1c5ccc1f-73b8-44f1-8775-37a45bd5b535"
+                ]
+            },
+            "1c5ccc1f-73b8-44f1-8775-37a45bd5b535": {
+                "id": "1c5ccc1f-73b8-44f1-8775-37a45bd5b535",
+                "message": {
+                    "id": "1c5ccc1f-73b8-44f1-8775-37a45bd5b535",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701480442.66277,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Go to Bank Tomorrow After Lunch, Drop Off Library Books, Make Dinner, Hang Christmas Lights"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "ab7dc1c2-1ae4-4d1e-99be-0be77ffc6f7c",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab7dc1c2-1ae4-4d1e-99be-0be77ffc6f7c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1c5ccc1f-73b8-44f1-8775-37a45bd5b535",
+        "plugin_ids": null,
+        "conversation_id": "df7ede5e-277d-40c3-8e53-2e84aca2a33b",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "df7ede5e-277d-40c3-8e53-2e84aca2a33b"
+    }
+]

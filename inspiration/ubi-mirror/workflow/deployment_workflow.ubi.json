@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "PerceptionChain",
+  "path": "workflow/deployment_workflow.md",
+  "source": "ubi",
+  "content": "# Deployment Workflow\n\n## Steps\n\n### 1. Validation\n- Run all tests\n- Check coverage\n- Security audit\n- Performance verify\n\n### 2. Staging\n- Deploy to testnet\n- Multi-node testing\n- Load testing\n- Monitor metrics\n\n### 3. Production\n- Version tagging\n- Deploy mainnet\n- Health checks\n- Performance baseline\n\n### 4. Monitoring\n- Log aggregation\n- Metric collection\n- Alert setup\n- Status dashboard\n\n## Decision Gates\n- All tests passing\n- Security cleared\n- Performance met\n- Resources ready\n\n## Success Criteria\n- Clean deployment\n- No downtime\n- Metrics normal\n- No incidents\n\n## Example\n```rust\n// Deployment checks\nasync fn validate_deployment() -> Result<(), Error> {\n    // 1. Run tests\n    cargo::test_all()?;\n    \n    // 2. Security audit\n    security::audit()?;\n    \n    // 3. Performance check\n    assert_performance_metrics()?;\n    \n    // 4. Resource validation\n    validate_node_resources()?;\n    \n    Ok(())\n}"
+}

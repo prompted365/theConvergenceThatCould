@@ -1,0 +1,49 @@
+# Model ID Mapping Configuration
+# Maps Harpoon internal model IDs to Hosted AI catalog IDs
+
+router_models:
+  # Light classification and routing model
+  gemma-2b:
+    hosted_ai_id: "google/gemma-2b-it"
+    description: "Fast classification and extraction"
+    resource_requirements:
+      min_tflops: 5
+      min_vram_mb: 2048
+      max_vram_mb: 4096
+    typical_latency_ms: 100
+    context_window: 4096
+    
+  # Heavy reasoning model  
+  qwen-30b:
+    hosted_ai_id: "alibaba/qwen-30b-chat"
+    description: "Complex reasoning and code generation" 
+    resource_requirements:
+      min_tflops: 30
+      min_vram_mb: 20480
+      max_vram_mb: 40960
+    typical_latency_ms: 1500
+    context_window: 8192
+
+routing_logic:
+  # Route simple tasks to lighter model
+  light_threshold: 0.3
+  
+  # Route complex tasks to heavy model
+  heavy_threshold: 0.7
+  
+  # Default routing strategy
+  default_model: "gemma-2b"
+  fallback_model: "qwen-30b"
+  
+  # Batch size optimization
+  batch_sizes:
+    gemma-2b: 16
+    qwen-30b: 1
+
+# Hosted AI specific configuration
+hosted_ai:
+  overcommit_enabled: true
+  preemptible: true
+  priority_class: "normal"
+  allocation_timeout_seconds: 60
+  max_retry_attempts: 3

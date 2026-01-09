@@ -1,0 +1,3 @@
+use wasm_bindgen::prelude::*; use serde::{Serialize,Deserialize};
+    #[derive(Serialize,Deserialize)] pub struct TickIn{pub residues:Vec<f64>,pub mtype:String} #[derive(Serialize,Deserialize)] pub struct SignalOut{pub signal:f64,pub latency_ms:u32}
+    #[wasm_bindgen] pub fn run_tick(json_in:&str)->String{let p:TickIn=serde_json::from_str(json_in).unwrap_or(TickIn{residues:vec![],mtype:"tick".into()}); let avg=if p.residues.is_empty(){0.0}else{p.residues.iter().map(|x|x.abs()).sum::<f64>()/p.residues.len() as f64}; let sig=(avg*1.3).clamp(0.0,1.0); serde_json::to_string(&SignalOut{signal:sig,latency_ms:9}).unwrap()}

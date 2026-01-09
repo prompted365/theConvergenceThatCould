@@ -1,0 +1,22 @@
+{
+  "pattern_id": "btc_momentum_v3",
+  "evidence": {
+    "backtests": [
+      "hash:example"
+    ],
+    "confidence": 0.82
+  },
+  "assets": {
+    "primary": "BTCUSD",
+    "secondary": [
+      "WTI_CRUDE",
+      "VIX"
+    ]
+  },
+  "trust_floor": 0.72,
+  "requester": "qwen-foreman",
+  "ubiqlabel": {
+    "anchor_prev": "\u27e8h_{t-1},\u22a5\u2080\u27e9",
+    "anchor_next": "\u27e8h_t,\u22a5\u2080\u27e9"
+  }
+}

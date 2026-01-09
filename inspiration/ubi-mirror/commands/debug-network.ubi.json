@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/debug-network.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"debug-network\",\n  \"description\": \"Diagnose networking issues\",\n  \"parameters\": {\n    \"node\": {\n      \"type\": \"string\",\n      \"description\": \"Optional node ID to debug\",\n      \"required\": false\n    },\n    \"verbose\": {\n      \"type\": \"boolean\",\n      \"description\": \"Enable verbose logging\",\n      \"required\": false,\n      \"default\": false\n    }\n  },\n  \"examples\": [\n    \"/debug-network\",\n    \"/debug-network --node node-123\",\n    \"/debug-network --verbose\"\n  ],\n  \"output\": {\n    \"success\": \"Network diagnostic report\",\n    \"format\": [\n      \"1. Connection Status\",\n      \"2. Network Metrics\",\n      \"3. Error Logs\",\n      \"4. Peer Information\",\n      \"5. Recommendations\"\n    ]\n  },\n  \"error_handling\": {\n    \"node_offline\": \"Node connectivity error\",\n    \"invalid_node\": \"Node ID validation error\",\n    \"network_error\": \"Network diagnostic failure\"\n  }\n}"
+}

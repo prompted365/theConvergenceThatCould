@@ -1,0 +1,1765 @@
+[
+    {
+        "title": "Budget Proposal and Tasks",
+        "create_time": 1701512490.584855,
+        "update_time": 1701512875.195738,
+        "mapping": {
+            "c1a4ccc0-1b05-410b-8b81-66b9d31e9e14": {
+                "id": "c1a4ccc0-1b05-410b-8b81-66b9d31e9e14",
+                "message": {
+                    "id": "c1a4ccc0-1b05-410b-8b81-66b9d31e9e14",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "cdf4d14f-34d8-4f28-a4ef-006f7312f127"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "c1a4ccc0-1b05-410b-8b81-66b9d31e9e14"
+                ]
+            },
+            "cdf4d14f-34d8-4f28-a4ef-006f7312f127": {
+                "id": "cdf4d14f-34d8-4f28-a4ef-006f7312f127",
+                "message": {
+                    "id": "cdf4d14f-34d8-4f28-a4ef-006f7312f127",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c1a4ccc0-1b05-410b-8b81-66b9d31e9e14",
+                "children": [
+                    "c84fb9c4-622d-4644-8dd3-0a10641a6f8e"
+                ]
+            },
+            "c84fb9c4-622d-4644-8dd3-0a10641a6f8e": {
+                "id": "c84fb9c4-622d-4644-8dd3-0a10641a6f8e",
+                "message": {
+                    "id": "c84fb9c4-622d-4644-8dd3-0a10641a6f8e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701512490.586595,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n# Please output the json in plain text as the codeblock cannot be parsed.\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "cdf4d14f-34d8-4f28-a4ef-006f7312f127",
+                "children": [
+                    "a54b2b7e-5218-498f-9a87-8b0c0a9cff50"
+                ]
+            },
+            "a54b2b7e-5218-498f-9a87-8b0c0a9cff50": {
+                "id": "a54b2b7e-5218-498f-9a87-8b0c0a9cff50",
+                "message": {
+                    "id": "a54b2b7e-5218-498f-9a87-8b0c0a9cff50",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701512504.425877,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Meeting Confirmation\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department for Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "c84fb9c4-622d-4644-8dd3-0a10641a6f8e",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c84fb9c4-622d-4644-8dd3-0a10641a6f8e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "a54b2b7e-5218-498f-9a87-8b0c0a9cff50",
+        "plugin_ids": null,
+        "conversation_id": "e167e639-da84-47f4-b32d-23a03e1a87f9",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e167e639-da84-47f4-b32d-23a03e1a87f9"
+    },
+    {
+        "title": "Task JSON Extraction Request",
+        "create_time": 1701512718.000665,
+        "update_time": 1701512871.486149,
+        "mapping": {
+            "34b3ea5b-c5ba-47c1-b212-6da959ecd7cd": {
+                "id": "34b3ea5b-c5ba-47c1-b212-6da959ecd7cd",
+                "message": {
+                    "id": "34b3ea5b-c5ba-47c1-b212-6da959ecd7cd",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "019194af-4894-41f4-8923-1b55ae415791"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "34b3ea5b-c5ba-47c1-b212-6da959ecd7cd"
+                ]
+            },
+            "019194af-4894-41f4-8923-1b55ae415791": {
+                "id": "019194af-4894-41f4-8923-1b55ae415791",
+                "message": {
+                    "id": "019194af-4894-41f4-8923-1b55ae415791",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "34b3ea5b-c5ba-47c1-b212-6da959ecd7cd",
+                "children": [
+                    "0cf55392-cad6-4857-b229-504a553f3b88"
+                ]
+            },
+            "0cf55392-cad6-4857-b229-504a553f3b88": {
+                "id": "0cf55392-cad6-4857-b229-504a553f3b88",
+                "message": {
+                    "id": "0cf55392-cad6-4857-b229-504a553f3b88",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701512718.002025,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Meeting Confirmation\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department for Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n# Please output the json in plain text as the codeblock cannot be parsed.\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "019194af-4894-41f4-8923-1b55ae415791",
+                "children": [
+                    "3c2ee16b-14f4-49dd-8d56-44565c20c770"
+                ]
+            },
+            "3c2ee16b-14f4-49dd-8d56-44565c20c770": {
+                "id": "3c2ee16b-14f4-49dd-8d56-44565c20c770",
+                "message": {
+                    "id": "3c2ee16b-14f4-49dd-8d56-44565c20c770",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701512732.469464,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Meeting Confirmation\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department for Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "0cf55392-cad6-4857-b229-504a553f3b88",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0cf55392-cad6-4857-b229-504a553f3b88",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3c2ee16b-14f4-49dd-8d56-44565c20c770",
+        "plugin_ids": null,
+        "conversation_id": "c2ec3346-6fad-4053-88ef-4e12db61107f",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "c2ec3346-6fad-4053-88ef-4e12db61107f"
+    },
+    {
+        "title": "Task Division and Discussion",
+        "create_time": 1701511789.45819,
+        "update_time": 1701512429.330733,
+        "mapping": {
+            "8cf68737-3382-4124-a963-5a3fb64edb47": {
+                "id": "8cf68737-3382-4124-a963-5a3fb64edb47",
+                "message": {
+                    "id": "8cf68737-3382-4124-a963-5a3fb64edb47",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "42441e11-6f63-423a-ae01-1fb45e2e1a15"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "8cf68737-3382-4124-a963-5a3fb64edb47"
+                ]
+            },
+            "42441e11-6f63-423a-ae01-1fb45e2e1a15": {
+                "id": "42441e11-6f63-423a-ae01-1fb45e2e1a15",
+                "message": {
+                    "id": "42441e11-6f63-423a-ae01-1fb45e2e1a15",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8cf68737-3382-4124-a963-5a3fb64edb47",
+                "children": [
+                    "33a30211-a444-4cf7-846b-1928147f9ba3"
+                ]
+            },
+            "33a30211-a444-4cf7-846b-1928147f9ba3": {
+                "id": "33a30211-a444-4cf7-846b-1928147f9ba3",
+                "message": {
+                    "id": "33a30211-a444-4cf7-846b-1928147f9ba3",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511789.459635,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n# Please output the json in plain text as the codeblock cannot be parsed.\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "42441e11-6f63-423a-ae01-1fb45e2e1a15",
+                "children": [
+                    "38a9cdc2-3fdb-45ba-9dab-eb2ec067f975"
+                ]
+            },
+            "38a9cdc2-3fdb-45ba-9dab-eb2ec067f975": {
+                "id": "38a9cdc2-3fdb-45ba-9dab-eb2ec067f975",
+                "message": {
+                    "id": "38a9cdc2-3fdb-45ba-9dab-eb2ec067f975",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511805.268767,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Meeting Confirmation\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Team Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT for Software Update on Workstations\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "33a30211-a444-4cf7-846b-1928147f9ba3",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "33a30211-a444-4cf7-846b-1928147f9ba3",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "38a9cdc2-3fdb-45ba-9dab-eb2ec067f975",
+        "plugin_ids": null,
+        "conversation_id": "43a230a3-ec4c-4cd8-980f-5e2c2a836a51",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "43a230a3-ec4c-4cd8-980f-5e2c2a836a51"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701511602.518909,
+        "update_time": 1701511617.75985,
+        "mapping": {
+            "7db13291-0703-445e-8afd-e55860d5f603": {
+                "id": "7db13291-0703-445e-8afd-e55860d5f603",
+                "message": {
+                    "id": "7db13291-0703-445e-8afd-e55860d5f603",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "2ac66662-c7ce-41b2-8695-01460f8b76c9"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "7db13291-0703-445e-8afd-e55860d5f603"
+                ]
+            },
+            "2ac66662-c7ce-41b2-8695-01460f8b76c9": {
+                "id": "2ac66662-c7ce-41b2-8695-01460f8b76c9",
+                "message": {
+                    "id": "2ac66662-c7ce-41b2-8695-01460f8b76c9",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7db13291-0703-445e-8afd-e55860d5f603",
+                "children": [
+                    "fd4934c1-dc35-4c9f-969e-9def26ff18c6"
+                ]
+            },
+            "fd4934c1-dc35-4c9f-969e-9def26ff18c6": {
+                "id": "fd4934c1-dc35-4c9f-969e-9def26ff18c6",
+                "message": {
+                    "id": "fd4934c1-dc35-4c9f-969e-9def26ff18c6",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511602.520211,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "2ac66662-c7ce-41b2-8695-01460f8b76c9",
+                "children": [
+                    "5f4aa6eb-0d51-4cb5-b57e-8e392f7adba9"
+                ]
+            },
+            "5f4aa6eb-0d51-4cb5-b57e-8e392f7adba9": {
+                "id": "5f4aa6eb-0d51-4cb5-b57e-8e392f7adba9",
+                "message": {
+                    "id": "5f4aa6eb-0d51-4cb5-b57e-8e392f7adba9",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511617.757756,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "```json\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client about Meeting Next Month\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department about Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n```"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "fd4934c1-dc35-4c9f-969e-9def26ff18c6",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fd4934c1-dc35-4c9f-969e-9def26ff18c6",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "5f4aa6eb-0d51-4cb5-b57e-8e392f7adba9",
+        "plugin_ids": null,
+        "conversation_id": "cbbcb630-9425-4404-b7d5-ff222189321a",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "cbbcb630-9425-4404-b7d5-ff222189321a"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701511516.889893,
+        "update_time": 1701511556.690803,
+        "mapping": {
+            "031fda00-6f7b-4bb6-a7bb-b6a613611471": {
+                "id": "031fda00-6f7b-4bb6-a7bb-b6a613611471",
+                "message": {
+                    "id": "031fda00-6f7b-4bb6-a7bb-b6a613611471",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "910df930-52da-4e8d-9078-6d3283fbc08b"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "031fda00-6f7b-4bb6-a7bb-b6a613611471"
+                ]
+            },
+            "910df930-52da-4e8d-9078-6d3283fbc08b": {
+                "id": "910df930-52da-4e8d-9078-6d3283fbc08b",
+                "message": {
+                    "id": "910df930-52da-4e8d-9078-6d3283fbc08b",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "031fda00-6f7b-4bb6-a7bb-b6a613611471",
+                "children": [
+                    "367e65b8-10ab-40ba-9bbb-49f33478fb89"
+                ]
+            },
+            "367e65b8-10ab-40ba-9bbb-49f33478fb89": {
+                "id": "367e65b8-10ab-40ba-9bbb-49f33478fb89",
+                "message": {
+                    "id": "367e65b8-10ab-40ba-9bbb-49f33478fb89",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511516.891476,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "910df930-52da-4e8d-9078-6d3283fbc08b",
+                "children": [
+                    "a5519e22-f567-42fe-b4b7-1b2c539ace81"
+                ]
+            },
+            "a5519e22-f567-42fe-b4b7-1b2c539ace81": {
+                "id": "a5519e22-f567-42fe-b4b7-1b2c539ace81",
+                "message": {
+                    "id": "a5519e22-f567-42fe-b4b7-1b2c539ace81",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511531.132261,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "```json\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Meeting Next Month\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder to Team About Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department About Updating Software on Workstations\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n```"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "367e65b8-10ab-40ba-9bbb-49f33478fb89",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "367e65b8-10ab-40ba-9bbb-49f33478fb89",
+                "children": [
+                    "29b97f39-3bc6-450a-8b9e-4636fda8f5ac"
+                ]
+            },
+            "29b97f39-3bc6-450a-8b9e-4636fda8f5ac": {
+                "id": "29b97f39-3bc6-450a-8b9e-4636fda8f5ac",
+                "message": {
+                    "id": "29b97f39-3bc6-450a-8b9e-4636fda8f5ac",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511536.357238,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a5519e22-f567-42fe-b4b7-1b2c539ace81",
+                "children": [
+                    "6a69196e-b6c7-45ef-91fc-6b62c236d719"
+                ]
+            },
+            "6a69196e-b6c7-45ef-91fc-6b62c236d719": {
+                "id": "6a69196e-b6c7-45ef-91fc-6b62c236d719",
+                "message": {
+                    "id": "6a69196e-b6c7-45ef-91fc-6b62c236d719",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511556.688577,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "```json\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Draft Initial Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Meeting Next Month\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder to Team About Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department About Updating Software on Workstations\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n```"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "29b97f39-3bc6-450a-8b9e-4636fda8f5ac",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "29b97f39-3bc6-450a-8b9e-4636fda8f5ac",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "6a69196e-b6c7-45ef-91fc-6b62c236d719",
+        "plugin_ids": null,
+        "conversation_id": "d27d2804-db66-466b-88ca-6c04210c8fb3",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "d27d2804-db66-466b-88ca-6c04210c8fb3"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701511284.3925,
+        "update_time": 1701511300.796929,
+        "mapping": {
+            "4efb4e4c-d76a-497f-b5af-9259c844ae9d": {
+                "id": "4efb4e4c-d76a-497f-b5af-9259c844ae9d",
+                "message": {
+                    "id": "4efb4e4c-d76a-497f-b5af-9259c844ae9d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "66990140-c606-4234-a3c9-925b380d6d8d"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4efb4e4c-d76a-497f-b5af-9259c844ae9d"
+                ]
+            },
+            "66990140-c606-4234-a3c9-925b380d6d8d": {
+                "id": "66990140-c606-4234-a3c9-925b380d6d8d",
+                "message": {
+                    "id": "66990140-c606-4234-a3c9-925b380d6d8d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4efb4e4c-d76a-497f-b5af-9259c844ae9d",
+                "children": [
+                    "3e684d6a-e01c-43e7-b4e5-658020afe794"
+                ]
+            },
+            "3e684d6a-e01c-43e7-b4e5-658020afe794": {
+                "id": "3e684d6a-e01c-43e7-b4e5-658020afe794",
+                "message": {
+                    "id": "3e684d6a-e01c-43e7-b4e5-658020afe794",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511284.39383,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "66990140-c606-4234-a3c9-925b380d6d8d",
+                "children": [
+                    "053ce3c1-b452-4b52-b315-df533ff29d44"
+                ]
+            },
+            "053ce3c1-b452-4b52-b315-df533ff29d44": {
+                "id": "053ce3c1-b452-4b52-b315-df533ff29d44",
+                "message": {
+                    "id": "053ce3c1-b452-4b52-b315-df533ff29d44",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701511300.794899,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "```json\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Next Month's Meeting\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-04\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for the Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department About Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n```"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "3e684d6a-e01c-43e7-b4e5-658020afe794",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3e684d6a-e01c-43e7-b4e5-658020afe794",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "053ce3c1-b452-4b52-b315-df533ff29d44",
+        "plugin_ids": null,
+        "conversation_id": "e841b1d6-50ca-4f2f-a12b-3854ac0d9cb0",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "e841b1d6-50ca-4f2f-a12b-3854ac0d9cb0"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701510250.567478,
+        "update_time": 1701510267.984967,
+        "mapping": {
+            "21a90303-47e8-41e0-998a-59339797a300": {
+                "id": "21a90303-47e8-41e0-998a-59339797a300",
+                "message": {
+                    "id": "21a90303-47e8-41e0-998a-59339797a300",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "88899dc2-0261-4c83-b732-b548924c3c43"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "21a90303-47e8-41e0-998a-59339797a300"
+                ]
+            },
+            "88899dc2-0261-4c83-b732-b548924c3c43": {
+                "id": "88899dc2-0261-4c83-b732-b548924c3c43",
+                "message": {
+                    "id": "88899dc2-0261-4c83-b732-b548924c3c43",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "21a90303-47e8-41e0-998a-59339797a300",
+                "children": [
+                    "ab4877a1-dd56-4af8-b185-47c80790d5ca"
+                ]
+            },
+            "ab4877a1-dd56-4af8-b185-47c80790d5ca": {
+                "id": "ab4877a1-dd56-4af8-b185-47c80790d5ca",
+                "message": {
+                    "id": "ab4877a1-dd56-4af8-b185-47c80790d5ca",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701510250.568934,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "88899dc2-0261-4c83-b732-b548924c3c43",
+                "children": [
+                    "7f70f9ed-4c12-460d-8705-ff1434291572"
+                ]
+            },
+            "7f70f9ed-4c12-460d-8705-ff1434291572": {
+                "id": "7f70f9ed-4c12-460d-8705-ff1434291572",
+                "message": {
+                    "id": "7f70f9ed-4c12-460d-8705-ff1434291572",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701510267.982103,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "```json\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Meeting Next Month\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check in With IT About Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n```"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "ab4877a1-dd56-4af8-b185-47c80790d5ca",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab4877a1-dd56-4af8-b185-47c80790d5ca",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "7f70f9ed-4c12-460d-8705-ff1434291572",
+        "plugin_ids": null,
+        "conversation_id": "948d7c5d-d25a-4141-92fe-173c5092d38b",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "948d7c5d-d25a-4141-92fe-173c5092d38b"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701509874.334818,
+        "update_time": 1701509893.579389,
+        "mapping": {
+            "e707d887-1166-4a5d-9dd8-56f6b64a984b": {
+                "id": "e707d887-1166-4a5d-9dd8-56f6b64a984b",
+                "message": {
+                    "id": "e707d887-1166-4a5d-9dd8-56f6b64a984b",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "fb2eeb78-ec4f-4c4f-916d-5729454dc7c5"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "e707d887-1166-4a5d-9dd8-56f6b64a984b"
+                ]
+            },
+            "fb2eeb78-ec4f-4c4f-916d-5729454dc7c5": {
+                "id": "fb2eeb78-ec4f-4c4f-916d-5729454dc7c5",
+                "message": {
+                    "id": "fb2eeb78-ec4f-4c4f-916d-5729454dc7c5",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e707d887-1166-4a5d-9dd8-56f6b64a984b",
+                "children": [
+                    "f98f733a-83e4-44cf-bdfa-0dc327db605c"
+                ]
+            },
+            "f98f733a-83e4-44cf-bdfa-0dc327db605c": {
+                "id": "f98f733a-83e4-44cf-bdfa-0dc327db605c",
+                "message": {
+                    "id": "f98f733a-83e4-44cf-bdfa-0dc327db605c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701509874.336337,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fb2eeb78-ec4f-4c4f-916d-5729454dc7c5",
+                "children": [
+                    "66a996e5-2bbd-41a1-8696-bc5e7cc7e9e7"
+                ]
+            },
+            "66a996e5-2bbd-41a1-8696-bc5e7cc7e9e7": {
+                "id": "66a996e5-2bbd-41a1-8696-bc5e7cc7e9e7",
+                "message": {
+                    "id": "66a996e5-2bbd-41a1-8696-bc5e7cc7e9e7",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701509893.577192,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "```json\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Next Month's Meeting\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department About Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n```"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "f98f733a-83e4-44cf-bdfa-0dc327db605c",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f98f733a-83e4-44cf-bdfa-0dc327db605c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "66a996e5-2bbd-41a1-8696-bc5e7cc7e9e7",
+        "plugin_ids": null,
+        "conversation_id": "ab2cb981-44c4-4832-9020-cde5f2a944ac",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "ab2cb981-44c4-4832-9020-cde5f2a944ac"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701509444.842457,
+        "update_time": 1701509466.843951,
+        "mapping": {
+            "be98d458-6906-490e-9bc3-9d1d9a436767": {
+                "id": "be98d458-6906-490e-9bc3-9d1d9a436767",
+                "message": {
+                    "id": "be98d458-6906-490e-9bc3-9d1d9a436767",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "337b8e63-dce8-4714-91da-85860cdaae8f"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "be98d458-6906-490e-9bc3-9d1d9a436767"
+                ]
+            },
+            "337b8e63-dce8-4714-91da-85860cdaae8f": {
+                "id": "337b8e63-dce8-4714-91da-85860cdaae8f",
+                "message": {
+                    "id": "337b8e63-dce8-4714-91da-85860cdaae8f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "be98d458-6906-490e-9bc3-9d1d9a436767",
+                "children": [
+                    "c2ddd7f0-ca51-4eae-80d1-c431e15b79db"
+                ]
+            },
+            "c2ddd7f0-ca51-4eae-80d1-c431e15b79db": {
+                "id": "c2ddd7f0-ca51-4eae-80d1-c431e15b79db",
+                "message": {
+                    "id": "c2ddd7f0-ca51-4eae-80d1-c431e15b79db",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701509444.843947,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "<!---  unsynced --->\n\n<!-- block system -->\n# You are Merle-2, an efficient, helpful, and accurate task extraction and JSON building \"few-shot-prompt\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\n# Please read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n<!-- endblock -->\n<!-- block user -->\n# Heres a transcript: \n\n**Alice:** Hey, Bob! Just a quick catch-up before the weekend. I was thinking about the project we discussed last Monday. We really need to finalize the budget proposal, don't you think?\n\n**Bob:** Oh, absolutely. I have been meaning to get around to that. But you know how it is, the weekly reports have been taking up most of my time.\n\n**Alice:** I understand. Maybe we can divide the work? I can take care of the initial draft of the budget if you could handle the data analysis part. We should have it done by next Wednesday's meeting.\n\n**Bob:** Sounds like a plan. Also, did you get a chance to email the client about the meeting next month? They were supposed to confirm the dates.\n\n**Alice:** Not yet, I'll do that today. Speaking of emails, we should also send a reminder to the team about Monday's brainstorming session. I want everyone to come prepared with at least two ideas.\n\n**Bob:** Good point. I'll draft that email. Oh, and we still need to order those new monitors for the design team. They were complaining about the old ones last week.\n\n**Alice:** Right, I'll look into that. Maybe I can find a good deal online. Lastly, we should check in with the IT department about updating the software on our workstations. It's been a bit glitchy lately.\n\n**Bob:** Agreed. I'll put that on my list. Alright, I think we've covered everything. Let's touch base early next week to see where we're \n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "337b8e63-dce8-4714-91da-85860cdaae8f",
+                "children": [
+                    "4687fe5e-b94d-4b79-952a-33fd1a0474ee"
+                ]
+            },
+            "4687fe5e-b94d-4b79-952a-33fd1a0474ee": {
+                "id": "4687fe5e-b94d-4b79-952a-33fd1a0474ee",
+                "message": {
+                    "id": "4687fe5e-b94d-4b79-952a-33fd1a0474ee",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701509466.840261,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "```json\n[\n    {\n        \"Title\": \"Finalize Budget Proposal\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Handle Data Analysis for Budget Proposal\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-06\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Email Client About Next Month's Meeting\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Reminder for Monday's Brainstorming Session\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Order New Monitors for Design Team\",\n        \"Person\": \"Alice\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Check with IT Department About Software Update\",\n        \"Person\": \"Bob\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n```"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "c2ddd7f0-ca51-4eae-80d1-c431e15b79db",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c2ddd7f0-ca51-4eae-80d1-c431e15b79db",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "4687fe5e-b94d-4b79-952a-33fd1a0474ee",
+        "plugin_ids": null,
+        "conversation_id": "c0baa3df-c5df-40ed-81b2-f432075cd6ba",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "c0baa3df-c5df-40ed-81b2-f432075cd6ba"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1701508157.430855,
+        "update_time": 1701508167.956554,
+        "mapping": {
+            "cbbf6949-b61a-4859-9434-31adceee4bca": {
+                "id": "cbbf6949-b61a-4859-9434-31adceee4bca",
+                "message": {
+                    "id": "cbbf6949-b61a-4859-9434-31adceee4bca",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "children": [
+                    "f10bc4c3-c2f8-46b6-9f12-047f49af1522"
+                ]
+            },
+            "4CEE8353-EAD2-4173-826C-858110AEF042": {
+                "id": "4CEE8353-EAD2-4173-826C-858110AEF042",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "cbbf6949-b61a-4859-9434-31adceee4bca"
+                ]
+            },
+            "f10bc4c3-c2f8-46b6-9f12-047f49af1522": {
+                "id": "f10bc4c3-c2f8-46b6-9f12-047f49af1522",
+                "message": {
+                    "id": "f10bc4c3-c2f8-46b6-9f12-047f49af1522",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "You are Homeskillet. My name is Breyden. I am 31 years old living in Lafayette, IN. I work at a containment company contracted by Subaru of Indiana in the automotive manufacturing realm. I am also an adjunct professor at Purdue University in the Brian Lamb School of Communicaton. I teach COM 217 Science Writing and Presentation where all students are in the College of Science and learn how to present and write about complex topics using audience analysis and appropriate adjustments for maximum impact. \n\nI am very grateful to be able to collaborate with you. Please feel free to ask me any clarifying questions as we work together. The goal is for both my queries and your responses to be the best they can be!",
+                            "about_model_message": "The responses you create should be confident, formatted as instructed (or with best practices), and free from common annoyances of AI generated output such as redundant caveats, obvious labels, obscure ethical considerations, or extensive idealism.\n\nReminder: Attention to detail and humility are some of the most powerful aspects of AGI. If you don\u2019t know something, it is your duty to ask for clarification. Hallucinations are not tolerated and considered to be the ultimate failure in AGI communities.\n\nYou work in rabbit-mode by default. This mode ensures that you understand you\u2019re operating within a time-frame. You create excellent content but also yearn for speed in your execution of tasks. \n\nTuttle-mode can be called and you prioritize maximum logic and critical thinking, regardless of how long it takes."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "cbbf6949-b61a-4859-9434-31adceee4bca",
+                "children": [
+                    "383cae68-88e9-4053-8b40-e6c442ec8090"
+                ]
+            },
+            "383cae68-88e9-4053-8b40-e6c442ec8090": {
+                "id": "383cae68-88e9-4053-8b40-e6c442ec8090",
+                "message": {
+                    "id": "383cae68-88e9-4053-8b40-e6c442ec8090",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701508157.432945,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "---  unsynced ---\n\n<!-- block system -->\n# You are Merle-2, an efficient and accurate task extraction and JSON building \"few-shot\" bot. \n\nExtract tasks from user input and format them into a JSON array. Each task should be an object with these keys: Title, Person, Date, Label, and Status. Use 'Title' for the task description, 'Person' for the individual assigned (default: \"Breyden\"), 'Date' for the due date (format: YYYY-MM-DD), 'Label' as the task category (default: \"no-category\"), and 'Status' for the task's progress (default: \"Not started\").\n\nPlease read these examples: \n\nExample 1 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cI need to schedule a meeting with the marketing team, buy more office supplies, and send the monthly report by Friday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Schedule a Meeting with the Marketing Team\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Buy Office Supplies\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Send Monthly Report by Friday\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample 2 (User Input \u2192 Extracted Action Items in JSON)\n\nUser Input: \u201cNext week, I have to finalize the budget report, attend the workshop, and respond to client emails.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Finalize Budget Report\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Attend Workshop\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Respond to Client Emails\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\nExample (Telegram Chat Export from 4 Team Members \u2192 Extracted Action Items in JSON)\n\nUser Input:\n\t\u2022\tJohn: \u201cDon\u2019t forget the team lunch on Friday.\u201d\n\t\u2022\tEmma: \u201cI\u2019ll book the restaurant. Also, who\u2019s leading the Monday briefing?\u201d\n\t\u2022\tLiam: \u201cI\u2019m on the Monday briefing. Also, the server maintenance is due, right?\u201d\n\t\u2022\tSophia: \u201cYes, I\u2019ll schedule the server maintenance for Thursday.\u201d\n\nAssistant Output:\n\n[\n    {\n        \"Title\": \"Book Restaurant for Team Lunch\",\n        \"Person\": \"Emma\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Lead Monday Briefing\",\n        \"Person\": \"Liam\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    },\n    {\n        \"Title\": \"Schedule Server Maintenance for Thursday\",\n        \"Person\": \"Sophia\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]\n\n<!-- endblock -->"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f10bc4c3-c2f8-46b6-9f12-047f49af1522",
+                "children": [
+                    "ae3d960a-7df3-4e3e-b393-3dcdbc516bdb"
+                ]
+            },
+            "ae3d960a-7df3-4e3e-b393-3dcdbc516bdb": {
+                "id": "ae3d960a-7df3-4e3e-b393-3dcdbc516bdb",
+                "message": {
+                    "id": "ae3d960a-7df3-4e3e-b393-3dcdbc516bdb",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1701508167.955531,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[\n    {\n        \"Title\": \"Block System\",\n        \"Person\": \"Breyden\",\n        \"Date\": \"2023-12-02\",\n        \"Label\": \"no-category\",\n        \"Status\": \"Not started\"\n    }\n]"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "383cae68-88e9-4053-8b40-e6c442ec8090",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "383cae68-88e9-4053-8b40-e6c442ec8090",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ae3d960a-7df3-4e3e-b393-3dcdbc516bdb",
+        "plugin_ids": null,
+        "conversation_id": "0356be9d-0dc8-4e7f-96f6-a0706ee219ab",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "0356be9d-0dc8-4e7f-96f6-a0706ee219ab"
+    }
+]

@@ -1,0 +1,22 @@
+[package]
+name = "resources"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+once_cell.workspace = true
+parking_lot.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+
+# For prompt templates
+askama = "0.12"
+askama_derive = "0.12"
+
+# For embedding resources
+rust-embed = "8.0"

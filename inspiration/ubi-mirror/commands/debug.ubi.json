@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/debug.json",
+  "source": "ubi",
+  "content": "{\n  \"commands\": {\n    \"debug-network\": {\n      \"description\": \"Debug network issues\",\n      \"parameters\": {},\n      \"example\": \"/debug-network\",\n      \"output\": \"Network diagnostics\"\n    },\n    \"debug-consensus\": {\n      \"description\": \"Debug consensus issues\",\n      \"parameters\": {},\n      \"example\": \"/debug-consensus\", \n      \"output\": \"Consensus diagnostics\"\n    },\n    \"debug-performance\": {\n      \"description\": \"Debug performance issues\",\n      \"parameters\": {},\n      \"example\": \"/debug-performance\",\n      \"output\": \"Performance diagnostics\"\n    },\n    \"debug-security\": {\n      \"description\": \"Debug security issues\",\n      \"parameters\": {},\n      \"example\": \"/debug-security\",\n      \"output\": \"Security diagnostics\"\n    }\n  }\n}"
+}

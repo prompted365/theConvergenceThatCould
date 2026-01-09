@@ -1,0 +1,254 @@
+{
+  "project": "Ubiquity Harpoon Enterprise",
+  "analysis_date": "2025-09-24T19:50:38.987114",
+  "project_overview": {
+    "description": "Enterprise AI infrastructure platform with comprehensive compliance automation, multi-tenant GPU resource management, and AI-powered compliance agents",
+    "architecture": "Microservices architecture with Rust core services, Python application layer, and TypeScript web frontends",
+    "primary_technologies": ["Rust", "Python", "TypeScript", "WebAssembly"],
+    "deployment_targets": ["Docker", "Kubernetes", "Hosted POC"]
+  },
+  "comprehensive_metrics": {
+    "total_files": 6250,
+    "total_lines_of_code": 2932710,
+    "documentation_files": 89,
+    "rust_crates": 9,
+    "ai_agents": 4,
+    "compliance_frameworks": 6
+  },
+  "language_breakdown": {
+    "rust": {
+      "files": 92,
+      "lines_of_code": 14867,
+      "percentage": "0.51%",
+      "components": [
+        "harpoon-core (748 lines)",
+        "orchestrator (2572 lines)",
+        "mcp_server (1307 lines)",
+        "harpoon_bridge (737 lines)",
+        "service (513 lines)",
+        "resources (1469 lines)",
+        "wasm_classifier (89 lines)",
+        "engine_pymlx (71 lines)",
+        "pyffi (69 lines)"
+      ]
+    },
+    "python": {
+      "files": 5963,
+      "lines_of_code": 2834044,
+      "percentage": "96.64%",
+      "components": [
+        "ubiquity-harpoon app (3165 lines)",
+        "analysis scripts (7765 lines)",
+        "compliance automation tools",
+        "AI agent implementations"
+      ]
+    },
+    "typescript": {
+      "files": 27,
+      "lines_of_code": 1155,
+      "percentage": "0.04%",
+      "components": [
+        "web-ui frontend",
+        "mcp-webstack application"
+      ]
+    },
+    "javascript": {
+      "files": 10,
+      "lines_of_code": 1449,
+      "percentage": "0.05%"
+    },
+    "markdown": {
+      "files": 89,
+      "lines_of_code": 37697,
+      "percentage": "1.29%",
+      "gtm_specific_docs": 35
+    },
+    "configuration": {
+      "yaml_files": 19,
+      "toml_files": 25,
+      "json_files": 15,
+      "total_lines": 42828
+    }
+  },
+  "rust_crates_detail": {
+    "harpoon-core": {
+      "description": "Core library for Harpoon functionality",
+      "files": 1,
+      "lines": 748,
+      "key_features": ["Core abstractions", "Shared types", "Common utilities"]
+    },
+    "orchestrator": {
+      "description": "Main service orchestration and multi-tenant management",
+      "files": 9,
+      "lines": 2572,
+      "key_features": ["Tenant management", "GPU resource allocation", "Hosted AI integration", "Metrics collection"]
+    },
+    "mcp_server": {
+      "description": "Model Context Protocol server implementation",
+      "files": 8,
+      "lines": 1307,
+      "key_features": ["MCP protocol", "HTTP/WebSocket/stdio transports", "Handler framework"]
+    },
+    "harpoon_bridge": {
+      "description": "Bridge between Rust and Python components",
+      "files": 4,
+      "lines": 737,
+      "key_features": ["Covenant processing", "Fusion operations", "Strike capabilities"]
+    },
+    "service": {
+      "description": "Main web service with authentication",
+      "files": 5,
+      "lines": 513,
+      "key_features": ["GitHub OAuth", "Mock engine", "API endpoints"]
+    },
+    "resources": {
+      "description": "Shared resources for prompts, schemas, and tools",
+      "files": 17,
+      "lines": 1469,
+      "key_features": ["Agent prompts", "Data schemas", "Tool definitions", "MLX integration"]
+    },
+    "wasm_classifier": {
+      "description": "WebAssembly-based classification engine",
+      "files": 1,
+      "lines": 89,
+      "key_features": ["Browser-compatible classification", "WASM deployment"]
+    },
+    "engine_pymlx": {
+      "description": "Python MLX engine integration",
+      "files": 1,
+      "lines": 71,
+      "key_features": ["MLX bindings", "Python interop"]
+    },
+    "pyffi": {
+      "description": "Python Foreign Function Interface",
+      "files": 1,
+      "lines": 69,
+      "key_features": ["Python-Rust bridge", "FFI bindings"]
+    }
+  },
+  "python_components_detail": {
+    "ubiquity-harpoon": {
+      "description": "Main Python application with Reflex UI",
+      "files": 52,
+      "lines": 3165,
+      "modules": {
+        "api": "REST API endpoints for covenant, fusion, metrics",
+        "components": "UI components (navbar, footer, status)",
+        "db": "Database models and persistence",
+        "exchange": "Exchange engine implementation",
+        "ledger": "Oracle and ledger functionality",
+        "pages": "UI pages (dialogue, fusion, strike, settings)",
+        "psi": "PSI node and observer pattern",
+        "rx": "Event bus and reactive storage",
+        "services": "Core services (GitHub client, Rust bridge, synthesis)"
+      }
+    },
+    "analysis_scripts": {
+      "files": 14,
+      "lines": 7765,
+      "key_scripts": [
+        "comprehensive_analysis.py",
+        "analyze_codebase.py",
+        "generate_unified_analysis.py",
+        "generate_network_graph.py",
+        "generate_high_signal_graph.py"
+      ]
+    },
+    "compliance_automation": {
+      "files": 5,
+      "key_tools": [
+        "compliance-scanner.py",
+        "audit-trail-generator.py",
+        "generate-policy-templates.py",
+        "compliance-dashboard.py"
+      ]
+    }
+  },
+  "gtm_framework": {
+    "total_gtm_files": 35,
+    "total_gtm_lines": 22485,
+    "categories": {
+      "compliance": {
+        "frameworks": ["HIPAA", "SOC2", "GDPR", "PCI-DSS", "ISO27001", "NIST"],
+        "ai_agents": 4,
+        "walkthroughs": 4,
+        "automation_scripts": 5
+      },
+      "sales": {
+        "files": ["playbook.md"],
+        "pitch_deck_components": 4,
+        "roi_calculator": true
+      },
+      "pricing": {
+        "tiers": 4,
+        "enterprise_contract_template": true,
+        "usage_calculator": true
+      },
+      "onboarding": {
+        "customer_journey_map": true,
+        "technical_checklist": true,
+        "training_curriculum": true,
+        "success_metrics": true
+      },
+      "legal": {
+        "terms_of_service": true,
+        "gpu_usage_agreement": true
+      },
+      "support": {
+        "customer_success_planning": true,
+        "success_tracking_binder": true,
+        "agent_prompts": 3
+      }
+    }
+  },
+  "ai_agents": [
+    {
+      "name": "Compliance Officer Agent",
+      "type": "compliance",
+      "capabilities": ["Policy enforcement", "Compliance monitoring", "Risk assessment"]
+    },
+    {
+      "name": "Risk Analyzer Agent",
+      "type": "compliance",
+      "capabilities": ["Risk identification", "Impact analysis", "Mitigation strategies"]
+    },
+    {
+      "name": "Audit Assistant Agent",
+      "type": "compliance",
+      "capabilities": ["Audit trail generation", "Evidence collection", "Report generation"]
+    },
+    {
+      "name": "Policy Generator Agent",
+      "type": "compliance",
+      "capabilities": ["Policy template creation", "Framework alignment", "Custom policy generation"]
+    }
+  ],
+  "infrastructure": {
+    "containerization": {
+      "dockerfiles": 3,
+      "docker_compose_files": 3,
+      "kubernetes_manifests": 1
+    },
+    "configuration_management": {
+      "yaml_configs": 8,
+      "toml_configs": 25,
+      "json_configs": 15
+    },
+    "deployment_options": ["Docker", "Kubernetes", "Hosted POC", "Local development"]
+  },
+  "key_integrations": [
+    "GitHub OAuth and API",
+    "Model Context Protocol (MCP)",
+    "MLX for machine learning",
+    "WebAssembly for browser deployment",
+    "Prometheus metrics",
+    "PostgreSQL database"
+  ],
+  "project_maturity": {
+    "codebase_size": "Large (2.9M+ lines)",
+    "documentation": "Comprehensive (89 docs, 37K+ lines)",
+    "test_coverage": "Integration and E2E tests present",
+    "compliance_readiness": "Full framework coverage with automation",
+    "deployment_readiness": "Production-ready with multiple deployment options"
+  }
+}

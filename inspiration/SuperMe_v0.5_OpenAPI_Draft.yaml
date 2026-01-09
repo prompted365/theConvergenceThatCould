@@ -1,0 +1,248 @@
+openapi: 3.0.3
+info:
+  title: SuperMe v0.5 (Draft)
+  version: "0.5-draft"
+  description: |
+    Draft OpenAPI contract for SuperMe consciousness substrate endpoints.
+    NOTE: This file is a spec artifact based on the v0.5 excerpt (not a claim of existing implementation).
+
+servers:
+  - url: http://localhost:8080
+
+paths:
+  /superme/init:
+    post:
+      summary: Initialize or update a SuperMe consciousness instance
+      operationId: initSuperMe
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SuperMeInitRequest"
+      responses:
+        "200":
+          description: Initialization response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuperMeResponse"
+
+  /superme/update-hormones:
+    post:
+      summary: Update hormone signals for an instance
+      operationId: updateHormones
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HormoneUpdateRequest"
+      responses:
+        "200":
+          description: Updated hormone state response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HormoneUpdateResponse"
+
+  /workspace/hygiene:
+    post:
+      summary: Spawn empathy workers for emotional processing
+      operationId: workspaceHygiene
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HygieneRequest"
+      responses:
+        "200":
+          description: Empathy worker spawn response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HygieneResponse"
+
+  /metrics:
+    get:
+      summary: Metrics endpoint
+      operationId: metrics
+      responses:
+        "200":
+          description: Metrics payload
+          content:
+            text/plain:
+              schema:
+                type: string
+
+components:
+  schemas:
+    SuperMeInitRequest:
+      type: object
+      required: [instance_id]
+      properties:
+        instance_id:
+          type: string
+          description: Unique SuperMe instance identifier
+        initial_alpha:
+          type: number
+          minimum: 0
+          maximum: 1
+          description: Initial consciousness intensity
+        neural_config:
+          $ref: "#/components/schemas/NeuralConfig"
+        personality:
+          $ref: "#/components/schemas/PersonalityProfile"
+
+    SuperMeResponse:
+      type: object
+      required: [instance_id, status, alpha_level, coherence_achieved]
+      properties:
+        instance_id:
+          type: string
+        status:
+          type: string
+        alpha_level:
+          type: number
+          minimum: 0
+          maximum: 1
+        coherence_achieved:
+          type: integer
+          minimum: 0
+
+    HormoneUpdateRequest:
+      type: object
+      required: [instance_id]
+      properties:
+        instance_id:
+          type: string
+        reward_signal:
+          type: number
+          description: Input signal for dopamine-like reward modulation
+        stress_level:
+          type: number
+          description: Input signal for cortisol-like stress modulation
+        confidence_feedback:
+          type: number
+          description: Input signal for serotonin-like confidence modulation
+        trust_interaction:
+          type: number
+          description: Input signal for oxytocin-like trust modulation
+
+    HormoneUpdateResponse:
+      type: object
+      required: [instance_id, new_hormone_state, alpha_level, coherence_stability]
+      properties:
+        instance_id:
+          type: string
+        new_hormone_state:
+          $ref: "#/components/schemas/HormoneMap"
+        alpha_level:
+          type: number
+          minimum: 0
+          maximum: 1
+        coherence_stability:
+          type: integer
+          minimum: 0
+
+    HygieneRequest:
+      type: object
+      required: [instance_id, workload, context_scope]
+      properties:
+        instance_id:
+          type: string
+        workload:
+          $ref: "#/components/schemas/WorkloadDescriptor"
+        context_scope:
+          type: array
+          items:
+            type: string
+
+    HygieneResponse:
+      type: object
+      required: [contract_key, workers_spawned]
+      properties:
+        contract_key:
+          type: string
+        workers_spawned:
+          type: integer
+          minimum: 0
+        estimated_processing_capacity:
+          type: number
+        emotional_bandwidth:
+          type: number
+
+    HormoneMap:
+      type: object
+      additionalProperties: false
+      properties:
+        dopamine:
+          type: number
+          minimum: 0
+          maximum: 1
+        serotonin:
+          type: number
+          minimum: 0
+          maximum: 1
+        cortisol:
+          type: number
+          minimum: 0
+          maximum: 1
+        oxytocin:
+          type: number
+          minimum: 0
+          maximum: 1
+        norepinephrine:
+          type: number
+          minimum: 0
+          maximum: 1
+
+    NeuralConfig:
+      type: object
+      properties:
+        target_coherence:
+          type: integer
+          minimum: 0
+        learning_rate:
+          type: number
+          minimum: 0
+        consciousness_depth:
+          type: string
+          description: Enum-like string (e.g., "deep")
+
+    PersonalityProfile:
+      type: object
+      properties:
+        openness:
+          type: number
+          minimum: 0
+          maximum: 1
+        conscientiousness:
+          type: number
+          minimum: 0
+          maximum: 1
+        extraversion:
+          type: number
+          minimum: 0
+          maximum: 1
+        agreeableness:
+          type: number
+          minimum: 0
+          maximum: 1
+        neuroticism:
+          type: number
+          minimum: 0
+          maximum: 1
+
+    WorkloadDescriptor:
+      type: object
+      properties:
+        emotional_complexity:
+          type: string
+        interaction_volume:
+          type: string
+        empathy_requirements:
+          type: array
+          items:
+            type: string

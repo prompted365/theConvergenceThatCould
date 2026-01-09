@@ -1,0 +1,2850 @@
+[
+    {
+        "title": "New chat",
+        "create_time": 1707364839.496889,
+        "update_time": 1707364845.11304,
+        "mapping": {
+            "7b2d231e-1f95-4569-968d-c7eaadfe67cb": {
+                "id": "7b2d231e-1f95-4569-968d-c7eaadfe67cb",
+                "message": {
+                    "id": "7b2d231e-1f95-4569-968d-c7eaadfe67cb",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "children": [
+                    "b5ad7fd7-edab-4a37-a09e-88c2f758aa9d"
+                ]
+            },
+            "7441613D-6334-4EA7-887E-EF1CB8882674": {
+                "id": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "7b2d231e-1f95-4569-968d-c7eaadfe67cb"
+                ]
+            },
+            "b5ad7fd7-edab-4a37-a09e-88c2f758aa9d": {
+                "id": "b5ad7fd7-edab-4a37-a09e-88c2f758aa9d",
+                "message": {
+                    "id": "b5ad7fd7-edab-4a37-a09e-88c2f758aa9d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7b2d231e-1f95-4569-968d-c7eaadfe67cb",
+                "children": [
+                    "28a903a2-d152-45e2-9457-37936b6a0e60"
+                ]
+            },
+            "28a903a2-d152-45e2-9457-37936b6a0e60": {
+                "id": "28a903a2-d152-45e2-9457-37936b6a0e60",
+                "message": {
+                    "id": "28a903a2-d152-45e2-9457-37936b6a0e60",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364839.498225,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.886 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f785ecbd61fb-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b5ad7fd7-edab-4a37-a09e-88c2f758aa9d",
+                "children": [
+                    "da8fb5ba-eaff-4ad5-822b-a0870770d100"
+                ]
+            },
+            "da8fb5ba-eaff-4ad5-822b-a0870770d100": {
+                "id": "da8fb5ba-eaff-4ad5-822b-a0870770d100",
+                "message": {
+                    "id": "da8fb5ba-eaff-4ad5-822b-a0870770d100",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364841.553694,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "And now, for the rest of the story:\n\nGood morning, America! This is Paul Harvey. Today, February 8th, 2024, the temperature stands at 42 degrees Fahrenheit. We're expecting a high of 51\u00b0F and a low of 28\u00b0F. The sun, rising in the east at 7:51 AM, will grace us with its presence for approximately 621 minutes before setting in the west at 6:12 PM. Ah, yes, the whims of weather. To us mere mortals, it feels like a balmy 36\u00b0F, accompanied by cloudy conditions and a gentle breeze of 8.886 miles per hour. And now you know... the rest of the story."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "28a903a2-d152-45e2-9457-37936b6a0e60",
+                        "request_id": "8520f785ecbd61fb-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "28a903a2-d152-45e2-9457-37936b6a0e60",
+                "children": [
+                    "43e8de48-2ec4-42c2-bbbd-0a7d5a361cb3"
+                ]
+            },
+            "43e8de48-2ec4-42c2-bbbd-0a7d5a361cb3": {
+                "id": "43e8de48-2ec4-42c2-bbbd-0a7d5a361cb3",
+                "message": {
+                    "id": "43e8de48-2ec4-42c2-bbbd-0a7d5a361cb3",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364843.239367,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.886 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f79da93fe174-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "da8fb5ba-eaff-4ad5-822b-a0870770d100",
+                "children": [
+                    "3fd7f96d-67f0-4305-bcac-98e431445e20"
+                ]
+            },
+            "3fd7f96d-67f0-4305-bcac-98e431445e20": {
+                "id": "3fd7f96d-67f0-4305-bcac-98e431445e20",
+                "message": {
+                    "id": "3fd7f96d-67f0-4305-bcac-98e431445e20",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364845.111376,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "And now, for the rest of the story:\n\nGood morning, America! This is Paul Harvey. Today, February 8th, 2024, the temperature stands at 42 degrees Fahrenheit. We're expecting a high of 51\u00b0F and a low of 28\u00b0F. The sun, rising in the east at 7:51 AM, will grace us with its presence for approximately 621 minutes before setting in the west at 6:12 PM. Ah, yes, the whims of weather. To us mere mortals, it feels like a balmy 36\u00b0F, accompanied by cloudy conditions and a gentle breeze of 8.886 miles per hour. And now you know... the rest of the story."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "43e8de48-2ec4-42c2-bbbd-0a7d5a361cb3",
+                        "request_id": "8520f79da93fe174-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "43e8de48-2ec4-42c2-bbbd-0a7d5a361cb3",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3fd7f96d-67f0-4305-bcac-98e431445e20",
+        "plugin_ids": null,
+        "conversation_id": "0e34c57f-e892-4d56-8f34-7ce61715caae",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "0e34c57f-e892-4d56-8f34-7ce61715caae"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707364802.485028,
+        "update_time": 1707364816.055497,
+        "mapping": {
+            "860a38fa-f053-44fb-861b-5ca431557652": {
+                "id": "860a38fa-f053-44fb-861b-5ca431557652",
+                "message": {
+                    "id": "860a38fa-f053-44fb-861b-5ca431557652",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "children": [
+                    "f7127d4d-2bcb-45e6-8b85-6054a6ac4fb3"
+                ]
+            },
+            "7441613D-6334-4EA7-887E-EF1CB8882674": {
+                "id": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "860a38fa-f053-44fb-861b-5ca431557652"
+                ]
+            },
+            "f7127d4d-2bcb-45e6-8b85-6054a6ac4fb3": {
+                "id": "f7127d4d-2bcb-45e6-8b85-6054a6ac4fb3",
+                "message": {
+                    "id": "f7127d4d-2bcb-45e6-8b85-6054a6ac4fb3",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "860a38fa-f053-44fb-861b-5ca431557652",
+                "children": [
+                    "284c73b8-cbc9-4670-bbf2-9eaec3ecc09c"
+                ]
+            },
+            "284c73b8-cbc9-4670-bbf2-9eaec3ecc09c": {
+                "id": "284c73b8-cbc9-4670-bbf2-9eaec3ecc09c",
+                "message": {
+                    "id": "284c73b8-cbc9-4670-bbf2-9eaec3ecc09c",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364802.486171,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.886 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f69e19b21249-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f7127d4d-2bcb-45e6-8b85-6054a6ac4fb3",
+                "children": [
+                    "5f87b5a0-ce7b-4e40-838c-128293fb5e27"
+                ]
+            },
+            "5f87b5a0-ce7b-4e40-838c-128293fb5e27": {
+                "id": "5f87b5a0-ce7b-4e40-838c-128293fb5e27",
+                "message": {
+                    "id": "5f87b5a0-ce7b-4e40-838c-128293fb5e27",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364804.517937,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Now, for the rest of the story: Good morning, America! This is Paul Harvey. And here's the weather report for today. The current temperature stands at a crisp 42 degrees Fahrenheit. Brace yourselves for a high of 51\u00b0F and a low of 28\u00b0F later in the day. The sun made its grand entrance from the east yesterday at 7:51 AM, blessing us with its presence for approximately 621 minutes before bidding us adieu at 6:12 PM, presuming historic trends hold true. But wait, there's more! To us mere mortals, it feels like a balmy 36\u00b0F, with cloudy conditions and a gentle breeze blowing at 8.886 mph. And now you know... the rest of the weather story. Good day!\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "284c73b8-cbc9-4670-bbf2-9eaec3ecc09c",
+                        "request_id": "8520f69e19b21249-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "284c73b8-cbc9-4670-bbf2-9eaec3ecc09c",
+                "children": [
+                    "b8cc1907-1fa7-40a5-af28-749692dc4e8e"
+                ]
+            },
+            "b8cc1907-1fa7-40a5-af28-749692dc4e8e": {
+                "id": "b8cc1907-1fa7-40a5-af28-749692dc4e8e",
+                "message": {
+                    "id": "b8cc1907-1fa7-40a5-af28-749692dc4e8e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364807.347427,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.886 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f6bd09a5e104-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5f87b5a0-ce7b-4e40-838c-128293fb5e27",
+                "children": [
+                    "3ad116ca-6af3-46fb-af57-5dc08993ec0f"
+                ]
+            },
+            "3ad116ca-6af3-46fb-af57-5dc08993ec0f": {
+                "id": "3ad116ca-6af3-46fb-af57-5dc08993ec0f",
+                "message": {
+                    "id": "3ad116ca-6af3-46fb-af57-5dc08993ec0f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364809.180348,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Hello, Americans! This is Paul Harvey with your weather update. Currently, the temperature is a crisp 42 degrees Fahrenheit. Anticipate a high of 51\u00b0F and a low of 28\u00b0F throughout the day. The sun rose from the east yesterday at 7:51 AM, gracing us with its presence for about 621 minutes before setting in the west at 6:12 PM, assuming historical patterns persist. But hold onto your hats! Despite the chilly air, it feels like a balmy 36\u00b0F, with cloudy skies and a gentle breeze blowing at 8.886 mph. And now you know... the rest of the weather story. Good day!\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "b8cc1907-1fa7-40a5-af28-749692dc4e8e",
+                        "request_id": "8520f6bd09a5e104-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b8cc1907-1fa7-40a5-af28-749692dc4e8e",
+                "children": [
+                    "31ea545a-71f1-4482-940d-10161148c669"
+                ]
+            },
+            "31ea545a-71f1-4482-940d-10161148c669": {
+                "id": "31ea545a-71f1-4482-940d-10161148c669",
+                "message": {
+                    "id": "31ea545a-71f1-4482-940d-10161148c669",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364810.581025,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.886 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f6d18bd7231d-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3ad116ca-6af3-46fb-af57-5dc08993ec0f",
+                "children": [
+                    "e6782208-9bca-47cb-a458-1df8b637b915"
+                ]
+            },
+            "e6782208-9bca-47cb-a458-1df8b637b915": {
+                "id": "e6782208-9bca-47cb-a458-1df8b637b915",
+                "message": {
+                    "id": "e6782208-9bca-47cb-a458-1df8b637b915",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364812.579994,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Good morning, America! This is Paul Harvey. Here's the weather scoop for today: The current temperature stands at a brisk 42 degrees Fahrenheit. Expect a high of 51\u00b0F and a low of 28\u00b0F as the day progresses. Yesterday, on Feb 7, 2024, the sun made its debut from the east at 7:51 AM, gracing us with its presence for approximately 621 minutes before bidding adieu to the west at 6:12 PM, assuming historical norms hold steady. Now, despite the chill in the air, it feels like a cozy 36\u00b0F, accompanied by cloudy conditions and a gentle breeze blowing at 8.886 mph. And now you know... the rest of the weather story. Stay warm out there, folks!\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "31ea545a-71f1-4482-940d-10161148c669",
+                        "request_id": "8520f6d18bd7231d-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "31ea545a-71f1-4482-940d-10161148c669",
+                "children": [
+                    "7b95c15f-1009-465a-a029-ac158c252c34"
+                ]
+            },
+            "7b95c15f-1009-465a-a029-ac158c252c34": {
+                "id": "7b95c15f-1009-465a-a029-ac158c252c34",
+                "message": {
+                    "id": "7b95c15f-1009-465a-a029-ac158c252c34",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364814.089322,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.886 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f6e699e210e3-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e6782208-9bca-47cb-a458-1df8b637b915",
+                "children": [
+                    "e30d5df9-8b4c-4ddb-b650-ff2a113054b5"
+                ]
+            },
+            "e30d5df9-8b4c-4ddb-b650-ff2a113054b5": {
+                "id": "e30d5df9-8b4c-4ddb-b650-ff2a113054b5",
+                "message": {
+                    "id": "e30d5df9-8b4c-4ddb-b650-ff2a113054b5",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364816.054016,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Good morning, America! This is Paul Harvey with your daily weather report. The current temperature is a brisk 42 degrees Fahrenheit. Expect a high of 51\u00b0F and a low of 28\u00b0F later in the day. Yesterday, on Feb 7, 2024, the sun made its grand appearance from the east at 7:51 AM, gracing us with its presence for approximately 621 minutes before bidding farewell to the west at 6:12 PM, assuming historical trends hold true. Despite the chill, it feels like a balmy 36\u00b0F with cloudy conditions and a gentle breeze blowing at 8.886 mph. And now you know... the rest of the weather story. Stay warm and have a wonderful day!\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "7b95c15f-1009-465a-a029-ac158c252c34",
+                        "request_id": "8520f6e699e210e3-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7b95c15f-1009-465a-a029-ac158c252c34",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "e30d5df9-8b4c-4ddb-b650-ff2a113054b5",
+        "plugin_ids": null,
+        "conversation_id": "188cf102-f43f-4651-82e0-565bc96964f8",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "188cf102-f43f-4651-82e0-565bc96964f8"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707364566.432856,
+        "update_time": 1707364579.785582,
+        "mapping": {
+            "f83ea30b-163f-48f3-b2d7-329da85fad90": {
+                "id": "f83ea30b-163f-48f3-b2d7-329da85fad90",
+                "message": {
+                    "id": "f83ea30b-163f-48f3-b2d7-329da85fad90",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "children": [
+                    "b8906781-f4d4-460c-ba42-4c5d3f0b34b2"
+                ]
+            },
+            "7441613D-6334-4EA7-887E-EF1CB8882674": {
+                "id": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "f83ea30b-163f-48f3-b2d7-329da85fad90"
+                ]
+            },
+            "b8906781-f4d4-460c-ba42-4c5d3f0b34b2": {
+                "id": "b8906781-f4d4-460c-ba42-4c5d3f0b34b2",
+                "message": {
+                    "id": "b8906781-f4d4-460c-ba42-4c5d3f0b34b2",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f83ea30b-163f-48f3-b2d7-329da85fad90",
+                "children": [
+                    "676b4aef-989f-4193-8842-f932ba12c9a3"
+                ]
+            },
+            "676b4aef-989f-4193-8842-f932ba12c9a3": {
+                "id": "676b4aef-989f-4193-8842-f932ba12c9a3",
+                "message": {
+                    "id": "676b4aef-989f-4193-8842-f932ba12c9a3",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364566.433667,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f0db79252309-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b8906781-f4d4-460c-ba42-4c5d3f0b34b2",
+                "children": [
+                    "283917ea-036c-4e0e-a636-2f982eeda055"
+                ]
+            },
+            "283917ea-036c-4e0e-a636-2f982eeda055": {
+                "id": "283917ea-036c-4e0e-a636-2f982eeda055",
+                "message": {
+                    "id": "283917ea-036c-4e0e-a636-2f982eeda055",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364568.350099,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"And now, for the rest of the story... \n\nGood morning, America! This is Paul Harvey, and here's the weather report for today, February 8th, 2024. \n\nWe're waking up to a crisp 42 degrees Fahrenheit, with a high of 51 and a low of 28 later on. The sun rose at 7:51 AM and will bless us with its presence for approximately 621 minutes before setting at 6:12 PM. \n\nBut wait, there's more! Despite the chilly air, it feels like a balmy 36 degrees out there, with cloudy skies and a gentle breeze blowing at 8.892 miles per hour. So grab your jackets and enjoy the day, folks! This is Paul Harvey, and now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "676b4aef-989f-4193-8842-f932ba12c9a3",
+                        "request_id": "8520f0db79252309-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "676b4aef-989f-4193-8842-f932ba12c9a3",
+                "children": [
+                    "9f39d8b6-ef33-4660-b27d-310003926609"
+                ]
+            },
+            "9f39d8b6-ef33-4660-b27d-310003926609": {
+                "id": "9f39d8b6-ef33-4660-b27d-310003926609",
+                "message": {
+                    "id": "9f39d8b6-ef33-4660-b27d-310003926609",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364570.07376,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f0f25b732925-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "283917ea-036c-4e0e-a636-2f982eeda055",
+                "children": [
+                    "daa8d0ee-5c30-4e1c-8f79-ed2309de138c"
+                ]
+            },
+            "daa8d0ee-5c30-4e1c-8f79-ed2309de138c": {
+                "id": "daa8d0ee-5c30-4e1c-8f79-ed2309de138c",
+                "message": {
+                    "id": "daa8d0ee-5c30-4e1c-8f79-ed2309de138c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364572.734994,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Good morning, America! This is Paul Harvey. Here's the weather report for today:\n\nWe're starting off with a current temperature of 42 degrees Fahrenheit. Throughout the day, we can expect a high of 51\u00b0F and a low of 28\u00b0F.\n\nThe sun made its grand appearance in the east yesterday at 7:51 AM and will grace us with its presence for approximately 621 minutes before bidding adieu in the west at 6:12 PM, assuming historical trends persist.\n\nNow, despite the chilly numbers, it feels like a cozy 36 degrees out there, with cloudy conditions and a gentle breeze blowing at 8.892 miles per hour.\n\nSo folks, grab your coats and embrace the day! This is Paul Harvey, and now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "9f39d8b6-ef33-4660-b27d-310003926609",
+                        "request_id": "8520f0f25b732925-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9f39d8b6-ef33-4660-b27d-310003926609",
+                "children": [
+                    "7edb9622-b469-488e-aaa7-34b3ec9cfb29"
+                ]
+            },
+            "7edb9622-b469-488e-aaa7-34b3ec9cfb29": {
+                "id": "7edb9622-b469-488e-aaa7-34b3ec9cfb29",
+                "message": {
+                    "id": "7edb9622-b469-488e-aaa7-34b3ec9cfb29",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364574.154867,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f10bebd72d7c-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "daa8d0ee-5c30-4e1c-8f79-ed2309de138c",
+                "children": [
+                    "fa459882-aa1a-46db-acea-eaa05e7b20ce"
+                ]
+            },
+            "fa459882-aa1a-46db-acea-eaa05e7b20ce": {
+                "id": "fa459882-aa1a-46db-acea-eaa05e7b20ce",
+                "message": {
+                    "id": "fa459882-aa1a-46db-acea-eaa05e7b20ce",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364576.32256,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Good morning, America! This is Paul Harvey with your weather report for today:\n\nWe're starting the day with a current temperature of 42 degrees Fahrenheit. The forecast indicates a high of 51\u00b0F and a low of 28\u00b0F.\n\nThe sun made its grand entrance in the east yesterday at 7:51 AM and will grace us with its presence for approximately 621 minutes before bidding farewell in the west at 6:12 PM, assuming historical trends hold true.\n\nDespite the numbers, it feels like a comfortable 36 degrees with cloudy conditions and a gentle breeze of 8.892 miles per hour.\n\nSo, bundle up and enjoy your day! This is Paul Harvey, and now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "7edb9622-b469-488e-aaa7-34b3ec9cfb29",
+                        "request_id": "8520f10bebd72d7c-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7edb9622-b469-488e-aaa7-34b3ec9cfb29",
+                "children": [
+                    "93a67ef9-d039-4dbc-8d5b-37e640e9cec7"
+                ]
+            },
+            "93a67ef9-d039-4dbc-8d5b-37e640e9cec7": {
+                "id": "93a67ef9-d039-4dbc-8d5b-37e640e9cec7",
+                "message": {
+                    "id": "93a67ef9-d039-4dbc-8d5b-37e640e9cec7",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364577.747533,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520f1223a42231e-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fa459882-aa1a-46db-acea-eaa05e7b20ce",
+                "children": [
+                    "1eb5c7f0-ba0b-46c3-8e0b-1aa33956af50"
+                ]
+            },
+            "1eb5c7f0-ba0b-46c3-8e0b-1aa33956af50": {
+                "id": "1eb5c7f0-ba0b-46c3-8e0b-1aa33956af50",
+                "message": {
+                    "id": "1eb5c7f0-ba0b-46c3-8e0b-1aa33956af50",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364579.782828,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Good morning, America! This is Paul Harvey bringing you the weather update for today:\n\nWe're starting off with a current temperature of 42\u00b0F, with a forecasted high of 51\u00b0F and a low of 28\u00b0F.\n\nThe sun graced us with its presence in the east yesterday at 7:51 AM and will stay with us for approximately 621 minutes before bidding us adieu in the west at 6:12 PM, assuming adherence to historical trends.\n\nDespite the numbers, it feels like a cozy 36 degrees out there, accompanied by cloudy conditions and a gentle breeze blowing at 8.892 miles per hour.\n\nSo, wrap up warm and make the most of your day! This is Paul Harvey, and now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "93a67ef9-d039-4dbc-8d5b-37e640e9cec7",
+                        "request_id": "8520f1223a42231e-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "93a67ef9-d039-4dbc-8d5b-37e640e9cec7",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "1eb5c7f0-ba0b-46c3-8e0b-1aa33956af50",
+        "plugin_ids": null,
+        "conversation_id": "6a45a824-8328-4f2f-8195-0279b681a00f",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6a45a824-8328-4f2f-8195-0279b681a00f"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707364473.004917,
+        "update_time": 1707364494.324649,
+        "mapping": {
+            "cdb2cbed-6fde-4797-aa42-08919d43c841": {
+                "id": "cdb2cbed-6fde-4797-aa42-08919d43c841",
+                "message": {
+                    "id": "cdb2cbed-6fde-4797-aa42-08919d43c841",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "children": [
+                    "edf94ffb-3b83-4259-8b7c-c97a65ad0a39"
+                ]
+            },
+            "7441613D-6334-4EA7-887E-EF1CB8882674": {
+                "id": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "cdb2cbed-6fde-4797-aa42-08919d43c841"
+                ]
+            },
+            "edf94ffb-3b83-4259-8b7c-c97a65ad0a39": {
+                "id": "edf94ffb-3b83-4259-8b7c-c97a65ad0a39",
+                "message": {
+                    "id": "edf94ffb-3b83-4259-8b7c-c97a65ad0a39",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "cdb2cbed-6fde-4797-aa42-08919d43c841",
+                "children": [
+                    "07182ba8-fb8f-49b3-aafc-62673083a434"
+                ]
+            },
+            "07182ba8-fb8f-49b3-aafc-62673083a434": {
+                "id": "07182ba8-fb8f-49b3-aafc-62673083a434",
+                "message": {
+                    "id": "07182ba8-fb8f-49b3-aafc-62673083a434",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364473.00622,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520ee939e2d616c-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "edf94ffb-3b83-4259-8b7c-c97a65ad0a39",
+                "children": [
+                    "9e6d33c0-04a8-468b-a05f-37df3348bbca"
+                ]
+            },
+            "9e6d33c0-04a8-468b-a05f-37df3348bbca": {
+                "id": "9e6d33c0-04a8-468b-a05f-37df3348bbca",
+                "message": {
+                    "id": "9e6d33c0-04a8-468b-a05f-37df3348bbca",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364475.903322,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Now, for the rest of the story. Good morning, America! Here's the weather report for today: The current temperature stands at 42 degrees Fahrenheit, with a high of 51\u00b0F and a low of 28\u00b0F expected. The sun made its appearance in the east on Feb 7, 2024, at 7:51 AM, and it will grace us with its presence for approximately 621 minutes before setting in the west at 6:12 PM. As for how it feels to us humans, it's a balmy 36\u00b0F with cloudy conditions and a gentle breeze of 8.892 miles per hour. And now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "07182ba8-fb8f-49b3-aafc-62673083a434",
+                        "request_id": "8520ee939e2d616c-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "07182ba8-fb8f-49b3-aafc-62673083a434",
+                "children": [
+                    "7eafc7e9-91d6-49e5-8569-1afd1987ffbe"
+                ]
+            },
+            "7eafc7e9-91d6-49e5-8569-1afd1987ffbe": {
+                "id": "7eafc7e9-91d6-49e5-8569-1afd1987ffbe",
+                "message": {
+                    "id": "7eafc7e9-91d6-49e5-8569-1afd1987ffbe",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364480.554232,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520eec2bb88232f-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9e6d33c0-04a8-468b-a05f-37df3348bbca",
+                "children": [
+                    "49d3a8ce-f6df-459c-99d5-41c48bd672f2"
+                ]
+            },
+            "49d3a8ce-f6df-459c-99d5-41c48bd672f2": {
+                "id": "49d3a8ce-f6df-459c-99d5-41c48bd672f2",
+                "message": {
+                    "id": "49d3a8ce-f6df-459c-99d5-41c48bd672f2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364482.357895,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Now, for the rest of the story. Good morning, America! Here's the weather report for today: The current temperature is 42 degrees Fahrenheit, with a high of 51\u00b0F and a low of 28\u00b0F expected. The sun made its appearance in the east on Feb 7, 2024, at 7:51 AM, and it will grace us with its presence for approximately 621 minutes before setting in the west at 6:12 PM. As for how it feels to us humans, it's a balmy 36\u00b0F with cloudy conditions and a gentle breeze of 8.892 miles per hour. And now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "7eafc7e9-91d6-49e5-8569-1afd1987ffbe",
+                        "request_id": "8520eec2bb88232f-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7eafc7e9-91d6-49e5-8569-1afd1987ffbe",
+                "children": [
+                    "57841703-fa67-4771-a268-458bffffc7f9"
+                ]
+            },
+            "57841703-fa67-4771-a268-458bffffc7f9": {
+                "id": "57841703-fa67-4771-a268-458bffffc7f9",
+                "message": {
+                    "id": "57841703-fa67-4771-a268-458bffffc7f9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364484.587629,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520eedc1aa98753-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "49d3a8ce-f6df-459c-99d5-41c48bd672f2",
+                "children": [
+                    "30f1edcc-8345-4712-b596-7596c0050d4b"
+                ]
+            },
+            "30f1edcc-8345-4712-b596-7596c0050d4b": {
+                "id": "30f1edcc-8345-4712-b596-7596c0050d4b",
+                "message": {
+                    "id": "30f1edcc-8345-4712-b596-7596c0050d4b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364486.491223,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Now you know the rest of the story. Good morning, America! Here's the weather report: The current temperature is 42\u00b0F, with a high today of 51\u00b0F and a low of 28\u00b0F. The sun, rising in the east on Feb 7, 2024, at 7:51 AM, will be out for approximately 621 minutes before setting in the west at 6:12 PM. To humans, it feels like a balmy 36\u00b0F with cloudy conditions and a gentle breeze of 8.892 mph. And now you're updated on the weather, the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "57841703-fa67-4771-a268-458bffffc7f9",
+                        "request_id": "8520eedc1aa98753-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "57841703-fa67-4771-a268-458bffffc7f9",
+                "children": [
+                    "9fa34874-34b8-4194-9d72-78a45e777535"
+                ]
+            },
+            "9fa34874-34b8-4194-9d72-78a45e777535": {
+                "id": "9fa34874-34b8-4194-9d72-78a45e777535",
+                "message": {
+                    "id": "9fa34874-34b8-4194-9d72-78a45e777535",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364488.844764,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520eef6add7293d-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "30f1edcc-8345-4712-b596-7596c0050d4b",
+                "children": [
+                    "7272ce56-20de-4c34-aa9d-5e8055b6a564"
+                ]
+            },
+            "7272ce56-20de-4c34-aa9d-5e8055b6a564": {
+                "id": "7272ce56-20de-4c34-aa9d-5e8055b6a564",
+                "message": {
+                    "id": "7272ce56-20de-4c34-aa9d-5e8055b6a564",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364490.77899,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Now, for the rest of the story. Good morning, America! Here's the weather report for today: The current temperature is 42\u00b0F, with a high of 51\u00b0F and a low of 28\u00b0F. The sun, appearing in the east on Feb 7, 2024, at 7:51 AM, will be out for approximately 621 minutes before descending into the west at 6:12 PM. To humans, it feels like a balmy 36\u00b0F with cloudy conditions and a gentle breeze of 8.892 mph. And now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "9fa34874-34b8-4194-9d72-78a45e777535",
+                        "request_id": "8520eef6add7293d-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9fa34874-34b8-4194-9d72-78a45e777535",
+                "children": [
+                    "a63a74be-d093-460c-b07d-387dceadf86e"
+                ]
+            },
+            "a63a74be-d093-460c-b07d-387dceadf86e": {
+                "id": "a63a74be-d093-460c-b07d-387dceadf86e",
+                "message": {
+                    "id": "a63a74be-d093-460c-b07d-387dceadf86e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364492.298203,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520ef0c1f21104c-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7272ce56-20de-4c34-aa9d-5e8055b6a564",
+                "children": [
+                    "cc9889d3-ab5f-4def-86d2-8b977f6e3509"
+                ]
+            },
+            "cc9889d3-ab5f-4def-86d2-8b977f6e3509": {
+                "id": "cc9889d3-ab5f-4def-86d2-8b977f6e3509",
+                "message": {
+                    "id": "cc9889d3-ab5f-4def-86d2-8b977f6e3509",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364494.322477,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "\"Now, for the rest of the story. Good morning, America! Here's the weather report for today: The current temperature is 42\u00b0F, with a high of 51\u00b0F and a low of 28\u00b0F. The sun, appearing in the east on Feb 7, 2024, at 7:51 AM, will be out for approximately 621 minutes before descending into the west at 6:12 PM. To humans, it feels like a balmy 36\u00b0F with cloudy conditions and a gentle breeze of 8.892 mph. And now you know the rest of the story.\""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "a63a74be-d093-460c-b07d-387dceadf86e",
+                        "request_id": "8520ef0c1f21104c-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a63a74be-d093-460c-b07d-387dceadf86e",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "cc9889d3-ab5f-4def-86d2-8b977f6e3509",
+        "plugin_ids": null,
+        "conversation_id": "85e6632e-63da-4fb3-ba38-19e27ea99ea5",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "85e6632e-63da-4fb3-ba38-19e27ea99ea5"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707364461.063174,
+        "update_time": 1707364463.946345,
+        "mapping": {
+            "4bf8af22-f597-412f-b01a-d27031ec93fc": {
+                "id": "4bf8af22-f597-412f-b01a-d27031ec93fc",
+                "message": {
+                    "id": "4bf8af22-f597-412f-b01a-d27031ec93fc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "children": [
+                    "8c715da9-5046-4034-9a9f-6b87e926c5af"
+                ]
+            },
+            "7441613D-6334-4EA7-887E-EF1CB8882674": {
+                "id": "7441613D-6334-4EA7-887E-EF1CB8882674",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4bf8af22-f597-412f-b01a-d27031ec93fc"
+                ]
+            },
+            "8c715da9-5046-4034-9a9f-6b87e926c5af": {
+                "id": "8c715da9-5046-4034-9a9f-6b87e926c5af",
+                "message": {
+                    "id": "8c715da9-5046-4034-9a9f-6b87e926c5af",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4bf8af22-f597-412f-b01a-d27031ec93fc",
+                "children": [
+                    "a1366f10-f0ef-4cb5-8f0a-24e9f29a7086"
+                ]
+            },
+            "a1366f10-f0ef-4cb5-8f0a-24e9f29a7086": {
+                "id": "a1366f10-f0ef-4cb5-8f0a-24e9f29a7086",
+                "message": {
+                    "id": "a1366f10-f0ef-4cb5-8f0a-24e9f29a7086",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364461.06433,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520ee48f9842cb8-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8c715da9-5046-4034-9a9f-6b87e926c5af",
+                "children": [
+                    "d0f0fddb-ccf0-4751-a3ef-40d66cf7dd3e"
+                ]
+            },
+            "d0f0fddb-ccf0-4751-a3ef-40d66cf7dd3e": {
+                "id": "d0f0fddb-ccf0-4751-a3ef-40d66cf7dd3e",
+                "message": {
+                    "id": "d0f0fddb-ccf0-4751-a3ef-40d66cf7dd3e",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364463.94429,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "[Paul Harvey voice]\n\nAnd now, for the weather update: \n\nGood morning, America! This is Paul Harvey, bringing you the latest from the weather front.\n\nAs of now, the current temperature stands at a brisk 42 degrees Fahrenheit. But don't let that fool you, folks. Today, we're in for a mix of conditions.\n\nThe high will peak at 51 degrees Fahrenheit, while the low will dip down to 28 degrees Fahrenheit later tonight. So, be sure to bundle up if you're heading out after sundown.\n\nSpeaking of which, the sun made its grand entrance from the east yesterday morning at precisely 7:51 AM. It's set to grace us with its presence for approximately 621 minutes before bidding adieu in the west at 6:12 PM.\n\nNow, to us mere mortals, it may feel like a balmy 36 degrees Fahrenheit out there, but don't be fooled by appearances. Cloudy skies and a gentle breeze of 8.892 miles per hour are keeping things interesting.\n\nSo, there you have it, folks. Stay warm, stay safe, and remember, this is Paul Harvey... signing off. Good day!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "parent_id": "a1366f10-f0ef-4cb5-8f0a-24e9f29a7086",
+                        "request_id": "8520ee48f9842cb8-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a1366f10-f0ef-4cb5-8f0a-24e9f29a7086",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "d0f0fddb-ccf0-4751-a3ef-40d66cf7dd3e",
+        "plugin_ids": null,
+        "conversation_id": "fc12761c-8ecd-411c-ba12-58269169da99",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "fc12761c-8ecd-411c-ba12-58269169da99"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707364378.768756,
+        "update_time": 1707364424.487067,
+        "mapping": {
+            "e9e1e2db-8267-496f-9eab-9901da736bab": {
+                "id": "e9e1e2db-8267-496f-9eab-9901da736bab",
+                "message": {
+                    "id": "e9e1e2db-8267-496f-9eab-9901da736bab",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B",
+                "children": [
+                    "9e60fee0-8295-4e28-825c-1f28201c2c82"
+                ]
+            },
+            "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B": {
+                "id": "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "e9e1e2db-8267-496f-9eab-9901da736bab"
+                ]
+            },
+            "9e60fee0-8295-4e28-825c-1f28201c2c82": {
+                "id": "9e60fee0-8295-4e28-825c-1f28201c2c82",
+                "message": {
+                    "id": "9e60fee0-8295-4e28-825c-1f28201c2c82",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e9e1e2db-8267-496f-9eab-9901da736bab",
+                "children": [
+                    "4c732bf7-c9bb-49da-a8e5-120828516179"
+                ]
+            },
+            "4c732bf7-c9bb-49da-a8e5-120828516179": {
+                "id": "4c732bf7-c9bb-49da-a8e5-120828516179",
+                "message": {
+                    "id": "4c732bf7-c9bb-49da-a8e5-120828516179",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364378.770282,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520ec46093629f1-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9e60fee0-8295-4e28-825c-1f28201c2c82",
+                "children": [
+                    "73b58352-ac37-4437-b6b8-f28c4f5e724b"
+                ]
+            },
+            "73b58352-ac37-4437-b6b8-f28c4f5e724b": {
+                "id": "73b58352-ac37-4437-b6b8-f28c4f5e724b",
+                "message": {
+                    "id": "73b58352-ac37-4437-b6b8-f28c4f5e724b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364396.044732,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning, America. This is Paul Harvey. Stand by for news.\n\nOn this February morning, the current temperature stands at a brisk 42 degrees Fahrenheit. But, dear friends, as we venture through the day, we are told to expect a high reaching up to 51 degrees. Yet, as night falls, the mercury will dip back down to a chilly 28 degrees.\n\nNow, for those of you catching the first light of day, the sun, our faithful companion, made its grand entrance from the east at 7:51 AM. And it will grace us with its presence for approximately 621 minutes before taking its leave, bowing out into the western horizon at 6:12 PM. Yes, adhering to the historic trends that bind us to the rhythm of the cosmos.\n\nBut let's talk about how it feels out there. To you and me, with the wind whispering at 8.892 miles per hour, it might feel more like a cooler 36 degrees Fahrenheit. And overhead, the sky dons a blanket of clouds, casting a moody hue over our day.\n\nSo, as you go about your day, remember, despite the chill, despite the clouds, there's a warmth in human hearts that no weather can cool. Now you know the rest of the story. Good day!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "4c732bf7-c9bb-49da-a8e5-120828516179",
+                        "request_id": "8520ec46093629f1-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4c732bf7-c9bb-49da-a8e5-120828516179",
+                "children": [
+                    "17e8033a-a85c-4bfd-8c9c-88631ac5aa6d"
+                ]
+            },
+            "17e8033a-a85c-4bfd-8c9c-88631ac5aa6d": {
+                "id": "17e8033a-a85c-4bfd-8c9c-88631ac5aa6d",
+                "message": {
+                    "id": "17e8033a-a85c-4bfd-8c9c-88631ac5aa6d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364398.827659,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.892 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520ecc3fee062c9-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "73b58352-ac37-4437-b6b8-f28c4f5e724b",
+                "children": [
+                    "ea7a1f61-9899-4445-a24d-0ec9efbf662d"
+                ]
+            },
+            "ea7a1f61-9899-4445-a24d-0ec9efbf662d": {
+                "id": "ea7a1f61-9899-4445-a24d-0ec9efbf662d",
+                "message": {
+                    "id": "ea7a1f61-9899-4445-a24d-0ec9efbf662d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364424.486975,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello Americans, this is Paul Harvey. Good morning!\n\nToday, we find ourselves enveloped in the gentle embrace of 42\u00b0F. But as the earth spins on its tireless journey, we can expect the mercury to rise, peaking at a comfortable 51\u00b0F before the sun bids us adieu and temperatures graciously bow to a nightly low of 28\u00b0F.\n\nSpeaking of our celestial guardian, it pierced the eastern veil at 7:51 AM this February 7th, 2024. It will loyally traverse our sky, bestowing upon us 621 minutes of daylight before tucking itself away in the western shadow at 6:12 PM, all in faithful adherence to the age-old dance of the cosmos.\n\nNow, for those of us wrapped in the day's cloak, the air whispers a cooler tale, feeling more akin to 36\u00b0F. The skies, a canvas of clouds, and the wind, at a brisk 8.892 miles per hour, add their brushstrokes to today's weather portrait.\n\nSo, as you step out into the world, let the day's narrative unfold around you. Remember, it's not just the temperature that shapes our day, but the stories we weave within it. And that, my friends, is the"
+                        ]
+                    },
+                    "status": "in_progress",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "17e8033a-a85c-4bfd-8c9c-88631ac5aa6d",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "request_id": "8520ecc3fee062c9-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "17e8033a-a85c-4bfd-8c9c-88631ac5aa6d",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "ea7a1f61-9899-4445-a24d-0ec9efbf662d",
+        "plugin_ids": null,
+        "conversation_id": "da5e1125-3eb7-46a0-981b-66012d03f2c6",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "da5e1125-3eb7-46a0-981b-66012d03f2c6"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707364333.891149,
+        "update_time": 1707364379.597123,
+        "mapping": {
+            "91b17c4c-facc-49e7-b0a8-8010184d65e4": {
+                "id": "91b17c4c-facc-49e7-b0a8-8010184d65e4",
+                "message": {
+                    "id": "91b17c4c-facc-49e7-b0a8-8010184d65e4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B",
+                "children": [
+                    "27699f64-843d-49d6-9e57-881cf4b5eadd"
+                ]
+            },
+            "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B": {
+                "id": "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "91b17c4c-facc-49e7-b0a8-8010184d65e4"
+                ]
+            },
+            "27699f64-843d-49d6-9e57-881cf4b5eadd": {
+                "id": "27699f64-843d-49d6-9e57-881cf4b5eadd",
+                "message": {
+                    "id": "27699f64-843d-49d6-9e57-881cf4b5eadd",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "91b17c4c-facc-49e7-b0a8-8010184d65e4",
+                "children": [
+                    "f0a2a133-6b43-4fb0-abea-d97a2744eeb2"
+                ]
+            },
+            "f0a2a133-6b43-4fb0-abea-d97a2744eeb2": {
+                "id": "f0a2a133-6b43-4fb0-abea-d97a2744eeb2",
+                "message": {
+                    "id": "f0a2a133-6b43-4fb0-abea-d97a2744eeb2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364333.892359,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.898 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520eb2e0ace022a-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "27699f64-843d-49d6-9e57-881cf4b5eadd",
+                "children": [
+                    "c93b7084-95a7-4a4f-9df3-50b029bb4368"
+                ]
+            },
+            "c93b7084-95a7-4a4f-9df3-50b029bb4368": {
+                "id": "c93b7084-95a7-4a4f-9df3-50b029bb4368",
+                "message": {
+                    "id": "c93b7084-95a7-4a4f-9df3-50b029bb4368",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364357.720268,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning, America, this is Paul Harvey. Stand by for news.\n\nOn this February 7th, 2024, as we peer out our windows into the breaking dawn, we're greeted by a brisk morning where the mercury stands at 42 degrees Fahrenheit. But don\u2019t let that number fool you, for as the day stretches, we're climbing to a modest high of 51 degrees. Yet, as the sun bids us adieu, expect the temperature to dip back down, reaching a chilly low of 28 degrees.\n\nSpeaking of our celestial timekeeper, the sun, that grand orb in the sky, made its grand entrance at 7:51 AM in the east. It will grace us with its presence, illuminating our day for approximately 621 minutes. And then, as is its custom, it will retreat, slipping into the west at 6:12 PM. Ah, the punctuality of the cosmos, adhering to historic trends, as always.\n\nBut, my friends, while the thermometer reads one thing, the air whispers another. To our skin, to our bones, it feels like a cooler 36 degrees Fahrenheit. And the sky? Cloudy, with a breeze that cuts, moving at 8.898 miles per hour.\n\nSo, as you step outside, remember, the world is dressed in a cloak of clouds today, with the wind as its companion. And that's the rest of the story. Good day!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "f0a2a133-6b43-4fb0-abea-d97a2744eeb2",
+                        "request_id": "8520eb2e0ace022a-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f0a2a133-6b43-4fb0-abea-d97a2744eeb2",
+                "children": [
+                    "d73c81d3-9cc9-419c-8537-ddc2e0919212"
+                ]
+            },
+            "d73c81d3-9cc9-419c-8537-ddc2e0919212": {
+                "id": "d73c81d3-9cc9-419c-8537-ddc2e0919212",
+                "message": {
+                    "id": "d73c81d3-9cc9-419c-8537-ddc2e0919212",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364360.239645,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.898 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520ebd2dfab29f1-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c93b7084-95a7-4a4f-9df3-50b029bb4368",
+                "children": [
+                    "6ee4af61-8426-4117-a0b5-8266b900aee4"
+                ]
+            },
+            "6ee4af61-8426-4117-a0b5-8266b900aee4": {
+                "id": "6ee4af61-8426-4117-a0b5-8266b900aee4",
+                "message": {
+                    "id": "6ee4af61-8426-4117-a0b5-8266b900aee4",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364379.59373,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning, America! This is Paul Harvey with the news of the day, the weather story.\n\nToday, on the 7th of February, 2024, we find ourselves wrapped in a blanket of 42\u00b0F as we shake off the cobwebs of sleep. But, as the wheel of the day turns, we're expected to see that number climb to a more genial 51\u00b0F. Yet, as night draws near, that number will shy away, ducking down to a nippier 28\u00b0F.\n\nNow, let's turn our eyes skyward. The sun, our ever-reliable star, punched in for its day's work at 7:51 AM, emerging from the east. It will keep our company, casting light and shadows for about 621 minutes. And then, with a nod to the west, it will clock out at 6:12 PM. Yes, the grand clockwork of the heavens ticks on, as predictable as ever.\n\nBut, dear friends, let's talk about how it feels out there. The thermometer may say 42\u00b0F, but with a cloak of clouds overhead and a wind bustling about at nearly 9 mph, it feels more like a brisk 36\u00b0F to our skin.\n\nSo, as you go about your day, remember, it's a bit of a mixed bag out there. A bit of sun, a touch of cloud, and a breeze that might just persuade you to keep your coat buttoned up.\n\nAnd now you know the rest of the story. Good day!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "d73c81d3-9cc9-419c-8537-ddc2e0919212",
+                        "request_id": "8520ebd2dfab29f1-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d73c81d3-9cc9-419c-8537-ddc2e0919212",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "6ee4af61-8426-4117-a0b5-8266b900aee4",
+        "plugin_ids": null,
+        "conversation_id": "a8f4d16c-b345-4b78-b283-67cd691015c1",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "a8f4d16c-b345-4b78-b283-67cd691015c1"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707364028.598212,
+        "update_time": 1707364101.177639,
+        "mapping": {
+            "3e7bd545-f5b2-4d69-a8c3-77a6edbca90c": {
+                "id": "3e7bd545-f5b2-4d69-a8c3-77a6edbca90c",
+                "message": {
+                    "id": "3e7bd545-f5b2-4d69-a8c3-77a6edbca90c",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B",
+                "children": [
+                    "8fe3c2aa-24e9-4815-ac26-17442eaf8a82"
+                ]
+            },
+            "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B": {
+                "id": "C1175BF2-B4E7-43C9-A37E-0D5C55AD5F8B",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3e7bd545-f5b2-4d69-a8c3-77a6edbca90c"
+                ]
+            },
+            "8fe3c2aa-24e9-4815-ac26-17442eaf8a82": {
+                "id": "8fe3c2aa-24e9-4815-ac26-17442eaf8a82",
+                "message": {
+                    "id": "8fe3c2aa-24e9-4815-ac26-17442eaf8a82",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3e7bd545-f5b2-4d69-a8c3-77a6edbca90c",
+                "children": [
+                    "4f26b772-38da-4e10-a7ce-5f0135caf4b9"
+                ]
+            },
+            "4f26b772-38da-4e10-a7ce-5f0135caf4b9": {
+                "id": "4f26b772-38da-4e10-a7ce-5f0135caf4b9",
+                "message": {
+                    "id": "4f26b772-38da-4e10-a7ce-5f0135caf4b9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364028.599503,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.91 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520e3b9facb1160-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8fe3c2aa-24e9-4815-ac26-17442eaf8a82",
+                "children": [
+                    "5ab03edb-7973-450a-8785-9e2210ef32b0"
+                ]
+            },
+            "5ab03edb-7973-450a-8785-9e2210ef32b0": {
+                "id": "5ab03edb-7973-450a-8785-9e2210ef32b0",
+                "message": {
+                    "id": "5ab03edb-7973-450a-8785-9e2210ef32b0",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364054.632804,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning, America! This is Paul Harvey, coming to you with today's weather report, straight from Lafayette, Indiana. Now, for those of you stepping outside this morning, you're feeling the brisk embrace of 42\u00b0F. But don't let that fool you, for as the day unfolds, we're climbing to a high of 51\u00b0F, with the mercury dipping to a low of 28\u00b0F when the stars come out.\n\nNow, listen closely. The sun, our faithful companion, made its grand entrance at 7:51 AM this morning, on the 7th day of February, 2024. It's set to grace us with its presence for approximately 621 minutes. That's right, friends, over 10 hours of daylight, before it takes its leave, bowing out in the west at 6:12 PM. And, if history has taught us anything, it's that these celestial timings, they're like clockwork.\n\nBut let me tell you, it's not all sunshine today. To us mere mortals, it feels more like a nippy 36\u00b0F, thanks to the cloudy skies overhead and an 8.91 mph breeze that's cutting through the air.\n\nSo, there you have it, folks. Whether you're stepping out for a walk or just looking out the window, remember to bundle up and maybe, just maybe, appreciate the little dance of the elements. That's the weather, as seen through the eyes"
+                        ]
+                    },
+                    "status": "in_progress",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "4f26b772-38da-4e10-a7ce-5f0135caf4b9",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "request_id": "8520e3b9facb1160-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4f26b772-38da-4e10-a7ce-5f0135caf4b9",
+                "children": [
+                    "bb255f68-96c0-4340-a3d2-101fb176eb8d"
+                ]
+            },
+            "bb255f68-96c0-4340-a3d2-101fb176eb8d": {
+                "id": "bb255f68-96c0-4340-a3d2-101fb176eb8d",
+                "message": {
+                    "id": "bb255f68-96c0-4340-a3d2-101fb176eb8d",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364082.064403,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.91 mph mile per hour wind. \n\n# Announce this as Paul Harvey. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520e5083c6c6082-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "5ab03edb-7973-450a-8785-9e2210ef32b0",
+                "children": [
+                    "58b51d63-25fd-4c19-86c9-e5322cd70787"
+                ]
+            },
+            "58b51d63-25fd-4c19-86c9-e5322cd70787": {
+                "id": "58b51d63-25fd-4c19-86c9-e5322cd70787",
+                "message": {
+                    "id": "58b51d63-25fd-4c19-86c9-e5322cd70787",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707364101.174859,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello, America, this is Paul Harvey with your weather forecast, brought to you from the heart of Lafayette, Indiana, on this fine day of February 7, 2024. As you awaken this morning, you'll find the thermometer reading a cool 42\u00b0F. But hold onto your hats, because we're on a gentle climb to a high of 51\u00b0F before the sun bids us goodnight and we dip back down to a chilly 28\u00b0F.\n\nSpeaking of the sun, it made its grand entrance in the eastern skies at precisely 7:51 AM. It plans to hang around, casting its light and warmth on us for about 621 minutes, that's just over 10 glorious hours, before it retreats to the west at 6:12 PM. \n\nBut, my friends, despite what the thermometer says, to you and me, with the wind blowing at 8.91 mph and the sky cloaked in clouds, it's going to feel a bit more like 36\u00b0F. So, as you step outside, remember it's a tad brisker than the numbers might suggest.\n\nNow, you're in the know. No matter where today takes you, be it out and about or cozy at home, let's appreciate the day ahead. Good day, and now you know the rest of the story."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "bb255f68-96c0-4340-a3d2-101fb176eb8d",
+                        "request_id": "8520e5083c6c6082-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bb255f68-96c0-4340-a3d2-101fb176eb8d",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "58b51d63-25fd-4c19-86c9-e5322cd70787",
+        "plugin_ids": null,
+        "conversation_id": "d2be4649-da89-4be1-a4d0-8dc47038c7a8",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "d2be4649-da89-4be1-a4d0-8dc47038c7a8"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707363854.901936,
+        "update_time": 1707363918.110591,
+        "mapping": {
+            "84ff2f69-ef31-4155-b034-e23f5219d63a": {
+                "id": "84ff2f69-ef31-4155-b034-e23f5219d63a",
+                "message": {
+                    "id": "84ff2f69-ef31-4155-b034-e23f5219d63a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "17E9328F-0DA8-45A1-B38D-0AB6B0EDB156",
+                "children": [
+                    "b511c888-c93e-44ac-9a32-4d6ccc719b58"
+                ]
+            },
+            "17E9328F-0DA8-45A1-B38D-0AB6B0EDB156": {
+                "id": "17E9328F-0DA8-45A1-B38D-0AB6B0EDB156",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "84ff2f69-ef31-4155-b034-e23f5219d63a"
+                ]
+            },
+            "b511c888-c93e-44ac-9a32-4d6ccc719b58": {
+                "id": "b511c888-c93e-44ac-9a32-4d6ccc719b58",
+                "message": {
+                    "id": "b511c888-c93e-44ac-9a32-4d6ccc719b58",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "84ff2f69-ef31-4155-b034-e23f5219d63a",
+                "children": [
+                    "a8fa43d3-0e50-4210-b5a4-cc28acde67b4"
+                ]
+            },
+            "a8fa43d3-0e50-4210-b5a4-cc28acde67b4": {
+                "id": "a8fa43d3-0e50-4210-b5a4-cc28acde67b4",
+                "message": {
+                    "id": "a8fa43d3-0e50-4210-b5a4-cc28acde67b4",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707363854.903238,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.923 mph mile per hour wind. \n\n# Announce this in your best weatherman impression with your own style and ad-libbing. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520df7c6938616c-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b511c888-c93e-44ac-9a32-4d6ccc719b58",
+                "children": [
+                    "a82d03f1-ae6b-4e27-ad43-11c2b5338295"
+                ]
+            },
+            "a82d03f1-ae6b-4e27-ad43-11c2b5338295": {
+                "id": "a82d03f1-ae6b-4e27-ad43-11c2b5338295",
+                "message": {
+                    "id": "a82d03f1-ae6b-4e27-ad43-11c2b5338295",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707363875.970119,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning, everyone! I'm here to give you the lowdown on today's weather, so let's dive right in.\n\nAs we woke up this morning, the temperature was a cool 42\u00b0F. But don't let that chill fool you; we're heading for a high of 51\u00b0F later today. Now, that's not exactly beach weather, but it's certainly a bit of a warm-up from our low, which will dip down to 28\u00b0F. So, you'll want to keep that coat handy, especially as the evening rolls in.\n\nNow, for all you early birds and sunrise chasers out there, the sun graced us with its presence at 7:51 AM this morning. And it's planning a solid workday, sticking around for about 621 minutes. That means we'll see it setting off to the west at 6:12 PM. It's always sticking to its schedule, isn't it?\n\nBut here's the kicker \u2013 it might feel a bit cooler than those thermometers suggest. With the wind blowing at about 8.923 miles per hour, it's feeling more like a brisk 36\u00b0F out there. And yes, it's a bit cloudy overhead, so don't expect too much sunbathing today. But hey, it's the perfect weather for a hot cup of coffee and maybe dreaming about those sunny days ahead.\n\nSo there you have it, folks! Wrap up warm, enjoy the day, and remember, whether it's sunny, raining, or something in between, there's always a bright side to the weather. Stay tuned for more updates, and have a fantastic day!"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "a8fa43d3-0e50-4210-b5a4-cc28acde67b4",
+                        "request_id": "8520df7c6938616c-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a8fa43d3-0e50-4210-b5a4-cc28acde67b4",
+                "children": [
+                    "42a6aec8-181d-4ee7-b77b-a311f670ded2"
+                ]
+            },
+            "42a6aec8-181d-4ee7-b77b-a311f670ded2": {
+                "id": "42a6aec8-181d-4ee7-b77b-a311f670ded2",
+                "message": {
+                    "id": "42a6aec8-181d-4ee7-b77b-a311f670ded2",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707363892.263421,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Morning.\n\nThe Current Temperature is 42\u00b0F\n\nThe High today is 51\u00b0F and the Low is 28\u00b0F. \n\nThe sun, appearing in the east on Feb 7, 2024 at 7:51\u202fAM will be out and about for approximately 621 min before descending into the westies at 6:12\u202fPM (presuming adherence to historic trends, of course). \n\nTo humans, it feels like a balmy 36\u00b0F degrees with Cloudy conditions, and a 8.923 mph mile per hour wind. \n\n# Announce this in your best weatherman impression with your own style and ad-libbing. \n\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520e065ed5a2940-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a82d03f1-ae6b-4e27-ad43-11c2b5338295",
+                "children": [
+                    "67aa2b3a-909a-4404-8065-bf928d240593"
+                ]
+            },
+            "67aa2b3a-909a-4404-8065-bf928d240593": {
+                "id": "67aa2b3a-909a-4404-8065-bf928d240593",
+                "message": {
+                    "id": "67aa2b3a-909a-4404-8065-bf928d240593",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707363918.110509,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Good morning, folks! This is your friendly neighborhood weathercaster here to bring you the scoop on today's weather, coming to you straight from the heart of our community. Let's get into it, shall we?\n\nNow, as you step outside this morning, you might have noticed a slight chill in the air, with the mercury sitting at a cool 42\u00b0F. But don't you worry, because as the day progresses, we're heating things up a bit with a high reaching up to 51\u00b0F. It's not quite time to break out the shorts and sandals, but it's a pleasant change from our overnight low, which is going to take a dip down to 28\u00b0F. So, make sure to layer up if you're planning an evening stroll!\n\nFor all you sunrise aficionados out there, the sun made its grand entrance at 7:51 AM, casting its golden rays from the east. It's on a bit of a tight schedule today, planning to stick around for approximately 621 minutes of daylight before it takes its bow in the west at 6:12 PM. It's always nice to have a little consistency, right?\n\nBut let's talk feels \u2013 because, despite what the thermometer says, that wind chill is bringing our real-feel"
+                        ]
+                    },
+                    "status": "in_progress",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "42a6aec8-181d-4ee7-b77b-a311f670ded2",
+                        "finish_details": {
+                            "type": "interrupted"
+                        },
+                        "request_id": "8520e065ed5a2940-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "42a6aec8-181d-4ee7-b77b-a311f670ded2",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "67aa2b3a-909a-4404-8065-bf928d240593",
+        "plugin_ids": null,
+        "conversation_id": "03a6422a-cf87-4c90-9451-1f6dbd0bde9c",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "03a6422a-cf87-4c90-9451-1f6dbd0bde9c"
+    },
+    {
+        "title": "New chat",
+        "create_time": 1707363815.030954,
+        "update_time": 1707363816.824272,
+        "mapping": {
+            "8230d20f-efb9-4b0e-92f8-f9f7fa58db83": {
+                "id": "8230d20f-efb9-4b0e-92f8-f9f7fa58db83",
+                "message": {
+                    "id": "8230d20f-efb9-4b0e-92f8-f9f7fa58db83",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "17E9328F-0DA8-45A1-B38D-0AB6B0EDB156",
+                "children": [
+                    "e5e9da96-16ac-43f2-9385-7b1d1077b54e"
+                ]
+            },
+            "17E9328F-0DA8-45A1-B38D-0AB6B0EDB156": {
+                "id": "17E9328F-0DA8-45A1-B38D-0AB6B0EDB156",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "8230d20f-efb9-4b0e-92f8-f9f7fa58db83"
+                ]
+            },
+            "e5e9da96-16ac-43f2-9385-7b1d1077b54e": {
+                "id": "e5e9da96-16ac-43f2-9385-7b1d1077b54e",
+                "message": {
+                    "id": "e5e9da96-16ac-43f2-9385-7b1d1077b54e",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        },
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "8230d20f-efb9-4b0e-92f8-f9f7fa58db83",
+                "children": [
+                    "7227da63-8fa9-46cf-bf6e-4bcaa26ff2ab"
+                ]
+            },
+            "7227da63-8fa9-46cf-bf6e-4bcaa26ff2ab": {
+                "id": "7227da63-8fa9-46cf-bf6e-4bcaa26ff2ab",
+                "message": {
+                    "id": "7227da63-8fa9-46cf-bf6e-4bcaa26ff2ab",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707363815.032471,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "prompt"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8520de83297b13d1-ORD",
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e5e9da96-16ac-43f2-9385-7b1d1077b54e",
+                "children": [
+                    "f14b4c13-8410-4037-a4e5-6770becf73f1"
+                ]
+            },
+            "f14b4c13-8410-4037-a4e5-6770becf73f1": {
+                "id": "f14b4c13-8410-4037-a4e5-6770becf73f1",
+                "message": {
+                    "id": "f14b4c13-8410-4037-a4e5-6770becf73f1",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1707363816.821938,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "It seems like you might have accidentally sent an incomplete message. Could you provide more details or specify how I can assist you today?"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "gizmo_id": null,
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4",
+                        "parent_id": "7227da63-8fa9-46cf-bf6e-4bcaa26ff2ab",
+                        "request_id": "8520de83297b13d1-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7227da63-8fa9-46cf-bf6e-4bcaa26ff2ab",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "f14b4c13-8410-4037-a4e5-6770becf73f1",
+        "plugin_ids": null,
+        "conversation_id": "f7e39d74-112e-41aa-b9c6-0fe6a508d365",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": null,
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "f7e39d74-112e-41aa-b9c6-0fe6a508d365"
+    }
+]

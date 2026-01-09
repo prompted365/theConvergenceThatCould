@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/specialized.json",
+  "source": "ubi",
+  "content": "{\n  \"commands\": {\n    \"crypto-validate\": {\n      \"description\": \"Validate crypto implementation\",\n      \"parameters\": {\n        \"algorithm\": \"Algorithm to validate\"\n      },\n      \"example\": \"/crypto-validate ml-kem\",\n      \"output\": \"Validation results\"\n    },\n    \"network-simulate\": {\n      \"description\": \"Run network simulation\",\n      \"parameters\": {\n        \"scenario\": \"Simulation scenario\"\n      },\n      \"example\": \"/network-simulate partition\",\n      \"output\": \"Simulation results\"\n    },\n    \"dag-visualize\": {\n      \"description\": \"Visualize DAG state\",\n      \"parameters\": {\n        \"state\": \"State to visualize\"\n      },\n      \"example\": \"/dag-visualize current\",\n      \"output\": \"DAG visualization\"\n    },\n    \"fuzz-test\": {\n      \"description\": \"Execute fuzz testing\",\n      \"parameters\": {\n        \"target\": \"Target to fuzz\"\n      },\n      \"example\": \"/fuzz-test crypto-ml-kem\",\n      \"output\": \"Fuzzing results\"\n    }\n  }\n}"
+}

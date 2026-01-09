@@ -1,0 +1,23 @@
+id: AgentMint@v1
+kind: minted-swarm-agent
+issuer: qwen-foreman
+fields:
+  model: { enum: ["gemma-3-270m", "gemma-3-1b"], required: true }
+  specialization: { enum: [momentum, arbitrage, volatility, sentiment, news, options, futures, crypto], required: true }
+  latency_budget_ms: { type: integer, minimum: 1, maximum: 30, default: 12 }
+  exec_velocity_tps: { type: number, default: 12.0 }
+  permissions:
+    - read:S1
+    - read:S2
+    - read:S3
+    - read:S4
+    - write:signals
+  ttl_epochs: { type: integer, default: 10 }
+  reintegration_token: { type: string, required: true }
+  constraints:
+    - perception_gate: required
+    - rate_limit: { qps: 50 }
+  economics:
+    ucoin_share: 0.001
+    penalty_bond: 0.0002
+signature: ed25519

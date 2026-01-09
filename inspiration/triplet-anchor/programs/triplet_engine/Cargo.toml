@@ -1,0 +1,13 @@
+[package]
+name = "triplet_engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "triplet_engine"
+
+[dependencies]
+anchor-lang = "0.29.0"
+# If you plan to use SPL tokens later, uncomment:
+# anchor-spl = "0.29.0"

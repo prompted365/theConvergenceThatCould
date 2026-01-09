@@ -1,0 +1,97 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+
+# WASM
+/crates/wasm_classifier/pkg/
+/crates/wasm_classifier/.wasm-pack/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+/crates/pyffi/.maturin/
+/crates/pyffi/target/
+
+# MLX model cache
+~/.cache/
+*.mlx
+*.safetensors
+
+# Cloned repositories
+/ubiquity-harpoon/
+
+# Divergent forks - being analyzed for integration
+/mcp-webstack_qoq_patched/
+/homeskillet-csl-main_qoq_patched/
+
+# Test outputs
+/test-results/
+/coverage/
+*.profraw
+*.profdata
+
+# Config files with secrets
+config.yaml
+!config.example.yaml
+
+# Temporary files
+*.tmp
+*.bak
+.cache/
+
+# macOS specific
+*.zip
+!scripts/*.zip# Claude Code trigger files (ephemeral)
+.claude/.doc-update-trigger.md
+.claude/.warp-doc-task.md
+
+# Auto-documentation processor files
+.claude/.auto-doc-config
+.claude/.processed-*.md
+
+target/
+.claude/

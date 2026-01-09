@@ -1,0 +1,9 @@
+[package]
+name = "corr_tracker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ringbuf = { workspace = true }
+ndarray = { workspace = true }
+anyhow = { workspace = true }

@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/fuzz-test.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"fuzz-test\",\n  \"description\": \"Execute fuzzing campaign against target\",\n  \"parameters\": {\n    \"target\": {\n      \"type\": \"string\",\n      \"description\": \"Component to fuzz test\",\n      \"required\": true\n    },\n    \"duration\": {\n      \"type\": \"string\",\n      \"description\": \"Duration of fuzzing campaign\",\n      \"required\": false,\n      \"default\": \"1h\"\n    }\n  },\n  \"examples\": [\n    \"/fuzz-test crypto-input\",\n    \"/fuzz-test network-messages --duration 2h\",\n    \"/fuzz-test dag-consensus --duration 30m\"\n  ],\n  \"output\": {\n    \"success\": \"Fuzzing campaign results and findings\",\n    \"format\": [\n      \"1. Campaign Summary\",\n      \"2. Code Coverage\",\n      \"3. Found Issues\",\n      \"4. Crash Reports\",\n      \"5. Recommendations\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_target\": \"List of valid fuzz targets\",\n    \"timeout\": \"Campaign timeout details\",\n    \"resource_exhaustion\": \"Resource limit reached\"\n  }\n}"
+}

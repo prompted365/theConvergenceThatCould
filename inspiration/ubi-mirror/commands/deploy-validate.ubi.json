@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/deploy-validate.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"deploy-validate\",\n  \"description\": \"Validate deployment configuration and execute tests\",\n  \"parameters\": {\n    \"environment\": {\n      \"type\": \"string\",\n      \"description\": \"Target environment (dev, staging, prod)\",\n      \"required\": false,\n      \"default\": \"dev\"\n    }\n  },\n  \"examples\": [\n    \"/deploy-validate\",\n    \"/deploy-validate --environment staging\",\n    \"/deploy-validate --environment prod\"\n  ],\n  \"output\": {\n    \"success\": \"Deployment validation report and test results\",\n    \"format\": [\n      \"1. Configuration Validation\",\n      \"2. Security Check Results\",\n      \"3. Integration Test Status\",\n      \"4. Resource Requirements\",\n      \"5. Deployment Readiness\"\n    ]\n  },\n  \"error_handling\": {\n    \"config_error\": \"Configuration validation errors\",\n    \"invalid_environment\": \"List of valid environments\",\n    \"security_failure\": \"Security check failures and requirements\"\n  }\n}"
+}

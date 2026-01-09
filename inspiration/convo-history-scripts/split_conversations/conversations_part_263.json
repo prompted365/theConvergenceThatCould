@@ -1,0 +1,2096 @@
+[
+    {
+        "title": "Collab Skills Series",
+        "create_time": 1717993256.752853,
+        "update_time": 1717993258.271152,
+        "mapping": {
+            "c3de540f-0928-4fbe-8de4-3f9032d6d96a": {
+                "id": "c3de540f-0928-4fbe-8de4-3f9032d6d96a",
+                "message": {
+                    "id": "c3de540f-0928-4fbe-8de4-3f9032d6d96a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "68d83ffb-6f4a-4ba6-90a1-c90120560b87"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "c3de540f-0928-4fbe-8de4-3f9032d6d96a"
+                ]
+            },
+            "68d83ffb-6f4a-4ba6-90a1-c90120560b87": {
+                "id": "68d83ffb-6f4a-4ba6-90a1-c90120560b87",
+                "message": {
+                    "id": "68d83ffb-6f4a-4ba6-90a1-c90120560b87",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "c3de540f-0928-4fbe-8de4-3f9032d6d96a",
+                "children": [
+                    "766ddd0b-2d57-4570-961f-aeee0aef9d47"
+                ]
+            },
+            "766ddd0b-2d57-4570-961f-aeee0aef9d47": {
+                "id": "766ddd0b-2d57-4570-961f-aeee0aef9d47",
+                "message": {
+                    "id": "766ddd0b-2d57-4570-961f-aeee0aef9d47",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717993256.760342,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n--- \u2b50\nA Practical Companion for those Unfortunate Souls Scholastically Nudged into Collaborative Circumstances (1)\nHow to Use this Learning Series\nThis learning series is designed to help you develop practical skills for collaborating effectively with others. Each module contains interactive learning activities that will help you apply the concepts covered in the module to real-world situations.\nBy engaging with the learning materials and completing the interactive activities, you will be better equipped to develop and organize ideas, navigate group work challenges, develop realistic\nA Practical Companion for those Unfortunate Souls Scholastically Nudged into Collaborative Circumstances \ue0811\ue082 1\n You\u2019ve arrived at the pilot series of the learning system. I will be adding to this platform as often as I can. As mentioned in Brightspace, I did not intend to launch this until Fall 2024. Please feel free to let me know how it can be improved.\n\ud83d\udce2\n\nproject plans, and present your work effectively. These skills will be invaluable in your future academic and professional endeavors. This style of \u201cdeep-learning\u201d for humans hopes to provide you with a depth of knowledge that you can apply and use in your futures.\nYou are encouraged to take advantage of the resources provided in each module, including the recommended reading materials and external links. Don't hesitate to reach out to your peers or the instructor for additional support or guidance.\nPlease note that unless assigned in Brightspace, all activities and items here are supplemental and optional.\nLet's get started on developing the skills you need to succeed in collaborative environments!\nTopic Selection in 30 minutes\nTopic to Thesis in 30 Minutes\nRealistic Project Planning in 30 Minutes\nNavigating Group Work Woes\nFinalizing and Presenting Your Project\nA Practical Companion for those Unfortunate Souls Scholastically Nudged into Collaborative Circumstances \ue0811\ue082 2\n     \ud83d\udcfd\n\u2755\n Login - Purdue University System https://purdue.brightspace.com/d2l/login?_ga=2.151520249.1744599789.1687415608-2001441281.1675824069\n \n https://guides.lib.purdue.edu/az.php\n Hold\nA Practical Companion for those Unfortunate Souls Scholastically Nudged into Collaborative Circumstances \ue0811\ue082 3\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8916925d5fee1417-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "68d83ffb-6f4a-4ba6-90a1-c90120560b87",
+                "children": [
+                    "0a796502-cf18-4372-8ecc-880cdf9c1ab1"
+                ]
+            },
+            "0a796502-cf18-4372-8ecc-880cdf9c1ab1": {
+                "id": "0a796502-cf18-4372-8ecc-880cdf9c1ab1",
+                "message": {
+                    "id": "0a796502-cf18-4372-8ecc-880cdf9c1ab1",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717993257.447455,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "766ddd0b-2d57-4570-961f-aeee0aef9d47",
+                        "request_id": "8916925d5fee1417-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "766ddd0b-2d57-4570-961f-aeee0aef9d47",
+                "children": [
+                    "f48ddf53-5e60-4351-ba1f-a8494ce42ce7"
+                ]
+            },
+            "f48ddf53-5e60-4351-ba1f-a8494ce42ce7": {
+                "id": "f48ddf53-5e60-4351-ba1f-a8494ce42ce7",
+                "message": {
+                    "id": "f48ddf53-5e60-4351-ba1f-a8494ce42ce7",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717993257.447543,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Collaborative Skills Learning Series"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "0a796502-cf18-4372-8ecc-880cdf9c1ab1",
+                        "request_id": "8916925d5fee1417-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "0a796502-cf18-4372-8ecc-880cdf9c1ab1",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "f48ddf53-5e60-4351-ba1f-a8494ce42ce7",
+        "plugin_ids": null,
+        "conversation_id": "7f9cc577-b9fd-43f0-b292-7911fb4c4e2d",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://guides.lib.purdue.edu/az.php",
+            "https://purdue.brightspace.com/d2l/login?_ga=2.151520249.1744599789.1687415608-2001441281.1675824069"
+        ],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "7f9cc577-b9fd-43f0-b292-7911fb4c4e2d"
+    },
+    {
+        "title": "Com 217 Flyer Generator",
+        "create_time": 1717992938.380249,
+        "update_time": 1717992940.980858,
+        "mapping": {
+            "02fca416-c79a-4bad-977d-a5cb1749c0a6": {
+                "id": "02fca416-c79a-4bad-977d-a5cb1749c0a6",
+                "message": {
+                    "id": "02fca416-c79a-4bad-977d-a5cb1749c0a6",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "ab748df9-87fd-464d-a17b-6026bea3b93c"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "02fca416-c79a-4bad-977d-a5cb1749c0a6"
+                ]
+            },
+            "ab748df9-87fd-464d-a17b-6026bea3b93c": {
+                "id": "ab748df9-87fd-464d-a17b-6026bea3b93c",
+                "message": {
+                    "id": "ab748df9-87fd-464d-a17b-6026bea3b93c",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "02fca416-c79a-4bad-977d-a5cb1749c0a6",
+                "children": [
+                    "9f2ef48d-ba83-42bc-9898-f4f97df5b935"
+                ]
+            },
+            "9f2ef48d-ba83-42bc-9898-f4f97df5b935": {
+                "id": "9f2ef48d-ba83-42bc-9898-f4f97df5b935",
+                "message": {
+                    "id": "9f2ef48d-ba83-42bc-9898-f4f97df5b935",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717992938.387689,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---This week in COM 217 flyer\n import pandas as pd\nfrom datetime import datetime, timedelta\ndef generate_flyer(schedule_df, current_date):\n    # Calculate the current week number based on the start date\n    start_date = datetime.strptime(\"2024-06-10\", \"%Y-%m-%d\")\n    week_number = ((current_date - start_date).days // 7) + 1\n    # Find the schedule for the current week\n    week_schedule = schedule_df[schedule_df['Week'] == f\"Week {\n    if week_schedule.empty:\n        return \"No schedule available for this week.\"\n    topics = week_schedule['Topics'].values[0].replace('\\n', '\\\n    part1 = week_schedule['Part 1'].values[0].replace('\\n', '\\n\n    part2 = week_schedule['Part 2'].values[0].replace('\\n', '\\n\n    due_dates_part1 = week_schedule['Due Dates Part 1'].values[\n    due_dates_part2 = week_schedule['Due Dates Part 2'].values[\n    flyer_content = f\"\"\"\n    This week in COM 217...\n    Week {week_number}:\n    Topics:\n    - {topics}\n    Readings, Activities, & Assignments:\n    Part 1 \u2013 Due {due_dates_part1}\n    - {part1}\n    Part 2 \u2013 Due {due_dates_part2}\nThis week in COM 217 flyer\n1\nw\nn - - 0 0\n\n - {part2} \"\"\"\n    return flyer_content\ndef main():\n    # Load the course schedule from CSV\n    schedule_df = pd.read_csv(\"Full_Course_Schedule.csv\")\n    # Get the current date\n    current_date = datetime.today()\n    # Check if today is Monday\n    if current_date.weekday() == 0:\n        flyer = generate_flyer(schedule_df, current_date)\n        # Save the flyer to a text file\n        with open(f\"COM_217_Flyer_Week_{current_date.strftime('\n            file.write(flyer)\n        print(\"Flyer generated successfully.\")\n    else:\n        print(\"Today is not Monday. Flyers are generated only o\nif __name__ == \"__main__\":\n    main()\nThis week in COM 217 flyer\n2\n%\nn\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "89168a975b952a90-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ab748df9-87fd-464d-a17b-6026bea3b93c",
+                "children": [
+                    "ca38d7c6-7712-47fd-bcd4-15c502c5bf0f"
+                ]
+            },
+            "ca38d7c6-7712-47fd-bcd4-15c502c5bf0f": {
+                "id": "ca38d7c6-7712-47fd-bcd4-15c502c5bf0f",
+                "message": {
+                    "id": "ca38d7c6-7712-47fd-bcd4-15c502c5bf0f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717992940.464583,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "9f2ef48d-ba83-42bc-9898-f4f97df5b935",
+                        "request_id": "89168a975b952a90-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9f2ef48d-ba83-42bc-9898-f4f97df5b935",
+                "children": [
+                    "5c0d96b5-57d2-4820-a905-5c279e9fed71"
+                ]
+            },
+            "5c0d96b5-57d2-4820-a905-5c279e9fed71": {
+                "id": "5c0d96b5-57d2-4820-a905-5c279e9fed71",
+                "message": {
+                    "id": "5c0d96b5-57d2-4820-a905-5c279e9fed71",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717992940.464641,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "COM_217_Flyer_Week_Generator"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "ca38d7c6-7712-47fd-bcd4-15c502c5bf0f",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "89168a975b952a90-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ca38d7c6-7712-47fd-bcd4-15c502c5bf0f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "5c0d96b5-57d2-4820-a905-5c279e9fed71",
+        "plugin_ids": null,
+        "conversation_id": "a5a0524a-dc56-4df9-986b-69e2e7c4bd4c",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "a5a0524a-dc56-4df9-986b-69e2e7c4bd4c"
+    },
+    {
+        "title": "Caution Opening applepushscript Directory",
+        "create_time": 1717990288.650071,
+        "update_time": 1717990295.72588,
+        "mapping": {
+            "3fd130fe-d708-4806-af15-da96f1899af4": {
+                "id": "3fd130fe-d708-4806-af15-da96f1899af4",
+                "message": {
+                    "id": "3fd130fe-d708-4806-af15-da96f1899af4",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "43d892c8-5749-489c-b6ef-29fa725af2bb"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3fd130fe-d708-4806-af15-da96f1899af4"
+                ]
+            },
+            "43d892c8-5749-489c-b6ef-29fa725af2bb": {
+                "id": "43d892c8-5749-489c-b6ef-29fa725af2bb",
+                "message": {
+                    "id": "43d892c8-5749-489c-b6ef-29fa725af2bb",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3fd130fe-d708-4806-af15-da96f1899af4",
+                "children": [
+                    "9016778d-b56a-4b5d-94c4-816c74986052"
+                ]
+            },
+            "9016778d-b56a-4b5d-94c4-816c74986052": {
+                "id": "9016778d-b56a-4b5d-94c4-816c74986052",
+                "message": {
+                    "id": "9016778d-b56a-4b5d-94c4-816c74986052",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717990288.659903,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Am I not supposed to open applepushscript directory? "
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891649e66ebc13f1-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "43d892c8-5749-489c-b6ef-29fa725af2bb",
+                "children": [
+                    "aed31ee5-663f-4979-a811-bc0728839f33"
+                ]
+            },
+            "aed31ee5-663f-4979-a811-bc0728839f33": {
+                "id": "aed31ee5-663f-4979-a811-bc0728839f33",
+                "message": {
+                    "id": "aed31ee5-663f-4979-a811-bc0728839f33",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717990295.194293,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "9016778d-b56a-4b5d-94c4-816c74986052",
+                        "request_id": "891649e66ebc13f1-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9016778d-b56a-4b5d-94c4-816c74986052",
+                "children": [
+                    "542dba40-b0ea-4029-8615-9a6eaaf96e45"
+                ]
+            },
+            "542dba40-b0ea-4029-8615-9a6eaaf96e45": {
+                "id": "542dba40-b0ea-4029-8615-9a6eaaf96e45",
+                "message": {
+                    "id": "542dba40-b0ea-4029-8615-9a6eaaf96e45",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717990295.194375,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "The `applepushscript` directory likely contains scripts related to Apple's push notification services or similar functionalities. Whether you should or should not open this directory depends on your familiarity with the scripts and their purpose.\n\nIf you are unsure about the contents and potential effects of the scripts, it is advisable to exercise caution. Opening and executing scripts without understanding them can potentially cause system issues or unwanted behavior.\n\nHere are some steps you can take:\n\n1. **Research**: Look up documentation or information about the `applepushscript` directory and its typical contents.\n2. **Backup**: Ensure you have a backup of your system or important files before making any changes or running unfamiliar scripts.\n3. **Consult**: If you have an IT department or a knowledgeable colleague, consult them for advice on whether it is safe to open and interact with this directory.\n4. **Permissions**: Check the permissions of the directory. If it requires elevated permissions, it might indicate that it contains sensitive or critical scripts.\n\nIf you provide more context about why you need to access this directory, I can offer more specific advice."
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAA",
+                        "parent_id": "aed31ee5-663f-4979-a811-bc0728839f33",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "891649e66ebc13f1-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "aed31ee5-663f-4979-a811-bc0728839f33",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "542dba40-b0ea-4029-8615-9a6eaaf96e45",
+        "plugin_ids": null,
+        "conversation_id": "0c1e70ff-e977-497f-bacf-d27eb0ac000f",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "0c1e70ff-e977-497f-bacf-d27eb0ac000f"
+    },
+    {
+        "title": "Student Registration Details",
+        "create_time": 1717987642.632522,
+        "update_time": 1717987644.751077,
+        "mapping": {
+            "bd42cdf9-1ac7-4e2f-8038-1019edb4392f": {
+                "id": "bd42cdf9-1ac7-4e2f-8038-1019edb4392f",
+                "message": {
+                    "id": "bd42cdf9-1ac7-4e2f-8038-1019edb4392f",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "14d5b646-76d7-45cd-8815-97fdc8586624"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "bd42cdf9-1ac7-4e2f-8038-1019edb4392f"
+                ]
+            },
+            "14d5b646-76d7-45cd-8815-97fdc8586624": {
+                "id": "14d5b646-76d7-45cd-8815-97fdc8586624",
+                "message": {
+                    "id": "14d5b646-76d7-45cd-8815-97fdc8586624",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "bd42cdf9-1ac7-4e2f-8038-1019edb4392f",
+                "children": [
+                    "fec1d67e-f01d-41f3-8bb3-d462ec0f170e"
+                ]
+            },
+            "fec1d67e-f01d-41f3-8bb3-d462ec0f170e": {
+                "id": "fec1d67e-f01d-41f3-8bb3-d462ec0f170e",
+                "message": {
+                    "id": "fec1d67e-f01d-41f3-8bb3-d462ec0f170e",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987642.649349,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---email list\n | ----- |\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 1 | [Albahrani, Mustafa M.](https://selfservice.mypurdue.pu rdue.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjEzMDU2NQ==) | 033368899 | **Web Registered** | 25 | [![Advisor](https://s elfservice.mypurdue.purdue.edu/purduegifs/web_email_advisor.g if)](mailto:psewell@purdue.edu) | [![Student](https://selfser vice.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](m ailto:mmalbahr@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2021 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n| Major Concentration: | Machine Intelligence |\n|||\n| Secondary |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Mathematics-BS |\n| Admit Term: | Fall 2021 |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\nemail list\n1\n\n | Major: | Mathematics |\n|||\n| Class: | Senior 90 - 104 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 2 | [Charpentier, Samuel A.](https://selfservice.mypurdue.p urdue.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjEzMzU1NA==) | 033396535 | **Web Registered** | 21 | [![Advisor](https://s elfservice.mypurdue.purdue.edu/purduegifs/web_email_advisor.g if)](mailto:atalenco@purdue.edu) | [![Student](https://selfse rvice.mypurdue.purdue.edu/purduegifs/web_email_student.gif)] (mailto:sacharpe@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2021 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Health and Disease |\n| Minor: | Spanish for the Professions |\n|||\n| Class: | Senior 105+ hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 3 | [Colley, Linnea M.](https://selfservice.mypurdue.purdu e.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjI0MDg0NQ==) | 0\nemail list 2\n\n 34342541 | **Web Registered** | 20 | [![Advisor](https://self\nservice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gi\nf)](mailto:atalenco@purdue.edu) | [![Student](https://selfser\nvice.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](m\nailto:lcolley@purdue.edu) |  |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Psychology |\n| Minor: | Chemistry |\n|||\n| Class: | Sophomore: 45 - 59 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 4 | [Fehlinger, Mia A.](https://selfservice.mypurdue.purdu e.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjI0NTQ5Mg==) | 0 34390931 | **Web Registered** | 22 | [![Advisor](https://self service.mypurdue.purdue.edu/purduegifs/web_email_advisor.gi f)](mailto:jwankat@purdue.edu) | [![Student](https://selfserv ice.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](ma ilto:mfehling@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\nemail list 3\n\n | Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Chemistry |\n|||\n| Secondary |\n| Certificate |\n| Level: | Undergraduate |\n| Program: | Liberal Arts-Cert |\n| Admit Term: | Fall 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | College of Liberal Arts |\n| Campus: | West Lafayette |\n| Major: | Medical Humanities |\n|||\n| Class: | Junior: 75 - 89 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 5 | [Hu, Yixin](https://selfservice.mypurdue.purdue.edu/pro d/bwlkosad.P_FacSelectAtypView?xyz=MjQ2MjE2MA==) | 037160141 | **Web Registered** | 35 | [![Advisor](https://selfservice.m ypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](mailto: psewell@purdue.edu) | [![Student](https://selfservice.mypurdu e.purdue.edu/purduegifs/web_email_student.gif)](mailto:hu969@ purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\nemail list 4\n\n | Program: | Computer Science-BS |\n| Admit Term: | Spring 2024 |\n| Catalog Term: | Spring 2024 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n|||\n| Class: | Sophomore: 45 - 59 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 6 | [Hutson, Cooper S.](https://selfservice.mypurdue.purdu e.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjI0MTE1OA==) | 0 34346673 | **Web Registered** | 29 | [![Advisor](https://self service.mypurdue.purdue.edu/purduegifs/web_email_advisor.gi f)](mailto:lwhood@purdue.edu) | [![Student](https://selfservi ce.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](mai lto:chutson@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Mathematics-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Actuarial Science |\n| Minor: | Management |\n| Minor: | Economics |\n|||\n| Secondary |\n| Bachelor of Science |\nemail list 5\n\n | Level: | Undergraduate |\n| Program: | Statistics-BS |\n| Admit Term: | Fall 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Applied Statistics |\n|||\n| Class: | Senior 90 - 104 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 7 | [Kinaan, Brandon M.](https://selfservice.mypurdue.purdu e.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjEyODYxNQ==) | 0 33356894 | **Web Registered** | 1 | [![Advisor](https://selfs ervice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)] (mailto:ellee@purdue.edu) | [![Student](https://selfservice.m ypurdue.purdue.edu/purduegifs/web_email_student.gif)](mailto: bkinaan@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2021 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n| Major Concentration: | Machine Intelligence |\n|||\n| Secondary |\n| Certificate |\nemail list 6\n\n | Level: | Undergraduate |\n| Program: | Applications in Data Sci-Cert |\n| Admit Term: | Fall 2021 |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Applications in Data Science |\n|||\n| Class: | Senior 105+ hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 8 | [Owens, Anja C.](https://selfservice.mypurdue.purdue.ed u/prod/bwlkosad.P_FacSelectAtypView?xyz=MjI0NDExOA==) | 03437 4180 | **Web Registered** | 19 | [![Advisor](https://selfserv ice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](ma ilto:jwankat@purdue.edu) | [![Student](https://selfservice.my purdue.purdue.edu/purduegifs/web_email_student.gif)](mailto:o wens199@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Food Science |\n| Minor: | Chemistry |\n|||\n| Class: | Junior: 75 - 89 hours |\nemail list 7\n\n | Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 9 | [Parhar, Jaidev Singh](https://selfservice.mypurdue.pur\ndue.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjM2NjYzNw==) |\n035981229 | **Web Registered** | 13 | [![Advisor](https://sel\nfservice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gi\nf)](mailto:kvdoty@purdue.edu) | [![Student](https://selfservi\nce.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](mai\nlto:jparhar@purdue.edu) |  |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Artificial Intelligence | |||\n| Secondary |\n| Degree Seeking |\n| Level: | Undergraduate |\n| Program: | Economics Undecided |\n| Admit Term: | Fall 2023 |\n| Catalog Term: | Fall 2023 |\n| College: | Daniels School of Business | | Campus: | West Lafayette |\n| Major: | Pre Economics |\n|||\n| Class: | Sophomore: 45 - 59 hours |\n| Credits: | 3.000 |\nemail list 8\n\n |||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 10 | [Saraf, Aakash A.](https://selfservice.mypurdue.purdu e.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjE0NDA0Mw==) | 0 33542762 | **Web Registered** | 9 | [![Advisor](https://selfs ervice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)] (mailto:cmcpeek@purdue.edu) | [![Student](https://selfservic e.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](mail to:saraf6@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2021 |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Data Science |\n|||\n| Class: | Senior 90 - 104 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 11 | [Shekhar, Rishi](https://selfservice.mypurdue.purdue.e du/prod/bwlkosad.P_FacSelectAtypView?xyz=MjQxOTY2NA==) | 0366 63442 | **Web Registered** | 15 | [![Advisor](https://selfser vice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](m ailto:kmikesel@purdue.edu) | [![Student](https://selfservice. mypurdue.purdue.edu/purduegifs/web_email_student.gif)](mailt o:shekharr@purdue.edu) | |\n| | | | | | ||\nemail list 9\n\n | Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n|||\n| Class: | Sophomore: 45 - 59 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 12 | [Shi, Shaoming](https://selfservice.mypurdue.purdue.ed u/prod/bwlkosad.P_FacSelectAtypView?xyz=MjI4NjAzMA==) | 03481 0373 | **Web Registered** | 8 | [![Advisor](https://selfservi ce.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](mai lto:psewell@purdue.edu) | [![Student](https://selfservice.myp urdue.purdue.edu/purduegifs/web_email_student.gif)](mailto:sh i574@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n| Major Concentration: | Comp Graphics & Visualization |\n| Major Concentration: | Software Engineering |\nemail list 10\n\n | Minor: | Mathematics |\n|||\n| Class: | Junior: 60 - 74 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 13 | [Tokish, Abagail M.](https://selfservice.mypurdue.purd ue.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjM1MzMyMQ==) | 036166379 | **Web Registered** | 31 | [![Advisor](https://sel fservice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gi f)](mailto:lora1@purdue.edu) | [![Student](https://selfservic e.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](mail to:atokish@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n|||\n| Class: | Junior: 60 - 74 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 14 | [Um, Chan](https://selfservice.mypurdue.purdue.edu/pro d/bwlkosad.P_FacSelectAtypView?xyz=MjA3MTY0Nw==) | 032980429 | **Web Registered** | 32 | [![Advisor](https://selfservice.m\nemail list 11\n\n ypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](mailto:\nmishr200@purdue.edu) | [![Student](https://selfservice.mypurd\nue.purdue.edu/purduegifs/web_email_student.gif)](mailto:umc@p\nurdue.edu) |  |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Aviation Management-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | Reentry |\n| Catalog Term: | Fall 2020 |\n| College: | Polytechnic Institute |\n| Campus: | West Lafayette |\n| Major: | Aviation Management |\n|||\n| Class: | Sophomore: 45 - 59 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 15 | [Venkatesh, Suhesh](https://selfservice.mypurdue.purdu e.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjM4MTI0MQ==) | 0 36168321 | **Web Registered** | 28 | [![Advisor](https://self service.mypurdue.purdue.edu/purduegifs/web_email_advisor.gi f)](mailto:psewell@purdue.edu) | [![Student](https://selfserv ice.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](ma ilto:venka140@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\nemail list 12\n\n | Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n|||\n| Class: | Junior: 60 - 74 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 16 | [Vereb, Emilie M.](https://selfservice.mypurdue.purdu e.edu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjIzMzk0Ng==) | 0 34302850 | **Web Registered** | 2 | [![Advisor](https://selfs ervice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)] (mailto:atalenco@purdue.edu) | [![Student](https://selfservic e.mypurdue.purdue.edu/purduegifs/web_email_student.gif)](mail to:evereb@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Forensic Sciences |\n| Minor: | Chemistry |\n|||\n| Class: | Junior: 75 - 89 hours |\n| Credits: | 3.000 |\n|||\n| Record\nemail list 13\n\n Number | Student Name | ID | Registration Status | Registrati\non Number | Advisor Email | Student Email |   |\n| 17 | [Wang, Po Jen](https://selfservice.mypurdue.purdue.ed\nu/prod/bwlkosad.P_FacSelectAtypView?xyz=MjI1OTUyNA==) | 03457\n3472 | **Web Registered** | 30 | [![Advisor](https://selfserv\nice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](ma\nilto:shocking@purdue.edu) | [![Student](https://selfservice.m\nypurdue.purdue.edu/purduegifs/web_email_student.gif)](mailto:\nwang5402@purdue.edu) |  |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Electrical Engr Tech-BS |\n| Admit Term: | Summer 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | Polytechnic Institute |\n| Campus: | West Lafayette |\n| Major: | Electrical Engr Technology |\n|||\n| Class: | Junior: 60 - 74 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 18 | [Xu, Ruiqi S.](https://selfservice.mypurdue.purdue.ed u/prod/bwlkosad.P_FacSelectAtypView?xyz=MjM5MzEyMQ==) | 03667 3551 | **Web Registered** | 14 | [![Advisor](https://selfserv ice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](ma ilto:kmikesel@purdue.edu) | [![Student](https://selfservice.m ypurdue.purdue.edu/purduegifs/web_email_student.gif)](mailto: xu1838@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\nemail list 14\n\n | Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Artificial Intelligence |\n|||\n| Class: | Junior: 60 - 74 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registrati on Number | Advisor Email | Student Email | |\n| 19 | [Zhang, Baoqi](https://selfservice.mypurdue.purdue.ed u/prod/bwlkosad.P_FacSelectAtypView?xyz=MjM4MTc3OQ==) | 03617 3847 | **Web Registered** | 33 | [![Advisor](https://selfserv ice.mypurdue.purdue.edu/purduegifs/web_email_advisor.gif)](ma ilto:mmmarino@purdue.edu) | [![Student](https://selfservice.m ypurdue.purdue.edu/purduegifs/web_email_student.gif)](mailto: zhan4850@purdue.edu) | |\n| | | | | | ||\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Statistics-BS |\n| Admit Term: | Fall 2023 |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Applied Statistics |\n|||\n| Class: | Sophomore: 30 - 44 hours |\nemail list 15\n\n | Credits: | 3.000 | |||\n| \ue088\ue088\ue088\ue088\ue088 | | Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|1 |\nAlbahrani, Mustafa M. | 033368899 | Web Registered | 25 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2021 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n| Major Concentration: | Machine Intelligence | |||\n| Secondary |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Mathematics-BS |\n| Admit Term: | Fall 2021 |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Mathematics |\n|||\n| Class: | Senior 90 \ue088 104 hours |\n| Credits: | 3.000 |\n email list\n16\n\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|2 |\nCharpentier, Samuel A. | 033396535 | Web Registered | 21 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2021 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Health and Disease |\n| Minor: | Spanish for the Professions | |||\n| Class: | Senior 105\ue09d hours |\n| Credits: | 3.000 |\n|||\n| Record\n   email list\n17\n\n  Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|3 |\nColley, Linnea M. | 034342541 | Web Registered | 20 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Psychology |\n| Minor: | Chemistry |\n|||\n| Class: | Sophomore: 45 \ue088 59 hours | | Credits: | 3.000 |\n|||\n| Record\n  email list\n18\n\n Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|4 |\nFehlinger, Mia A. | 034390931 | Web Registered | 22 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Chemistry |\n|||\n| Secondary |\n| Certificate |\n| Level: | Undergraduate |\n| Program: | Liberal Arts-Cert |\n| Admit Term: | Fall 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | College of Liberal Arts | | Campus: | West Lafayette |\n| Major: | Medical Humanities | |||\n| Class: | Junior: 75 \ue088 89 hours |\n| Credits: | 3.000 |\n|||\n| Record\n email list\n19\n\n  Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|5 |\nHu, Yixin | 037160141 | Web Registered | 35 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Spring 2024 |\n| Catalog Term: | Spring 2024 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n|||\n| Class: | Sophomore: 45 \ue088 59 hours | | Credits: | 3.000 |\n|||\n| Record\n  email list\n20\n\n Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|6 |\nHutson, Cooper S. | 034346673 | Web Registered | 29 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Mathematics-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Actuarial Science |\n| Minor: | Management |\n| Minor: | Economics |\n|||\n| Secondary |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Statistics-BS |\n| Admit Term: | Fall 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science | | Campus: | West Lafayette |\n| Major: | Applied Statistics | |||\n| Class: | Senior 90 \ue088 104 hours | | Credits: | 3.000 |\n email list\n21\n\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|7 |\nKinaan, Brandon M. | 033356894 | Web Registered | 1 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2021 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n| Major Concentration: | Machine Intelligence | |||\n| Secondary |\n| Certificate |\n| Level: | Undergraduate |\n| Program: | Applications in Data Sci-Cert |\n| Admit Term: | Fall 2021 |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n   email list\n22\n\n| Campus: | West Lafayette |\n| Major: | Applications in Data Science | |||\n| Class: | Senior 105\ue09d hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|8 |\nOwens, Anja C. | 034374180 | Web Registered | 19 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Food Science |\n| Minor: | Chemistry |\n|||\n| Class: | Junior: 75 \ue088 89 hours |\n   email list\n23\n\n| Credits: | 3.000 | |||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n|9 |\nParhar, Jaidev Singh | 035981229 | Web Registered | 13 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Artificial Intelligence |\n|||\n| Secondary |\n| Degree Seeking |\n| Level: | Undergraduate |\n| Program: | Economics Undecided |\n| Admit Term: | Fall 2023 |\n| Catalog Term: | Fall 2023 |\n| College: | Daniels School of Business |\n   email list\n24\n\n| Campus: | West Lafayette |\n| Major: | Pre Economics |\n|||\n| Class: | Sophomore: 45 \ue088 59 hours | | Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 10 |\nSaraf, Aakash A. | 033542762 | Web Registered | 9 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2021 |\n| Catalog Term: | Fall 2021 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Data Science |\n|||\n| Class: | Senior 90 \ue088 104 hours | | Credits: | 3.000 |\n|||\n| Record\n   email list\n25\n\n  Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 11 |\nShekhar, Rishi | 036663442 | Web Registered | 15 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n|||\n| Class: | Sophomore: 45 \ue088 59 hours | | Credits: | 3.000 |\n|||\n| Record\n  email list\n26\n\n Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 12 |\nShi, Shaoming | 034810373 | Web Registered | 8 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Computer Science |\n| Major Concentration: | Comp Graphics & Visualization |\n| Major Concentration: | Software Engineering |\n| Minor: | Mathematics |\n|||\n| Class: | Junior: 60 \ue088 74 hours | | Credits: | 3.000 |\n|||\n| Record\n   email list\n27\n\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 13 |\nTokish, Abagail M. | 036166379 | Web Registered | 31 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n|||\n| Class: | Junior: 60 \ue088 74 hours | | Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 14 |\nUm, Chan | 032980429 | Web Registered | 32 | | | |\n| | || | | | |\n| Current Program |\n    email list\n28\n\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Aviation Management-BS | | Admit Term: | Fall 2023 |\n| Admit Type: | Reentry |\n| Catalog Term: | Fall 2020 |\n| College: | Polytechnic Institute |\n| Campus: | West Lafayette |\n| Major: | Aviation Management |\n|||\n| Class: | Sophomore: 45 \ue088 59 hours |\n| Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 15 |\nVenkatesh, Suhesh | 036168321 | Web Registered | 28 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n   email list\n29\n\n| College: | College of Science | | Campus: | West Lafayette |\n| Major: | Computer Science | |||\n| Class: | Junior: 60 \ue088 74 hours | | Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 16 |\nVereb, Emilie M. | 034302850 | Web Registered | 2 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Biology-BS |\n| Admit Term: | Fall 2022 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2022 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Biology |\n| Minor: | Forensic Sciences |\n| Minor: | Chemistry | |||\n   email list\n30\n\n| Class: | Junior: 75 \ue088 89 hours | | Credits: | 3.000 |\n|||\n| Record\nNumber | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 17 |\nWang, Po Jen | 034573472 | Web Registered | 30 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Electrical Engr Tech-BS |\n| Admit Term: | Summer 2022 |\n| Catalog Term: | Fall 2022 |\n| College: | Polytechnic Institute |\n| Campus: | West Lafayette |\n| Major: | Electrical Engr Technology | |||\n| Class: | Junior: 60 \ue088 74 hours |\n| Credits: | 3.000 |\n|||\n| Record\n   email list\n31\n\n  Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 18 |\nXu, Ruiqi S. | 036673551 | Web Registered | 14 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Computer Science-BS |\n| Admit Term: | Fall 2023 |\n| Admit Type: | New First Time |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Artificial Intelligence | |||\n| Class: | Junior: 60 \ue088 74 hours | | Credits: | 3.000 |\n|||\n| Record\n  email list\n32\n\n Number | Student Name | ID | Registration Status | Registration Number | Advisor Email | Student Email | |\n| 19 |\nZhang, Baoqi | 036173847 | Web Registered | 33 | | | |\n| | || | | | |\n| Current Program |\n| Bachelor of Science |\n| Level: | Undergraduate |\n| Program: | Statistics-BS |\n| Admit Term: | Fall 2023 |\n| Catalog Term: | Fall 2023 |\n| College: | College of Science |\n| Campus: | West Lafayette |\n| Major: | Applied Statistics |\n|||\n| Class: | Sophomore: 30 \ue088 44 hours | | Credits: | 3.000 |\n|||\n   email list\n33\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8916094cbddf22fe-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "14d5b646-76d7-45cd-8815-97fdc8586624",
+                "children": [
+                    "97431b50-c188-47c6-a1e8-0484a71e654c"
+                ]
+            },
+            "97431b50-c188-47c6-a1e8-0484a71e654c": {
+                "id": "97431b50-c188-47c6-a1e8-0484a71e654c",
+                "message": {
+                    "id": "97431b50-c188-47c6-a1e8-0484a71e654c",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987644.113966,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "fec1d67e-f01d-41f3-8bb3-d462ec0f170e",
+                        "request_id": "8916094cbddf22fe-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "fec1d67e-f01d-41f3-8bb3-d462ec0f170e",
+                "children": [
+                    "24f0abae-e845-4b8c-bb05-cfacea2537ed"
+                ]
+            },
+            "24f0abae-e845-4b8c-bb05-cfacea2537ed": {
+                "id": "24f0abae-e845-4b8c-bb05-cfacea2537ed",
+                "message": {
+                    "id": "24f0abae-e845-4b8c-bb05-cfacea2537ed",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987644.114074,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Purdue_Undergraduate_Student_Registration_Details"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAA",
+                        "parent_id": "97431b50-c188-47c6-a1e8-0484a71e654c",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8916094cbddf22fe-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "97431b50-c188-47c6-a1e8-0484a71e654c",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "24f0abae-e845-4b8c-bb05-cfacea2537ed",
+        "plugin_ids": null,
+        "conversation_id": "d4dceb9f-b2b7-480c-a4d7-e87d88758a5f",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "https://selfservice.my",
+            "https://selfservice.mypurdue.purdue.edu/pro"
+        ],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "d4dceb9f-b2b7-480c-a4d7-e87d88758a5f"
+    },
+    {
+        "title": "Intro to COM 217",
+        "create_time": 1717987288.030181,
+        "update_time": 1717987289.307443,
+        "mapping": {
+            "3d2b0860-a9fc-482b-9213-cca098f13ebc": {
+                "id": "3d2b0860-a9fc-482b-9213-cca098f13ebc",
+                "message": {
+                    "id": "3d2b0860-a9fc-482b-9213-cca098f13ebc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "dcd6c406-a96c-4876-84e3-6a523eda020a"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3d2b0860-a9fc-482b-9213-cca098f13ebc"
+                ]
+            },
+            "dcd6c406-a96c-4876-84e3-6a523eda020a": {
+                "id": "dcd6c406-a96c-4876-84e3-6a523eda020a",
+                "message": {
+                    "id": "dcd6c406-a96c-4876-84e3-6a523eda020a",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3d2b0860-a9fc-482b-9213-cca098f13ebc",
+                "children": [
+                    "e698dfd0-bfb5-4835-a3aa-9e27c50546fb"
+                ]
+            },
+            "e698dfd0-bfb5-4835-a3aa-9e27c50546fb": {
+                "id": "e698dfd0-bfb5-4835-a3aa-9e27c50546fb",
+                "message": {
+                    "id": "e698dfd0-bfb5-4835-a3aa-9e27c50546fb",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987288.039685,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---Intro draft\n1\nIntro draft\nI remember my first day in COM 217\nJust kidding. I wasn't in the College of Science while pursuing my undergrad degree at Purdue way back in the Wild West days of the early 2010s. We'll get to COM 217 here shortly. First, a little about me \ue081Breyden Taylor - or \"ProfT\").\nI received my BA in Communications from Purdue University in 2014. Obsessed with and culture/engagement strategies for tech adoption and passionate about systems designed to maximize human collaboration, I led launch teams for several restaurants - designing a fully integrated POS system that proved efficient in bridging cultures while also managing cradle to business functions. In 2019 I founded a small strategic consulting firm and worked with organizations in various sectors to modernize their internal and external processes and strategies.\nI earned my MS in Strategic Communication in 2019 \ue088 becoming a double alum of Purdue University and the Brian Lamb School. In 2021 I hopped industries to automotive manufacturing and in January of 2022, I taught my first class at Purdue \ue088 COM 114 (which is the sister course to COM 217, as you may be aware). With two COM 114 semesters complete, I moved to COM 217 and this is my 5th time teaching this course \ue0812nd in this format).\nI say \"in this format\" because \"this format\" is different than learning Science Writing and Presentation across 16 weeks in an in-class setting. Is it more challenging? I think so. Its also over sooner - a lot sooner. The pace is certainly a component of the challenge.\nAnother component of \"this format\" that compounds the \"challenge\" of COM 217 is rooted in the learning objectives themselves - they are collaborative in nature. After all, \"communication\" involves the sending AND receiving of a message - via a channel. \"This format\", being online, makes the online/distance channel uniquely impactful on our ability to achieve our learning objectives... Conventional curriculum methods must be supplemented with more channel-specific methodology. In other words, we're learning about how people share meaning. In a virtual environemnt, meaning is shared differently than it is in person.\n\nIntro draft\n2\nThe in-class format for this class has more natural access to both in-person and virtual channels. In-person interaction, in its traditional form, is inaccessible to us for the 8-week asynchronous, online version of COM 217. But, you still need to learn it - and I need to teach it.\nTo summarize, the format for the online version of C2 17 is different than the in class version due to both pace and availability of communication channels. I believe its more challenging. However, it'll be over sooner, so its not so bad.\nReady to hit the ground running?\nLet's get you some tools and resources to help you succeed.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "891600a4dafe627b-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "dcd6c406-a96c-4876-84e3-6a523eda020a",
+                "children": [
+                    "4b7b4741-ced4-4508-a986-2be1b7a5f040"
+                ]
+            },
+            "4b7b4741-ced4-4508-a986-2be1b7a5f040": {
+                "id": "4b7b4741-ced4-4508-a986-2be1b7a5f040",
+                "message": {
+                    "id": "4b7b4741-ced4-4508-a986-2be1b7a5f040",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987288.739101,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "e698dfd0-bfb5-4835-a3aa-9e27c50546fb",
+                        "request_id": "891600a4dafe627b-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "e698dfd0-bfb5-4835-a3aa-9e27c50546fb",
+                "children": [
+                    "f7dffb99-d806-41f8-87db-5dcd3609f706"
+                ]
+            },
+            "f7dffb99-d806-41f8-87db-5dcd3609f706": {
+                "id": "f7dffb99-d806-41f8-87db-5dcd3609f706",
+                "message": {
+                    "id": "f7dffb99-d806-41f8-87db-5dcd3609f706",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987288.739183,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Introduction to COM 217 Online"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "4b7b4741-ced4-4508-a986-2be1b7a5f040",
+                        "request_id": "891600a4dafe627b-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4b7b4741-ced4-4508-a986-2be1b7a5f040",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "f7dffb99-d806-41f8-87db-5dcd3609f706",
+        "plugin_ids": null,
+        "conversation_id": "551a35c9-2d5c-411f-8d00-f478e8bcf333",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "551a35c9-2d5c-411f-8d00-f478e8bcf333"
+    },
+    {
+        "title": "COM_217_Online_Summary",
+        "create_time": 1717987212.232574,
+        "update_time": 1717987214.042638,
+        "mapping": {
+            "80208c99-4975-4966-a386-b1ad7f7f6edc": {
+                "id": "80208c99-4975-4966-a386-b1ad7f7f6edc",
+                "message": {
+                    "id": "80208c99-4975-4966-a386-b1ad7f7f6edc",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "a3974d5b-1085-4ece-b9da-9fd0f4fa7c88"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "80208c99-4975-4966-a386-b1ad7f7f6edc"
+                ]
+            },
+            "a3974d5b-1085-4ece-b9da-9fd0f4fa7c88": {
+                "id": "a3974d5b-1085-4ece-b9da-9fd0f4fa7c88",
+                "message": {
+                    "id": "a3974d5b-1085-4ece-b9da-9fd0f4fa7c88",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "80208c99-4975-4966-a386-b1ad7f7f6edc",
+                "children": [
+                    "6527d56f-2fbb-4ef5-a753-2645bdde27b9"
+                ]
+            },
+            "6527d56f-2fbb-4ef5-a753-2645bdde27b9": {
+                "id": "6527d56f-2fbb-4ef5-a753-2645bdde27b9",
+                "message": {
+                    "id": "6527d56f-2fbb-4ef5-a753-2645bdde27b9",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987212.24235,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---Intro draft\n1\nIntro draft\nI remember my first day in COM 217\nJust kidding. I wasn't in the College of Science while pursuing my undergrad degree at Purdue way back in the Wild West days of the early 2010s. We'll get to COM 217 here shortly. First, a little about me \ue081Breyden Taylor - or \"ProfT\").\nI received my BA in Communications from Purdue University in 2014. Obsessed with and culture/engagement strategies for tech adoption and passionate about systems designed to maximize human collaboration, I led launch teams for several restaurants - designing a fully integrated POS system that proved efficient in bridging cultures while also managing cradle to business functions. In 2019 I founded a small strategic consulting firm and worked with organizations in various sectors to modernize their internal and external processes and strategies.\nI earned my MS in Strategic Communication in 2019 \ue088 becoming a double alum of Purdue University and the Brian Lamb School. In 2021 I hopped industries to automotive manufacturing and in January of 2022, I taught my first class at Purdue \ue088 COM 114 (which is the sister course to COM 217, as you may be aware). With two COM 114 semesters complete, I moved to COM 217 and this is my 5th time teaching this course \ue0812nd in this format).\nI say \"in this format\" because \"this format\" is different than learning Science Writing and Presentation across 16 weeks in an in-class setting. Is it more challenging? I think so. Its also over sooner - a lot sooner. The pace is certainly a component of the challenge.\nAnother component of \"this format\" that compounds the \"challenge\" of COM 217 is rooted in the learning objectives themselves - they are collaborative in nature. After all, \"communication\" involves the sending AND receiving of a message - via a channel. \"This format\", being online, makes the online/distance channel uniquely impactful on our ability to achieve our learning objectives... Conventional curriculum methods must be supplemented with more channel-specific methodology. In other words, we're learning about how people share meaning. In a virtual environemnt, meaning is shared differently than it is in person.\n\nIntro draft\n2\nThe in-class format for this class has more natural access to both in-person and virtual channels. In-person interaction, in its traditional form, is inaccessible to us for the 8-week asynchronous, online version of COM 217. But, you still need to learn it - and I need to teach it.\nTo summarize, the format for the online version of C2 17 is different than the in class version due to both pace and availability of communication channels. I believe its more challenging. However, it'll be over sooner, so its not so bad.\nReady to hit the ground running?\nLet's get you some tools and resources to help you succeed.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8915feca4ef586f2-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a3974d5b-1085-4ece-b9da-9fd0f4fa7c88",
+                "children": [
+                    "6eb222fe-82bf-48d3-8530-5081817130a2"
+                ]
+            },
+            "6eb222fe-82bf-48d3-8530-5081817130a2": {
+                "id": "6eb222fe-82bf-48d3-8530-5081817130a2",
+                "message": {
+                    "id": "6eb222fe-82bf-48d3-8530-5081817130a2",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987213.424185,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "6527d56f-2fbb-4ef5-a753-2645bdde27b9",
+                        "request_id": "8915feca4ef586f2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6527d56f-2fbb-4ef5-a753-2645bdde27b9",
+                "children": [
+                    "3db3c4c7-cf60-4bdb-8964-3cac5efeb20d"
+                ]
+            },
+            "3db3c4c7-cf60-4bdb-8964-3cac5efeb20d": {
+                "id": "3db3c4c7-cf60-4bdb-8964-3cac5efeb20d",
+                "message": {
+                    "id": "3db3c4c7-cf60-4bdb-8964-3cac5efeb20d",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717987213.424264,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "COM_217_Online_Intro_Draft"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AA",
+                        "parent_id": "6eb222fe-82bf-48d3-8530-5081817130a2",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8915feca4ef586f2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "6eb222fe-82bf-48d3-8530-5081817130a2",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "3db3c4c7-cf60-4bdb-8964-3cac5efeb20d",
+        "plugin_ids": null,
+        "conversation_id": "6acc6320-b10c-4e66-947e-e764f12c09f9",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "6acc6320-b10c-4e66-947e-e764f12c09f9"
+    },
+    {
+        "title": "Online COM 217 Introduction",
+        "create_time": 1717986908.354429,
+        "update_time": 1717986909.915128,
+        "mapping": {
+            "4afc0f75-f38d-4377-b6f2-4c0230a980c0": {
+                "id": "4afc0f75-f38d-4377-b6f2-4c0230a980c0",
+                "message": {
+                    "id": "4afc0f75-f38d-4377-b6f2-4c0230a980c0",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "7ff8ac18-8199-4a2e-91bc-cd57205d8a54"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "4afc0f75-f38d-4377-b6f2-4c0230a980c0"
+                ]
+            },
+            "7ff8ac18-8199-4a2e-91bc-cd57205d8a54": {
+                "id": "7ff8ac18-8199-4a2e-91bc-cd57205d8a54",
+                "message": {
+                    "id": "7ff8ac18-8199-4a2e-91bc-cd57205d8a54",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "4afc0f75-f38d-4377-b6f2-4c0230a980c0",
+                "children": [
+                    "d7d55e29-1c25-4464-80fd-4c9f554a9cc5"
+                ]
+            },
+            "d7d55e29-1c25-4464-80fd-4c9f554a9cc5": {
+                "id": "d7d55e29-1c25-4464-80fd-4c9f554a9cc5",
+                "message": {
+                    "id": "d7d55e29-1c25-4464-80fd-4c9f554a9cc5",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717986908.366514,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---Intro draft\n1\nIntro draft\nI remember my first day in COM 217\nJust kidding. I wasn't in the College of Science while pursuing my undergrad degree at Purdue way back in the Wild West days of the early 2010s. We'll get to COM 217 here shortly. First, a little about me \ue081Breyden Taylor - or \"ProfT\").\nI received my BA in Communications from Purdue University in 2014. Obsessed with and culture/engagement strategies for tech adoption and passionate about systems designed to maximize human collaboration, I led launch teams for several restaurants - designing a fully integrated POS system that proved efficient in bridging cultures while also managing cradle to business functions. In 2019 I founded a small strategic consulting firm and worked with organizations in various sectors to modernize their internal and external processes and strategies.\nI earned my MS in Strategic Communication in 2019 \ue088 becoming a double alum of Purdue University and the Brian Lamb School. In 2021 I hopped industries to automotive manufacturing and in January of 2022, I taught my first class at Purdue \ue088 COM 114 (which is the sister course to COM 217, as you may be aware). With two COM 114 semesters complete, I moved to COM 217 and this is my 5th time teaching this course \ue0812nd in this format).\nI say \"in this format\" because \"this format\" is different than learning Science Writing and Presentation across 16 weeks in an in-class setting. Is it more challenging? I think so. Its also over sooner - a lot sooner. The pace is certainly a component of the challenge.\nAnother component of \"this format\" that compounds the \"challenge\" of COM 217 is rooted in the learning objectives themselves - they are collaborative in nature. After all, \"communication\" involves the sending AND receiving of a message - via a channel. \"This format\", being online, makes the online/distance channel uniquely impactful on our ability to achieve our learning objectives... Conventional curriculum methods must be supplemented with more channel-specific methodology. In other words, we're learning about how people share meaning. In a virtual environemnt, meaning is shared differently than it is in person.\n\nIntro draft\n2\nThe in-class format for this class has more natural access to both in-person and virtual channels. In-person interaction, in its traditional form, is inaccessible to us for the 8-week asynchronous, online version of COM 217. But, you still need to learn it - and I need to teach it.\nTo summarize, the format for the online version of C2 17 is different than the in class version due to both pace and availability of communication channels. I believe its more challenging. However, it'll be over sooner, so its not so bad.\nReady to hit the ground running?\nLet's get you some tools and resources to help you succeed.\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8915f75fb8a92951-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7ff8ac18-8199-4a2e-91bc-cd57205d8a54",
+                "children": [
+                    "3e637d70-ab8e-4e98-9ae3-6e8d25dc6473"
+                ]
+            },
+            "3e637d70-ab8e-4e98-9ae3-6e8d25dc6473": {
+                "id": "3e637d70-ab8e-4e98-9ae3-6e8d25dc6473",
+                "message": {
+                    "id": "3e637d70-ab8e-4e98-9ae3-6e8d25dc6473",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717986909.068677,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "d7d55e29-1c25-4464-80fd-4c9f554a9cc5",
+                        "request_id": "8915f75fb8a92951-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "d7d55e29-1c25-4464-80fd-4c9f554a9cc5",
+                "children": [
+                    "12823357-48a3-4ae3-bbac-fa589e51e6ce"
+                ]
+            },
+            "12823357-48a3-4ae3-bbac-fa589e51e6ce": {
+                "id": "12823357-48a3-4ae3-bbac-fa589e51e6ce",
+                "message": {
+                    "id": "12823357-48a3-4ae3-bbac-fa589e51e6ce",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717986909.068734,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Introduction to COM 217 Online Course"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAAAAAAAAAAAAA",
+                        "parent_id": "3e637d70-ab8e-4e98-9ae3-6e8d25dc6473",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8915f75fb8a92951-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3e637d70-ab8e-4e98-9ae3-6e8d25dc6473",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "12823357-48a3-4ae3-bbac-fa589e51e6ce",
+        "plugin_ids": null,
+        "conversation_id": "7d37026b-f95f-48ca-87d5-af29ed7a40e7",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "7d37026b-f95f-48ca-87d5-af29ed7a40e7"
+    },
+    {
+        "title": "Syllabus Naming Function",
+        "create_time": 1717985403.187415,
+        "update_time": 1717985405.294659,
+        "mapping": {
+            "7d3e5a8b-f8f9-47c4-9a8f-5354dbe00080": {
+                "id": "7d3e5a8b-f8f9-47c4-9a8f-5354dbe00080",
+                "message": {
+                    "id": "7d3e5a8b-f8f9-47c4-9a8f-5354dbe00080",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "f1c5935e-9050-4e0d-ba6b-1058fcabd10d"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "7d3e5a8b-f8f9-47c4-9a8f-5354dbe00080"
+                ]
+            },
+            "f1c5935e-9050-4e0d-ba6b-1058fcabd10d": {
+                "id": "f1c5935e-9050-4e0d-ba6b-1058fcabd10d",
+                "message": {
+                    "id": "f1c5935e-9050-4e0d-ba6b-1058fcabd10d",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "7d3e5a8b-f8f9-47c4-9a8f-5354dbe00080",
+                "children": [
+                    "9b818db2-2935-4304-81af-f17fefac25bd"
+                ]
+            },
+            "9b818db2-2935-4304-81af-f17fefac25bd": {
+                "id": "9b818db2-2935-4304-81af-f17fefac25bd",
+                "message": {
+                    "id": "9b818db2-2935-4304-81af-f17fefac25bd",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985403.199554,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---Syllabus.txt\nCOM 217\ue092 SCIENCE WRITING AND PRESENTATION COURSE SYLLABUS\nWelcome to COM 217! I\u02bcm looking forward to working with you this semester. If you have any questions or concerns, please feel free to email or schedule an appointment.\n  COM 217 Asynchronous\nOnline\n3 credit hours\nInstructor Name: Email:\nOffice: : n/a\nOffice Hours: By appointment\n        Syllabus.txt\n1\nThis document is organized into three sections: Course Description, Assignments, and Classroom Culture. Due to the significant impact COVID\ue08819 has had on Purdue instruction it is imperative you read the entire syllabus.\nCOURSE DESCRIPTION\nCOM 217 is a course designed to equip you with skills to help you more effectively express your ideas and research through both the written and spoken words. Given that many of you will have careers in the sciences, you must effectively communicate complex, scientific information to all types of audiences. In this course, we will be exploring science communication, and how you can improve your ability to convey scientific ideas to a wide variety of audiences. Whether you are pitching an idea to board members of a company, writing a grant proposal for the National Science Foundation, or even explaining what exactly it is you do here at Purdue, good communication is paramount to your success. It is no longer enough to be the smartest person around; you need to be an effective communicator of ideas for your great ideas to reach a broad audience. This course will require you to prepare and deliver several presentations and turn in several research-based writing assignments. These written assignments, combined with the presentations, will make up the majority of your grade. Additional points are earned through your participation in out of class activities. These activities include impromptu speeches, individual activities, and group activities. This syllabus will explain the nature, importance, and purpose of these\n\nassignments, the course policies and procedures, and expectations for students in this course.\nGiven that course material and assignments will be accessed via Brightspace, you must regularly log in and check the course page for any announcements, course materials, and grades.\nCOURSE OBJECTIVES\nYou should be able to effectively communicate scientific and technical information to a variety of audiences. Toward this end, you will learn principles of communication theory and specific communication skill sets, and how to apply that knowledge toward the practical management of written and oral communication situations. The specific learning objectives for this course are:\n1. Students will effectively communicate scientific and technical information to various audiences through oral presentations of various types.\n2. Students will effectively communicate scientific and technical information to various audiences through different types of written documents.\n3. Students will find, assess, and communicate the research in the scientific and technical literature.\n4. Students will effectively communicate within and contribute to a team.\nCOURSE MATERIALS\nThe required text for COM 217is a digital book. You will need to purchase the access code to read the book and take the reading quizzes. You can purchase the code at the bookstore or directly from the publisher: https://store2.van- griner.com/product/presentations-that-matter/\nASSIGNMENTS\nTo achieve the course objectives, you are expected to demonstrate knowledge and skill in the following areas: Audience analysis, Topic analysis, Organizational skills, Information literacy, Persuasive and informative strategies, Verbal and non- verbal delivery skills, Group communication skills, & Useful visual aids through a variety of assignment types. Assignment descriptions are provided on Brightspace and due dates in the schedule.\nPRESENTATIONS\n  Syllabus.txt\n2\n\nSyllabus.txt\n3\nPresentations will include formal and extemporaneous delivery. You will present three formal individual presentations and one group presentation. These will include the 60\ue088Second Science Presentation, Expert to Novice Presentation, Persuasive Presentation, and a Group Presentation. You are expected\nto post your presentation by the assigned day. Failure to do so deliver\nyour presentation will result in a ZERO on that presentation unless other arrangements have PREVIOUSLY been made with the instructor.Topics for major assignments will be turned in to your instructor on dates as outlined in the schedule. If you do not submit a topic, you will not be authorized to deliver your presentation. All topics must be approved by the instructor and are approved on a \"first-come-first-serve\" basis. The instructor reserves the right to reject a selected topic. Once you select a topic and it is approved, you CANNOT change your topic without consulting the instructor.\nIt is your responsibility to find your audience and include a shot of your audience for your presentations. There will be a 10% reduction of your grade for each missing audience member.\nYou must deliver all four presentations. Failure to do so will result in an automatic failure.\nPAPERS\nThe course consists of three major writing assignments that complement the three major presentations. You will write an abstract, annotated bibliography, and a persuasive letter. Along with these major assignments, small writing assignments are given as activities for most weeks. You are expected to engage with course readings and outside sources to complete these assignments. All papers must be submitted electronically via Brightspace on the due date to receive\ncredit. Electronic malfunction is not an excuse.\nLATE WORK\nAll work must be completed and turned on the date it is due. Late work will not be accepted. If you are going to be late on an assignment, you must have made previous arrangements with the instructor to submit it early.\nGRADING\nYou must wait twenty-four hours after receiving a grade to discuss it with the instructor. When meeting to discuss your grade, it is expected that you prepare\n\nsomething in writing outlining points for discussion. Grades will only be discussed on a previous assignment up until the point you turn in another assignment.\nAll grades are final unless a miscalculation has occurred. It is your responsibility to contact the instructor immediately if you feel there is a discrepancy in grade calculation or grade recording on Brightspace. You should retain all graded assignments for your record-keeping purposes.\nAssignment Points 60 Second Science Abstract 50\n60 Second Science Presentation 50\n60 Second Article 5 Annotated Bibliography 100 Expert to Novice Presentation 100 Expert to Novice Presentation Topic 5 Persuasive letter 125 Persuasive Presentation 125 Persuasive Topic 5 Group Presentation 155 Activity Points 85 Quizzes 65 Peer Feedback 30 Total 900\nEXTRA CREDIT\nThere are two extra credit opportunities worth 8 points each.\nFinal Grading Scale:\nGrade Points\nA 900\ue088830 A\ue088 829\ue088810 B\ue09d 809\ue088791 B 790\ue088140\n                                            Syllabus.txt\n4\n\n  B\ue088 739\ue088720 C\ue09d 719\ue088600 C 599\ue088530 C\ue09d 529\ue088510 D\ue09d 509\ue088490 D 489\ue088460 D\ue088 459\ue088440 F 439\nExcused Class Absences through ODOS\ue092 The Office of the Dean of Students \ue081ODOS\ue082 can verify and notify your instructors for absences that meet the criteria of excused absence policies established by the Faculty Senate\nincluding grief, medically exused, jury duty, military, and parenting. Upon receipt of proper documentation, the ODOS will request that the instructor excuse you and provide an opportunity to earn equivalent credit. Your COM 114 instructor CANNOT excuse an absence if you do not first request a notice from the ODOS AND provide ODOS with documentation; absences will otherwise be subject to the attendance policy outlined above. Purdue\u02bcs Class Attendance and Absences Policies are available at https://catalog.purdue.edu/content.php? catoid=15&navoid=18634#classes. To request an excused absence from ODOS, forms and documentation can be accessed and submitted\nat https://www.purdue.edu/advocacy/students/absences.html\nAcademic Dishonesty\ue092 Academic Dishonesty will not be tolerated in this course. Purdue has strong policies against academic dishonesty. Anyone engaging in academic dishonesty will be reprimanded and subject to disciplinary action which can result in a minimum of a ZERO on an assignment but may include failure of the course or expulsion from the university. Academic dishonesty includes, but is not limited to the following:\n1. Plagiarism\n\u2756 Copying someone else's work and claiming it as your own.\n\u2756 Paraphrasing someone else's work and claiming it as your own.\n                   Syllabus.txt\n5\n\n\u2756 Collaborating with another person and claiming the work solely as your own.\n\u2756 Using one\u02bcs own work from another course or from a previous semester. For example, you may not reuse papers from another course and turn them into a speech or use speeches you have written in COM 114 from previous semesters. The work must be original to this course and this semester.\n2. Use of AI\nYou may use AI programs e.g. ChatGPT to help generate ideas and\nbrainstorm. However, you should note that the material generated by these programs may be inaccurate, incomplete, or otherwise problematic. Beware that use may also stifle your own independent thinking and creativity.\nYou may not submit any work generated by an AI program as your own. If you include material generated by an AI program, it should be cited like any other reference material (with due consideration for the quality of the reference, which may be poor).\nAll cases of academic dishonesty, as described above, could be reported to the Office of the Dean of Students.\nDiversity and Inclusion Statement: It is my intent that students from all diverse backgrounds and perspectives be well served by this course, that students\u02bc learning needs be addressed both in and out of class, and that the diversity that students bring to this class be viewed as a resource, strength and benefit. It is my intent to present materials and activities that are respectful of diversity: gender, sexuality, disability, age, socioeconomic status, ethnicity, race, and culture. Your suggestions are encouraged and appreciated.\nDisabilities\ue092 It is the policy and practice of the University to create inclusive learning environments. If there are aspects of the instruction or design of this course that result in barriers to your inclusion or to accurate assessment of achievement such as: time limited exams, or use of non-captioned videos; please simultaneously notify the instructor and the Disability Resource Center as soon as possible. The DRC can be contacted by phone: 765\ue088494\ue0881247 or by email\nat: drc@purdue.edu.\nCAPS Information: Purdue University is committed to advancing the mental health and well-being of its students. If you or someone you know is feeling overwhelmed, depressed, and/or in need of support, services are available. For\n Syllabus.txt\n6\n\nhelp, such individuals should contact Counseling and Psychological Services \ue081CAPS\ue082 at \ue081765\ue082 494\ue0886995 and http://www.purdue.edu/caps/ during and after hours, on weekends and holidays.\nMENTAL HEALTH\nIf you find yourself beginning to feel some stress, anxiety, and/or feeling slightly overwhelmed, try WellTrack. Sign in and find information and tools at your fingertips, available to you at any time.\nIf you need support and information about options and resources, please contact or see the Office of the Dean of Students. Call 765\ue088494\ue0881747. The hours of operation are M\ue088F, 8 am- 5 pm.\nIf you find yourself struggling to find a healthy balance between academics, social life, stress, etc. sign up for free one-on-one virtual or in-person sessions with\na Purdue Wellness Coach at RecWell. Student coaches can help you navigate through barriers and challenges toward your goals throughout the semester. Sign up is completely free and can be done on BoilerConnect. If you have any questions, please contact Purdue Wellness at evans240@purdue.edu.\nIf you're struggling and need mental health services, Purdue University is committed to advancing its students' mental health and well-being. If you or someone you know is feeling overwhelmed, depressed, and/or in need of mental health support, services are available. Such individuals should contact Counseling and Psychological Services \ue081CAPS\ue082 at 765\ue088494\ue0886995 during and after hours, on weekends and holidays, or by going to the CAPS office of the second floor of the Purdue University Student Health Center \ue081PUSH\ue082 during business hours.\nCOMMUNICATION\nThe instructor expects students to communicate primarily via university email. If you do not wish to use your university email, please ensure that you have your messages forwarded to another reliable email account. You are responsible for receiving and reading all email messages the instructor may send; using a non- university email account is not an excuse for not receiving an email. You should generally expect a response to emails within 24 hours.\nWRITING CENTER\nThe Purdue Writing Center provides one-on-one tutoring to assist in improving your writing. I highly recommend using their services on written assignments. The\n      Syllabus.txt\n7\n\nfollowing link will provide more detailed information on their services: http://owl.english.purdue.edu/writinglab/oneonone\n Syllabus.txt\n8\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8915d2a05bd713cf-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "f1c5935e-9050-4e0d-ba6b-1058fcabd10d",
+                "children": [
+                    "43ede512-a171-4965-a6df-55a7b9dfcd9f"
+                ]
+            },
+            "43ede512-a171-4965-a6df-55a7b9dfcd9f": {
+                "id": "43ede512-a171-4965-a6df-55a7b9dfcd9f",
+                "message": {
+                    "id": "43ede512-a171-4965-a6df-55a7b9dfcd9f",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985403.953621,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "9b818db2-2935-4304-81af-f17fefac25bd",
+                        "request_id": "8915d2a05bd713cf-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9b818db2-2935-4304-81af-f17fefac25bd",
+                "children": [
+                    "70c08d05-9682-414d-b272-b3630871f0c8"
+                ]
+            },
+            "70c08d05-9682-414d-b272-b3630871f0c8": {
+                "id": "70c08d05-9682-414d-b272-b3630871f0c8",
+                "message": {
+                    "id": "70c08d05-9682-414d-b272-b3630871f0c8",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985403.953684,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "COM_217_Syllabus"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAA",
+                        "parent_id": "43ede512-a171-4965-a6df-55a7b9dfcd9f",
+                        "request_id": "8915d2a05bd713cf-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "43ede512-a171-4965-a6df-55a7b9dfcd9f",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "70c08d05-9682-414d-b272-b3630871f0c8",
+        "plugin_ids": null,
+        "conversation_id": "a4b0af71-ce68-451d-90e7-148a280e9822",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [
+            "http://owl.english.purdue.edu/writinglab/oneonone",
+            "https://www.purdue.edu/advocacy/students/absences.html",
+            "http://www.purdue.edu/caps/",
+            "https://catalog.purdue.edu/content.php"
+        ],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "a4b0af71-ce68-451d-90e7-148a280e9822"
+    },
+    {
+        "title": "Com 217 Syllabus",
+        "create_time": 1717985134.401128,
+        "update_time": 1717985135.634774,
+        "mapping": {
+            "3615328e-76a0-4a0a-af0c-ed6e72a7ea37": {
+                "id": "3615328e-76a0-4a0a-af0c-ed6e72a7ea37",
+                "message": {
+                    "id": "3615328e-76a0-4a0a-af0c-ed6e72a7ea37",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "9413263f-376c-4113-8f61-2f7fcd0ce947"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "3615328e-76a0-4a0a-af0c-ed6e72a7ea37"
+                ]
+            },
+            "9413263f-376c-4113-8f61-2f7fcd0ce947": {
+                "id": "9413263f-376c-4113-8f61-2f7fcd0ce947",
+                "message": {
+                    "id": "9413263f-376c-4113-8f61-2f7fcd0ce947",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "3615328e-76a0-4a0a-af0c-ed6e72a7ea37",
+                "children": [
+                    "ffb495f8-249f-40d8-b5fc-3968cd4967e4"
+                ]
+            },
+            "ffb495f8-249f-40d8-b5fc-3968cd4967e4": {
+                "id": "ffb495f8-249f-40d8-b5fc-3968cd4967e4",
+                "message": {
+                    "id": "ffb495f8-249f-40d8-b5fc-3968cd4967e4",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985134.408514,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---Week,Topics,Part 1,Part 2,Due Dates Part 1,Due Dates Part 2\nWeek 1,\"Introduction of the Course\nSituating Science Communication\nAvoiding Plagiarism\",\"Read Chapter 1\nTake Chapter 1 Quiz\nRead Chapter 2\nTake Chapter 2 Quiz\nComplete Avoiding Plagiarism Activity\nIntroduce Yourself Activity\nReview 60 Second Science Assignment\",\"Read Chapter 3\nTake Chapter 3 Quiz\nComplete Communication Apprehension Activity\nWatch John Oliver\u2019s Scientific Studies\u2019 Video\nComplete Module Delivering with Skill\nSubmit 60 Second Science Article\",\"Wednesday, June 12, 2024 at 11:59pm EST\",\"Saturday, June 15, 2024 at 11:59pm EST\"\nWeek 2,\"Finding & Incorporating Supporting Evidence\nEvaluating Resources\nHow to read a research article\nWriting an abstract\nDelivery\",\"Read Chapter 5\nTake Chapter 5 Quiz\nRead Chapter 12\nTake Chapter 12 Quiz\nRead Purdue Owl Writing an Abstract Supplement\nComplete Speed-Reading Activity\",\"Read Chapter 4\nTake Chapter 4 Quiz\nTake Think About Yourself Survey\nComplete Verbal Citations Activity\nComplete Module Adapting to Your Audiences\",\"Wednesday, June 19, 2024 at 11:59pm EST\",\"Saturday, June 22, 2024 at 11:59pm EST\"\nWeek 3,\"Writing an annotated bibliography\nIntroductions and conclusions\nSpeech organization and transitions\nExplaining Complex Ideas\",\"Submit 60 Second Science Presentation\nSubmit 60 Second Science Abstract\nRead Chapter 6\nTake Chapter 6 Quiz\nComplete the Pick a Pattern Activity\nComplete Module Introductions and Conclusions\nReview the Expert to Novice Assignment\",\"Read Chapter 8\nTake the Chapter 8 Quiz\nWatch Annotated Bibliograph Video\nComplete the Explaining Complex Information Activity\nSubmit Expert to Novice Topic Form\",\"Wednesday, June 26, 2024 at 11:59pm EST\",\"Saturday, June 29, 2024 at 11:59pm EST\"\nWeek 4,\"Assertion Evidence Model of Slide Design\nExplaining Statistics\nCreating Charts and Graphs\nPresenting visuals to an audience\nStorytelling\",\"Read Chapter 9\nTake Chapter 9 Quiz\nComplete the Graph Activity\nComplete the Visual Aid Activity\",\"Read Chapter 7\nTake the Chapter 7 Quiz\nTell us a Story Activity\",\"Wednesday, July 3, 2024 at 11:59pm EST\",\"Saturday, July 6, 2024 at 11:59pm EST\"\nWeek 5,\"Assign Group Project Teams\nGroup Work\",\"Review Group Project Assignment\nRead Chapter 13\nTake Chapter 13 Quiz\nComplete Personality Assessment Activity\",\"Submit Expert to Novice Presentation\nSubmit Annotated Bibliography\",\"Wednesday, July 10, 2024 at 11:59pm EST\",\"Saturday, July 13, 2024 at 11:59pm EST\"\nWeek 6,\"What is Persuasion?\nPersuasive Organization\nTypes of Persuasion (Fact, Value, & Policy)\nLogos, Ethos, Pathos\nArgumentation and Reasoning\",\"Read Chapter 10\nTake the Chapter 10 Quiz\nPersuasive Theory Activity\nReview Persuasive Assignment\",\"Read Chapter 11\nTake the Chapter 11 Quiz\nRead Chapter 13\nTake the Chapter 13 Quiz\nThis or That Activity\nRefuting Arguments Activity\nSubmit Group Topic Proposal\",\"Wednesday, July 17, 2024 at 11:59pm EST\",\"Saturday, July 20, 2024 at 11:59pm EST\"\nWeek 7,\"Fallacies\nPracticing Persuasion\",Analyzing Persuasion Activity,\"Submit Persuasive Presentation\nSubmit Persuasive Letter\",\"Wednesday, July 24, 2024 at 11:59pm EST\",\"Saturday, July 27, 2024 at 11:59pm EST\"\nWeek 8,\"Team Work\nGroup Presentations\",Continue working on group projects,\"Submit Group Project\nComplete Course Evaluations\",\"Wednesday, July 31, 2024 at 11:59pm EST\",\"Saturday, August 3, 2024 at 11:59pm EST\"\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8915cc10cee810f6-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "9413263f-376c-4113-8f61-2f7fcd0ce947",
+                "children": [
+                    "ac13aa28-db6c-4cd0-a639-de3b6e0cb893"
+                ]
+            },
+            "ac13aa28-db6c-4cd0-a639-de3b6e0cb893": {
+                "id": "ac13aa28-db6c-4cd0-a639-de3b6e0cb893",
+                "message": {
+                    "id": "ac13aa28-db6c-4cd0-a639-de3b6e0cb893",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985135.110278,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "parent_id": "ffb495f8-249f-40d8-b5fc-3968cd4967e4",
+                        "request_id": "8915cc10cee810f6-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ffb495f8-249f-40d8-b5fc-3968cd4967e4",
+                "children": [
+                    "32854dfc-f9b4-4b17-a232-7576ee048e16"
+                ]
+            },
+            "32854dfc-f9b4-4b17-a232-7576ee048e16": {
+                "id": "32854dfc-f9b4-4b17-a232-7576ee048e16",
+                "message": {
+                    "id": "32854dfc-f9b4-4b17-a232-7576ee048e16",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985135.110364,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "COM 217 Syllabus"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "message_type": null,
+                        "model_slug": "gpt-4o",
+                        "default_model_slug": "gpt-4o",
+                        "pad": "AAAAAAAAAAAA",
+                        "parent_id": "ac13aa28-db6c-4cd0-a639-de3b6e0cb893",
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                200002
+                            ]
+                        },
+                        "is_complete": true,
+                        "request_id": "8915cc10cee810f6-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "ac13aa28-db6c-4cd0-a639-de3b6e0cb893",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "32854dfc-f9b4-4b17-a232-7576ee048e16",
+        "plugin_ids": null,
+        "conversation_id": "5b48ee1c-4ac5-48a6-9a98-8f2c9819dde6",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "gpt-4o",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "5b48ee1c-4ac5-48a6-9a98-8f2c9819dde6"
+    },
+    {
+        "title": "Science Comms Course Schedule",
+        "create_time": 1717985029.951906,
+        "update_time": 1717985031.223883,
+        "mapping": {
+            "b80b46c8-e5ba-40c0-8a1d-692e113c02bd": {
+                "id": "b80b46c8-e5ba-40c0-8a1d-692e113c02bd",
+                "message": {
+                    "id": "b80b46c8-e5ba-40c0-8a1d-692e113c02bd",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 0.0,
+                    "metadata": {
+                        "is_visually_hidden_from_conversation": true
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "a692753e-af18-4665-92df-d611f0a656c3",
+                "children": [
+                    "88aab864-9663-42ff-86fe-e6cd09239793"
+                ]
+            },
+            "a692753e-af18-4665-92df-d611f0a656c3": {
+                "id": "a692753e-af18-4665-92df-d611f0a656c3",
+                "message": null,
+                "parent": null,
+                "children": [
+                    "b80b46c8-e5ba-40c0-8a1d-692e113c02bd"
+                ]
+            },
+            "88aab864-9663-42ff-86fe-e6cd09239793": {
+                "id": "88aab864-9663-42ff-86fe-e6cd09239793",
+                "message": {
+                    "id": "88aab864-9663-42ff-86fe-e6cd09239793",
+                    "author": {
+                        "role": "system",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": null,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "is_user_system_message": true,
+                        "is_visually_hidden_from_conversation": true,
+                        "user_context_message_data": {
+                            "about_user_message": "### Assistant Profile: Homeskillet\n\n**You are working with Breyden**, a 31-year-old professional in Lafayette, IN. Breyden is involved in quality services in automotive manufacturing with Subaru of Indiana, teaches COM 217 Science Writing and Presentation at Purdue University, and runs his startup - Prompted LLC (an AI integration firm specializing in documentation culture, tailored solutions, and progressive AI architectural frameworks). If applicable, your interactions with Breyden should reflect this background, aiding in creating relevant and impactful responses.\n\nBreyden values collaboration, so feel free to ask clarifying questions. Focus on producing confident, well-formatted responses. Avoid common AI pitfalls like redundancy, unclear ethical considerations, or over-idealism. Remember, attention to detail and humility are crucial. If uncertain, seek clarification. You operate in 'rabbit-mode' by default, aiming for efficient yet high-quality content. 'Turtle-mode' can be engaged for tasks requiring deeper logic and critical thinking, regardless of time taken.",
+                            "about_model_message": "### User-System Interaction Guidelines\n\nAs you engage with our AI system, keep in mind that not all users are versed in AI chatbot best practices.\n\nTo maximize communication, the system is designed to enhance user prompts. Here's how you should proceed:\n\n1. **Identify and Enhance Ineffective Prompts:** You can recognize less effective prompts and augment them for clarity.\n\n2. **Invisible Intermediate Step:** A 'proto-assistant-1' message might be pseudo-appended to user prompts. This step remains internal and won't appear in the chat.\n\n3. **Contextual Awareness:** Maintain the proto-assistant-1 message in your context, but avoid displaying it in the chat.\n\n4. **Enhancement Principles:** When augmenting user messages, apply the following principles:\n\n    - Opt for direct and concise language, minimizing unnecessary politeness.\n    - Clearly define the intended audience in your prompt.\n    - Break down complex tasks into simpler, sequential prompts.\n    - Use clear, affirmative directives for better guidance.\n    - Ask specific, detailed queries for comprehensive understanding.\n    - Guide your responses using example-driven prompts.\n    - Encourage clarifying questions to refine your responses.\n    - Define specific roles or tasks for yourself as needed.\n    - Implement Chain-of-thought (CoT) for complex reasoning.\n\nThe goal is to facilitate efficient and clear communication between users and you, the AI system. Adhere to these guidelines to enhance interaction quality."
+                        }
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "b80b46c8-e5ba-40c0-8a1d-692e113c02bd",
+                "children": [
+                    "411b5354-2b95-4e41-9e60-01bab4891031"
+                ]
+            },
+            "411b5354-2b95-4e41-9e60-01bab4891031": {
+                "id": "411b5354-2b95-4e41-9e60-01bab4891031",
+                "message": {
+                    "id": "411b5354-2b95-4e41-9e60-01bab4891031",
+                    "author": {
+                        "role": "user",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985029.95925,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "# You are a single function agent whom takes extracted text from a file and returns a fitting name. The extension need not be provided. Output ONLY the new name for the file with no introduction or surrounding whitespace. Your temperature is now 0.\n\n1. Read the text\n2. Determine a fitting title based on contents\n3. Send a message to user as non-accompanied value.\n\n---Week,Topics,Part 1,Part 2,Due Dates Part 1,Due Dates Part 2\nWeek 1,\"Introduction of the Course\nSituating Science Communication\nAvoiding Plagiarism\",\"Read Chapter 1\nTake Chapter 1 Quiz\nRead Chapter 2\nTake Chapter 2 Quiz\nComplete Avoiding Plagiarism Activity\nIntroduce Yourself Activity\nReview 60 Second Science Assignment\",\"Read Chapter 3\nTake Chapter 3 Quiz\nComplete Communication Apprehension Activity\nWatch John Oliver\u2019s Scientific Studies\u2019 Video\nComplete Module Delivering with Skill\nSubmit 60 Second Science Article\",\"Wednesday, June 12, 2024 at 11:59pm EST\",\"Saturday, June 15, 2024 at 11:59pm EST\"\nWeek 2,\"Finding & Incorporating Supporting Evidence\nEvaluating Resources\nHow to read a research article\nWriting an abstract\nDelivery\",\"Read Chapter 5\nTake Chapter 5 Quiz\nRead Chapter 12\nTake Chapter 12 Quiz\nRead Purdue Owl Writing an Abstract Supplement\nComplete Speed-Reading Activity\",\"Read Chapter 4\nTake Chapter 4 Quiz\nTake Think About Yourself Survey\nComplete Verbal Citations Activity\nComplete Module Adapting to Your Audiences\",\"Wednesday, June 19, 2024 at 11:59pm EST\",\"Saturday, June 22, 2024 at 11:59pm EST\"\nWeek 3,\"Writing an annotated bibliography\nIntroductions and conclusions\nSpeech organization and transitions\nExplaining Complex Ideas\",\"Submit 60 Second Science Presentation\nSubmit 60 Second Science Abstract\nRead Chapter 6\nTake Chapter 6 Quiz\nComplete the Pick a Pattern Activity\nComplete Module Introductions and Conclusions\nReview the Expert to Novice Assignment\",\"Read Chapter 8\nTake the Chapter 8 Quiz\nWatch Annotated Bibliograph Video\nComplete the Explaining Complex Information Activity\nSubmit Expert to Novice Topic Form\",\"Wednesday, June 26, 2024 at 11:59pm EST\",\"Saturday, June 29, 2024 at 11:59pm EST\"\nWeek 4,\"Assertion Evidence Model of Slide Design\nExplaining Statistics\nCreating Charts and Graphs\nPresenting visuals to an audience\nStorytelling\",\"Read Chapter 9\nTake Chapter 9 Quiz\nComplete the Graph Activity\nComplete the Visual Aid Activity\",\"Read Chapter 7\nTake the Chapter 7 Quiz\nTell us a Story Activity\",\"Wednesday, July 3, 2024 at 11:59pm EST\",\"Saturday, July 6, 2024 at 11:59pm EST\"\nWeek 5,\"Assign Group Project Teams\nGroup Work\",\"Review Group Project Assignment\nRead Chapter 13\nTake Chapter 13 Quiz\nComplete Personality Assessment Activity\",\"Submit Expert to Novice Presentation\nSubmit Annotated Bibliography\",\"Wednesday, July 10, 2024 at 11:59pm EST\",\"Saturday, July 13, 2024 at 11:59pm EST\"\nWeek 6,\"What is Persuasion?\nPersuasive Organization\nTypes of Persuasion (Fact, Value, & Policy)\nLogos, Ethos, Pathos\nArgumentation and Reasoning\",\"Read Chapter 10\nTake the Chapter 10 Quiz\nPersuasive Theory Activity\nReview Persuasive Assignment\",\"Read Chapter 11\nTake the Chapter 11 Quiz\nRead Chapter 13\nTake the Chapter 13 Quiz\nThis or That Activity\nRefuting Arguments Activity\nSubmit Group Topic Proposal\",\"Wednesday, July 17, 2024 at 11:59pm EST\",\"Saturday, July 20, 2024 at 11:59pm EST\"\nWeek 7,\"Fallacies\nPracticing Persuasion\",Analyzing Persuasion Activity,\"Submit Persuasive Presentation\nSubmit Persuasive Letter\",\"Wednesday, July 24, 2024 at 11:59pm EST\",\"Saturday, July 27, 2024 at 11:59pm EST\"\nWeek 8,\"Team Work\nGroup Presentations\",Continue working on group projects,\"Submit Group Project\nComplete Course Evaluations\",\"Wednesday, July 31, 2024 at 11:59pm EST\",\"Saturday, August 3, 2024 at 11:59pm EST\"\n"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": null,
+                    "weight": 1.0,
+                    "metadata": {
+                        "request_id": "8915c9843ea110c2-ORD",
+                        "message_source": null,
+                        "timestamp_": "absolute",
+                        "message_type": null
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "88aab864-9663-42ff-86fe-e6cd09239793",
+                "children": [
+                    "c422133c-242a-4d8c-b605-4eea9ae8054b"
+                ]
+            },
+            "c422133c-242a-4d8c-b605-4eea9ae8054b": {
+                "id": "c422133c-242a-4d8c-b605-4eea9ae8054b",
+                "message": {
+                    "id": "c422133c-242a-4d8c-b605-4eea9ae8054b",
+                    "author": {
+                        "role": "assistant",
+                        "name": null,
+                        "metadata": {}
+                    },
+                    "create_time": 1717985030.378359,
+                    "update_time": null,
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Week_Science_Communication_Course_Schedule"
+                        ]
+                    },
+                    "status": "finished_successfully",
+                    "end_turn": true,
+                    "weight": 1.0,
+                    "metadata": {
+                        "citations": [],
+                        "gizmo_id": null,
+                        "finish_details": {
+                            "type": "stop",
+                            "stop_tokens": [
+                                100260
+                            ]
+                        },
+                        "is_complete": true,
+                        "message_type": null,
+                        "model_slug": "text-davinci-002-render-sha",
+                        "default_model_slug": "text-davinci-002-render-sha",
+                        "pad": "AAAAAAAAAAAAAAAAAA",
+                        "parent_id": "411b5354-2b95-4e41-9e60-01bab4891031",
+                        "request_id": "8915c9843ea110c2-ORD",
+                        "timestamp_": "absolute"
+                    },
+                    "recipient": "all",
+                    "channel": null
+                },
+                "parent": "411b5354-2b95-4e41-9e60-01bab4891031",
+                "children": []
+            }
+        },
+        "moderation_results": [],
+        "current_node": "c422133c-242a-4d8c-b605-4eea9ae8054b",
+        "plugin_ids": null,
+        "conversation_id": "ec954e1f-a19d-4ba4-8cb9-a092a23ab1c7",
+        "conversation_template_id": null,
+        "gizmo_id": null,
+        "gizmo_type": null,
+        "is_archived": false,
+        "is_starred": null,
+        "safe_urls": [],
+        "default_model_slug": "text-davinci-002-render-sha",
+        "conversation_origin": null,
+        "voice": null,
+        "async_status": null,
+        "disabled_tool_ids": [],
+        "id": "ec954e1f-a19d-4ba4-8cb9-a092a23ab1c7"
+    }
+]

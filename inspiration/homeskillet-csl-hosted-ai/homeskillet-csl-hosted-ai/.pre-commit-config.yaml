@@ -1,0 +1,24 @@
+repos:
+  - repo: local
+    hooks:
+      - id: qoq-manifest-update
+        name: Update QoQ Manifest
+        entry: python scripts/qoq_emit.py
+        language: python
+        pass_filenames: false
+        always_run: true
+        additional_dependencies: []
+        
+      - id: rust-fmt
+        name: Rust Format Check
+        entry: cargo fmt --all -- --check
+        language: system
+        types: [rust]
+        pass_filenames: false
+        
+      - id: rust-clippy
+        name: Rust Clippy Check
+        entry: cargo clippy --all -- -D warnings
+        language: system
+        types: [rust]
+        pass_filenames: false

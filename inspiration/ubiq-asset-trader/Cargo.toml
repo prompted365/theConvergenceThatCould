@@ -1,0 +1,10 @@
+
+[workspace]
+members = ["crates/nautilus_adapter","crates/qq_map_engine","crates/qwen_foreman","crates/gemma_worker","crates/exchange_policy"
+    "crates/qq-graph",
+
+    "crates/partial-queue",
+
+    "crates/qq-kernel",
+]
+resolver = "2"

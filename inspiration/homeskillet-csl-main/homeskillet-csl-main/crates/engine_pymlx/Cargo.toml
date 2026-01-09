@@ -1,0 +1,9 @@
+[package]
+name = "engine_pymlx"
+edition = "2021"
+version = "0.1.0"
+
+[dependencies]
+anyhow = { workspace = true }
+pyo3 = { workspace = true, features = ["auto-initialize"] }
+serde = { workspace = true }

@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/create-test.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"create-test\",\n  \"description\": \"Generate test skeleton for new feature\",\n  \"parameters\": {\n    \"path\": {\n      \"type\": \"string\",\n      \"description\": \"Path to test file\",\n      \"required\": true\n    },\n    \"description\": {\n      \"type\": \"string\",\n      \"description\": \"Description of the feature to test\",\n      \"required\": true\n    }\n  },\n  \"examples\": [\n    \"/create-test tests/crypto/ml_kem_test.rs \\\"ML-KEM key generation and encapsulation\\\"\",\n    \"/create-test tests/network/peer_test.rs \\\"Peer discovery and connection handling\\\"\"\n  ],\n  \"output\": {\n    \"success\": \"Generated test skeleton with basic test cases\",\n    \"format\": [\n      \"1. Test File Creation\",\n      \"2. Test Structure\",\n      \"3. Test Cases\",\n      \"4. Helper Functions\",\n      \"5. Documentation\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_path\": \"Path validation error and suggestions\",\n    \"file_exists\": \"Warning and options for existing file\",\n    \"permission_error\": \"File system permission details\"\n  }\n}"
+}

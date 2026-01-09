@@ -1,0 +1,1 @@
+Placeholder for FIG. 10: Schematic representation of the reinforcement learning mechanism without traditional backpropagation used in EirCare.

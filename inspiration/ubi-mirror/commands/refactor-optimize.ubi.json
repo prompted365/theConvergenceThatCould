@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/refactor-optimize.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"refactor-optimize\",\n  \"description\": \"Refactor module while maintaining test coverage\",\n  \"parameters\": {\n    \"module\": {\n      \"type\": \"string\",\n      \"description\": \"Module to refactor\",\n      \"required\": true\n    },\n    \"focus\": {\n      \"type\": \"string\",\n      \"description\": \"Optional focus area (performance, security, readability)\",\n      \"required\": false\n    }\n  },\n  \"examples\": [\n    \"/refactor-optimize crypto\",\n    \"/refactor-optimize network --focus performance\",\n    \"/refactor-optimize dag --focus security\"\n  ],\n  \"output\": {\n    \"success\": \"Refactoring results and optimization metrics\",\n    \"format\": [\n      \"1. Code Changes\",\n      \"2. Test Coverage\",\n      \"3. Performance Impact\",\n      \"4. Security Impact\",\n      \"5. Documentation Updates\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_module\": \"List of valid module names\",\n    \"test_regression\": \"Failed tests after refactoring\",\n    \"performance_regression\": \"Performance degradation warning\"\n  }\n}"
+}

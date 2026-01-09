@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Mirror",
+  "path": "contexts/performance_context.md",
+  "source": "ubi",
+  "content": "# Performance Context\n\n## Purpose\nTrack performance metrics and benchmarks\n\n## Schema\n```json\n{\n  \"performance_metrics\": {\n    \"throughput\": {\n      \"messages_per_second\": 0,\n      \"target\": 10000,\n      \"last_benchmark\": null\n    },\n    \"latency\": {\n      \"consensus_finality_ms\": 0,\n      \"target\": 1000,\n      \"percentile_99\": 0\n    },\n    \"resources\": {\n      \"memory_mb\": 0,\n      \"target\": 100,\n      \"cpu_usage\": 0\n    },\n    \"scalability\": {\n      \"node_count\": 0,\n      \"throughput_ratio\": 0,\n      \"latency_increase\": 0\n    }\n  }\n}\n```\n\n## Update Protocol\n1. Run performance benchmarks\n2. Record metric values\n3. Compare against targets\n4. Flag regressions\n\n## Access Patterns\n- Pre-optimization baseline\n- Post-optimization comparison\n- Regression detection\n- Scalability analysis"
+}

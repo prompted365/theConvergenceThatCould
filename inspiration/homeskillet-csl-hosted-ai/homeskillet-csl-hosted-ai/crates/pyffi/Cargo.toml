@@ -1,0 +1,19 @@
+[package]
+name = "homeskillet_oa4_rs"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "homeskillet_oa4_rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { workspace = true, features = ["extension-module", "abi3-py39"] }
+anyhow = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+reqwest = { workspace = true }
+tokio = { workspace = true }
+
+[package.metadata.maturin]
+name = "homeskillet_oa4_rs"

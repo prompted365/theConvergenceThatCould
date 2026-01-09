@@ -1,0 +1,26 @@
+partners:
+  generic_source:
+    transforms:
+      - match: { path: "$.event_type", eq: "session" }
+        emit:
+          kind: "qualified_session"
+          tags: ["education"]
+          props:
+            actor_role: "source"
+            duration_sec: "$.duration"
+  generic_conversion:
+    transforms:
+      - match: { path: "$.status", eq: "converted" }
+        emit:
+          kind: "conversion"
+          tags: ["outbound"]
+          props:
+            campaign: "$.campaign"
+  generic_integration:
+    transforms:
+      - match: { path: "$.event", eq: "integration_complete" }
+        emit:
+          kind: "platform_integration_completed"
+          tags: ["tier1"]
+          props:
+            partner: "$.partner"

@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Mirror",
+  "path": "contexts/test_status.md",
+  "source": "ubi",
+  "content": "# Test Status Context\n\n## Purpose\nTrack test execution status and coverage across components\n\n## Schema\n```json\n{\n  \"test_status\": {\n    \"unit_tests\": {\n      \"crypto\": {\n        \"total\": 0,\n        \"passed\": 0,\n        \"failed\": 0,\n        \"coverage\": 0\n      },\n      \"network\": {\n        \"total\": 0,\n        \"passed\": 0,\n        \"failed\": 0,\n        \"coverage\": 0\n      },\n      \"consensus\": {\n        \"total\": 0,\n        \"passed\": 0,\n        \"failed\": 0,\n        \"coverage\": 0\n      }\n    },\n    \"integration_tests\": {\n      \"total\": 0,\n      \"passed\": 0,\n      \"failed\": 0,\n      \"coverage\": 0\n    },\n    \"security_tests\": {\n      \"total\": 0,\n      \"passed\": 0,\n      \"failed\": 0,\n      \"coverage\": 0\n    }\n  }\n}\n```\n\n## Update Protocol\n1. Run tests via respective commands\n2. Parse test output for results\n3. Update relevant status fields\n4. Track coverage changes\n\n## Access Patterns\n- Read before running tests\n- Update after test completion\n- Query for coverage metrics\n- Monitor test failures"
+}

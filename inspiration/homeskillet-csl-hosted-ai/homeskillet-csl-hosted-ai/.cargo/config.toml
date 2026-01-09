@@ -1,0 +1,7 @@
+[target.aarch64-apple-darwin]
+# For macOS ARM64 (M1/M2) Python linking
+rustflags = ["-C", "link-arg=-undefined", "-C", "link-arg=dynamic_lookup"]
+
+[target.x86_64-apple-darwin]
+# For macOS x86_64 Python linking
+rustflags = ["-C", "link-arg=-undefined", "-C", "link-arg=dynamic_lookup"]

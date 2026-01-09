@@ -1,0 +1,253 @@
+/* MCP Semantic Search Results Styling
+ * Enhanced visual styling for semantic search results from the MCP system
+ */
+
+:root {
+  --mcp-semantic-primary: #3b82f6;
+  --mcp-semantic-secondary: #60a5fa;
+  --mcp-semantic-accent: #93c5fd;
+  --mcp-semantic-highlight: #dbeafe;
+  --mcp-semantic-score-high: #10b981;
+  --mcp-semantic-score-medium: #f59e0b;
+  --mcp-semantic-score-low: #ef4444;
+  --mcp-result-border: rgba(59, 130, 246, 0.2);
+  --mcp-result-shadow: rgba(59, 130, 246, 0.1);
+}
+
+/* Semantic search result container */
+.mcp-search-result {
+  border: 1px solid var(--mcp-result-border);
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0;
+  background: linear-gradient(135deg, 
+    rgba(59, 130, 246, 0.03) 0%, 
+    rgba(96, 165, 250, 0.03) 100%);
+  box-shadow: 0 2px 8px var(--mcp-result-shadow);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.mcp-search-result::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--mcp-semantic-primary);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.3s ease;
+}
+
+.mcp-search-result:hover {
+  border-color: var(--mcp-semantic-primary);
+  box-shadow: 0 4px 16px var(--mcp-result-shadow);
+  transform: translateY(-2px);
+}
+
+.mcp-search-result:hover::before {
+  transform: scaleY(1);
+}
+
+/* Relevance score indicator */
+.mcp-relevance-score {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.mcp-relevance-score::before {
+  content: '●';
+  font-size: 8px;
+}
+
+.mcp-relevance-score[data-score="high"] {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--mcp-semantic-score-high);
+}
+
+.mcp-relevance-score[data-score="medium"] {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--mcp-semantic-score-medium);
+}
+
+.mcp-relevance-score[data-score="low"] {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--mcp-semantic-score-low);
+}
+
+/* Search result title */
+.mcp-result-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-normal);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mcp-result-title::before {
+  content: '🔍';
+  font-size: 1rem;
+  filter: grayscale(0.5);
+}
+
+/* Search result metadata */
+.mcp-result-metadata {
+  display: flex;
+  gap: 16px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.mcp-result-metadata > * {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.mcp-result-metadata .file-path::before {
+  content: '📁';
+  font-size: 0.875rem;
+}
+
+.mcp-result-metadata .heading-ref::before {
+  content: '#';
+  font-weight: bold;
+  color: var(--mcp-semantic-primary);
+}
+
+.mcp-result-metadata .block-ref::before {
+  content: '^';
+  font-weight: bold;
+  color: var(--mcp-semantic-secondary);
+}
+
+/* Search result content preview */
+.mcp-result-content {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-normal);
+  position: relative;
+}
+
+/* Highlighted search terms */
+.mcp-highlight {
+  background: var(--mcp-semantic-highlight);
+  color: var(--mcp-semantic-primary);
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: 500;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Search stats */
+.mcp-search-stats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 16px;
+  background: rgba(59, 130, 246, 0.05);
+  border-radius: 8px;
+  margin: 16px 0;
+  font-size: 0.875rem;
+}
+
+.mcp-search-stats > * {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mcp-search-stats .stat-value {
+  font-weight: 600;
+  color: var(--mcp-semantic-primary);
+}
+
+/* Loading state */
+.mcp-search-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 32px;
+  color: var(--text-muted);
+}
+
+.mcp-search-loading::before {
+  content: '';
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--mcp-semantic-primary);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: mcp-spin 0.8s linear infinite;
+}
+
+@keyframes mcp-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* No results state */
+.mcp-no-results {
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--text-muted);
+}
+
+.mcp-no-results::before {
+  content: '🔍';
+  display: block;
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+  filter: grayscale(1);
+}
+
+/* Dark mode adjustments */
+.theme-dark {
+  --mcp-semantic-highlight: rgba(59, 130, 246, 0.2);
+  --mcp-result-border: rgba(59, 130, 246, 0.3);
+  --mcp-result-shadow: rgba(59, 130, 246, 0.2);
+}
+
+.theme-dark .mcp-search-result {
+  background: linear-gradient(135deg, 
+    rgba(59, 130, 246, 0.05) 0%, 
+    rgba(96, 165, 250, 0.05) 100%);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .mcp-search-result {
+    padding: 12px;
+  }
+  
+  .mcp-relevance-score {
+    position: static;
+    margin-bottom: 8px;
+  }
+  
+  .mcp-result-metadata {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .mcp-search-stats {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}

@@ -1,0 +1,15 @@
+[package]
+name = "ubiquity-tn"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[features]
+svd = []
+
+[dependencies]
+ndarray = "0.15"
+ubiquity-kernel = { path = "../ubiquity-kernel" }
+
+# Optional: for SVD-backed factorization (enable with --features svd and add provider on your system)
+# ndarray-linalg = { version = "0.16", optional = true }

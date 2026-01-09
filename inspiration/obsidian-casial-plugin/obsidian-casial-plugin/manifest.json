@@ -1,0 +1,10 @@
+{
+  "id": "casial-auto-startup",
+  "name": "Casial Auto Startup",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Automatically starts Casial services when you create or modify notes",
+  "author": "Casial Team",
+  "authorUrl": "https://github.com/casial",
+  "isDesktopOnly": true
+}

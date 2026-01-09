@@ -1,0 +1,171 @@
+# Form Security Setup Workflow
+
+## Description
+This workflow configures Google reCAPTCHA security for all forms on a real estate website. The process involves creating a reCAPTCHA key in the Google admin console, configuring appropriate settings, and implementing the keys in the WordPress website. This security measure protects all website forms against spam submissions and automated bot attacks, ensuring that only legitimate user interactions are processed.
+
+## Prerequisites
+- Google account credentials for the support account
+- Access to the Google reCAPTCHA admin console
+- Client orientation document with domain information
+- WordPress admin access
+- Knowledge of both production and review domain names
+
+## Systems Involved
+- **Google reCAPTCHA**: Anti-bot verification system
+- **WordPress**: Content management system for the website
+
+## Workflow Steps
+
+### Step 1: Access Google reCAPTCHA Admin Console
+**Description**: Log into the Google reCAPTCHA admin console using the support account
+**Systems**: Google reCAPTCHA
+**Actions**:
+- Access the Google reCAPTCHA admin console via the provided link
+- Ensure you're logged in as the support account
+- Verify correct account by checking for multiple websites in the console
+**Inputs**: Support account credentials
+**Outputs**: Access to reCAPTCHA admin interface
+**Error Scenarios**:
+- Login issues: Verify credentials or reset password if needed
+- Wrong account: Switch to the correct support account
+- Access problems: Contact administrator for permissions
+
+### Step 2: Create New reCAPTCHA Key
+**Description**: Initiate the creation of a new reCAPTCHA key
+**Systems**: Google reCAPTCHA
+**Actions**:
+- Click the plus button to create a new key
+- Switch from enterprise to classic key interface if needed
+- Prepare to configure key settings
+**Inputs**: None
+**Outputs**: New key creation interface
+**Error Scenarios**:
+- Interface changes: Adapt to any UI updates in Google's console
+- Enterprise vs. classic view: Ensure you switch to classic key if needed
+
+### Step 3: Configure Key Settings
+**Description**: Set up the reCAPTCHA key with appropriate settings
+**Systems**: Google reCAPTCHA
+**Actions**:
+- Set the label to the client's website domain (e.g., example.com)
+- Select reCAPTCHA V2 Invisible as the key type
+- Add domains to the whitelist:
+  * Add the production domain (client's actual domain)
+  * Add the review domain (domain.agenta.prd.com)
+- Check the acceptance box to agree to terms
+- Submit the form to generate keys
+**Inputs**: Client domain, review domain
+**Outputs**: Generated site key and secret key
+**Error Scenarios**:
+- Domain format errors: Ensure proper formatting without http/https prefixes
+- Submission errors: Check all required fields are completed
+- Type selection issues: Verify correct reCAPTCHA type is selected
+
+### Step 4: Copy Generated Keys
+**Description**: Copy the site key and secret key for implementation
+**Systems**: Google reCAPTCHA
+**Actions**:
+- Copy the site key from the console
+- Copy the secret key from the console
+- Prepare to transfer keys to WordPress
+**Inputs**: Generated reCAPTCHA keys
+**Outputs**: Keys copied to clipboard (sequentially)
+**Error Scenarios**:
+- Key generation failures: Refresh or recreate if keys don't appear
+- Copy errors: Verify full key is copied without truncation
+
+### Step 5: Update WordPress Settings
+**Description**: Implement the reCAPTCHA keys in the website configuration
+**Systems**: WordPress
+**Actions**:
+- Navigate to WordPress admin
+- Access "agenta options" section
+- Go to "global site" settings
+- Replace the existing template site key with the new site key
+- Replace the existing template secret key with the new secret key
+- Save the changes
+**Inputs**: Copied site key and secret key
+**Outputs**: Updated WordPress configuration with new reCAPTCHA keys
+**Error Scenarios**:
+- Settings not found: Check theme or plugin configuration
+- Save failures: Verify proper formatting of keys
+- Permission issues: Ensure admin access to settings
+
+## Domain Objects
+
+### Google reCAPTCHA Account
+Authentication and access management for Google services:
+- Requires proper support account credentials
+- Contains all created reCAPTCHA keys
+- Manages security settings for multiple websites
+- Must be the correct account with administrative permissions
+
+### ReCAPTCHA Key
+Security mechanism for website forms:
+- Consists of site key and secret key pair
+- Protects against spam and automated submissions
+- Labeled with website domain for identification
+- Configured as V2 Invisible type for optimal user experience
+
+### Domain Whitelist
+List of domains allowed to use the reCAPTCHA key:
+- Contains production domain (client's actual domain)
+- Contains review domain (domain.agenta.prd.com)
+- Restricts reCAPTCHA functionality to specific websites
+- Critical for proper security implementation
+- Prevents unauthorized use of the keys
+
+### Site Key
+Public key used in frontend implementation:
+- Generated by Google reCAPTCHA console
+- Added to website configuration
+- Visible in page source code
+- Used by frontend JavaScript to initialize reCAPTCHA
+
+### Secret Key
+Private key used for server-side verification:
+- Generated by Google reCAPTCHA console
+- Added to website configuration
+- Must be kept secure and not exposed publicly
+- Used by backend to verify reCAPTCHA responses
+
+### Website Domain
+Domain name of the client website:
+- Used as label for reCAPTCHA key
+- Added to domain whitelist
+- Found in orientation document
+- Example: clientname.com
+
+### Review Domain
+Development/review version of the website:
+- Format: domain.agenta.prd.com
+- Added to domain whitelist
+- Used for testing before production
+- Requires the same security measures as production
+
+### Agenta Options
+Configuration section in WordPress admin:
+- Contains global site settings
+- Stores reCAPTCHA keys
+- Part of theme or plugin configuration
+- Accessible through WordPress admin interface
+
+## Error Handling
+- If unable to log in to Google account, verify credentials or request access
+- If the wrong account is active, switch to the correct support account
+- If key generation fails, try refreshing or creating a new key
+- If domain whitelist doesn't accept entries, check formatting (no http/https)
+- If WordPress settings aren't saving, verify key format and character length
+- If forms show errors after implementation, test in incognito mode to verify cache issues
+- If review environment doesn't work with reCAPTCHA, verify the correct domain is whitelisted
+
+## Notes
+- Always use the support account, not a personal Google account
+- The label should always match the client's website domain exactly
+- Always select reCAPTCHA V2 Invisible, not other reCAPTCHA types
+- Both production and review domains must be whitelisted for proper testing
+- Template websites already have reCAPTCHA keys, but these must be replaced with client-specific keys
+- reCAPTCHA applies to all forms on the website, including contact forms and lead capture forms
+- The configuration affects both the production website and the review/development environment
+- This workflow is typically performed after the basic website setup but before client review
+- Ensure proper key implementation to avoid security warnings or form submission issues

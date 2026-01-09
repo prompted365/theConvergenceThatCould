@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Mirror",
+  "path": "contexts/security_context.md",
+  "source": "ubi",
+  "content": "# Security Context\n\n## Purpose\nTrack security audit status and findings\n\n## Schema\n```json\n{\n  \"security_status\": {\n    \"crypto\": {\n      \"audits\": [],\n      \"vulnerabilities\": {\n        \"critical\": 0,\n        \"high\": 0,\n        \"medium\": 0,\n        \"low\": 0\n      },\n      \"last_audit\": null\n    },\n    \"network\": {\n      \"audits\": [],\n      \"vulnerabilities\": {\n        \"critical\": 0,\n        \"high\": 0,\n        \"medium\": 0,\n        \"low\": 0\n      },\n      \"last_audit\": null\n    },\n    \"consensus\": {\n      \"audits\": [],\n      \"vulnerabilities\": {\n        \"critical\": 0,\n        \"high\": 0,\n        \"medium\": 0,\n        \"low\": 0\n      },\n      \"last_audit\": null\n    }\n  }\n}\n```\n\n## Update Protocol\n1. Run security audit\n2. Log findings by severity\n3. Track remediation status\n4. Schedule follow-up audits\n\n## Access Patterns\n- Pre-audit status check\n- Vulnerability tracking\n- Audit result recording\n- Remediation monitoring"
+}

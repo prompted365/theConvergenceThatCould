@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/debug-consensus.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"debug-consensus\",\n  \"description\": \"Analyze consensus state\",\n  \"parameters\": {\n    \"round\": {\n      \"type\": \"number\",\n      \"description\": \"Optional consensus round number to analyze\",\n      \"required\": false\n    },\n    \"verbose\": {\n      \"type\": \"boolean\",\n      \"description\": \"Enable verbose logging\",\n      \"required\": false,\n      \"default\": false\n    }\n  },\n  \"examples\": [\n    \"/debug-consensus\",\n    \"/debug-consensus --round 42\",\n    \"/debug-consensus --verbose\"\n  ],\n  \"output\": {\n    \"success\": \"Consensus state analysis report\",\n    \"format\": [\n      \"1. Consensus Status\",\n      \"2. Node Votes\",\n      \"3. DAG State\",\n      \"4. Finality Info\",\n      \"5. Performance Metrics\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_round\": \"Round number validation error\",\n    \"consensus_error\": \"Consensus state error\",\n    \"data_unavailable\": \"Required data not available\"\n  }\n}"
+}

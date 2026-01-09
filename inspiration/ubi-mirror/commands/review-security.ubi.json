@@ -1,0 +1,6 @@
+{
+  "ubi_primitive": "Primitive",
+  "path": "commands/review-security.json",
+  "source": "ubi",
+  "content": "{\n  \"name\": \"review-security\",\n  \"description\": \"Security-focused code review\",\n  \"parameters\": {\n    \"module\": {\n      \"type\": \"string\",\n      \"description\": \"Module to review\",\n      \"required\": true\n    }\n  },\n  \"examples\": [\n    \"/review-security crypto\",\n    \"/review-security network\",\n    \"/review-security protocol\"\n  ],\n  \"output\": {\n    \"success\": \"Security review report with findings\",\n    \"format\": [\n      \"1. Security Analysis\",\n      \"2. Vulnerability Assessment\",\n      \"3. Best Practices Review\",\n      \"4. Risk Assessment\",\n      \"5. Recommendations\"\n    ]\n  },\n  \"error_handling\": {\n    \"invalid_module\": \"List of valid module names\",\n    \"scan_failure\": \"Security scan error details\",\n    \"high_risk_finding\": \"Critical security issues found\"\n  }\n}"
+}

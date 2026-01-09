@@ -1,0 +1,15 @@
+[build-system]
+requires = ["maturin>=1.5"]
+build-backend = "maturin"
+
+[project]
+name = "homeskillet_oa4_rs"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["mlx>=0.15.0", "mlx-lm>=0.13.0", "pyyaml", "python-frontmatter"]
+description = "PyO3 bindings for the Homeskillet OA4 Rust orchestrator"
+authors = [{name="Homeskillet-oa4", email="noreply@example.com"}]
+
+[tool.maturin]
+# Build as extension module
+features = ["pyo3/extension-module"]

@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: qq-foreman }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: qq-foreman } }
+  template:
+    metadata: { labels: { app: qq-foreman } }
+    spec:
+      containers:
+      - name: foreman
+        image: ubiq/qq-foreman:0.2
+        ports: [{containerPort: 8080}]
+---
+apiVersion: v1
+kind: Service
+metadata: { name: qq-foreman }
+spec:
+  selector: { app: qq-foreman }
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 8080
+    name: http
+  type: ClusterIP
