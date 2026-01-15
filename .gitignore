@@ -1,5 +1,7 @@
 /node_modules
 /dist
+/target
+crates/*/target/
 *.env
 *.idea
 
@@ -40,3 +42,54 @@ inspiration/**/.git/
 # Large conversation history files (>100MB)
 inspiration/convo-history-scripts/conversations.json
 inspiration/**/conversations.json
+
+# Binary files
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.dat
+*.db
+*.sqlite
+*.sqlite3
+
+# Compiled object files
+*.o
+*.obj
+*.a
+*.lib
+
+# Package files
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+
+# Image binaries (keep source images, ignore processed)
+*_processed.jpg
+*_processed.png
+*_4x.png
+*_4x.jpg
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+logs/
+monitoring-logs/
+
+# Generated documentation
+OPERATIONTORQUE_LLM_INGEST.md

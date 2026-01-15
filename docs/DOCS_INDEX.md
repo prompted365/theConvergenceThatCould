@@ -2,6 +2,8 @@
 
 Complete guide to all documentation across the operationTorque ecosystem.
 
+**Last Updated**: 2026-01-13
+
 ---
 
 ## 🚀 Quick Start
@@ -9,8 +11,9 @@ Complete guide to all documentation across the operationTorque ecosystem.
 | Document | Description | Audience |
 |----------|-------------|----------|
 | [README.md](../README.md) | Main overview and setup | Everyone |
-| [SETUP.md](../SETUP.md) | Initial installation steps | New users |
-| [TORQUE_SYSTEM.md](../TORQUE_SYSTEM.md) | System overview and CLI usage | Core users |
+| [FEATURES.md](../FEATURES.md) | Complete feature showcase | Everyone |
+| [GOVERNANCE.md](../GOVERNANCE.md) | Governance model and security | Everyone |
+| [SETUP.md](guides/SETUP.md) | Initial installation steps | New users |
 
 ---
 
@@ -20,18 +23,19 @@ Complete guide to all documentation across the operationTorque ecosystem.
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [ARCHITECTURE_DIAGRAM.md](../ARCHITECTURE_DIAGRAM.md) | Complete system architecture | ✅ Current |
-| [TORQUE_SYSTEM.md](../TORQUE_SYSTEM.md) | Context-aware intelligence engine | ✅ Current |
-| [HOMESKILLET_BORIS_V1_ARCHITECTURE.md](../HOMESKILLET_BORIS_V1_ARCHITECTURE.md) | Boris parallel orchestration | ✅ Current |
+| [ARCHITECTURE_DIAGRAM.md](architecture/ARCHITECTURE_DIAGRAM.md) | Complete system architecture | ✅ Current |
+| [TORQUE_SYSTEM.md](architecture/TORQUE_SYSTEM.md) | Context-aware intelligence engine | ✅ Current |
+| [HOMESKILLET_BORIS_V1_ARCHITECTURE.md](architecture/HOMESKILLET_BORIS_V1_ARCHITECTURE.md) | Boris parallel orchestration | ✅ Current |
+| [DEDUPLICATION_SYSTEM.md](architecture/DEDUPLICATION_SYSTEM.md) | Signal deduplication architecture | ✅ Current |
+| [CORRELATION_ENGINE_SUMMARY.md](architecture/CORRELATION_ENGINE_SUMMARY.md) | Cross-venture correlation | ✅ Current |
+| [UNIFIED_TIMELINE_IMPLEMENTATION.md](architecture/UNIFIED_TIMELINE_IMPLEMENTATION.md) | Unified timeline view | ✅ Current |
 
 ### Registry & Pipeline Orchestration
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [REGISTRY_ARCHITECTURE.md](../REGISTRY_ARCHITECTURE.md) | Tool registry and pipeline system | ✅ Current |
-| [REGISTRY_COMPLETE.md](../REGISTRY_COMPLETE.md) | Registry implementation complete | ✅ Current |
-| [PIPELINE_GUIDE.md](./PIPELINE_GUIDE.md) | Pipeline development guide | ✅ Current |
-| [BORIS_IMPLEMENTATION_COMPLETE.md](../BORIS_IMPLEMENTATION_COMPLETE.md) | Boris integration complete | ✅ Current |
+| [REGISTRY_ARCHITECTURE.md](architecture/REGISTRY_ARCHITECTURE.md) | Tool registry and pipeline system | ✅ Current |
+| [PIPELINE_GUIDE.md](guides/PIPELINE_GUIDE.md) | Pipeline development guide | ✅ Current |
 
 ---
 
@@ -39,12 +43,12 @@ Complete guide to all documentation across the operationTorque ecosystem.
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [HOMESKILLET_BORIS_V1_ARCHITECTURE.md](../HOMESKILLET_BORIS_V1_ARCHITECTURE.md) | Boris parallel orchestration architecture | ✅ Current |
-| [BORIS_IMPLEMENTATION_COMPLETE.md](../BORIS_IMPLEMENTATION_COMPLETE.md) | Boris integration status (4 phases complete) | ✅ Current |
-| [REGISTRY_ARCHITECTURE.md](../REGISTRY_ARCHITECTURE.md) | Tool registry & pipeline system | ✅ Current |
-| [REGISTRY_COMPLETE.md](../REGISTRY_COMPLETE.md) | Registry implementation | ✅ Current |
-| [PIPELINE_GUIDE.md](./PIPELINE_GUIDE.md) | Pipeline development guide | ✅ Current |
-| [TOOL_DEVELOPMENT_GUIDE.md](./TOOL_DEVELOPMENT_GUIDE.md) | MCP tool development | ✅ Current |
+| [HOMESKILLET_BORIS_V1_ARCHITECTURE.md](architecture/HOMESKILLET_BORIS_V1_ARCHITECTURE.md) | Boris parallel orchestration architecture | ✅ Current |
+| [BORIS_IMPLEMENTATION_COMPLETE.md](dev_journals/BORIS_IMPLEMENTATION_COMPLETE.md) | Boris integration status (4 phases complete) | ✅ Current |
+| [REGISTRY_ARCHITECTURE.md](architecture/REGISTRY_ARCHITECTURE.md) | Tool registry & pipeline system | ✅ Current |
+| [REGISTRY_COMPLETE.md](dev_journals/REGISTRY_COMPLETE.md) | Registry implementation | ✅ Current |
+| [PIPELINE_GUIDE.md](guides/PIPELINE_GUIDE.md) | Pipeline development guide | ✅ Current |
+| [TOOL_DEVELOPMENT_GUIDE.md](guides/TOOL_DEVELOPMENT_GUIDE.md) | MCP tool development | ✅ Current |
 
 **Boris Performance**: 3.2x-4.5x speedup for parallel pipeline execution
 
@@ -56,20 +60,21 @@ Complete guide to all documentation across the operationTorque ecosystem.
 
 | Document | Description | Status |
 |----------|-------------|--------|
+| [Sunlink Adapter Overview](adapters/SUNLINK_ADAPTER.md) | Complete adapter documentation | ✅ Current |
 | [Sunlink Adapter README](../src/sunlink-adapter/README.md) | Backend-agnostic GPU API | ✅ Current |
-| [SUNLINK_DEPLOYMENT_GUIDE.md](../SUNLINK_DEPLOYMENT_GUIDE.md) | End-to-end deployment (685 lines) | ✅ Current |
-| [ghl-oauth2 Integration](../src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK (603 lines) | ✅ Current |
+| [SUNLINK_DEPLOYMENT_GUIDE.md](guides/SUNLINK_DEPLOYMENT_GUIDE.md) | End-to-end deployment | ✅ Current |
+| [ghl-oauth2 Integration](../src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK | ✅ Current |
 
 ### GPU Provider Documentation
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [GPU_COST_COMPARISON.md](./GPU_COST_COMPARISON.md) | Cost analysis: **$0/mo** HuggingFace vs AWS/Google | ✅ Current |
-| [GPU_PROVIDER_GUIDE.md](./GPU_PROVIDER_GUIDE.md) | Toggle between providers | ✅ Current |
-| [gpuaas-orchestration-architecture.md](./gpuaas-orchestration-architecture.md) | GPUaaS architecture | 🔄 Legacy |
-| [gpuaas-implementation-complete.md](./gpuaas-implementation-complete.md) | GPUaaS implementation | 🔄 Legacy |
-| [hosted-ai-admin-api-reference.md](./hosted-ai-admin-api-reference.md) | Hosted.AI Admin API | 📚 Reference |
-| [hosted-ai-user-api-reference.md](./hosted-ai-user-api-reference.md) | Hosted.AI User API | 📚 Reference |
+| [GPU_COST_COMPARISON.md](guides/GPU_COST_COMPARISON.md) | Cost analysis: **$0/mo** HuggingFace vs AWS/Google | ✅ Current |
+| [GPU_PROVIDER_GUIDE.md](guides/GPU_PROVIDER_GUIDE.md) | Toggle between providers | ✅ Current |
+| [gpuaas-orchestration-architecture.md](api-reference/gpuaas-orchestration-architecture.md) | GPUaaS architecture | 🔄 Legacy |
+| [gpuaas-implementation-complete.md](api-reference/gpuaas-implementation-complete.md) | GPUaaS implementation | 🔄 Legacy |
+| [hosted-ai-admin-api-reference.md](api-reference/hosted-ai-admin-api-reference.md) | Hosted.AI Admin API | 📚 Reference |
+| [hosted-ai-user-api-reference.md](api-reference/hosted-ai-user-api-reference.md) | Hosted.AI User API | 📚 Reference |
 
 **Summary**:
 - **$0.00/month**: Free Real-ESRGAN 4x upscaling via Hugging Face Spaces
@@ -96,20 +101,21 @@ Complete guide to all documentation across the operationTorque ecosystem.
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [DEDUPLICATION_SYSTEM.md](../DEDUPLICATION_SYSTEM.md) | Deduplication architecture | ✅ Current |
-| [DEDUPE_QUICKSTART.md](../DEDUPE_QUICKSTART.md) | Dedupe setup guide | ✅ Current |
-| [CORRELATION_ENGINE_SUMMARY.md](../CORRELATION_ENGINE_SUMMARY.md) | Cross-venture correlation | ✅ Current |
-| [UNIFIED_TIMELINE_IMPLEMENTATION.md](../UNIFIED_TIMELINE_IMPLEMENTATION.md) | Unified timeline | ✅ Current |
-| [VALIDATION_GATES_COMPLETE.md](../VALIDATION_GATES_COMPLETE.md) | Validation gates | ✅ Current |
+| [DEDUPLICATION_SYSTEM.md](architecture/DEDUPLICATION_SYSTEM.md) | Deduplication architecture | ✅ Current |
+| [DEDUPE_QUICKSTART.md](guides/DEDUPE_QUICKSTART.md) | Dedupe setup guide | ✅ Current |
+| [CORRELATION_ENGINE_SUMMARY.md](architecture/CORRELATION_ENGINE_SUMMARY.md) | Cross-venture correlation | ✅ Current |
+| [UNIFIED_TIMELINE_IMPLEMENTATION.md](architecture/UNIFIED_TIMELINE_IMPLEMENTATION.md) | Unified timeline | ✅ Current |
+| [VALIDATION_GATES_COMPLETE.md](dev_journals/VALIDATION_GATES_COMPLETE.md) | Validation gates | ✅ Current |
 
 ---
 
-## 🎧 Webhook System (Real-Time Intelligence)
+## 🎵 Webhook System (Real-Time Intelligence)
 
 | Document | Description | Status |
 |----------|-------------|--------|
+| [Webhook Intelligence Overview](adapters/WEBHOOK_INTELLIGENCE.md) | Complete webhook documentation | ✅ Current |
 | [Webhook README](../src/webhook/README.md) | Audit-first intelligence system | ✅ Current |
-| [MONITORING_IMPLEMENTATION.md](../MONITORING_IMPLEMENTATION.md) | Production monitoring | ✅ Current |
+| [MONITORING_IMPLEMENTATION.md](dev_journals/MONITORING_IMPLEMENTATION.md) | Production monitoring | ✅ Current |
 
 **Features**:
 - Real-time event ingestion (MeetGeek webhooks)
@@ -169,8 +175,23 @@ Complete guide to all documentation across the operationTorque ecosystem.
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [PRODUCTION_DEPLOYMENT.md](../PRODUCTION_DEPLOYMENT.md) | Production guide | ✅ Current |
+| [PRODUCTION_DEPLOYMENT.md](guides/PRODUCTION_DEPLOYMENT.md) | Production guide | ✅ Current |
 | [DEPENDENCIES_UPDATE.md](../DEPENDENCIES_UPDATE.md) | Dependency management | ✅ Current |
+
+---
+
+## 📖 Development Journals
+
+Implementation status and completion documentation:
+
+| Document | Description | Status |
+|----------|-------------|--------|
+| [BORIS_IMPLEMENTATION_COMPLETE.md](dev_journals/BORIS_IMPLEMENTATION_COMPLETE.md) | Boris orchestration complete | ✅ Completed |
+| [MERGE_COMPLETE.md](dev_journals/MERGE_COMPLETE.md) | Branch merge status | ✅ Completed |
+| [VALIDATION_GATES_COMPLETE.md](dev_journals/VALIDATION_GATES_COMPLETE.md) | Validation gates complete | ✅ Completed |
+| [REGISTRY_COMPLETE.md](dev_journals/REGISTRY_COMPLETE.md) | Registry implementation | ✅ Completed |
+| [EESYSTEM_INTEGRATION_COMPLETE.md](dev_journals/EESYSTEM_INTEGRATION_COMPLETE.md) | EESystem integration | ✅ Completed |
+| [MONITORING_IMPLEMENTATION.md](dev_journals/MONITORING_IMPLEMENTATION.md) | Monitoring implementation | ✅ Completed |
 
 ---
 
@@ -201,13 +222,18 @@ Located in `docs/reference-docs/`:
 When creating new documentation:
 
 1. **Location**:
-   - Core architecture: Root directory (`*.md`)
-   - API/technical docs: `docs/` directory
-   - Component-specific: Within component directory (`src/*/`)
+   - Core overviews: Root directory (`FEATURES.md`, `GOVERNANCE.md`)
+   - Architecture: `docs/architecture/`
+   - Guides & how-tos: `docs/guides/`
+   - Adapter overviews: `docs/adapters/`
+   - API reference: `docs/api-reference/`
+   - Dev journals: `docs/dev_journals/`
+   - Component-specific: Within component directory (`src/*/README.md`)
 
 2. **Naming Convention**:
    - Uppercase with underscores: `SYSTEM_NAME_GUIDE.md`
    - Lowercase for reference: `api-reference.md`
+   - Adapters: `ADAPTER_NAME.md` in `docs/adapters/`
 
 3. **Structure**:
    - Clear title and description
@@ -215,6 +241,7 @@ When creating new documentation:
    - Detailed explanation
    - Examples
    - Troubleshooting
+   - Related documentation links
 
 4. **Update This Index**:
    - Add new docs to appropriate section
