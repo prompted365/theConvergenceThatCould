@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narrative Fusion Core - Metrics Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+            background: #0a0a0a;
+            color: #00ff00;
+            padding: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            border-bottom: 2px solid #00ff00;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .status {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 10px;
+        }
+
+        .status-item {
+            display: flex;
+            gap: 10px;
+        }
+
+        .status-label {
+            color: #888;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .panel {
+            border: 1px solid #333;
+            padding: 20px;
+            background: #111;
+        }
+
+        .panel-header {
+            font-size: 16px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #333;
+            color: #00ffff;
+        }
+
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        .metric:last-child {
+            border-bottom: none;
+        }
+
+        .metric-label {
+            color: #888;
+        }
+
+        .metric-value {
+            color: #00ff00;
+            font-weight: bold;
+        }
+
+        .metric-value.warning {
+            color: #ffaa00;
+        }
+
+        .metric-value.critical {
+            color: #ff0000;
+        }
+
+        .chart {
+            width: 100%;
+            height: 200px;
+            border: 1px solid #333;
+            margin-top: 15px;
+            position: relative;
+            background: #0a0a0a;
+        }
+
+        .bar {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .bar-label {
+            width: 120px;
+            color: #888;
+            font-size: 12px;
+        }
+
+        .bar-fill {
+            height: 20px;
+            background: linear-gradient(90deg, #00ff00, #00aa00);
+            border-right: 2px solid #00ff00;
+            transition: width 0.3s ease;
+        }
+
+        .bar-value {
+            margin-left: 10px;
+            color: #00ff00;
+            font-size: 12px;
+        }
+
+        .event-log {
+            max-height: 300px;
+            overflow-y: auto;
+            background: #0a0a0a;
+            padding: 10px;
+            border: 1px solid #333;
+            font-size: 12px;
+        }
+
+        .event {
+            padding: 5px 0;
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        .event:last-child {
+            border-bottom: none;
+        }
+
+        .event-timestamp {
+            color: #666;
+            margin-right: 10px;
+        }
+
+        .event-type {
+            color: #00ffff;
+            margin-right: 10px;
+        }
+
+        .event-details {
+            color: #888;
+        }
+
+        .correlation-graph {
+            width: 100%;
+            height: 300px;
+            border: 1px solid #333;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .zone-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            margin: 2px;
+        }
+
+        .zone-OPENER { background: #0088ff; }
+        .zone-WASTELAND { background: #886644; }
+        .zone-MODERN_WORLD { background: #ff0088; }
+        .zone-EESYSTEM { background: #00ff88; }
+
+        .blink {
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 50%, 100% { opacity: 1; }
+            25%, 75% { opacity: 0.5; }
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 Narrative Fusion Core - Metrics Dashboard</h1>
+            <div class="status">
+                <div class="status-item">
+                    <span class="status-label">Status:</span>
+                    <span id="status" class="blink">● LIVE</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Uptime:</span>
+                    <span id="uptime">0s</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Last Event:</span>
+                    <span id="lastEvent">Never</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid">
+            <!-- Pipeline Metrics -->
+            <div class="panel">
+                <div class="panel-header">📊 Pipeline Metrics</div>
+                <div class="metric">
+                    <span class="metric-label">Signals Processed</span>
+                    <span class="metric-value" id="signalsProcessed">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Throughput (signals/sec)</span>
+                    <span class="metric-value" id="throughput">0.0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Avg Latency</span>
+                    <span class="metric-value" id="avgLatency">0ms</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Avg Coherence</span>
+                    <span class="metric-value" id="avgCoherence">0.00</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Blocked Signals</span>
+                    <span class="metric-value critical" id="blockedSignals">0</span>
+                </div>
+            </div>
+
+            <!-- Zone Distribution -->
+            <div class="panel">
+                <div class="panel-header">🗺️  Zone Distribution</div>
+                <div class="bar">
+                    <div class="bar-label">OPENER</div>
+                    <div class="bar-fill" id="bar-opener" style="width: 0%"></div>
+                    <div class="bar-value" id="val-opener">0</div>
+                </div>
+                <div class="bar">
+                    <div class="bar-label">WASTELAND</div>
+                    <div class="bar-fill" id="bar-wasteland" style="width: 0%"></div>
+                    <div class="bar-value" id="val-wasteland">0</div>
+                </div>
+                <div class="bar">
+                    <div class="bar-label">MODERN_WORLD</div>
+                    <div class="bar-fill" id="bar-modern" style="width: 0%"></div>
+                    <div class="bar-value" id="val-modern">0</div>
+                </div>
+                <div class="bar">
+                    <div class="bar-label">EESYSTEM</div>
+                    <div class="bar-fill" id="bar-eesystem" style="width: 0%"></div>
+                    <div class="bar-value" id="val-eesystem">0</div>
+                </div>
+            </div>
+
+            <!-- Correlation Stats -->
+            <div class="panel">
+                <div class="panel-header">🔗 Correlation Stats</div>
+                <div class="metric">
+                    <span class="metric-label">Total Correlations</span>
+                    <span class="metric-value" id="totalCorrelations">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Avg Confidence</span>
+                    <span class="metric-value" id="avgCorrConfidence">0.00</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Fused Signals</span>
+                    <span class="metric-value" id="fusedSignals">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Avg Fusion Size</span>
+                    <span class="metric-value" id="avgFusionSize">0.0</span>
+                </div>
+            </div>
+
+            <!-- Boris Strike Performance -->
+            <div class="panel">
+                <div class="panel-header">⚡ Boris Strike Performance</div>
+                <div class="metric">
+                    <span class="metric-label">Audio Generated</span>
+                    <span class="metric-value" id="audioGenerated">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Avg Speedup</span>
+                    <span class="metric-value" id="avgSpeedup">1.0x</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Active Workers</span>
+                    <span class="metric-value" id="activeWorkers">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Audio Throughput</span>
+                    <span class="metric-value" id="audioThroughput">0.0/sec</span>
+                </div>
+            </div>
+
+            <!-- Ethical Violations -->
+            <div class="panel">
+                <div class="panel-header">🚫 Ethical Violations</div>
+                <div class="metric">
+                    <span class="metric-label">Total Violations</span>
+                    <span class="metric-value critical" id="totalViolations">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Social Manipulation</span>
+                    <span class="metric-value warning" id="socialViolations">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Prestige Exploitation</span>
+                    <span class="metric-value warning" id="prestigeViolations">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Excessive Salience</span>
+                    <span class="metric-value warning" id="salienceViolations">0</span>
+                </div>
+            </div>
+
+            <!-- Persistence Alerts -->
+            <div class="panel">
+                <div class="panel-header">⚠️  Persistence Alerts</div>
+                <div class="metric">
+                    <span class="metric-label">Total Alerts</span>
+                    <span class="metric-value warning" id="totalAlerts">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Rail Divergence</span>
+                    <span class="metric-value critical" id="railAlerts">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">RMS Anomaly</span>
+                    <span class="metric-value warning" id="rmsAlerts">0</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Current Coherence</span>
+                    <span class="metric-value" id="currentCoherence">0.00</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event Log -->
+        <div class="panel">
+            <div class="panel-header">📋 Event Log (Last 50)</div>
+            <div class="event-log" id="eventLog">
+                <div class="event">
+                    <span class="event-timestamp">--:--:--</span>
+                    <span class="event-type">system</span>
+                    <span class="event-details">Waiting for events...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

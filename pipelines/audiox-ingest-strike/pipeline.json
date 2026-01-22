@@ -1,0 +1,210 @@
+{
+  "id": "audiox-ingest-strike",
+  "version": "1.0.0",
+  "name": "AudioX Mechanics Ingestion Strike",
+  "description": "Boris Strike to ingest AudioX mechanics and tooling with T7 Shield pointers (no model copy)",
+  "author": "operationTorque",
+  "parameters": {
+    "t7_path": {
+      "type": "string",
+      "description": "T7 Shield mount path",
+      "default": "/Volumes/T7 Shield/audioXWorkBench/AudioX",
+      "required": true
+    },
+    "torque_path": {
+      "type": "string",
+      "description": "operationTorque installation path",
+      "default": "/Users/breydentaylor/operationTorque",
+      "required": true
+    },
+    "skip_model_copy": {
+      "type": "boolean",
+      "description": "Skip copying large model files (use pointers instead)",
+      "default": true
+    },
+    "boris_mode": {
+      "type": "string",
+      "description": "Boris operational mode",
+      "default": "constructor",
+      "enum": ["constructor", "infrastructure", "hybrid"]
+    }
+  },
+  "stages": [
+    {
+      "id": "validate-t7-mount",
+      "tool": "boris-analyzer",
+      "interface": "cli",
+      "command": "validate",
+      "config": {
+        "mode": "governor",
+        "check_path": "${t7_path}",
+        "check_writable": false
+      },
+      "outputs": {
+        "validation": "t7_validation.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "create-pointer-model",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "create_pointer",
+      "config": {
+        "mode": "constructor",
+        "target": "model",
+        "pointer_path": "inspiration/audiox-synthesis-core/MODEL_LOCATION.md",
+        "source_path": "${t7_path}/model/"
+      },
+      "outputs": {
+        "pointer": "model_pointer.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "create-pointer-mito",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "create_pointer",
+      "config": {
+        "mode": "constructor",
+        "target": "mito_package",
+        "pointer_path": "inspiration/audiox-mito-reference/MITO_LOCATION.md",
+        "source_path": "${t7_path}/MITO_PACKAGE/"
+      },
+      "outputs": {
+        "pointer": "mito_pointer.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "create-pointer-outputs",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "create_pointer",
+      "config": {
+        "mode": "constructor",
+        "target": "outputs",
+        "pointer_path": "inspiration/audiox-mito-reference/OUTPUTS_LOCATION.md",
+        "source_path": "${t7_path}/outputs/"
+      },
+      "outputs": {
+        "pointer": "outputs_pointer.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "create-pointer-assets",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "create_pointer",
+      "config": {
+        "mode": "constructor",
+        "target": "assets",
+        "pointer_path": "inspiration/audiox-mito-reference/ASSETS_LOCATION.md",
+        "source_path": "${t7_path}/assets/"
+      },
+      "outputs": {
+        "pointer": "assets_pointer.json"
+      },
+      "parallel": true
+    },
+    {
+      "id": "create-integration-config",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "build",
+      "config": {
+        "mode": "constructor",
+        "output": "config/audiox-integration.json"
+      },
+      "inputs": [
+        "create-pointer-model.pointer",
+        "create-pointer-mito.pointer",
+        "create-pointer-outputs.pointer",
+        "create-pointer-assets.pointer"
+      ],
+      "outputs": {
+        "config": "audiox_integration.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "update-fusion-core-config",
+      "tool": "boris-builder",
+      "interface": "typescript",
+      "action": "orchestrate",
+      "config": {
+        "mode": "infrastructure",
+        "target": "src/fusion-core/config/audiox.json",
+        "include_pointers": true
+      },
+      "inputs": ["create-integration-config.config"],
+      "outputs": {
+        "fusion_config": "fusion_audiox_config.json"
+      },
+      "parallel": false
+    },
+    {
+      "id": "generate-import-manifest",
+      "tool": "boris-monitor",
+      "interface": "typescript",
+      "action": "report",
+      "config": {
+        "mode": "governor",
+        "format": "comprehensive",
+        "include_metrics": true
+      },
+      "inputs": [
+        "validate-t7-mount.validation",
+        "create-integration-config.config",
+        "update-fusion-core-config.fusion_config"
+      ],
+      "outputs": {
+        "manifest": "audiox_ingest_manifest.json",
+        "report": "audiox_ingest_report.md"
+      },
+      "parallel": false
+    }
+  ],
+  "error_handling": {
+    "strategy": "abort",
+    "retry": {
+      "max_attempts": 2,
+      "backoff": "linear",
+      "initial_delay_ms": 1000
+    },
+    "on_error": {
+      "t7-mount-failure": {
+        "tool": "boris-monitor",
+        "action": "alert",
+        "message": "T7 Shield not mounted - please mount before ingestion"
+      }
+    }
+  },
+  "monitoring": {
+    "log_level": "info",
+    "metrics": [
+      "pointer_creation_time",
+      "validation_status",
+      "config_generation_time"
+    ],
+    "alerts": [
+      {
+        "condition": "t7_validation == false",
+        "channel": "console",
+        "severity": "critical"
+      }
+    ]
+  },
+  "tags": ["audiox", "ingest", "pointers", "t7-shield", "boris-strike"],
+  "metadata": {
+    "created": "2026-01-16",
+    "boris_version": "1.0.0",
+    "orchestration": "homeskillet_boris",
+    "parallel_stages": 4,
+    "disk_impact": "minimal",
+    "model_location": "external_t7",
+    "integration_type": "pointer_based"
+  }
+}

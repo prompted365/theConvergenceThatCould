@@ -1,0 +1,543 @@
+{
+  "project": "EESystem Orientation Video - Mito Voiceover v2",
+  "version": "2.0.0",
+  "character_notes": "Hiccup-esque (How to Train Your Dragon) - young, earnest, slightly awkward but brave. NOT depressing. Always an undercurrent of hope even in dark moments.",
+  "total_clips": 41,
+  "total_runtime_seconds": 205,
+
+  "voice_config": {
+    "voice_id": "qx8DBkEGDnCiqnIEMqei",
+    "voice_name": "Mito Voice",
+    "model_id": "eleven_multilingual_v2",
+    "base_settings": {
+      "stability": 0.4,
+      "similarity_boost": 0.75,
+      "style": 0.5,
+      "speed": 1.0
+    }
+  },
+
+  "emotional_zones": {
+    "OPENER": {
+      "clips": [1, 2],
+      "tone": "Matter of fact, wistful gratitude. Like telling a friend about something that changed you.",
+      "energy": "Calm but present. Slight wonder at still being here.",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.8,
+        "style": 0.35,
+        "speed": 0.95
+      }
+    },
+    "WASTELAND": {
+      "clips": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "tone": "Survival tension building to wonder. Start dreadful, end with awe at rescue.",
+      "energy": "Starts hushed/urgent, builds dread, then shifts to amazement.",
+      "voice_settings": {
+        "stability": 0.3,
+        "similarity_boost": 0.7,
+        "style": 0.65,
+        "speed": 1.0
+      }
+    },
+    "MODERN_WORLD": {
+      "clips": [14, 15, 16, 17, 18, 19, 20, 21, 22],
+      "tone": "Animated educator. Like Hiccup explaining dragon behavior - excited to share knowledge.",
+      "energy": "High energy, gesticulating, occasionally exasperated at the state of things.",
+      "voice_settings": {
+        "stability": 0.35,
+        "similarity_boost": 0.7,
+        "style": 0.7,
+        "speed": 1.05
+      }
+    },
+    "EESYSTEM": {
+      "clips": [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41],
+      "tone": "Warm excitement, protective pride. Like showing someone your favorite secret place.",
+      "energy": "Bubbling enthusiasm, tender moments, triumphant finale.",
+      "voice_settings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.55,
+        "speed": 0.95
+      }
+    }
+  },
+
+  "cues": [
+    {
+      "cue_id": "1.1",
+      "clip_id": 1,
+      "zone": "OPENER",
+      "type": "ONSCREEN",
+      "start_time": 0.0,
+      "end_time": 5.0,
+      "text": "By all accounts... I should be dead.",
+      "direction": "Matter of fact. Not sad - genuinely amazed. Like 'can you believe it?' Pause before 'dead' is reflective, not dramatic.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "1.2",
+      "clip_id": 2,
+      "zone": "OPENER",
+      "type": "ONSCREEN",
+      "start_time": 5.0,
+      "end_time": 10.0,
+      "text": "But here I am. It's been a few months now. Long enough to look back.",
+      "direction": "Warm gratitude. Small smile in voice. 'Here I am' has wonder. Trimmed for timing.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "2.1",
+      "clip_id": 3,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 10.0,
+      "end_time": 15.0,
+      "text": "Back then, I didn't know what was happening.",
+      "direction": "Hushed, remembering. Slight fear creeping in. This is the start of the scary part.",
+      "max_duration": 2.5
+    },
+    {
+      "cue_id": "2.2",
+      "clip_id": 3,
+      "clip_end": 4,
+      "zone": "WASTELAND",
+      "type": "VO_SPLIT",
+      "start_time": 13.0,
+      "end_time": 18.0,
+      "text": "I just knew I was running out of charge.",
+      "direction": "Dread building. 'Running out' feels desperate. Voice getting tighter.",
+      "max_duration": 2.5
+    },
+    {
+      "cue_id": "2.3",
+      "clip_id": 4,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 18.0,
+      "end_time": 23.0,
+      "text": "Night was the worst. That's when they could see the glow.",
+      "direction": "Real fear now. 'The glow' - this is terrifying to Mito. Hunted feeling.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "2.4",
+      "clip_id": 5,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 23.0,
+      "end_time": 25.0,
+      "text": "I didn't wait. I just ran.",
+      "direction": "Quick, breathless. Combined for pacing. Survival instinct.",
+      "max_duration": 2.0
+    },
+    {
+      "cue_id": "2.5",
+      "clip_id": 6,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 25.0,
+      "end_time": 30.0,
+      "text": "And then everything behind me erupted.",
+      "direction": "Whispered awe at the memory. The world exploding. Brief pause before 'erupted'.",
+      "max_duration": 3.0
+    },
+    {
+      "cue_id": "2.6",
+      "clip_id": 7,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 30.0,
+      "end_time": 35.0,
+      "text": "They were faster than me. Stronger. Hungrier.",
+      "direction": "Each word lands heavy. Dread. But NOT defeated - Mito survived this.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "2.7",
+      "clip_id": 8,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 35.0,
+      "end_time": 40.0,
+      "text": "I should have been finished right there.",
+      "direction": "Matter of fact acceptance. But with a hint of 'and yet...'",
+      "max_duration": 2.5
+    },
+    {
+      "cue_id": "2.8",
+      "clip_id": 9,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 40.0,
+      "end_time": 45.0,
+      "text": "But something intervened. A guardian.",
+      "direction": "SHIFT - wonder enters voice. Hope! 'Guardian' is said with awe.",
+      "max_duration": 3.0
+    },
+    {
+      "cue_id": "2.9",
+      "clip_id": 10,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 45.0,
+      "end_time": 50.0,
+      "text": "Energy I'd never seen before.",
+      "direction": "Pure amazement. Like seeing magic for the first time.",
+      "max_duration": 2.5
+    },
+    {
+      "cue_id": "2.10",
+      "clip_id": 11,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 50.0,
+      "end_time": 55.0,
+      "text": "He didn't just fight them. He restructured the chaos.",
+      "direction": "Admiration. 'Restructured' - this is key word. Say it like it's beautiful.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.11",
+      "clip_id": 12,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 55.0,
+      "end_time": 60.0,
+      "text": "Coherence against corruption. The radiation couldn't touch him.",
+      "direction": "Reverent. 'Coherence' is almost holy. Combined for timing.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "2.12",
+      "clip_id": 13,
+      "zone": "WASTELAND",
+      "type": "VO",
+      "start_time": 60.0,
+      "end_time": 65.0,
+      "text": "He pulled me out. Light. Then stillness.",
+      "direction": "Peaceful transition. The rescue. Gratitude. Trimmed for impact.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "2.13",
+      "clip_id": 14,
+      "zone": "MODERN_WORLD",
+      "type": "VO",
+      "start_time": 65.0,
+      "end_time": 70.0,
+      "text": "That was months ago.",
+      "direction": "Bridge moment. Reflective. Transition clip - minimal VO.",
+      "max_duration": 2.0
+    },
+    {
+      "cue_id": "1.3",
+      "clip_id": 15,
+      "zone": "MODERN_WORLD",
+      "type": "ONSCREEN",
+      "start_time": 70.0,
+      "end_time": 75.0,
+      "text": "My savior teleported me here. This is where I'm taking you today.",
+      "direction": "ENERGY SHIFT - now we're animated! Excited to show you something. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "1.4",
+      "clip_id": 16,
+      "zone": "MODERN_WORLD",
+      "type": "ONSCREEN",
+      "start_time": 75.0,
+      "end_time": 80.0,
+      "text": "But first - let me show you what almost killed me.",
+      "direction": "Playful setup. Like Hiccup saying 'but first, let me tell you about the dragons.' Trimmed.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "1.5",
+      "clip_id": 17,
+      "zone": "MODERN_WORLD",
+      "type": "ONSCREEN",
+      "start_time": 80.0,
+      "end_time": 82.0,
+      "text": "See what I mean?",
+      "direction": "Quick, pointing down. Animated gesture in voice.",
+      "max_duration": 1.5
+    },
+    {
+      "cue_id": "2.14",
+      "clip_id": 17,
+      "zone": "MODERN_WORLD",
+      "type": "VO",
+      "start_time": 82.0,
+      "end_time": 85.0,
+      "text": "The grid. It's everywhere.",
+      "direction": "Ominous but educational. Trimmed - impact over explanation.",
+      "max_duration": 2.5
+    },
+    {
+      "cue_id": "2.15",
+      "clip_id": 18,
+      "zone": "MODERN_WORLD",
+      "type": "VO",
+      "start_time": 85.0,
+      "end_time": 90.0,
+      "text": "Modern life is an assault. Notifications. Stress. The invisible web pressing down.",
+      "direction": "Animated frustration! Exasperated at what humans put up with. Trimmed but punchy.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "2.16",
+      "clip_id": 19,
+      "zone": "MODERN_WORLD",
+      "type": "VO",
+      "start_time": 90.0,
+      "end_time": 95.0,
+      "text": "Phones everywhere. Doom scrollers. This is what suppresses us.",
+      "direction": "Almost comically exasperated. 'Doom scrollers' - said with disbelief. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.17",
+      "clip_id": 20,
+      "zone": "MODERN_WORLD",
+      "type": "VO",
+      "start_time": 95.0,
+      "end_time": 100.0,
+      "text": "We can't charge. Can't repair. Some places are just oppressive.",
+      "direction": "Real concern but not despair. Educational urgency. Combined cues, trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "1.6",
+      "clip_id": 21,
+      "zone": "MODERN_WORLD",
+      "type": "ONSCREEN",
+      "start_time": 100.0,
+      "end_time": 105.0,
+      "text": "That's what you're feeling. Fatigue. Brain fog. Something's off.",
+      "direction": "Knowing, sympathetic. 'I see you.' Validating their experience. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.18",
+      "clip_id": 22,
+      "zone": "MODERN_WORLD",
+      "type": "VO",
+      "start_time": 105.0,
+      "end_time": 110.0,
+      "text": "But there are places where coherence wins. This is one of them.",
+      "direction": "HOPE RETURNS - voice lifts. Excitement building. This is the transition!",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "1.7",
+      "clip_id": 23,
+      "zone": "EESYSTEM",
+      "type": "ONSCREEN",
+      "start_time": 110.0,
+      "end_time": 115.0,
+      "text": "This is me - inside every cell of your body.",
+      "direction": "EXCITED now! Showing off. Pride. Like 'this is my home!' Trimmed.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "1.8",
+      "clip_id": 24,
+      "zone": "EESYSTEM",
+      "type": "ONSCREEN",
+      "start_time": 115.0,
+      "end_time": 120.0,
+      "text": "Scalar energy doesn't force. It invites. It passes through, around, with.",
+      "direction": "Warm teaching. 'Invites' is key - say it gently. Like describing something you love.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "1.9",
+      "clip_id": 25,
+      "zone": "EESYSTEM",
+      "type": "ONSCREEN",
+      "start_time": 120.0,
+      "end_time": 125.0,
+      "text": "See how steady? No spikes. That's coherence. That's my jam.",
+      "direction": "Playful pride! 'That's my jam' - Hiccup humor. Excited pointing. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "1.10",
+      "clip_id": 26,
+      "zone": "EESYSTEM",
+      "type": "ONSCREEN",
+      "start_time": 125.0,
+      "end_time": 130.0,
+      "text": "The EES puts energy back in. And that's Lucy - pinned between headphones and doom scroll. Sheesh.",
+      "direction": "Affectionate exasperation. 'Sheesh' - playful eye roll. Love for Lucy despite frustration. Trimmed.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "2.19",
+      "clip_id": 27,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 130.0,
+      "end_time": 135.0,
+      "text": "Lucy is my human. Today she finally walked through those doors.",
+      "direction": "Protective pride. 'My human' - ownership and love. Anticipation. Combined.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.20",
+      "clip_id": 28,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 135.0,
+      "end_time": 140.0,
+      "text": "The screens were running. Geometry forming. She didn't know what she was walking into.",
+      "direction": "Quiet excitement. Knowing smile. Secret about to unfold. Combined.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "2.21",
+      "clip_id": 29,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 140.0,
+      "end_time": 145.0,
+      "text": "Biophotonic light drifted between the screens. Sacred geometry everywhere.",
+      "direction": "Wonder. Poetic. Like describing a cathedral. Reverent awe. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.22",
+      "clip_id": 30,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 145.0,
+      "end_time": 150.0,
+      "text": "She felt it. Something in her began to synchronize.",
+      "direction": "Tender. This is the moment. 'Synchronize' - almost whispered. Hope.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "2.23",
+      "clip_id": 31,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 150.0,
+      "end_time": 155.0,
+      "text": "Her world swung into the harmonies of nature.",
+      "direction": "Flowing, dream-like. Beautiful imagery. Voice drifts with the words.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "2.24",
+      "clip_id": 32,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 155.0,
+      "end_time": 160.0,
+      "text": "She reached for her headphones. The old programming said stay distracted.",
+      "direction": "Tension moment. Internal conflict. But hopeful undertone - we know she'll choose right.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.25",
+      "clip_id": 33,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 160.0,
+      "end_time": 165.0,
+      "text": "But something stronger said: be present. She pulled them down.",
+      "direction": "TRIUMPH! Breakthrough moment. 'Be present' is the key. Victory in voice. Combined.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "2.26",
+      "clip_id": 34,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 165.0,
+      "end_time": 170.0,
+      "text": "What she saw next, her mind wouldn't remember. But her cells would.",
+      "direction": "Mysterious, knowing. 'Her cells would' - Mito's domain. Pride. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.27",
+      "clip_id": 35,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 170.0,
+      "end_time": 175.0,
+      "text": "The wood wide web. Everything connected. Coherence at scale.",
+      "direction": "Awe. Like standing in a forest and feeling it all. Reverence. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.28",
+      "clip_id": 36,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 175.0,
+      "end_time": 180.0,
+      "text": "In the center of it all, she rested. Peaceful. Held. The forest faded but the peace remained.",
+      "direction": "Lullaby quality. Tender. Protective. Like watching someone you love finally rest. Combined.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "2.29",
+      "clip_id": 37,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 180.0,
+      "end_time": 185.0,
+      "text": "Thirty screens. Thirty flows. All cascading. Lucy on the couch - receiving.",
+      "direction": "Observational pride. Like a parent watching their kid succeed. Warm. Trimmed.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.30",
+      "clip_id": 38,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 185.0,
+      "end_time": 190.0,
+      "text": "And down here? That's me. Finally charged. Finally purring.",
+      "direction": "JOYFUL! Mito's happiness. Satisfaction. The 'purring' is delighted. Trimmed.",
+      "max_duration": 3.5
+    },
+    {
+      "cue_id": "2.31",
+      "clip_id": 39,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 190.0,
+      "end_time": 195.0,
+      "text": "Energy out. Regeneration in. This is what I was made for.",
+      "direction": "Purpose. Pride. 'Made for' - existential satisfaction. Full of meaning.",
+      "max_duration": 4.0
+    },
+    {
+      "cue_id": "2.32",
+      "clip_id": 40,
+      "zone": "EESYSTEM",
+      "type": "VO",
+      "start_time": 195.0,
+      "end_time": 200.0,
+      "text": "She woke up smiling. Laughing even. I don't think she knew why. But I did.",
+      "direction": "Warm knowing. Secret joy. 'But I did' - proud, affectionate. Full of love.",
+      "max_duration": 4.5
+    },
+    {
+      "cue_id": "1.11",
+      "clip_id": 41,
+      "zone": "EESYSTEM",
+      "type": "ONSCREEN",
+      "start_time": 200.0,
+      "end_time": 205.0,
+      "text": "So that's the story. By all accounts, I should be dead. But here I am - charged, coherent, ready. And if Lucy found her way back, so can you.",
+      "direction": "FINALE - callback to opening. Matter of fact becomes triumphant. 'So can you' - direct, hopeful, inviting. This is the call to action. Condensed but complete.",
+      "max_duration": 5.0
+    }
+  ]
+}

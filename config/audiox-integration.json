@@ -1,0 +1,198 @@
+{
+  "audiox_integration": {
+    "version": "1.0.0",
+    "status": "pointer_based",
+    "disk_strategy": "external_t7_shield",
+    "last_updated": "2026-01-16T00:00:00Z"
+  },
+
+  "t7_shield": {
+    "mount_path": "/Volumes/T7 Shield/audioXWorkBench/AudioX",
+    "required": true,
+    "auto_check_mount": true,
+    "fallback_behavior": "error"
+  },
+
+  "model": {
+    "location": "external_t7",
+    "model_path": "/Volumes/T7 Shield/audioXWorkBench/AudioX/model/model.ckpt",
+    "config_path": "/Volumes/T7 Shield/audioXWorkBench/AudioX/model/config.json",
+    "size_mb": 254,
+    "cache_strategy": "load_on_demand",
+    "local_cache": "~/.cache/audiox/model/",
+    "preload": false
+  },
+
+  "mito_package": {
+    "location": "external_t7",
+    "base_path": "/Volumes/T7 Shield/audioXWorkBench/AudioX/MITO_PACKAGE",
+    "size_gb": 1.7,
+    "access_mode": "reference_only",
+    "local_copies": {
+      "scripts": "inspiration/audiox-mito-reference/scripts/",
+      "configs": "inspiration/audiox-media-grammar/configs/",
+      "docs": "inspiration/audiox-media-grammar/"
+    }
+  },
+
+  "outputs": {
+    "location": "external_t7",
+    "base_path": "/Volumes/T7 Shield/audioXWorkBench/AudioX/outputs",
+    "size_gb": 2.1,
+    "access_mode": "reference_only",
+    "production_outputs": "/Volumes/T7 Shield/audioXWorkBench/AudioX/outputs/production",
+    "test_outputs": "/Volumes/T7 Shield/audioXWorkBench/AudioX/outputs/test"
+  },
+
+  "assets": {
+    "location": "external_t7",
+    "base_path": "/Volumes/T7 Shield/audioXWorkBench/AudioX/assets",
+    "videos": "/Volumes/T7 Shield/audioXWorkBench/AudioX/assets/videos",
+    "prompts": "/Volumes/T7 Shield/audioXWorkBench/AudioX/assets/*.json"
+  },
+
+  "synthesis_core": {
+    "location": "local",
+    "base_path": "inspiration/audiox-synthesis-core",
+    "size_mb": 3,
+    "modules": {
+      "inference": "inspiration/audiox-synthesis-core/inference/",
+      "models": "inspiration/audiox-synthesis-core/models/",
+      "data": "inspiration/audiox-synthesis-core/data/"
+    }
+  },
+
+  "orchestration_patterns": {
+    "location": "local",
+    "base_path": "inspiration/audiox-orchestration-patterns",
+    "size_kb": 72,
+    "scripts": {
+      "production_master": "inspiration/audiox-orchestration-patterns/production_master.py",
+      "batch_process": "inspiration/audiox-orchestration-patterns/batch_process.py",
+      "generate_from_json": "inspiration/audiox-orchestration-patterns/generate_from_json.py"
+    }
+  },
+
+  "media_grammar": {
+    "location": "local",
+    "base_path": "inspiration/audiox-media-grammar",
+    "size_kb": 128,
+    "docs": {
+      "prompts_and_scripts": "inspiration/audiox-media-grammar/PROMPTS_AND_SCRIPTS.md",
+      "process_analysis": "inspiration/audiox-media-grammar/PROCESS_ANALYSIS.md",
+      "production_pipeline": "inspiration/audiox-media-grammar/PRODUCTION_PIPELINE.md"
+    },
+    "configs": "inspiration/audiox-media-grammar/configs/"
+  },
+
+  "fusion_core_integration": {
+    "enabled": false,
+    "target": "src/fusion-core/signals/audio-processor.ts",
+    "model_loader": "src/fusion-core/models/audiox-loader.ts",
+    "requires_t7_mount": true,
+    "config": "src/fusion-core/config/audiox.json"
+  },
+
+  "boris_strike_integration": {
+    "enabled": true,
+    "pipeline": "pipelines/audiox-ingest-strike/",
+    "mode": "constructor",
+    "parallel_stages": 4,
+    "pointer_creation": true,
+    "model_copy": false
+  },
+
+  "mount_check": {
+    "before_model_load": true,
+    "before_asset_access": true,
+    "error_on_unmounted": true,
+    "check_interval_ms": 5000
+  },
+
+  "caching_strategy": {
+    "model": {
+      "enabled": false,
+      "cache_dir": "~/.cache/audiox/model/",
+      "max_size_mb": 300,
+      "ttl_hours": 168
+    },
+    "configs": {
+      "enabled": true,
+      "cache_dir": "./config/audiox/cache/",
+      "max_size_kb": 500,
+      "ttl_hours": 24
+    },
+    "outputs": {
+      "enabled": false,
+      "cache_dir": "./outputs/audiox/cache/",
+      "max_size_gb": 5,
+      "ttl_hours": 48
+    }
+  },
+
+  "backup_strategy": {
+    "primary": "t7_shield",
+    "secondary": "cloud_storage",
+    "cloud_provider": "backblaze_b2",
+    "backup_schedule": "weekly",
+    "critical_files": [
+      "model/model.ckpt",
+      "model/config.json",
+      "MITO_PACKAGE/configs/",
+      "MITO_PACKAGE/scripts/"
+    ]
+  },
+
+  "performance": {
+    "t7_read_speed_mbps": 1050,
+    "t7_write_speed_mbps": 1000,
+    "model_load_time_ms": 2000,
+    "config_load_time_ms": 10,
+    "expected_speedup_with_boris": "3.2x-4.5x"
+  },
+
+  "disk_usage": {
+    "total_on_t7_gb": 4.2,
+    "total_in_repo_mb": 1.4,
+    "savings_gb": 4.2,
+    "savings_percent": 99.97
+  },
+
+  "pointers": {
+    "model_location": "inspiration/audiox-synthesis-core/MODEL_LOCATION.md",
+    "mito_location": "inspiration/audiox-mito-reference/MITO_LOCATION.md",
+    "outputs_location": "inspiration/audiox-mito-reference/OUTPUTS_LOCATION.md",
+    "assets_location": "inspiration/audiox-mito-reference/ASSETS_LOCATION.md"
+  },
+
+  "documentation": {
+    "master_index": "inspiration/AUDIOX_INDEX.md",
+    "synthesis_core_readme": "inspiration/audiox-synthesis-core/README.md",
+    "orchestration_readme": "inspiration/audiox-orchestration-patterns/README.md",
+    "media_grammar_readme": "inspiration/audiox-media-grammar/README.md",
+    "mito_reference_readme": "inspiration/audiox-mito-reference/README.md",
+    "localization_readme": "inspiration/audiox-localization/README.md"
+  },
+
+  "troubleshooting": {
+    "t7_not_mounted": {
+      "error": "T7 Shield not mounted",
+      "solution": "Connect T7 Shield via USB-C and verify mount at /Volumes/T7 Shield/"
+    },
+    "model_not_found": {
+      "error": "Model file not found on T7",
+      "solution": "Verify path: /Volumes/T7 Shield/audioXWorkBench/AudioX/model/model.ckpt"
+    },
+    "permission_denied": {
+      "error": "Cannot read T7 files",
+      "solution": "chmod -R 755 /Volumes/T7\\ Shield/audioXWorkBench/AudioX/"
+    }
+  },
+
+  "next_steps": {
+    "phase_1": "Study patterns and map to operationTorque architecture",
+    "phase_2": "Integrate synthesis engine with Fusion Core",
+    "phase_3": "Implement Boris Strike parallelization",
+    "phase_4": "Build Fusion² unified latent space"
+  }
+}

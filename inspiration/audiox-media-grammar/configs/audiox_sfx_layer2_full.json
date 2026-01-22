@@ -1,0 +1,310 @@
+{
+  "project": "EESystem Mito - Full Layer 2 SFX Production",
+  "version": "2.1.0",
+  "description": "Full 41-clip narratively-driven spatial audio with embedded negative prompting. Production-ready prompts.",
+
+  "global_settings": {
+    "duration": 10,
+    "steps": 150,
+    "cfg_scale": 8.5,
+    "format": "wav",
+    "sample_rate": 44100
+  },
+
+  "zones": {
+    "OPENER": {"clips": [1, 2], "tone": "intimate, warm", "crossfade_in": null},
+    "WASTELAND": {"clips": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "tone": "tension, action", "crossfade_in": 100},
+    "MODERN_WORLD": {"clips": [14, 15, 16, 17, 18, 19, 20, 21, 22], "tone": "urban, educational", "crossfade_in": 100},
+    "EESYSTEM": {"clips": [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41], "tone": "warm, hopeful", "crossfade_in": 100}
+  },
+
+  "clips": [
+    {
+      "clip_id": 1,
+      "zone": "OPENER",
+      "scene": "Mito direct to camera - opening statement",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: intimate room presence, soft breath awareness, quiet contemplative atmosphere, personal internal space, organic warmth. VOLUME LAYERS: background at very quiet barely audible soft room ambience, midground at moderate gentle breath presence in center, foreground at full clear close voice space. SPATIAL: centered intimate positioning, close mic feel, enveloping soft presence. NARRATIVE: warm amber lighting translated to warm organic harmonics, safe personal space, quiet contemplation. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral, no electronic music, no guitar, no piano, no drums, no synthesizer, no beat, no rhythm, purely ambient sound effects only."
+    },
+    {
+      "clip_id": 2,
+      "zone": "OPENER",
+      "scene": "Mito reflecting - still onscreen",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: warm contemplative silence, emotional memory texture, reflection quality, gentle air movement, safe interior space. VOLUME LAYERS: background at low warm silence ambience, midground at moderate subtle emotional resonance surrounding softly, foreground at full voice clarity and emotional presence. SPATIAL: intimate center positioning, soft surrounding envelope. NARRATIVE: deepening reflection, pause before darkness, building subtle anticipation, warm but with hint of coming change. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral sounds, no electronic music, purely ambient and emotional sound design only."
+    },
+    {
+      "clip_id": 3,
+      "zone": "WASTELAND",
+      "scene": "Flashback begins - chaos approaching",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: dramatic whoosh transition into flashback, post-apocalyptic rumble, radiation crackle building, creaking metal debris, unstable structures groaning, ash particles in air, desolate wind. VOLUME LAYERS: foreground at full dominant dramatic whoosh at start expanding outward, background at low vast distant radiation hum and oppressive atmospheric pressure, midground at moderate threatening creaking debris surrounding. SPATIAL: transition from intimate to vast wide wasteland, center expanding outward, threats emerging from all directions. NARRATIVE: dark reds and ash grays translated to deep ominous sub-bass with aggressive mid presence, tension building without release, ears adjusting to hostile environment. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral, no electronic music, purely environmental destruction and atmosphere sounds only."
+    },
+    {
+      "clip_id": 4,
+      "zone": "WASTELAND",
+      "scene": "Night terror - they see the glow",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: oppressive night silence, predatory emptiness, distant hunter scraping movements, circling presence, vulnerable golden glow pulse, exposed biophotonic hum, heartbeat-like rhythm. VOLUME LAYERS: background at very low oppressive vast night silence, midground at moderate from periphery distant predator scraping and circling, foreground prominent at center vulnerable glow pulsing like exposed heartbeat. SPATIAL: vast threatening space, predators from periphery all sides closing in, vulnerability center exposed, hunters from left at 2.5s and right at 4s. NARRATIVE: deep black translated to ominous sub-bass weight, golden glow translated to warm hopeful harmonics amidst danger, held breath tension building, exposure and vulnerability. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely creature sounds and environmental tension only."
+    },
+    {
+      "clip_id": 5,
+      "zone": "WASTELAND",
+      "scene": "Decision to run - burst of action",
+      "narrative_beat": "muted_climax",
+      "combined_prompt": "SOUND DESIGN: internal POV heartbeat pounding prominently, adrenaline surge, blood rushing, time-slowed suspended ambience, split-second frozen silence at 1.0-1.2s, then explosive burst running feet scrambling on rubble. VOLUME LAYERS: midground prominent internal heartbeat 0-1.2s, background suspended time-slowed decision stillness, foreground full burst explosive scrambling from 1.2s moving center to right. SPATIAL: internal POV heartbeat, suspended frozen moment, then explosive movement center to right direction. NARRATIVE: muted climax with contained power not release, desperate urgency, tension breaking into action but not triumphant, escape beginning. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely internal body sounds heartbeat and physical action foley only."
+    },
+    {
+      "clip_id": 6,
+      "zone": "WASTELAND",
+      "scene": "Running - massive eruption behind",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: desperate running footsteps continuous, labored breathing gasping, wind rushing past, MASSIVE EXPLOSION eruption from behind at 2.0 seconds, debris flying past from left to right, shockwave pressure wave, destruction chaos. VOLUME LAYERS: midground prominent moving forward continuous running and labored breathing, background moderate surround wind rushing desperate escape, foreground DOMINANT from far rear MASSIVE EXPLOSION at 2.0s then debris sweep. SPATIAL: running forward direction, explosion from far rear center at 2.0s with massive boom, debris sweeping left to right 2.5-3.5s, shockwave rear to front 2.2s. NARRATIVE: explosion orange-red translated to searing aggressive frequencies with massive sub-bass impact, running urgency, tension building not releasing, destruction without triumph. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral, no electronic music, purely explosive destruction running foley and environmental chaos only."
+    },
+    {
+      "clip_id": 7,
+      "zone": "WASTELAND",
+      "scene": "Predators in pursuit",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: chase sequence intensity, fast predator movements closing distance, terrifying speed, multiple pursuers flanking, snarling and scraping, desperate escape continuation. VOLUME LAYERS: midground prominent: continuous running breathless escape, background at moderate: wasteland pursuit atmosphere, foreground building threat: predator sounds from rear left at 0.5s, rear right at 1.5s, close rear snarl at 2.5s. SPATIAL: surrounded by predators, closing from all sides rear left right and center, chase forward momentum, threats gaining from behind. NARRATIVE: relentless pursuit, terror building, surrounded by hunters, no escape in sight, desperate survival. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral sounds, purely creature pursuit and physical running sounds only."
+    },
+    {
+      "clip_id": 8,
+      "zone": "WASTELAND",
+      "scene": "Should have been finished",
+      "narrative_beat": "muted_climax",
+      "combined_prompt": "SOUND DESIGN: moment of resignation, chaos climaxing, acceptance of fate sound design, time perception slowing, predator lunging attack from directly behind at 1.0s. VOLUME LAYERS: background at moderate: surrounding chaos and threat, midground at prominent: internal resignation and slowing perception, foreground at dominant: predator attack lunge from rear. SPATIAL: everything closing in on center, chaos from all directions, predator directly behind attacking. NARRATIVE: muted climax of acceptance, not dramatic crescendo but contained end, fate approaching, time distorted perception. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral, purely environmental chaos and creature attack sounds only."
+    },
+    {
+      "clip_id": 9,
+      "zone": "WASTELAND",
+      "scene": "Guardian intervenes - energy explosion",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: sudden protective energy burst, guardian intervention, powerful presence arriving, scalar energy blast expanding, predators thrown back and repelled, hope sound emerging, coherent field forming. VOLUME LAYERS: foreground at DOMINANT: massive protective energy burst from center at 0.5s expanding outward, midground at moderate: predators being thrown back in all directions from 1.0s, background settling: awe and protection established. SPATIAL: explosion of energy FROM center expanding to all directions, predators repelled outward left right rear, settling into protective envelope. NARRATIVE: swelling awe emerging, first hope in sequence, not triumphant music but transcendent energy, gold and white light translated to crystalline high frequencies with warm depth. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely energy manifestation and protective force sounds only."
+    },
+    {
+      "clip_id": 10,
+      "zone": "WASTELAND",
+      "scene": "Energy never seen before",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: otherworldly energy hum sustained, beautiful coherent power, shimmering scalar field, awe-inspiring manifestation, enveloping protective presence, crystalline harmonics. VOLUME LAYERS: background at low vast: wasteland now distant and neutralized, midground at prominent: surrounding shimmering energy field, foreground at full immersive: being enveloped in coherent scalar energy. SPATIAL: completely surrounded by protective energy, immersive from all directions, held within beautiful field. NARRATIVE: sustained awe, unprecedented beauty, energy like nothing known, colors shifting white gold purple translated to layered crystalline frequencies. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral sounds, purely otherworldly energy manifestation sounds only."
+    },
+    {
+      "clip_id": 11,
+      "zone": "WASTELAND",
+      "scene": "Guardian restructures chaos",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: coherence imposing order on chaos, geometric energy patterns forming, corruption dissolving outward, restructuring sounds, chaos becoming ordered. VOLUME LAYERS: midground at prominent: swirling restructuring energy sounds, foreground at full: geometric patterns forming above and around, background fading: chaos being pushed away dispersion at 3.0s. SPATIAL: order spreading from center outward in geometric patterns, chaos dissolving at edges, coherence establishing throughout. NARRATIVE: building to triumph at coherence without musical score, power establishing order, colors organizing translated to frequencies aligning. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely energy restructuring and order-imposing sounds only."
+    },
+    {
+      "clip_id": 12,
+      "zone": "WASTELAND",
+      "scene": "Radiation cannot touch - protected",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: protective bubble established, radiation deflecting off barrier perimeter, safe within coherent field, shield sounds continuous, external threats neutralized and muted. VOLUME LAYERS: foreground at prominent: coherent field humming surrounding at center, midground at moderate: radiation deflecting at perimeter from 1.0s, background at low: external threats now distant and muted. SPATIAL: inside protective sphere, threats bouncing off outer perimeter, internal safety and warmth. NARRATIVE: safety established, protection proven, external chaos now distant, internal peace beginning. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely protective field and deflection sounds only."
+    },
+    {
+      "clip_id": 13,
+      "zone": "WASTELAND",
+      "scene": "Rescue - pulled out to stillness",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: rescue extraction moment, transcendent whoosh movement through space at 0.5s, being pulled through dimensions, light increasing, arriving in complete stillness and peace at 3.0s. VOLUME LAYERS: foreground at dominant: dimensional travel whoosh from center to everywhere, midground fading: wasteland sounds disappearing, background arriving: stillness and peace establishing. SPATIAL: movement through space from center outward then settling, dimensions shifting, arriving in calm center. NARRATIVE: transition from chaos to peace, rescue complete, whoosh of liberation, stillness of safety, relief and gratitude. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely dimensional travel and peaceful arrival sounds only."
+    },
+    {
+      "clip_id": 14,
+      "zone": "MODERN_WORLD",
+      "scene": "Transition - months later",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: time transition whoosh, scene shift to present day, months passing in sound, moving from memory to now, subtle modern ambience emerging. VOLUME LAYERS: foreground at prominent: timeline shift whoosh sweep at 0.5s, midground settling: present day establishing, background emerging: modern world subtle sounds. SPATIAL: full sweep transition from past to present, bridging moment, tone shifting. NARRATIVE: reset and redirect, leaving flashback, returning to present, subtle anticipation of what comes next. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely transition and temporal shift sounds only."
+    },
+    {
+      "clip_id": 15,
+      "zone": "MODERN_WORLD",
+      "scene": "Mito introduces destination",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: arrival energy, anticipation building, about to show something special, transport settling, magical arrival aftermath, destination revealed. VOLUME LAYERS: foreground at prominent: arrival landing impact at 0.0s settling, midground at moderate: excitement and anticipation atmosphere, background at low: destination ambient sounds. SPATIAL: center landing arrival, excitement building from center outward. NARRATIVE: positive anticipation, about to reveal something important, guide energy, inviting presence. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely arrival and anticipation sounds only."
+    },
+    {
+      "clip_id": 16,
+      "zone": "MODERN_WORLD",
+      "scene": "But first - showing the problem",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: pivoting attention, redirecting focus, educational mode beginning, preparing to reveal important truth, gesture directing at 1.5s. VOLUME LAYERS: midground at moderate: attention directing gesture sounds, foreground at prominent: voice space and emphasis, background at low: modern environment subtle. SPATIAL: center directing attention outward, gesture from center, focus being guided. NARRATIVE: setup energy before reveal, preparing audience, educational pivot, building to demonstration. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely gesture and attention directing sounds only."
+    },
+    {
+      "clip_id": 17,
+      "zone": "MODERN_WORLD",
+      "scene": "Looking down at the grid",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: electromagnetic grid revealing, oppressive network becoming visible, electric crackle spreading below from 0.5s, urban radiation constant hum, overwhelming infrastructure exposed. VOLUME LAYERS: foreground at prominent reveal: grid crackling visible from below spreading, midground at constant: EMF hum everywhere continuous, background at oppressive: urban electromagnetic weight. SPATIAL: looking DOWN perspective, grid spreading below and outward, overwhelming from beneath. NARRATIVE: oppressive revelation, problem made visible, electromagnetic weight pressing, modern world burden exposed. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely electromagnetic and grid revelation sounds only."
+    },
+    {
+      "clip_id": 18,
+      "zone": "MODERN_WORLD",
+      "scene": "Modern life assault",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: notification chaos cascade at 0.5s, digital assault, phone buzzes and alerts from multiple points, stress soundscape, attention being pulled in all directions at 1.5s, invisible web pressing in at 3.5s. VOLUME LAYERS: foreground at escalating: notification cascade multiple sources, midground at building: stress and pressure atmosphere, background at oppressive: digital web closing in. SPATIAL: overwhelmed from all sides, notifications from left right center, pressure closing in from all directions. NARRATIVE: escalating chaos without music, modern overwhelm demonstrated, digital assault on senses, no escape from demands. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely digital notification and stress atmosphere sounds only."
+    },
+    {
+      "clip_id": 19,
+      "zone": "MODERN_WORLD",
+      "scene": "Phones everywhere - doom scrollers",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: collective phone usage ambience, doom scroll energy drain at 1.0s, mass digital consumption, endless scroll sounds at 2.0s, energy being siphoned widespread. VOLUME LAYERS: midground at prominent: surrounding phone usage and scroll sounds, foreground at building: energy drain manifestation, background at oppressive: collective digital consumption atmosphere. SPATIAL: surrounded by digital drain from all sides, widespread absorption, collective disconnection. NARRATIVE: mass hypnosis demonstrated, energy vampirism visible, collective problem not individual, society in trance. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely digital consumption and energy drain sounds only."
+    },
+    {
+      "clip_id": 20,
+      "zone": "MODERN_WORLD",
+      "scene": "Can't charge, can't repair",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: cellular exhaustion sounds internal close, mitochondrial struggle at 1.5s, depleted energy state, trying to function but failing at 3.0s, weak and struggling internal. VOLUME LAYERS: foreground at prominent internal: close depletion sounds, midground at weak: struggling function sounds center, background at low: distant modern world. SPATIAL: internal close perspective, weakness at center, struggle happening inside. NARRATIVE: internal crisis demonstrated, body failing from modern assault, mitochondrial perspective of exhaustion. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely internal cellular exhaustion sounds only."
+    },
+    {
+      "clip_id": 21,
+      "zone": "MODERN_WORLD",
+      "scene": "That's what you're feeling",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: recognition moment validation sound at 1.0s, fatigue embodied, brain fog audio representation, sympathetic connection, understanding established. VOLUME LAYERS: foreground at prominent: recognition connection sound center, midground at moderate: sympathetic resonance, background at low: aftermath of demonstration. SPATIAL: direct connection with viewer center, intimate understanding, shared experience. NARRATIVE: validation without drama, understanding offered, fatigue explained, connection made, sympathy established. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely recognition and connection sounds only."
+    },
+    {
+      "clip_id": 22,
+      "zone": "MODERN_WORLD",
+      "scene": "But there are places - coherence wins",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: SHIFT to hope beginning at 2.0s, oppression lifting, coherence emerging from center at 3.5s, light entering sound design, opening up atmosphere. VOLUME LAYERS: foreground at building: coherent field beginning to emerge center, midground transitioning: oppression fading lifting, background opening: space and hope arriving. SPATIAL: opening up from compressed to spacious, center coherence expanding outward, transition to EES space. NARRATIVE: hope entering the narrative, shift from problem to solution, lifting sensation, anticipation of healing. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely hope emergence and coherence beginning sounds only."
+    },
+    {
+      "clip_id": 23,
+      "zone": "EESYSTEM",
+      "scene": "This is me - inside every cell",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: cellular interior visualization, zooming into microscopic world at 0.5s, warm biological space, home introduction, cellular activity and life sounds continuous. VOLUME LAYERS: foreground at prominent: zoom transition macro to micro, midground at warm: cellular life activity sounds, background at embracing: biological home atmosphere. SPATIAL: entering microscopic world, zooming from macro to micro, immersive cellular space. NARRATIVE: Mito introducing self and home, warm welcome, alive and active cellular world, invitation to understand. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely biological cellular activity sounds only."
+    },
+    {
+      "clip_id": 24,
+      "zone": "EESYSTEM",
+      "scene": "Scalar energy explanation",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: gentle scalar wave demonstration passing through at 1.5s, energy moving with not against, welcoming presence at 3.0s, inviting energy embracing. VOLUME LAYERS: foreground at gentle: scalar wave passing through, midground at warm: welcoming energy atmosphere, background at soft: cellular environment. SPATIAL: energy moving through and around, embracing from all directions, cooperative movement. NARRATIVE: education with warmth, demonstration not lecture, inviting understanding, cooperative energy explained. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely scalar energy demonstration sounds only."
+    },
+    {
+      "clip_id": 25,
+      "zone": "EESYSTEM",
+      "scene": "Coherence demonstration",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: steady rhythmic coherent energy continuous, no spikes or disruption, smooth field, Mito thriving within, steady pulse satisfying. VOLUME LAYERS: foreground at steady: coherent pulse continuous, midground at smooth: no disruption atmosphere, background at settled: healthy cellular environment. SPATIAL: surrounding steady field, predictable smooth energy envelope, no harsh intrusions. NARRATIVE: coherence demonstrated through sound, rhythm without beat, steadiness that heals, satisfying smoothness. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no beat, purely steady coherent field sounds only."
+    },
+    {
+      "clip_id": 26,
+      "zone": "EESYSTEM",
+      "scene": "EES introduction + Lucy intro",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: EES room ambience beginning, screens powering humming at 0.5s, Lucy introduced trapped in devices, headphone and phone interference on Lucy close at 3.0s, contrast between EES potential and current state. VOLUME LAYERS: foreground at prominent: EES screens powering surrounding, midground at contrasting: Lucy device interference close, background at warm: EES room potential. SPATIAL: EES screens surrounding wall, Lucy device interference close to her position, contrast in space. NARRATIVE: contrast between healing potential and current trapped state, introduction of human element, problem and solution in same frame. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely EES room and device interference sounds only."
+    },
+    {
+      "clip_id": 27,
+      "zone": "EESYSTEM",
+      "scene": "Lucy is my human - walking through doors",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: anticipation building, door threshold moment, doors opening at 2.0s, stepping into sacred space at 3.5s, crossing boundary into field. VOLUME LAYERS: foreground at building: anticipation and door opening center, midground at threshold: crossing boundary sounds, background at beckoning: EES field awaiting. SPATIAL: threshold at center, crossing from outside to inside, entering sacred healing space. NARRATIVE: anticipation of transformation, threshold moment importance, entering healing space, boundary crossed. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely door and threshold crossing sounds only."
+    },
+    {
+      "clip_id": 28,
+      "zone": "EESYSTEM",
+      "scene": "Screens running, geometry forming",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: EES in full operation, multiple screens in harmony continuous, geometric patterns forming above at 2.0s, fields aligning, technology and sacred combined. VOLUME LAYERS: foreground at full: multiple screens harmonic operation surrounding, midground at forming: sacred geometry patterns above, background at embracing: coherent field established. SPATIAL: enveloped by operating EES screens on walls, geometry forming above and around. NARRATIVE: full EES presence revealed, technology serving healing, sacred geometry manifesting, awe at operation. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely EES technology and geometry formation sounds only."
+    },
+    {
+      "clip_id": 29,
+      "zone": "EESYSTEM",
+      "scene": "Biophotonic light, sacred geometry",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: biophotonic light particles drifting at 0.5s, visible sacred geometry resonance at 2.0s, mystical technology sounds, floating between screens, ethereal presence. VOLUME LAYERS: foreground at ethereal: photonic light particle sounds floating, midground at forming: geometry resonance above, background at mystical: combined technology and sacred atmosphere. SPATIAL: light floating between screens in space, geometry forming above, mystical visual translated to immersive audio. NARRATIVE: ethereal beauty manifested, mystical technology demonstrated, sacred and scientific combined. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely biophotonic and geometry resonance sounds only."
+    },
+    {
+      "clip_id": 30,
+      "zone": "EESYSTEM",
+      "scene": "She felt it - synchronization begins",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: synchronization moment, heartbeat beginning to align internally at 1.0s, tuning in sensation, body resonating with field at 2.5s whole body, alignment establishing. VOLUME LAYERS: foreground at internal: heartbeat alignment beginning, midground at spreading: body resonance whole body, background at enveloping: field synchronization. SPATIAL: internal synchronization spreading from heart to whole body, field meeting body. NARRATIVE: feeling the change, alignment beginning, body responding to field, synchronization happening. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely internal synchronization and resonance sounds only."
+    },
+    {
+      "clip_id": 31,
+      "zone": "EESYSTEM",
+      "scene": "Harmonies of nature - forest vision begins",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: vision transition, reality shifting at 0.5s dissolving outward, forest vision emerging at 1.5s, nature harmonics, wood wide web awakening, ancient forest sounds immersive. VOLUME LAYERS: foreground at transitional: reality dissolving outward, midground at emerging: forest sounds surrounding immersive, background at vast: wood wide web network. SPATIAL: dissolving from EES room to forest vision, immersive 360 degree nature sounds. NARRATIVE: entering vision state, connection to nature revealed, wood wide web manifesting, transcendent experience. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely forest vision and nature network sounds only."
+    },
+    {
+      "clip_id": 32,
+      "zone": "EESYSTEM",
+      "scene": "Reaching for headphones - internal conflict",
+      "narrative_beat": "tension_build",
+      "combined_prompt": "SOUND DESIGN: tension between habit and presence, programming versus awareness, hand movement pause hesitation at 0.5s, internal conflict struggle at 2.0s, split attention. VOLUME LAYERS: foreground at close: hesitation and conflict internal sounds, midground at split: old habit pulling versus new awareness, background at ambient: EES field continuing. SPATIAL: internal split attention, conflict at center, habit pulling one direction awareness another. NARRATIVE: conflict moment, old programming fighting new awareness, suspended tension, choice approaching. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely internal conflict and hesitation sounds only."
+    },
+    {
+      "clip_id": 33,
+      "zone": "EESYSTEM",
+      "scene": "Be present - breakthrough",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: breakthrough moment, decision clarity at 1.5s center clarifying, headphones being removed at 3.0s close action, world opening up expanding outward at 4.0s, choosing presence over distraction. VOLUME LAYERS: foreground at breakthrough: clarity moment and removal action, midground at expanding: world opening sounds, background at celebrating: presence achieved. SPATIAL: breaking free at center, expanding awareness outward in all directions, liberation. NARRATIVE: swelling awe at breakthrough, choosing presence, liberation from distraction, world opening up. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely breakthrough and liberation sounds only."
+    },
+    {
+      "clip_id": 34,
+      "zone": "EESYSTEM",
+      "scene": "Cellular memory - cells remembering",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: deep cellular experience, cells receiving information at 1.0s internal everywhere, ancient knowing activating at 3.0s deep within, subconscious memory awakening, body wisdom. VOLUME LAYERS: foreground at internal: cellular information reception everywhere, midground at deep: ancient knowing activation, background at profound: body wisdom atmosphere. SPATIAL: internal cellular level everywhere, deep within activation, profound whole body experience. NARRATIVE: cells remembering what they forgot, ancient wisdom awakening, profound internal experience. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely cellular memory and wisdom activation sounds only."
+    },
+    {
+      "clip_id": 35,
+      "zone": "EESYSTEM",
+      "scene": "Wood wide web - everything connected",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: mycelium network lighting up at 0.5s below spreading, forest connection sounds, everything communicating, network signals flowing at 2.0s underground, coherence at vast scale at 3.5s everywhere unified. VOLUME LAYERS: foreground at spreading: network connections lighting below, midground at flowing: communication signals underground web, background at unified: vast coherence everywhere. SPATIAL: underground network spreading below, communication flowing everywhere, unified field vast. NARRATIVE: vast interconnection revealed, coherence at scale, everything speaking to everything. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely network connection and communication sounds only."
+    },
+    {
+      "clip_id": 36,
+      "zone": "EESYSTEM",
+      "scene": "Resting in center - peaceful held",
+      "narrative_beat": "intimate_presence",
+      "combined_prompt": "SOUND DESIGN: deep peace settling at 0.5s center grounded, held in coherent field supported at 2.0s, forest vision fading gently at 4.0s, peace remaining, transition back to EES room. VOLUME LAYERS: foreground at peaceful: settling into rest center, midground at supported: being held by field, background at transitioning: vision fading peace remaining. SPATIAL: center grounded, surrounded by gentle support, vision fading outward. NARRATIVE: peace established, held and supported, vision complete, returning to present with peace intact. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely peaceful rest and gentle transition sounds only."
+    },
+    {
+      "clip_id": 37,
+      "zone": "EESYSTEM",
+      "scene": "30 screens cascading - Lucy receiving",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: full EES room revealed, 30 screens humming in harmony continuous surrounding wall, energy cascading downward from top to bottom at 1.5s, Lucy absorbing energy at center at 3.0s still receiving. VOLUME LAYERS: foreground at full: screens harmonic operation surrounding wall, midground at flowing: cascade downward energy, background at receiving: Lucy absorption center. SPATIAL: screens surrounding on walls, energy flowing top to bottom cascade, Lucy receiving at center. NARRATIVE: full scope of EES revealed, technology serving human, energy flowing to receiver. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely EES screen and energy cascade sounds only."
+    },
+    {
+      "clip_id": 38,
+      "zone": "EESYSTEM",
+      "scene": "Mito finally charged - purring satisfied",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: mitochondrial satisfaction, full charge achieved internal glowing at 0.5s, satisfied purr hum radiating at 2.0s center, getting stronger building outward at 3.5s, cellular joy. VOLUME LAYERS: foreground at satisfied: full charge glow internal, midground at purring: satisfied hum radiating, background at strengthening: building power outward. SPATIAL: internal glowing center, satisfaction radiating outward, strength building from center. NARRATIVE: Mito perspective fulfilled, finally charged, cellular joy manifested, purpose being achieved. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely cellular satisfaction and charge sounds only."
+    },
+    {
+      "clip_id": 39,
+      "zone": "EESYSTEM",
+      "scene": "Energy out, regeneration in - purpose",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: energy exchange visualization, energy flowing outward at 0.5s, regeneration flowing inward at 2.0s, purpose fulfillment sound at 3.5s center resolved, beautiful exchange rhythm. VOLUME LAYERS: foreground at exchanging: outward and inward energy flows, midground at purposeful: fulfillment atmosphere, background at rhythmic: exchange pattern established. SPATIAL: outward flow then inward flow, rhythmic exchange at center, purpose manifest. NARRATIVE: purpose demonstrated through sound, exchange visible, regeneration happening, fulfillment achieved. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely energy exchange and regeneration sounds only."
+    },
+    {
+      "clip_id": 40,
+      "zone": "EESYSTEM",
+      "scene": "Lucy wakes smiling - unexplained joy",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: gentle waking stirring at 0.5s center, spontaneous joy emerging blooming at 2.0s center, soft laughter arising warm at 3.5s, unexplained happiness, session complete. VOLUME LAYERS: foreground at blooming: joy and gentle laughter center, midground at warm: happiness atmosphere, background at complete: session aftermath peaceful. SPATIAL: intimate center, joy blooming outward, warm surrounding atmosphere. NARRATIVE: joy without explanation, waking transformed, laughter arising naturally, healing demonstrated through response. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, purely joy emergence and gentle laughter sounds only."
+    },
+    {
+      "clip_id": 41,
+      "zone": "EESYSTEM",
+      "scene": "Finale - callback and invitation",
+      "narrative_beat": "swelling_awe",
+      "combined_prompt": "SOUND DESIGN: resolution moment, callback to opening echo at 1.0s center, charged coherent state triumphant building at 2.5s, invitation to viewer door opening toward at 4.0s, hopeful ending established. VOLUME LAYERS: foreground at resolving: callback and invitation sounds, midground at building: triumphant coherence, background at hopeful: ending atmosphere invitation. SPATIAL: direct to viewer, invitation toward audience, opening outward toward listener. NARRATIVE: full circle callback to opening, transformation complete, invitation extended, hopeful resolution without musical score. EXCLUDE: no music, no melody, no harmony, no singing, no instruments, no orchestral sounds, purely resolution and invitation sounds only."
+    }
+  ]
+}

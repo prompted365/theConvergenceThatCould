@@ -1,0 +1,30 @@
+[package]
+name = "zone_fusion"
+version = "0.1.0"
+edition = "2021"
+authors = ["Narrative Fusion Core Team"]
+description = "High-performance zone fusion algorithm with graph-based grouping"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+wasm-bindgen = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde-wasm-bindgen = "0.6"
+ndarray = "0.15"
+rayon = "1.8"
+petgraph = "0.6"
+
+[dependencies.web-sys]
+version = "0.3"
+features = ["console"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.release.package."*"]
+opt-level = 3
