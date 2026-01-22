@@ -1,9 +1,0 @@
-/Users/breydentaylor/operationTorque/crates/homeskillet_boris/target/debug/deps/wasm_bindgen_futures-adc3d1374643186f.d: /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/lib.rs /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/queue.rs /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/task/singlethread.rs
-
-/Users/breydentaylor/operationTorque/crates/homeskillet_boris/target/debug/deps/libwasm_bindgen_futures-adc3d1374643186f.rlib: /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/lib.rs /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/queue.rs /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/task/singlethread.rs
-
-/Users/breydentaylor/operationTorque/crates/homeskillet_boris/target/debug/deps/libwasm_bindgen_futures-adc3d1374643186f.rmeta: /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/lib.rs /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/queue.rs /Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/task/singlethread.rs
-
-/Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/lib.rs:
-/Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/queue.rs:
-/Users/breydentaylor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-futures-0.4.56/src/task/singlethread.rs:

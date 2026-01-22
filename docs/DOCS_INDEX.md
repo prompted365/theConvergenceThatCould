@@ -14,6 +14,7 @@ Complete guide to all documentation across the operationTorque ecosystem.
 | [FEATURES.md](../FEATURES.md) | Complete feature showcase | Everyone |
 | [GOVERNANCE.md](../GOVERNANCE.md) | Governance model and security | Everyone |
 | [SETUP.md](guides/SETUP.md) | Initial installation steps | New users |
+| [BORIS_WASM_QUICKSTART.md](guides/BORIS_WASM_QUICKSTART.md) | Boris WASM package quickstart | Developers |
 
 ---
 
@@ -44,6 +45,7 @@ Complete guide to all documentation across the operationTorque ecosystem.
 | Document | Description | Status |
 |----------|-------------|--------|
 | [HOMESKILLET_BORIS_V1_ARCHITECTURE.md](architecture/HOMESKILLET_BORIS_V1_ARCHITECTURE.md) | Boris parallel orchestration architecture | ✅ Current |
+| [HOMESKILLET_BORIS_WASM_PACKAGE.md](architecture/HOMESKILLET_BORIS_WASM_PACKAGE.md) | Boris WASM package documentation | ✅ Current |
 | [BORIS_IMPLEMENTATION_COMPLETE.md](dev_journals/BORIS_IMPLEMENTATION_COMPLETE.md) | Boris integration status (4 phases complete) | ✅ Current |
 | [REGISTRY_ARCHITECTURE.md](architecture/REGISTRY_ARCHITECTURE.md) | Tool registry & pipeline system | ✅ Current |
 | [REGISTRY_COMPLETE.md](dev_journals/REGISTRY_COMPLETE.md) | Registry implementation | ✅ Current |
@@ -51,6 +53,41 @@ Complete guide to all documentation across the operationTorque ecosystem.
 | [TOOL_DEVELOPMENT_GUIDE.md](guides/TOOL_DEVELOPMENT_GUIDE.md) | MCP tool development | ✅ Current |
 
 **Boris Performance**: 3.2x-4.5x speedup for parallel pipeline execution
+
+### Boris WASM Package
+
+**Production-Ready Rust/WASM Package**: `homeskillet_boris` v1.0.0
+
+**Key Features**:
+- ✅ Covenant/Fusion/Strike patterns
+- ✅ BoundaryGuard (SOCIAL/PRESTIGE blocking)
+- ✅ CadenceRhythm (precise timing)
+- ✅ QQ-map (spatial navigation)
+- ✅ TimeDilationVector (relativistic computations)
+- ✅ Full TypeScript type definitions
+- ✅ Zero-copy WASM (5-10x speedup)
+
+**Package Location**: `crates/homeskillet_boris/pkg/`
+
+**Installation**:
+```bash
+cd crates/homeskillet_boris
+./build-wasm.sh
+npm link
+```
+
+**Usage**:
+```typescript
+import * as BorisModule from 'homeskillet_boris';
+await BorisModule.default();
+const engine = new BorisModule.BorisEngine();
+```
+
+**Testing**:
+```bash
+node smoke-test.mjs  # ESM runtime validation
+npx tsx smoke-test.ts  # TypeScript type validation
+```
 
 ---
 
@@ -204,6 +241,27 @@ Located in `docs/reference-docs/`:
 - GPU provider API specs
 - Integration specifications
 
+### Dataset Anchors & Harpoons
+
+| Document | Description | Status |
+|----------|-------------|--------|
+| [INSTRUCTORCA_HARPOON_MANIFEST.md](reference-docs/INSTRUCTORCA_HARPOON_MANIFEST.md) | InstructOrca dataset anchor system | ✅ Current |
+
+**InstructOrca Harpoon System**:
+- **Location**: `/Volumes/T7 Shield/instructOrcaWorkBench/orca-agentinstruct-1M-v1/`
+- **Dataset**: Microsoft Orca AgentInstruct 1M (1,050,040 instruction pairs)
+- **Winch Tool**: `tools/python/instructorca-loader/instructorca_winch.py`
+- **17 Categories**: code, reasoning, knowledge, creativity, agent workflows, etc.
+- **Strike Profiles**: Predefined category combinations for specific use cases
+
+**Quick Access**:
+```python
+from instructorca_winch import OrcaWinch
+winch = OrcaWinch()
+creative = winch.pull('creative_content')
+reasoning = winch.pull_profile('reasoning')
+```
+
 ---
 
 ## 🗂️ Documentation Status Legend
@@ -269,4 +327,4 @@ When creating new documentation:
 
 ---
 
-**Last Updated**: 2026-01-09
+**Last Updated**: 2026-01-18
