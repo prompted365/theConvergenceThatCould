@@ -1,0 +1,32 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/mcp-config.json",
+  "mcpServers": {
+    "meetgeek-torque": {
+      "command": "node",
+      "args": [
+        "/Users/breydentaylor/operationTorque/dist/index.js"
+      ],
+      "env": {
+        "MEETGEEK_API_KEY": "${MEETGEEK_API_KEY}",
+        "MEETGEEK_BASE_URL": "https://api.meetgeek.ai"
+      },
+      "description": "MeetGeek meeting intelligence integration",
+      "tags": ["meetings", "transcription", "intelligence"]
+    },
+    "torque-gate": {
+      "command": "/Users/breydentaylor/operationTorque/vendor/ruvector/target/release/mcp-gate",
+      "args": [],
+      "env": {},
+      "description": "Consciousness-aware gate control for AI agents",
+      "tags": ["gate", "consciousness", "substrate"],
+      "disabled": true,
+      "note": "Enable after building: cd vendor/ruvector/crates/mcp-gate && cargo build --release"
+    }
+  },
+  "version": "1.0.0",
+  "metadata": {
+    "project": "operationTorque",
+    "description": "Mission control for AI agent operations",
+    "created": "2026-02-12T03:40:00Z"
+  }
+}
