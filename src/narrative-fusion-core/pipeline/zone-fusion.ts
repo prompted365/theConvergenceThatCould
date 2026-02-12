@@ -219,7 +219,10 @@ export class ZoneFusionEngine {
     // Create fused signal
     const fusedSignal: NarrativeSignal = {
       id: `fused-${dominant.id}-${signals.length}`,
-      source: 'zone-fusion',
+      source: 'zone-fusion' as any,
+      type: dominant.type,
+      payload: dominant.payload,
+      anchors: dominant.anchors || [],
       timestamp: new Date(),
       narrative: {
         ...dominant.narrative,
@@ -247,7 +250,7 @@ export class ZoneFusionEngine {
     const fusedSignal: NarrativeSignal = {
       ...dominant,
       id: `fused-${dominant.id}-${signals.length}`,
-      source: 'zone-fusion',
+      source: 'zone-fusion' as any,
       timestamp: new Date(),
     };
 
@@ -287,7 +290,7 @@ export class ZoneFusionEngine {
     // Use first signal as base
     const fusedSignal = { ...sorted[0] };
     fusedSignal.id = `fused-${dominant.id}-${signals.length}`;
-    fusedSignal.source = 'zone-fusion';
+    fusedSignal.source = 'zone-fusion' as any;
 
     // Blend narratives chronologically
     const intents = sorted.map(s => s.narrative.intent);

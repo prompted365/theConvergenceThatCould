@@ -12,7 +12,7 @@ import {
   CoherenceFilterOperator,
   ZoneFusionOperator,
 } from '../manifold/operator-simulator';
-import { NarrativeSignal, ZoneType, MotivationLayer } from '../types';
+import { NarrativeSignal, ZoneType, MotivationLayer, SignalType } from '../types';
 
 /**
  * Create test signal
@@ -20,7 +20,10 @@ import { NarrativeSignal, ZoneType, MotivationLayer } from '../types';
 function createTestSignal(overrides?: Partial<NarrativeSignal>): NarrativeSignal {
   return {
     id: 'test-signal-001',
-    source: 'test',
+    source: 'test' as any,
+    type: SignalType.AUDIO_GENERATED,
+    payload: {},
+    anchors: [],
     timestamp: new Date(),
     narrative: {
       zone: ZoneType.WASTELAND,

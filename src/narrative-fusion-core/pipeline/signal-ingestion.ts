@@ -31,7 +31,7 @@ export interface RawSignal {
  * Main event loop for processing signals with batching
  */
 export class SignalIngestionPipeline {
-  private config: SignalIngestionConfig;
+  protected config: SignalIngestionConfig;
   private running: boolean = false;
   private signalQueue: RawSignal[] = [];
   private metrics?: PipelineMetricsManager;

@@ -97,6 +97,7 @@ export abstract class BaseManifoldOperator implements ManifoldOperator {
       [MotivationLayer.SELF_IMAGE]: 0.66,
       [MotivationLayer.SOCIAL]: 1.0,      // Should never reach here
       [MotivationLayer.PRESTIGE]: 1.0,    // Should never reach here
+      [MotivationLayer.TRANSCENDENT]: 0.5,
     };
     return mapping[layer];
   }
@@ -212,6 +213,7 @@ export class MotivationProjectionOperator extends BaseManifoldOperator {
       [MotivationLayer.SELF_IMAGE]: 0.75,
       [MotivationLayer.SOCIAL]: 0.4,      // Low coherence - manipulative
       [MotivationLayer.PRESTIGE]: 0.2,    // Very low - highly manipulative
+      [MotivationLayer.TRANSCENDENT]: 0.9,
     };
     return coherenceMap[layer] - 0.5; // Delta from baseline 0.5
   }
@@ -405,6 +407,7 @@ export class OperatorSimulator {
       [MotivationLayer.SELF_IMAGE]: 0.66,
       [MotivationLayer.SOCIAL]: 1.0,
       [MotivationLayer.PRESTIGE]: 1.0,
+      [MotivationLayer.TRANSCENDENT]: 0.5,
     };
     return mapping[layer];
   }

@@ -10,7 +10,7 @@
 
 import { createAudioGenerationPipeline } from '../audio/audio-generation-pipeline';
 import { createZoneCrossfadeEngine } from '../audio/zone-crossfades';
-import { NarrativeSignal, ZoneType, MotivationLayer, NarrativeGrammar } from '../types';
+import { NarrativeSignal, ZoneType, MotivationLayer, SignalType, NarrativeGrammar } from '../types';
 
 /**
  * Create example narrative signals
@@ -21,7 +21,10 @@ function createExampleSignals(): NarrativeSignal[] {
   // Signal 1: OPENER - Journey begins
   signals.push({
     id: 'sig-opener-001',
-    source: 'example',
+    source: 'example' as any,
+    type: SignalType.AUDIO_GENERATED,
+    payload: {},
+    anchors: [],
     timestamp: new Date(),
     narrative: {
       zone: ZoneType.OPENER,
@@ -55,7 +58,10 @@ function createExampleSignals(): NarrativeSignal[] {
   // Signal 2: WASTELAND - Harsh reality
   signals.push({
     id: 'sig-wasteland-001',
-    source: 'example',
+    source: 'example' as any,
+    type: SignalType.AUDIO_GENERATED,
+    payload: {},
+    anchors: [],
     timestamp: new Date(),
     narrative: {
       zone: ZoneType.WASTELAND,
@@ -89,7 +95,10 @@ function createExampleSignals(): NarrativeSignal[] {
   // Signal 3: MODERN_WORLD - Civilization's noise
   signals.push({
     id: 'sig-modern-001',
-    source: 'example',
+    source: 'example' as any,
+    type: SignalType.AUDIO_GENERATED,
+    payload: {},
+    anchors: [],
     timestamp: new Date(),
     narrative: {
       zone: ZoneType.MODERN_WORLD,
@@ -123,7 +132,10 @@ function createExampleSignals(): NarrativeSignal[] {
   // Signal 4: EESYSTEM - Natural emergence
   signals.push({
     id: 'sig-eesystem-001',
-    source: 'example',
+    source: 'example' as any,
+    type: SignalType.AUDIO_GENERATED,
+    payload: {},
+    anchors: [],
     timestamp: new Date(),
     narrative: {
       zone: ZoneType.EESYSTEM,

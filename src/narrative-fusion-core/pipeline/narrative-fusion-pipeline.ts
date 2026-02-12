@@ -14,7 +14,7 @@
  */
 
 import { NarrativeSignal, ZoneType, MotivationLayer } from '../types';
-import { SignalIngestionPipeline, RawSignal } from './signal-ingestion';
+import { SignalIngestionPipeline, SignalIngestionConfig, RawSignal } from './signal-ingestion';
 import { ZoneClassifier, createZoneClassifier } from './zone-classifier';
 import { GrammarExtractor, createGrammarExtractor } from './grammar-extractor';
 import { CivilizationPriorIndex } from '../civilization-prior/index';
@@ -31,12 +31,7 @@ import {
   ethicalViolation,
 } from '../telemetry/kafka-emitter';
 
-export interface NarrativeFusionConfig {
-  // Pipeline
-  batchWindowMs: number;
-  batchSize: number;
-  parallelism: number;
-
+export interface NarrativeFusionConfig extends SignalIngestionConfig {
   // Components
   enableCivilizationPriors: boolean;
   enableArchetypeClassifier: boolean;
@@ -58,7 +53,7 @@ export interface NarrativeFusionConfig {
  * Full end-to-end processing with all components
  */
 export class NarrativeFusionPipeline extends SignalIngestionPipeline {
-  private config: NarrativeFusionConfig;
+  declare protected config: NarrativeFusionConfig;
 
   // Core components
   private zoneClassifier?: ZoneClassifier;
@@ -203,7 +198,7 @@ export class NarrativeFusionPipeline extends SignalIngestionPipeline {
       // Build narrative signal
       const narrativeSignal: Partial<NarrativeSignal> = {
         id: rawSignal.id,
-        source: rawSignal.source,
+        source: rawSignal.source as any,
         timestamp: rawSignal.timestamp,
         narrative: {
           zone,
@@ -238,7 +233,7 @@ export class NarrativeFusionPipeline extends SignalIngestionPipeline {
             rawSignal.id,
             'civilization_divergence',
             'coherence',
-            'warning',
+            'low',
             `Signal lacks archetypal grounding (coherence: ${(coherence * 100).toFixed(1)}%)`,
             rawSignal.venture
           ));
@@ -379,6 +374,8 @@ export function createNarrativeFusionPipeline(
     batchWindowMs: 5000,
     batchSize: 100,
     parallelism: 4,
+    enableMetrics: true,
+    enablePersistenceTracking: true,
 
     enableCivilizationPriors: true,
     enableArchetypeClassifier: true,

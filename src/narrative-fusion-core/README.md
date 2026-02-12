@@ -1,5 +1,7 @@
 # Narrative Fusion Core
 
+> **Governance**: See [CANON_INDEX.md](../../CANON_INDEX.md) for architectural principles and boundaries.
+
 **Version:** 1.0.0
 **Status:** Architecture Complete - Ready for Implementation
 **Integration:** AudioX + Fusion Core + Boris Strike + Kafka Telemetry

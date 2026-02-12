@@ -60,7 +60,7 @@ export class ZoneClassifier {
     // Check if T7 Shield is mounted
     if (!fs.existsSync(this.config.mitoDatasetPath)) {
       throw new Error(
-        `MITO dataset not found at ${this.config.mitoDataPath}\n` +
+        `MITO dataset not found at ${this.config.mitoDatasetPath}\n` +
         'Ensure T7 Shield is mounted at /Volumes/T7 Shield/'
       );
     }

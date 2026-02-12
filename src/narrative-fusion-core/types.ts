@@ -18,6 +18,10 @@ export enum SignalSource {
   EESYSTEM = 'eesystem',
   AUDIOX = 'audiox',          // New: AudioX generation
   MANUAL = 'manual',
+  EXAMPLE = 'example',        // Example/demo signals
+  TEST = 'test',              // Test signals
+  ZONE_FUSION = 'zone-fusion', // Zone fusion pipeline
+  CRAWLSET = 'crawlset',      // Web intelligence crawlset
 }
 
 export enum SignalType {
@@ -90,30 +94,27 @@ export enum MotivationLayer {
   SELF_IMAGE = 'self_image',   // Identity, meaning, purpose
   SOCIAL = 'social',           // BLOCKED - prevents manipulation
   PRESTIGE = 'prestige',       // BLOCKED - prevents coercion
+  TRANSCENDENT = 'transcendent', // Beyond self - universal connection
+}
+
+export interface VolumeLayer {
+  level: number;               // dB relative to reference
+  elements: string[];
+  motivationMap?: MotivationLayer;
+  density?: number;            // Alternative to motivationMap for numeric density
 }
 
 export interface VolumeHierarchy {
-  background: {
-    level: number;             // dB relative to reference
-    elements: string[];
-    motivationMap: MotivationLayer;
-  };
-  midground: {
-    level: number;
-    elements: string[];
-    motivationMap: MotivationLayer;
-  };
-  foreground: {
-    level: number;
-    elements: string[];
-    motivationMap: MotivationLayer;
-  };
+  background: VolumeLayer;
+  midground: VolumeLayer;
+  foreground: VolumeLayer;
 }
 
 export interface SpatialConfig {
   position: 'left' | 'center' | 'right' | 'wide' | 'custom';
   movement?: string;           // E.g., "pan left to right"
-  depth?: 'close' | 'mid' | 'far';
+  depth?: 'close' | 'mid' | 'far' | number;
+  width?: number;              // Stereo spread width
 }
 
 export interface NarrativeGrammar {
@@ -273,7 +274,10 @@ export interface TelemetryEvent {
   timestamp: Date;
   eventType: 'signal_ingested' | 'zone_classified' | 'grammar_extracted' |
              'correlation_detected' | 'ethical_violation' | 'audio_generated' |
-             'manifold_operator_applied' | 'persistence_alert';
+             'manifold_operator_applied' | 'persistence_alert' |
+             'audio_pipeline_initialized' | 'audio_sequence_generated' |
+             'audio_file_saved' | 'model_loaded' |
+             'boris_strike_complete' | 'boris_strike_scaled';
   metadata: Record<string, unknown>;
   severity: 'info' | 'warning' | 'error' | 'critical';
   venture?: string;
