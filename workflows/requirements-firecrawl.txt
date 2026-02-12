@@ -1,0 +1,6 @@
+# Firecrawl Web Scraping Workflow Requirements
+# Python 3.8+
+
+# Core dependencies
+firecrawl-py>=0.0.16
+pydantic>=2.0.0
