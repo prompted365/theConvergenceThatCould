@@ -1,0 +1,223 @@
+# operationTorque Web Intelligence Stack
+# Integrates crawlset services for web content extraction and intelligence
+#
+# Usage:
+#   docker-compose -f docker-compose.web-intelligence.yml up -d
+#
+# Ports are offset to avoid conflict with operationTorque's own services:
+#   Redis:    6380 (crawlset internal) vs 6379 (operationTorque)
+#   RuVector: 6334 (crawlset) vs 6333 (operationTorque ruvector)
+#   Backend:  8001 (crawlset API) vs 3000 (operationTorque webhook server)
+#   Flower:   5556 (crawlset monitoring) vs 5555 (if used elsewhere)
+
+services:
+  # Redis - Message broker and cache for crawlset workers
+  crawlset-redis:
+    image: redis:7-alpine
+    container_name: operationTorque-crawlset-redis
+    ports:
+      - "6380:6379"
+    volumes:
+      - crawlset-redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+  # RuVector - Rust-based vector database for crawlset
+  crawlset-ruvector:
+    build:
+      context: ./vendor/crawlset/ruvector-service
+      dockerfile: Dockerfile
+    container_name: operationTorque-crawlset-ruvector
+    ports:
+      - "6334:6333"
+    environment:
+      - RUVECTOR_HOST=0.0.0.0
+      - RUVECTOR_PORT=6333
+      - RUVECTOR_DATA_DIR=/data/ruvector
+    volumes:
+      - crawlset-ruvector-data:/data/ruvector
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6333/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+  # Backend API - crawlset FastAPI application
+  crawlset-backend:
+    build:
+      context: ./vendor/crawlset/backend
+      dockerfile: Dockerfile
+    container_name: operationTorque-crawlset-backend
+    ports:
+      - "8001:8000"
+    environment:
+      - PORT=8000
+      - REDIS_URL=redis://crawlset-redis:6379/0
+      - SQLITE_DB=/app/data/websets.db
+      - RUVECTOR_URL=http://crawlset-ruvector:6333
+      - ENABLE_WEBHOOKS=true
+      - WEBHOOK_URL=http://host.docker.internal:3000/webhook/web-signals
+      - WEBHOOK_SECRET=${CRAWLSET_WEBHOOK_SECRET:-}
+    env_file:
+      - ./vendor/crawlset/.env
+    volumes:
+      - crawlset-app-data:/app/data
+      - crawlset-app-logs:/app/logs
+    depends_on:
+      crawlset-ruvector:
+        condition: service_healthy
+      crawlset-redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+  # Celery Worker - Realtime queue for user-facing operations
+  crawlset-worker-realtime:
+    build:
+      context: ./vendor/crawlset/backend
+      dockerfile: Dockerfile
+    container_name: operationTorque-crawlset-worker-realtime
+    command: celery -A src.queue.celery_app worker -Q realtime -l info --concurrency=4
+    environment:
+      - REDIS_URL=redis://crawlset-redis:6379/0
+      - SQLITE_DB=/app/data/websets.db
+      - RUVECTOR_URL=http://crawlset-ruvector:6333
+      - ENABLE_WEBHOOKS=true
+      - WEBHOOK_URL=http://host.docker.internal:3000/webhook/web-signals
+      - WEBHOOK_SECRET=${CRAWLSET_WEBHOOK_SECRET:-}
+    env_file:
+      - ./vendor/crawlset/.env
+    volumes:
+      - crawlset-app-data:/app/data
+      - crawlset-app-logs:/app/logs
+    depends_on:
+      crawlset-redis:
+        condition: service_healthy
+      crawlset-backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+  # Celery Worker - Batch queue for bulk processing
+  crawlset-worker-batch:
+    build:
+      context: ./vendor/crawlset/backend
+      dockerfile: Dockerfile
+    container_name: operationTorque-crawlset-worker-batch
+    command: celery -A src.queue.celery_app worker -Q batch -l info --concurrency=2
+    environment:
+      - REDIS_URL=redis://crawlset-redis:6379/0
+      - SQLITE_DB=/app/data/websets.db
+      - RUVECTOR_URL=http://crawlset-ruvector:6333
+    env_file:
+      - ./vendor/crawlset/.env
+    volumes:
+      - crawlset-app-data:/app/data
+      - crawlset-app-logs:/app/logs
+    depends_on:
+      crawlset-redis:
+        condition: service_healthy
+      crawlset-backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+  # Celery Worker - Background queue for maintenance
+  crawlset-worker-background:
+    build:
+      context: ./vendor/crawlset/backend
+      dockerfile: Dockerfile
+    container_name: operationTorque-crawlset-worker-background
+    command: celery -A src.queue.celery_app worker -Q background -l info --concurrency=1
+    environment:
+      - REDIS_URL=redis://crawlset-redis:6379/0
+      - SQLITE_DB=/app/data/websets.db
+      - RUVECTOR_URL=http://crawlset-ruvector:6333
+    env_file:
+      - ./vendor/crawlset/.env
+    volumes:
+      - crawlset-app-data:/app/data
+      - crawlset-app-logs:/app/logs
+    depends_on:
+      crawlset-redis:
+        condition: service_healthy
+      crawlset-backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+  # Celery Beat - Periodic task scheduler (monitors, cleanup)
+  crawlset-beat:
+    build:
+      context: ./vendor/crawlset/backend
+      dockerfile: Dockerfile
+    container_name: operationTorque-crawlset-beat
+    command: celery -A src.queue.celery_app beat -l info
+    environment:
+      - REDIS_URL=redis://crawlset-redis:6379/0
+      - SQLITE_DB=/app/data/websets.db
+      - RUVECTOR_URL=http://crawlset-ruvector:6333
+    env_file:
+      - ./vendor/crawlset/.env
+    volumes:
+      - crawlset-app-data:/app/data
+      - crawlset-app-logs:/app/logs
+    depends_on:
+      crawlset-redis:
+        condition: service_healthy
+      crawlset-backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+  # Flower - Celery monitoring UI
+  crawlset-flower:
+    build:
+      context: ./vendor/crawlset/backend
+      dockerfile: Dockerfile
+    container_name: operationTorque-crawlset-flower
+    command: celery -A src.queue.celery_app flower --port=5555
+    ports:
+      - "5556:5555"
+    environment:
+      - REDIS_URL=redis://crawlset-redis:6379/0
+      - CELERY_BROKER_URL=redis://crawlset-redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://crawlset-redis:6379/0
+    env_file:
+      - ./vendor/crawlset/.env
+    depends_on:
+      crawlset-redis:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - intelligence-network
+
+networks:
+  intelligence-network:
+    driver: bridge
+
+volumes:
+  crawlset-redis-data:
+  crawlset-ruvector-data:
+  crawlset-app-data:
+  crawlset-app-logs:
