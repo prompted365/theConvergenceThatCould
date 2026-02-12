@@ -93,3 +93,36 @@ monitoring-logs/
 
 # Generated documentation
 OPERATIONTORQUE_LLM_INGEST.md
+
+# Intelligence Pipeline
+intelligence-pipeline/data/*.db
+intelligence-pipeline/data/*.sqlite*
+intelligence-pipeline/backend/.venv/
+intelligence-pipeline/backend/**/__pycache__/
+intelligence-pipeline/backend/*.pyc
+intelligence-pipeline/frontend/node_modules/
+intelligence-pipeline/frontend/dist/
+intelligence-pipeline/.env
+intelligence-pipeline/**/.env.local
+
+# RuVector vendor + data
+/vendor/ruvector/target/
+/vendor/ruvector/**/.git/
+intelligence-pipeline/data/ruvector/*.hnswlib
+intelligence-pipeline/data/ruvector/*.index
+intelligence-pipeline/data/ruvector/learned_patterns/
+
+# Celery
+intelligence-pipeline/backend/celerybeat-schedule
+intelligence-pipeline/backend/celerybeat.pid
+
+# Redis dumps
+intelligence-pipeline/data/dump.rdb
+
+# Playwright browsers
+intelligence-pipeline/backend/.ms-playwright/
+
+# Crawlset vendor secrets
+vendor/crawlset/.env
+vendor/crawlset/data/
+vendor/crawlset/logs/

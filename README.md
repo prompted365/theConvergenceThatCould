@@ -65,12 +65,13 @@ Defend meaning by measuring signals against fixed reference points (your 4-year 
 
 | Component | Purpose | Status |
 |-----------|---------|--------|
-| **Fusion Core** | Signal processing substrate | ✅ Production |
+| **Narrative Fusion Core** | Semantically-grounded media fusion & audio generation | ✅ Production |
+| **Intelligence Pipeline** | Web crawling, vector search, and market intelligence (Crawlset) | ✅ Production |
 | **GPUaaS** | Multi-provider GPU orchestration | ✅ Production |
-| **Webhook System** | Real-time event ingestion | ✅ Production |
-| **Audit System** | Supervised learning loop | ✅ Production |
+| **Audit System** | Supervised learning loop & meta-learning | ✅ Production |
 | **MeetGeek MCP** | Meeting intelligence tools | ✅ Production |
 | **Sunlink Adapter** | Solar image enhancement API | ✅ Production |
+| **Homeskillet Boris** | High-performance WASM orchestration engine | ✅ Production |
 
 ---
 
@@ -518,7 +519,24 @@ curl -X POST http://localhost:3000/webhook/meetgeek \
 
 ---
 
-## Project Structure
+## Submodules & Components
+
+### 🧠 [Narrative Fusion Core](src/narrative-fusion-core/README.md)
+The central nervous system of operationTorque. It combines **AudioX**'s narrative-aware media processing with **Fusion Core**'s signal correlation engine.
+- **Key Features**: Zone-aware correlation, Ethical constraints (Motivation Layer), AudioX integration.
+- **Tech**: TypeScript, Rust/WASM, Kafka.
+
+### 🕸️ [Intelligence Pipeline (Crawlset)](intelligence-pipeline/README.md)
+A production-grade web intelligence pipeline for gathering and analyzing external signals.
+- **Key Features**: High-performance crawling, RuVector integration, Market monitoring.
+- **Tech**: Python, Docker, Celery, RuVector.
+
+### 🦀 [Homeskillet Boris](crates/homeskillet_boris/README.md)
+The high-performance orchestration engine powered by Rust and WASM.
+- **Key Features**: Parallel execution (Strike pattern), 3-4.5x speedup, Type-safe mission execution.
+- **Tech**: Rust, WebAssembly.
+
+# Project Structure
 
 ```
 operationTorque/
