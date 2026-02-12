@@ -39,6 +39,7 @@ export type CommandCategory =
   | 'patterns'
   | 'podcast'
   | 'scheduler'
+  | 'sentiment'
   | 'system';
 
 export interface RadialMenuItem {
@@ -1167,6 +1168,157 @@ export class CommandPalette extends EventEmitter {
       keywords: ['correlation', 'matrix', 'patterns', 'cross-stream'],
       action: async () => this.showCorrelationMatrix()
     });
+
+    // ============= Sentiment Overlay Commands =============
+
+    this.registerCommand({
+      id: 'sentiment-toggle',
+      title: 'Toggle Sentiment Overlay',
+      description: 'Show/hide the real-time emotional sentiment overlay',
+      shortcut: 'cmd+shift+e',
+      category: 'sentiment',
+      keywords: ['sentiment', 'emotion', 'overlay', 'toggle', 'feeling', 'mood'],
+      action: async () => { this.emit('sentiment:toggle'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-mode-hud',
+      title: 'Sentiment: HUD Mode',
+      description: 'Switch overlay to professional HUD strip with metrics',
+      category: 'sentiment',
+      keywords: ['sentiment', 'hud', 'metrics', 'strip'],
+      action: async () => { this.emit('sentiment:mode', 'hud'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-mode-radar',
+      title: 'Sentiment: Radar Mode',
+      description: 'Switch overlay to emotional radar with zone quadrants',
+      category: 'sentiment',
+      keywords: ['sentiment', 'radar', 'radial', 'quadrant'],
+      action: async () => { this.emit('sentiment:mode', 'radar'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-mode-veil',
+      title: 'Sentiment: Veil Mode',
+      description: 'Switch overlay to semi-transparent color wash',
+      category: 'sentiment',
+      keywords: ['sentiment', 'veil', 'color', 'wash', 'transparent'],
+      action: async () => { this.emit('sentiment:mode', 'veil'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-cycle-mode',
+      title: 'Cycle Sentiment Mode',
+      description: 'Cycle through HUD → Radar → Veil',
+      shortcut: 'cmd+shift+m',
+      category: 'sentiment',
+      keywords: ['sentiment', 'cycle', 'mode', 'next'],
+      action: async () => { this.emit('sentiment:cycle-mode'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-purpose-creator',
+      title: 'Sentiment: Creator View',
+      description: 'Full metrics for video editing decisions',
+      category: 'sentiment',
+      keywords: ['sentiment', 'creator', 'editing', 'full'],
+      action: async () => { this.emit('sentiment:purpose', 'creator'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-purpose-broadcast',
+      title: 'Sentiment: Broadcast View',
+      description: 'Minimal overlay for live audience',
+      category: 'sentiment',
+      keywords: ['sentiment', 'broadcast', 'live', 'audience', 'minimal'],
+      action: async () => { this.emit('sentiment:purpose', 'broadcast'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-purpose-governance',
+      title: 'Sentiment: Governance View',
+      description: 'Ethical constraint monitoring + full metrics',
+      category: 'sentiment',
+      keywords: ['sentiment', 'governance', 'ethical', 'constraint', 'monitor'],
+      action: async () => { this.emit('sentiment:purpose', 'governance'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-audiox-passive',
+      title: 'AudioX Bridge: Passive',
+      description: 'Disable AudioX sonic response to sentiment',
+      category: 'sentiment',
+      keywords: ['audiox', 'passive', 'off', 'mute', 'silent'],
+      action: async () => { this.emit('sentiment:audiox', 'passive'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-audiox-reactive',
+      title: 'AudioX Bridge: Reactive',
+      description: 'AudioX responds to zone transitions with crossfades',
+      category: 'sentiment',
+      keywords: ['audiox', 'reactive', 'crossfade', 'transition', 'sound'],
+      action: async () => { this.emit('sentiment:audiox', 'reactive'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-audiox-modulate',
+      title: 'AudioX Bridge: Modulate (Experimental)',
+      description: 'Continuous emotional vector modulation of audio parameters',
+      category: 'sentiment',
+      keywords: ['audiox', 'modulate', 'continuous', 'experimental', 'vector'],
+      action: async () => { this.emit('sentiment:audiox', 'modulate'); }
+    });
+
+    this.registerCommand({
+      id: 'sentiment-show-arc',
+      title: 'Show Sentiment Arc',
+      description: 'Display temporal sentiment arc and trend data',
+      category: 'sentiment',
+      keywords: ['sentiment', 'arc', 'temporal', 'trend', 'history'],
+      action: async () => { this.emit('sentiment:show-arc'); }
+    });
+
+    // ============= Debate Overlay Commands =============
+
+    this.registerCommand({
+      id: 'debate-toggle',
+      title: 'Toggle Debate Overlay',
+      description: 'Show/hide the real-time debate analysis overlay',
+      shortcut: 'cmd+shift+d',
+      category: 'sentiment',
+      keywords: ['debate', 'overlay', 'toggle', 'presidential', 'analysis'],
+      action: async () => { this.emit('debate:toggle'); }
+    });
+
+    this.registerCommand({
+      id: 'debate-cycle-mode',
+      title: 'Cycle Debate Mode',
+      description: 'Cycle through debate-hud / debate-broadcast / debate-governance',
+      category: 'sentiment',
+      keywords: ['debate', 'mode', 'cycle', 'hud', 'broadcast', 'governance'],
+      action: async () => { this.emit('debate:cycle-mode'); }
+    });
+
+    this.registerCommand({
+      id: 'debate-speaker-focus',
+      title: 'Focus Speaker',
+      description: 'Highlight a specific speaker in the debate overlay',
+      category: 'sentiment',
+      keywords: ['debate', 'speaker', 'focus', 'highlight'],
+      action: async () => { this.emit('debate:speaker-focus'); }
+    });
+
+    this.registerCommand({
+      id: 'debate-topic-panel',
+      title: 'Toggle Topic Panel',
+      description: 'Show/hide the topic cross-reference panel',
+      category: 'sentiment',
+      keywords: ['debate', 'topic', 'panel', 'cross-reference', 'transcript'],
+      action: async () => { this.emit('debate:topic-panel'); }
+    });
   }
 
   /**
@@ -1208,7 +1360,7 @@ export class CommandPalette extends EventEmitter {
           { label: 'EESystem', angle: 120, action: async () => this.switchContext({ venture: 'eesystem' }) },
           { label: 'Forge', angle: 180, action: async () => this.switchContext({ venture: 'forge' }) },
           { label: 'Ubiquity', angle: 240, action: async () => this.switchContext({ venture: 'ubiquity' }) },
-          { label: 'Global', angle: 300, action: async () => this.switchContext({}) }
+          { label: 'Global', angle: 300, action: async () => this.switchContext({ venture: 'global' }) }
         ]
       },
       {

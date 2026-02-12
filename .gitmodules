@@ -1,0 +1,6 @@
+[submodule "vendor/ruvector"]
+	path = vendor/ruvector
+	url = https://github.com/ruvnet/ruvector.git
+[submodule "vendor/crawlset"]
+	path = vendor/crawlset
+	url = https://github.com/prompted365/crawlset.git
