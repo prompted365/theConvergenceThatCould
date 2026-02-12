@@ -2,7 +2,7 @@ import express, { Request, Response, NextFunction } from "express";
 import { createHmac, timingSafeEqual } from "crypto";
 import { getFusionCore } from "../fusion-core/index.js";
 import { getAuditSystem } from "./audit-system.js";
-import { promises as fs } from "fs";
+import { promises as fs, mkdirSync } from "fs";
 import path from "path";
 
 /**
@@ -20,7 +20,7 @@ const WEBHOOK_PORT = parseInt(process.env.WEBHOOK_PORT || "3000");
 const LOG_DIR = path.join(process.cwd(), "webhook-logs");
 
 // Ensure log directory exists
-await fs.mkdir(LOG_DIR, { recursive: true });
+mkdirSync(LOG_DIR, { recursive: true });
 
 interface WebhookEvent {
     event: string;
@@ -446,7 +446,7 @@ export class WebhookServer {
 }
 
 // Start server if run directly
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (require.main === module) {
     const server = new WebhookServer();
     server.start();
 }

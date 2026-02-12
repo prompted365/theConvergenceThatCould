@@ -570,7 +570,7 @@ export class MeetingTools {
             async (args) => {
                 try {
                     const auditSystem = await getAuditSystem();
-                    const result = await auditSystem.applyAdjustments(args.adjustments);
+                    const result = await auditSystem.applyAdjustments(args.adjustments as Array<{ type: string; approved: boolean; modified_value?: any }>);
 
                     return {
                         content: [{

@@ -62,12 +62,12 @@ interface ClaudeCorrections {
 }
 
 interface AccuracyScores {
-    content_vectors_accuracy: number;
-    mission_alignment_accuracy: number;
-    actor_assessment_accuracy: number;
-    pattern_prediction_accuracy: number;
-    routing_accuracy: number;
     overall_accuracy: number;
+    content_vectors_accuracy?: number;
+    mission_alignment_accuracy?: number;
+    actor_assessment_accuracy?: number;
+    pattern_prediction_accuracy?: number;
+    routing_accuracy?: number;
 }
 
 interface FeedbackRecord {

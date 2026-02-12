@@ -711,7 +711,7 @@ export function getMonitoringSystem(): MonitoringSystem {
 }
 
 // Start monitoring if run directly as daemon
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (require.main === module) {
     const monitoring = getMonitoringSystem();
 
     console.log("🔍 operationTorque Monitoring System");
