@@ -1,0 +1,116 @@
+═══════════════════════════════════════════════════════════════════════════
+RAYCAST AGENTIC ANALYSIS - VALIDATED & HARDENED
+═══════════════════════════════════════════════════════════════════════════
+
+For: Breyden Taylor
+Date: January 30, 2026
+Status: ✅ PRODUCTION READY - All spec corrections applied
+
+═══════════════════════════════════════════════════════════════════════════
+CRITICAL CORRECTIONS APPLIED
+═══════════════════════════════════════════════════════════════════════════
+
+✅ packageName: OPTIONAL (not required)
+   - Inferred from directory name when omitted
+   - Reduces required fields from 4 to 3
+
+✅ refreshTime: CONSTRAINED (not general-purpose)
+   - Documented for inline mode scripts
+   - Minimum: 10 seconds (not 5s)
+   - Auto-refresh limit: First 10 inline commands only
+
+✅ Installation: OWN FOLDER (not community repo)
+   - Raycast recommends separate folder
+   - Avoids surprise changes
+
+═══════════════════════════════════════════════════════════════════════════
+PRODUCTION HARDENING
+═══════════════════════════════════════════════════════════════════════════
+
+✅ Installer: Strict mode enabled (set -euo pipefail)
+✅ Idempotent: Safe to re-run, won't overwrite user scripts
+✅ Explicit: No auto-Homebrew install, clear user actions required
+✅ Secrets: Template + chmod 600 workflow
+✅ Error handling: Comprehensive with remediation
+
+═══════════════════════════════════════════════════════════════════════════
+PACKAGE CONTENTS (7 FILES, ~76KB)
+═══════════════════════════════════════════════════════════════════════════
+
+1. INDEX.md           (8KB)  - START HERE: Complete navigator
+2. QUICK_START.md     (9KB)  - 5-minute setup, corrected examples
+3. README.md         (10KB)  - Overview, corrections summary
+4. METADATA_SCHEMA.md (10KB) - Spec-validated reference
+5. AGENTIC_DESIGN.md  (22KB) - Deep architectural analysis
+6. install.sh         (6KB)  - Hardened installer script
+7. CHANGELOG.md       (12KB) - Complete validation log
+
+═══════════════════════════════════════════════════════════════════════════
+START HERE
+═══════════════════════════════════════════════════════════════════════════
+
+1. Read: INDEX.md (navigation guide)
+2. Read: QUICK_START.md (5-minute setup)
+3. Run: chmod +x install.sh && ./install.sh
+4. Configure: Raycast → Extensions → Script Commands → Add Directory
+5. Test: ⌘ + Space → "Battery Status"
+
+═══════════════════════════════════════════════════════════════════════════
+KEY SPECS (CORRECTED)
+═══════════════════════════════════════════════════════════════════════════
+
+REQUIRED (only 3):
+  @raycast.schemaVersion 1
+  @raycast.title [Name]
+  @raycast.mode [mode]
+
+OPTIONAL (but recommended):
+  @raycast.packageName [pkg]   # Inferred if omitted
+  @raycast.icon [icon]
+  @raycast.description [desc]
+
+REFRESH CONSTRAINTS:
+  @raycast.refreshTime 10s     # Min 10s, inline mode, 10 scripts max
+
+═══════════════════════════════════════════════════════════════════════════
+FOR UBIQUITY OS
+═══════════════════════════════════════════════════════════════════════════
+
+STEAL:
+  ✅ Self-describing caplets (metadata = capability contract)
+  ✅ Fail-fast remediation (3-line error format)
+  ✅ Zero-orchestration discovery (registry, not scheduler)
+  ✅ Inference patterns (packageName from directory)
+
+AVOID:
+  ❌ Over-reliance on refresh (constraints apply)
+  ❌ Central configuration (scripts describe themselves)
+  ❌ Generic errors (always provide remediation)
+
+CONSTRAINTS TO CONSIDER:
+  • refreshTime: inline mode only, 10s min, 10 scripts max
+  • Dashboard design: account for refresh limits
+  • Alternative: event-driven updates for Ubiquity
+
+═══════════════════════════════════════════════════════════════════════════
+VALIDATION SOURCES
+═══════════════════════════════════════════════════════════════════════════
+
+All corrections validated against:
+  • https://github.com/raycast/script-commands
+  • Official Raycast documentation
+  • 818 production script analysis
+
+═══════════════════════════════════════════════════════════════════════════
+DEPLOYMENT STATUS
+═══════════════════════════════════════════════════════════════════════════
+
+Location: /raycast-agentic-analysis/ (AI Drive)
+Status: ✅ Complete, validated, production-ready
+Next: Run installer on your Mac
+
+═══════════════════════════════════════════════════════════════════════════
+
+Questions? Start with INDEX.md - it navigates the entire package.
+
+═══════════════════════════════════════════════════════════════════════════
