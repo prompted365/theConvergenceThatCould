@@ -8,6 +8,7 @@ pub mod cadence;
 pub mod boundary;
 pub mod state;
 pub mod errors;
+pub mod context;
 
 #[cfg(feature = "wasm")]
 pub mod wasm;
@@ -27,6 +28,7 @@ pub use strike::StrikeExecutor;
 pub use cadence::CadenceConductor;
 pub use state::BorisState;
 pub use errors::BorisError;
+pub use context::{BorisContextCoordinator, ContextCoordinationResult, ContextCoordinatorConfig};
 
 // Re-export key types for convenience
 pub use fusion::{Fragment, FusionResult};

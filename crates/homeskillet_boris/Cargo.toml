@@ -27,6 +27,9 @@ chrono = { version = "0.4", features = ["serde"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
+# Context coordination (casial substrate)
+casial-core = { version = "0.1", optional = true }
+
 # WASM support (optional)
 wasm-bindgen = { version = "0.2", optional = true }
 wasm-bindgen-futures = { version = "0.4", optional = true }
@@ -43,6 +46,7 @@ wasm-bindgen-test = "0.3"
 
 [features]
 default = []
+casial = ["casial-core"]
 wasm = [
     "wasm-bindgen",
     "wasm-bindgen-futures",
