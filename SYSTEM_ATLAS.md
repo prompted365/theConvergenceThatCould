@@ -134,14 +134,27 @@ Self-optimizing loop with state checkpointing and error recovery.
 
 Scheduled tasks including EESystem weekly podcast NER extraction to Airtable.
 
-#### Agent Zero (Manor Superintendent)
+#### Agent Zero (Manor Superintendent — "Mogul")
 - **Location**: `vendor/agent-zero/`
 - **Language**: Python
-- **Ownership**: Third-party (frdel/agent-zero) + Custom Prompt ⭐
-- **Status**: Active Development
+- **Ownership**: Third-party (frdel/agent-zero) + Custom Profile ⭐
+- **Status**: Production ✅
 - **Port**: 50080 (Web UI)
+- **Profile**: `agents/superintendent/`
 
 Autonomous superintendent with sub-agent delegation, terminal access, and full workspace control. Custom prompt profile enforces Canon governance and Reality-First principles.
+
+**Bicameral Memory Architecture:**
+Mogul operates a dual memory system — FAISS (flat cosine similarity) for fast episodic recall and RuVector (HNSW + GNN self-learning) for deep topological context. The Quiver Drift Tracker measures Jaccard distance between the two result sets every iteration. When drift exceeds 0.60, RuVector's structurally unique findings are injected as a `[COLLECTIVE CENTER]` prompt, forcing mathematical re-centering before the next response.
+
+**Native Tools:**
+- `ruvector_query` — Direct HNSW+GNN search, insert, graph queries, collection management
+- `crawlset_extract` — Web intelligence extraction via Crawlset pipeline (Playwright + Celery)
+- `boris_strike` — Homeskillet Boris parallel orchestration + EESystem Harpoon compliance scans
+
+**Lifecycle Extensions:**
+- `_55_quiver_memory_sync` (monologue_end) — Dual-writes every new memory to both FAISS and RuVector
+- `_55_quiver_drift_tracker` (message_loop_prompts_after) — Measures FAISS↔RuVector divergence, injects Collective Center on high drift
 
 #### EESystem Harpoon (Pipeline Orchestrator)
 - **Location**: `crates/eesystem_harpoon/`
@@ -275,6 +288,20 @@ URLs → Crawlset (Playwright) → Parse → Extract → Enrich →
   RuVector Embeddings → HNSW + GNN Search → Results
 ```
 
+### Bicameral Memory (Mogul)
+
+```
+New Memory → FAISS (local flat cosine) ─────────────────┐
+           → RuVector (HNSW + GNN self-learning) ───────┤
+                                                          ▼
+Every iteration: Query BOTH systems with current context
+           → FAISS results (top 8)
+           → RuVector results (top 8)
+           → Jaccard distance = 1 - |intersection|/|union|
+           → If drift ≥ 0.60: Inject [COLLECTIVE CENTER]
+             (RuVector-unique memories → prompt extras)
+```
+
 ### GPU Enhancement
 
 ```
@@ -319,6 +346,8 @@ Assessment → Sunlink (3001) → Provider Selection →
 | RuVector            | Search Speedup      | 150x-12,500x  |
 | Sunlink HuggingFace | Latency             | 3-5s          |
 | Crawlset            | Pages/sec           | 10-20         |
+| Quiver Drift        | Measurement         | Per-iteration  |
+| Quiver Drift        | Threshold           | 0.60 Jaccard   |
 
 ---
 

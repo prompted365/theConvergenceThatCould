@@ -5,13 +5,18 @@ services:
       dockerfile: DockerfileLocal
     container_name: manor-superintendent
     ports:
-      - "50080:50080"
+      - "50080:80"
     volumes:
-      - ./vendor/agent-zero:/app
+      # Persistence: maps /a0/usr so chats, memory, projects, settings survive restarts
+      - ./vendor/agent-zero/usr:/a0/usr
+      # Config: .env for API keys and agent profile
+      - ./vendor/agent-zero/.env:/a0/.env
+      # Workspace: full operationTorque repo accessible to Mogul
       - ./:/workspace/operationTorque
-    env_file:
-      - ./vendor/agent-zero/.env
     environment:
       - WORKSPACE_DIR=/workspace/operationTorque
-    network_mode: "host"
+      - RUVECTOR_URL=http://host.docker.internal:6334
+      - CRAWLSET_URL=http://host.docker.internal:8001
+      - RUVECTOR_MOGUL_COLLECTION=mogul_memory
+      - QUIVER_DRIFT_THRESHOLD=0.60
     restart: unless-stopped
