@@ -3,7 +3,7 @@
     "command": "node",
     "args": ["/Users/breydentaylor/meetgeek-mcp-torque/dist/index.js"],
     "env": {
-      "MEETGEEK_API_KEY": "us-FzMUzNmdudtIOjMP70uKtHIr8pC94UELOZJCBuRUDVeUJr4K8dLcmWwj7jqx2jWJIaw90gk7POmVclpzdG7QWXovlGLSfU3ISIWW1EqgNpmU7BnklqSZts4CWUUZq",
+      "MEETGEEK_API_KEY": "${MEETGEEK_API_KEY}",
       "MEETGEEK_BASE_URL": "https://api.meetgeek.ai"
     }
   }

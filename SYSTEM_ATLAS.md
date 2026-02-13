@@ -12,7 +12,7 @@ operationTorque is a production-grade intelligence orchestration platform combin
 The system enforces Reality-First principles through rigorous governance (The Canon), creating autonomous agents that operate with explicit covenants, verifiable boundaries, and human-in-the-loop validation.
 
 **Owner**: Prompted365
-**Key Components**: 13 user-created systems + 2 vendor integrations (RuVector, Raycast patterns)
+**Key Components**: 14 user-created systems + 3 vendor integrations (RuVector, Raycast patterns, Agent Zero)
 
 ---
 
@@ -134,6 +134,23 @@ Self-optimizing loop with state checkpointing and error recovery.
 
 Scheduled tasks including EESystem weekly podcast NER extraction to Airtable.
 
+#### Agent Zero (Manor Superintendent)
+- **Location**: `vendor/agent-zero/`
+- **Language**: Python
+- **Ownership**: Third-party (frdel/agent-zero) + Custom Prompt ⭐
+- **Status**: Active Development
+- **Port**: 50080 (Web UI)
+
+Autonomous superintendent with sub-agent delegation, terminal access, and full workspace control. Custom prompt profile enforces Canon governance and Reality-First principles.
+
+#### EESystem Harpoon (Pipeline Orchestrator)
+- **Location**: `crates/eesystem_harpoon/`
+- **Language**: Rust
+- **Ownership**: User-created ⭐
+- **Status**: Active Development
+
+Rust-driven orchestrator for the EESystem podcast production pipeline. Uses Boris Strike Patterns for parallel phase execution and Aho-Corasick EpitaphGuard for compiled FDA compliance enforcement. Blocks toxic medical claims in microseconds before disk write.
+
 #### MeetGeek MCP Server
 - **Location**: `src/index.ts`, `src/tools/meeting-tools.ts`
 - **Language**: TypeScript
@@ -180,6 +197,12 @@ Context-aware command system with 100+ commands, including debate overlay shortc
 │                    (Defend Meaning, Measure Signals)                │
 ├────────────────────────────────────────────────────────────────────┤
 │                                                                      │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │              SUPERINTENDENT LAYER (Agent Zero :50080)        │  │
+│  │  Autonomous Manor Manager · Sub-agent Delegation · Canon    │  │
+│  │  EESystem Harpoon (Rust) · Compiled Compliance · Oversight  │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│              │ delegates to ↓                                        │
 │  ┌──────────────────────────────────────────────────────────────┐  │
 │  │                  CORE PROCESSING LAYER                       │  │
 │  ├──────────────────────────────────────────────────────────────┤  │
@@ -319,6 +342,7 @@ Assessment → Sunlink (3001) → Provider Selection →
 ### Third-Party
 1. **RuVector** (ruvnet/ruvector) - Vector database
 2. **Raycast** (inspiration for Torque UI)
+3. **Agent Zero** (frdel/agent-zero) - Autonomous superintendent
 
 ### External Services
 - HuggingFace, Cloudflare AI, Hosted.AI, MeetGeek, Overshoot AI
@@ -335,6 +359,8 @@ Assessment → Sunlink (3001) → Provider Selection →
 | RuVector           | 6333 | Vector search                    |
 | Redis              | 6379 | Task queue + cache               |
 | Kafka              | 9092 | Telemetry streaming              |
+| Crawlset           | 8001 | Intelligence pipeline            |
+| Superintendent     | 50080| Agent Zero UI                    |
 
 ---
 
@@ -345,6 +371,7 @@ Assessment → Sunlink (3001) → Provider Selection →
   - intelligence-pipeline (Crawlset)
   - vendor/crawlset
   - vendor/ruvector
+  - vendor/agent-zero (Manor Superintendent)
   - inspiration/* (68+ reference implementations)
 ```
 

@@ -126,3 +126,7 @@ intelligence-pipeline/backend/.ms-playwright/
 vendor/crawlset/.env
 vendor/crawlset/data/
 vendor/crawlset/logs/
+
+# Agent Zero secrets + runtime
+vendor/agent-zero/.env
+vendor/agent-zero/usr/

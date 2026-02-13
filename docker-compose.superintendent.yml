@@ -1,0 +1,17 @@
+services:
+  superintendent-zero:
+    build:
+      context: ./vendor/agent-zero
+      dockerfile: DockerfileLocal
+    container_name: manor-superintendent
+    ports:
+      - "50080:50080"
+    volumes:
+      - ./vendor/agent-zero:/app
+      - ./:/workspace/operationTorque
+    env_file:
+      - ./vendor/agent-zero/.env
+    environment:
+      - WORKSPACE_DIR=/workspace/operationTorque
+    network_mode: "host"
+    restart: unless-stopped

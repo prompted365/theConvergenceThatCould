@@ -1,3 +1,6 @@
+> **Note:** This processor has been superseded by Agent Zero (Manor Superintendent)
+> at `vendor/agent-zero/`. Kept as lightweight fallback reference.
+
 # operationTorque Autonomous Agent
 
 Autonomous processing system for signal queue management and learning optimization.

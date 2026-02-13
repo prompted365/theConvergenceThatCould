@@ -4,3 +4,6 @@
 [submodule "vendor/crawlset"]
 	path = vendor/crawlset
 	url = https://github.com/prompted365/crawlset.git
+[submodule "vendor/agent-zero"]
+	path = vendor/agent-zero
+	url = https://github.com/frdel/agent-zero

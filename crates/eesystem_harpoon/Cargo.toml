@@ -1,0 +1,27 @@
+[package]
+name = "eesystem_harpoon"
+version = "0.1.0"
+edition = "2021"
+authors = ["Prompted LLC <breyden@prompted.com>"]
+description = "Rust-driven EESystem podcast pipeline orchestrator with compiled compliance"
+
+[dependencies]
+homeskillet_boris = { path = "../homeskillet_boris" }
+aho-corasick = "1.1"
+tokio = { version = "1", features = ["full", "process"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1.0", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+
+[[bin]]
+name = "eesystem_harpoon"
+path = "src/main.rs"
+
+[dev-dependencies]
+tokio-test = "0.4"
