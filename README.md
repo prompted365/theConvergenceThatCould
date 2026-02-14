@@ -150,9 +150,9 @@ Enhance solar assessment imagery from 512×512px to 2048×2048px using Real-ESRG
 ### Quick Example
 
 ```typescript
-import { SunlinkGpuClient } from './src/sunlink-adapter/client.js';
+import { GpuAdapterClient } from './src/gpu-adapter/client.js';
 
-const client = new SunlinkGpuClient({
+const client = new GpuAdapterClient({
   baseUrl: 'http://localhost:3001'
 });
 

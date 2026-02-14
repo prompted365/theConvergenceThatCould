@@ -49,7 +49,7 @@ export const ZONE_COLORS: Record<string, { primary: string; secondary: string; g
     [ZoneType.OPENER]:       { primary: "#4A90D9", secondary: "#2C5F8A", glow: "rgba(74, 144, 217, 0.3)" },   // Blue
     [ZoneType.WASTELAND]:    { primary: "#D94A4A", secondary: "#8A2C2C", glow: "rgba(217, 74, 74, 0.3)" },    // Red
     [ZoneType.MODERN_WORLD]: { primary: "#E8E8E8", secondary: "#B0B0B0", glow: "rgba(232, 232, 232, 0.3)" },  // White
-    [ZoneType.EESYSTEM]:     { primary: "#D4AA4A", secondary: "#8A7030", glow: "rgba(212, 170, 74, 0.3)" },   // Gold
+    [ZoneType.RESOLUTION]:     { primary: "#D4AA4A", secondary: "#8A7030", glow: "rgba(212, 170, 74, 0.3)" },   // Gold
     [ZoneType.UNKNOWN]:      { primary: "#808080", secondary: "#505050", glow: "rgba(128, 128, 128, 0.2)" },  // Gray
     [ZoneType.CUSTOM]:       { primary: "#9B59B6", secondary: "#6C3483", glow: "rgba(155, 89, 182, 0.3)" },   // Purple
 };
@@ -98,7 +98,7 @@ export interface OverlayState {
             opener: number;
             wasteland: number;
             modern: number;
-            eesystem: number;
+            resolution: number;
         };
     };
 
@@ -154,7 +154,7 @@ export class OverlayController {
         // Initialize with empty state
         const emptyVector: EmotionalVector = {
             valence: 0, arousal: 0, dominance: 0, coherence: 0,
-            zoneAffinity: { opener: 0.25, wasteland: 0.25, modern: 0.25, eesystem: 0.25 },
+            zoneAffinity: { opener: 0.25, wasteland: 0.25, modern: 0.25, resolution: 0.25 },
             dominantZone: ZoneType.UNKNOWN,
             motivationLayer: MotivationLayer.COGNITIVE,
             suppressed: false,
@@ -315,7 +315,7 @@ export class OverlayController {
                         zone === ZoneType.OPENER ? "opener"
                         : zone === ZoneType.WASTELAND ? "wasteland"
                         : zone === ZoneType.MODERN_WORLD ? "modern"
-                        : "eesystem"
+                        : "resolution"
                     ] || 0,
                 },
                 motivation: {

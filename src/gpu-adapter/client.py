@@ -1,7 +1,7 @@
 """
-Sunlink GPUaaS Client
+GPU AdapteraaS Client
 
-Python client for calling Sunlink GPUaaS Adapter API
+Python client for calling GPU AdapteraaS Adapter API
 Use this from Python Lambda functions, Flask/FastAPI backends, or scripts
 """
 
@@ -57,12 +57,12 @@ class MonthlyUsage:
     images_enhanced: int
 
 
-class SunlinkGpuClient:
+class GpuAdapterClient:
     """
-    Client for Sunlink GPUaaS Adapter API
+    Client for GPU AdapteraaS Adapter API
 
     Usage:
-        client = SunlinkGpuClient(base_url="http://localhost:3001")
+        client = GpuAdapterClient(base_url="http://localhost:3001")
 
         # Enhance single image
         result = client.enhance_image(
@@ -285,29 +285,29 @@ class SunlinkGpuClient:
 
             return response.json()
         except requests.exceptions.Timeout:
-            raise RuntimeError(f"Sunlink GPU API request timeout ({self.timeout}s)")
+            raise RuntimeError(f"GPU Adapter API request timeout ({self.timeout}s)")
         except requests.exceptions.RequestException as e:
-            raise RuntimeError(f"Sunlink GPU API error: {e}")
+            raise RuntimeError(f"GPU Adapter API error: {e}")
 
 
 # Singleton instance
-_client_instance: Optional[SunlinkGpuClient] = None
+_client_instance: Optional[GpuAdapterClient] = None
 
 
-def get_sunlink_gpu_client(base_url: str = None, timeout: int = 120) -> SunlinkGpuClient:
+def get_gpu_adapter_client(base_url: str = None, timeout: int = 120) -> GpuAdapterClient:
     """
-    Get singleton Sunlink GPU client
+    Get singleton GPU Adapter client
 
     Args:
         base_url: API base URL (optional)
         timeout: Request timeout in seconds (optional)
 
     Returns:
-        SunlinkGpuClient instance
+        GpuAdapterClient instance
     """
     global _client_instance
 
     if _client_instance is None:
-        _client_instance = SunlinkGpuClient(base_url=base_url, timeout=timeout)
+        _client_instance = GpuAdapterClient(base_url=base_url, timeout=timeout)
 
     return _client_instance

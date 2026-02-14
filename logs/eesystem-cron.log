@@ -746,3 +746,39 @@ Mock pattern detection: Successfully completed (mock)
 [2026-01-08 13:23:04] [INFO] ========================================
 [2026-01-08 13:23:04] [SUCCESS] All steps completed successfully!
 [2026-01-08 13:23:04] [INFO] Lock file removed
+[2026-01-29 10:00:01] [INFO] ========================================
+[2026-01-29 10:00:01] [INFO] Starting EESystem Weekly RSS Sync
+[2026-01-29 10:00:01] [INFO] ========================================
+[2026-01-29 10:00:01] [INFO] Timestamp: 2026-01-29 10:00:01
+[2026-01-29 10:00:01] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-01-29 10:00:01] [INFO] PID: 24220
+[2026-01-29 10:00:01] [INFO] ========================================
+[2026-01-29 10:00:01] [INFO] Lock file created (PID: 24220)
+[2026-01-29 10:00:01] [INFO] Checking dependencies...
+[2026-01-29 10:00:01] [ERROR] Missing dependencies: npx ts-node
+[2026-01-29 10:00:01] [INFO] Lock file removed
+[2026-01-29 10:00:01] [ERROR] Script failed with exit code: 2
+[2026-02-05 10:00:01] [INFO] ========================================
+[2026-02-05 10:00:01] [INFO] Starting EESystem Weekly RSS Sync
+[2026-02-05 10:00:01] [INFO] ========================================
+[2026-02-05 10:00:01] [INFO] Timestamp: 2026-02-05 10:00:01
+[2026-02-05 10:00:01] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-02-05 10:00:01] [INFO] PID: 38654
+[2026-02-05 10:00:01] [INFO] ========================================
+[2026-02-05 10:00:01] [INFO] Lock file created (PID: 38654)
+[2026-02-05 10:00:01] [INFO] Checking dependencies...
+[2026-02-05 10:00:01] [ERROR] Missing dependencies: npx ts-node
+[2026-02-05 10:00:01] [INFO] Lock file removed
+[2026-02-05 10:00:01] [ERROR] Script failed with exit code: 2
+[2026-02-12 10:00:01] [INFO] ========================================
+[2026-02-12 10:00:01] [INFO] Starting EESystem Weekly RSS Sync
+[2026-02-12 10:00:01] [INFO] ========================================
+[2026-02-12 10:00:01] [INFO] Timestamp: 2026-02-12 10:00:01
+[2026-02-12 10:00:01] [INFO] Script: /Users/breydentaylor/operationTorque/cron/eesystem-weekly.sh
+[2026-02-12 10:00:01] [INFO] PID: 43145
+[2026-02-12 10:00:01] [INFO] ========================================
+[2026-02-12 10:00:01] [INFO] Lock file created (PID: 43145)
+[2026-02-12 10:00:01] [INFO] Checking dependencies...
+[2026-02-12 10:00:01] [ERROR] Missing dependencies: npx ts-node
+[2026-02-12 10:00:01] [INFO] Lock file removed
+[2026-02-12 10:00:01] [ERROR] Script failed with exit code: 2

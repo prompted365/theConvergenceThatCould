@@ -159,7 +159,7 @@ The **Narrative Fusion Core** has completed Phase 0-3 implementation, delivering
 │   ┌─────────────────────────────────────────────────────┐   │
 │   │  MITO Dataset (41 clips from T7 Shield)            │   │
 │   │  k-NN Classification                                │   │
-│   │  OPENER / WASTELAND / MODERN_WORLD / EESYSTEM      │   │
+│   │  OPENER / WASTELAND / MODERN_WORLD / RESOLUTION     │   │
 │   │  Confidence: 0.0 - 1.0                             │   │
 │   └─────────────────────────────────────────────────────┘   │
 └────────────────────────┬────────────────────────────────────┘

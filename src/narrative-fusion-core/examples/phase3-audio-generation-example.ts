@@ -129,7 +129,7 @@ function createExampleSignals(): NarrativeSignal[] {
     },
   });
 
-  // Signal 4: EESYSTEM - Natural emergence
+  // Signal 4: RESOLUTION - Natural emergence
   signals.push({
     id: 'sig-eesystem-001',
     source: 'example' as any,
@@ -138,7 +138,7 @@ function createExampleSignals(): NarrativeSignal[] {
     anchors: [],
     timestamp: new Date(),
     narrative: {
-      zone: ZoneType.EESYSTEM,
+      zone: ZoneType.RESOLUTION,
       motivationLayer: MotivationLayer.TRANSCENDENT,
       intent: 'Dissolution into the natural world, emergence of life',
       constraints: [],
@@ -223,7 +223,7 @@ async function example2ZoneCrossfades(): Promise<void> {
   const transitions = [
     { from: ZoneType.OPENER, to: ZoneType.WASTELAND },
     { from: ZoneType.WASTELAND, to: ZoneType.MODERN_WORLD },
-    { from: ZoneType.MODERN_WORLD, to: ZoneType.EESYSTEM },
+    { from: ZoneType.MODERN_WORLD, to: ZoneType.RESOLUTION },
   ];
 
   console.log('\nCrossfade Specifications:');

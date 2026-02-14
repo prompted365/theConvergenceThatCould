@@ -83,7 +83,7 @@ export abstract class BaseManifoldOperator implements ManifoldOperator {
       [ZoneType.OPENER]: 0.0,
       [ZoneType.WASTELAND]: 0.33,
       [ZoneType.MODERN_WORLD]: 0.66,
-      [ZoneType.EESYSTEM]: 1.0,
+      [ZoneType.RESOLUTION]: 1.0,
       [ZoneType.CUSTOM]: 0.5,
       [ZoneType.UNKNOWN]: 0.5,
     };
@@ -393,7 +393,7 @@ export class OperatorSimulator {
       [ZoneType.OPENER]: 0.0,
       [ZoneType.WASTELAND]: 0.33,
       [ZoneType.MODERN_WORLD]: 0.66,
-      [ZoneType.EESYSTEM]: 1.0,
+      [ZoneType.RESOLUTION]: 1.0,
       [ZoneType.CUSTOM]: 0.5,
       [ZoneType.UNKNOWN]: 0.5,
     };

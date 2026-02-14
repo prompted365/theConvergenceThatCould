@@ -214,25 +214,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "eesystem_harpoon"
-version = "0.1.0"
-dependencies = [
- "aho-corasick",
- "anyhow",
- "chrono",
- "clap",
- "homeskillet_boris",
- "serde",
- "serde_json",
- "thiserror",
- "tokio",
- "tokio-test",
- "tracing",
- "tracing-subscriber",
- "uuid",
-]
-
-[[package]]
 name = "errno"
 version = "0.3.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -277,6 +258,25 @@ dependencies = [
  "libc",
  "r-efi",
  "wasip2",
+]
+
+[[package]]
+name = "harpoon"
+version = "0.1.0"
+dependencies = [
+ "aho-corasick",
+ "anyhow",
+ "chrono",
+ "clap",
+ "homeskillet_boris",
+ "serde",
+ "serde_json",
+ "thiserror",
+ "tokio",
+ "tokio-test",
+ "tracing",
+ "tracing-subscriber",
+ "uuid",
 ]
 
 [[package]]

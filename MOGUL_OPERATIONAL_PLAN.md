@@ -173,35 +173,63 @@ epitaphs = memory_load(
 
 ## 4. COMPLIANCE OVERSIGHT
 
-### 4.1 EESystem Harpoon Scanner
+### 4.1 Harpoon Compliance Scanner
 
-**Tool:** `cargo run --release -p eesystem_harpoon -- scan --path <dir>`
-**Purpose:** Aho-Corasick pattern matching for FDA compliance violations
-**Location:** `crates/eesystem_harpoon/`
+**Two scanning modes:**
+
+**Legacy (monolithic):** `boris_strike` action `scan`
+- `cargo run --release -p harpoon -- scan --path <dir>`
+- Uses hardcoded 17 critical + 10 warning compliance terms (EpitaphGuard)
+- Backward-compatible, unchanged
+
+**Modular (composable):** `boris_strike` action `module_scan`
+- `cargo run --release -p harpoon -- module-scan --path <dir> --modules-dir <path>`
+- Loads pattern modules from `compliance-modules/` directory
+- Supports domain filtering (`--domain canon`), module cherry-picking (`--modules fda_extended,solar_claims`), and discovery (`--list-modules`)
+- Three severity tiers: Critical (hard block), Warning (soft flag), Detect (informational)
+- Every match carries provenance: module_id, domain, severity, position, context
+
+**Location:** `crates/harpoon/` (Rust) + `compliance-modules/` (JSON module registry)
+
+**Available Modules:**
+
+| Module | Domain | Always On | Purpose |
+|--------|--------|-----------|---------|
+| `fda_core` | compliance.fda | yes | 17 critical + 10 warning FDA terms (safety floor) |
+| `fda_extended` | compliance.fda.eesystem | no | Extended terms for EESystem health content |
+| `governance` | canon | no | Policy drift detection (detect tier) |
+| `zone_signals` | narrative | no | Zone-classification patterns (detect tier) |
+| `solar_claims` | venture.sunlink | no | Sunlink solar marketing compliance |
 
 ### 4.2 Scanning Cadence
 
 **Daily Full Scan:** Every day at 03:00 EST
+- Use `module_scan` with all always_on modules (safety floor)
 - Scan all content directories (src/, intelligence-pipeline/)
-- Generate compliance report
+- Generate compliance report with provenance
 - Flag violations for review
 
+**Domain-Specific Scans:** Context-dependent
+- EESystem podcast content: `--domain compliance.fda.eesystem` (loads fda_core + fda_extended)
+- Canon governance review: `--domain canon` (loads fda_core + governance)
+- Sunlink marketing: `--domain venture.sunlink` (loads fda_core + solar_claims)
+- Narrative classification: `--domain narrative` (loads fda_core + zone_signals)
+
 **Pre-Deployment Scan:** Before content goes live
-- Scan specific files/directories
-- Block deployment if violations found
+- Scan specific files/directories with domain-appropriate modules
+- Block deployment if critical violations found
 - Require manual override for exceptions
 
 **On-Demand Scan:** When new content added
 - Triggered manually or by file system events
-- Real-time compliance checking
+- Real-time compliance checking with full provenance
 
 ### 4.3 Violation Response Protocol
 
-**Severity Levels:**
-- **Critical (≥0.90):** Block immediately, notify master, quarantine content
-- **High (0.70-0.90):** Flag for review, queue for audit
-- **Medium (0.50-0.70):** Log warning, monitor
-- **Low (<0.50):** Informational only
+**Severity Tiers (per-match, from module metadata):**
+- **Critical:** Block immediately, notify master, quarantine content
+- **Warning:** Flag for review, queue for audit, log to compliance report
+- **Detect:** Informational only — reported with provenance for creative/analytical use
 
 **Scheduled Task:**
 ```json
@@ -209,7 +237,7 @@ epitaphs = memory_load(
   "name": "Daily FDA Compliance Scan",
   "type": "scheduled",
   "schedule": {"minute": "0", "hour": "3", "day": "*", "month": "*", "weekday": "*"},
-  "prompt": "Run Harpoon scan on src/ and intelligence-pipeline/, parse results, generate report in audit-logs/compliance/, escalate critical violations"
+  "prompt": "Run module_scan on src/ and intelligence-pipeline/ using boris_strike with all always_on modules. Parse results by severity tier, generate report with provenance in audit-logs/compliance/, escalate critical violations"
 }
 ```
 
@@ -462,7 +490,7 @@ Three native tools baked into the superintendent profile:
 |------|---------|---------|
 | `ruvector_query` | Direct HNSW+GNN database access | search, insert, collections, stats, graph_query, health |
 | `crawlset_extract` | Web intelligence pipeline | extract, status, search, websets, create_webset, health |
-| `boris_strike` | Rust orchestration + compliance | scan (Harpoon), winch (Boris), status |
+| `boris_strike` | Rust orchestration + compliance | scan (monolithic Harpoon), module_scan (composable registry), winch (Boris), status |
 
 **Tool Discovery:** Tools are loaded from `agents/superintendent/tools/` with companion prompt files at `agents/superintendent/prompts/agent.system.tool.<name>.md`.
 

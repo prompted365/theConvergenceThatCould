@@ -13,11 +13,11 @@ Drop-in SDK for adding GPU image enhancement to Sunlink solar assessments.
 mkdir -p src/services/gpu
 
 # Copy from operationTorque
-cp /path/to/operationTorque/src/sunlink-adapter/integrations/ghl-oauth2/sunlink-gpu-service.ts \
+cp /path/to/operationTorque/src/gpu-adapter/integrations/ghl-oauth2/sunlink-gpu-service.ts \
    src/services/gpu/sunlink-gpu-service.ts
 
 # Copy generic client
-cp /path/to/operationTorque/src/sunlink-adapter/client.ts \
+cp /path/to/operationTorque/src/gpu-adapter/client.ts \
    src/services/gpu/client.ts
 ```
 
@@ -478,7 +478,7 @@ describe('SunlinkGpuService', () => {
 ```bash
 # Start GPU adapter
 cd /path/to/operationTorque
-./scripts/start-sunlink-adapter.sh &
+./scripts/start-gpu-adapter.sh &
 
 # Run your webhook test
 curl -X POST http://localhost:3000/webhooks/solar-assessment \

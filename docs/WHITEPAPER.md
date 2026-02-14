@@ -107,7 +107,7 @@ AudioX introduces a novel **Declarative Grammar** that separates *Intent*, *Cons
     4.  **Narrative**: Emotional intent mapped to the **Motivation Ladder**.
     5.  **Exclude**: Explicit negative constraints (e.g., "no music, no melody") to prevent manipulation.
 *   **Motivation Ladder**: The grammar explicitly avoids the "Social/Prestige" layer (manipulative music) in favor of "Cognitive" (curiosity) and "Primitive" (safety) drivers.
-*   **Zone Classification**: Implementation of 4 narrative zones (**OPENER**, **WASTELAND**, **MODERN_WORLD**, **EESYSTEM**) with specific audio profiles and crossfade logic (100ms for boundary crossing, 250ms for internal).
+*   **Zone Classification**: Implementation of 4 narrative zones (**OPENER**, **WASTELAND**, **MODERN_WORLD**, **RESOLUTION**) with specific audio profiles and crossfade logic (100ms for boundary crossing, 250ms for internal).
 
 #### 3.5.2 Biological Mesh: The Motivation Architecture
 Derived from Ubiquity OS, the system uses a bio-mimetic mesh to manage signal propagation and influence:

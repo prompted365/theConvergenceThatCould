@@ -202,7 +202,7 @@ async function testBatchOperations(): Promise<void> {
   console.log('='.repeat(80));
 
   const simulator = new OperatorSimulator();
-  const operator = new ZoneTransitionOperator(ZoneType.EESYSTEM);
+  const operator = new ZoneTransitionOperator(ZoneType.RESOLUTION);
 
   simulator.registerOperator(operator);
 

@@ -1,0 +1,32 @@
+{
+  "id": "fda_extended",
+  "domain": "compliance.fda.eesystem",
+  "description": "Extended FDA compliance terms for EESystem health content and podcasts",
+  "version": "1.0.0",
+  "always_on": false,
+  "patterns": {
+    "critical": [
+      "treats cancer",
+      "cures disease",
+      "medical device",
+      "therapeutic claim",
+      "disease treatment"
+    ],
+    "warning": [
+      "biofield",
+      "scalar energy",
+      "quantum healing",
+      "cellular regeneration",
+      "dna repair",
+      "mitochondrial",
+      "autophagy"
+    ],
+    "detect": [
+      "testimonial",
+      "personal experience",
+      "results may vary"
+    ]
+  },
+  "file_extensions": [".md", ".txt", ".json"],
+  "context_window": 50
+}

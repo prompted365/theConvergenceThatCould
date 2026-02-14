@@ -42,7 +42,7 @@ export interface AudioXModelConfig {
 ```
 
 **Signal → Model Input Encoding**:
-- Zone encoding: One-hot vector [OPENER, WASTELAND, MODERN_WORLD, EESYSTEM]
+- Zone encoding: One-hot vector [OPENER, WASTELAND, MODERN_WORLD, RESOLUTION]
 - Motivation layer: 7-dimensional encoding
 - Grammar features: Sound design, volume layers, spatial attributes
 - Narrative guidance: Intent, exclude list
@@ -84,12 +84,12 @@ WASTELAND → MODERN_WORLD:
   Curve: exponential (decay: 0.7)
   Narrative: "Emptiness → noise and structure"
 
-MODERN_WORLD → EESYSTEM:
+MODERN_WORLD → RESOLUTION:
   Duration: 6.0s
   Curve: equal-power
   Narrative: "Dissolution of human world → natural emergence"
 
-EESYSTEM → MODERN_WORLD:
+RESOLUTION → MODERN_WORLD:
   Duration: 5.0s
   Curve: dramatic-cut
   Narrative: "Natural world → abrupt human intrusion"
@@ -154,7 +154,7 @@ Workers:
   Worker 0: Zone affinity = OPENER
   Worker 1: Zone affinity = WASTELAND
   Worker 2: Zone affinity = MODERN_WORLD
-  Worker 3: Zone affinity = EESYSTEM
+  Worker 3: Zone affinity = RESOLUTION
 
 Signals routed to workers based on narrative zone
 → Better cache locality, consistent zone processing
@@ -252,7 +252,7 @@ output/audio/
     "peakLevel": -1.0,
     "rmsLevel": -18.5,
     "numSegments": 4,
-    "zoneSequence": ["OPENER", "WASTELAND", "MODERN_WORLD", "EESYSTEM"]
+    "zoneSequence": ["OPENER", "WASTELAND", "MODERN_WORLD", "RESOLUTION"]
   },
   "segments": [
     {

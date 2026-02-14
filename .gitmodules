@@ -7,3 +7,6 @@
 [submodule "vendor/agent-zero"]
 	path = vendor/agent-zero
 	url = https://github.com/frdel/agent-zero
+[submodule "adapters/eeshow-adaptor"]
+	path = adapters/eeshow-adaptor
+	url = https://github.com/prompted365/eeshow-adaptor.git

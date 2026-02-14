@@ -65,9 +65,9 @@ Server runs on http://localhost:3001
 
 **TypeScript/Node.js**:
 ```typescript
-import { SunlinkGpuClient } from './src/sunlink-adapter/client.js';
+import { GpuAdapterClient } from './src/gpu-adapter/client.js';
 
-const client = new SunlinkGpuClient({
+const client = new GpuAdapterClient({
   baseUrl: 'http://localhost:3001'
 });
 
@@ -84,9 +84,9 @@ console.log(result.costUsd);       // 0.00 (free via HuggingFace)
 
 **Python**:
 ```python
-from sunlink_adapter.client import SunlinkGpuClient
+from gpu_adapter.client import GpuAdapterClient
 
-client = SunlinkGpuClient(base_url='http://localhost:3001')
+client = GpuAdapterClient(base_url='http://localhost:3001')
 
 result = client.enhance_image(
     assessment_id='solar-001',

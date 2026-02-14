@@ -1,0 +1,43 @@
+{
+  "id": "fda_core",
+  "domain": "compliance.fda",
+  "description": "Core FDA compliance terms for health-adjacent content",
+  "version": "1.0.0",
+  "always_on": true,
+  "patterns": {
+    "critical": [
+      "cancer",
+      "lupus",
+      "leukemia",
+      "tumor",
+      "chemotherapy",
+      "cures",
+      "cure disease",
+      "reversal",
+      "treats disease",
+      "medical miracle",
+      "heals cancer",
+      "fda approved",
+      "clinically proven",
+      "chemotherapy alternative",
+      "diagnosis",
+      "prescription",
+      "pharmaceutical"
+    ],
+    "warning": [
+      "healing",
+      "detox",
+      "cleanse",
+      "anti-aging",
+      "immune boost",
+      "pain relief",
+      "inflammation",
+      "wellness miracle",
+      "energy healing",
+      "frequency healing"
+    ],
+    "detect": []
+  },
+  "file_extensions": [".md", ".txt", ".json"],
+  "context_window": 50
+}

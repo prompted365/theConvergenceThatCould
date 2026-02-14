@@ -11,7 +11,7 @@ class DashboardController {
             avgLatency: 0,
             avgCoherence: 0,
             blockedSignals: 0,
-            zones: { OPENER: 0, WASTELAND: 0, MODERN_WORLD: 0, EESYSTEM: 0 },
+            zones: { OPENER: 0, WASTELAND: 0, MODERN_WORLD: 0, RESOLUTION: 0 },
             correlations: { total: 0, avgConfidence: 0, sum: 0 },
             fusions: { total: 0, avgSize: 0, totalSize: 0 },
             borisStrike: { audioGenerated: 0, avgSpeedup: 0, speedupSum: 0, activeWorkers: 0, throughput: 0 },
@@ -65,7 +65,7 @@ class DashboardController {
      */
     generateMockEvent(eventType) {
         const timestamp = new Date().toISOString();
-        const zones = ['OPENER', 'WASTELAND', 'MODERN_WORLD', 'EESYSTEM'];
+        const zones = ['OPENER', 'WASTELAND', 'MODERN_WORLD', 'RESOLUTION'];
 
         switch (eventType) {
             case 'signal_ingested':

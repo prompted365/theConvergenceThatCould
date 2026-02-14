@@ -3,7 +3,7 @@
  *
  * Real-time narrative-aware sentiment analysis powered by Overshoot VLM.
  * NOT traditional "happy/sad" detection. This maps visual emotional content
- * to the narrative zone system (OPENER/WASTELAND/MODERN_WORLD/EESYSTEM),
+ * to the narrative zone system (OPENER/WASTELAND/MODERN_WORLD/RESOLUTION),
  * grounds it in civilization priors, enforces ethical motivation constraints,
  * and tracks temporal sentiment arcs for video editing workflows.
  *
@@ -116,10 +116,10 @@ const EMOTION_ZONE_MAP: Record<string, ZoneType> = {
     energetic: ZoneType.MODERN_WORLD,
     mysterious: ZoneType.MODERN_WORLD,
 
-    // EESYSTEM: hope, warmth, resolution
-    peaceful: ZoneType.EESYSTEM,
-    triumphant: ZoneType.EESYSTEM,
-    joyful: ZoneType.EESYSTEM,
+    // RESOLUTION: hope, warmth, resolution
+    peaceful: ZoneType.RESOLUTION,
+    triumphant: ZoneType.RESOLUTION,
+    joyful: ZoneType.RESOLUTION,
 
     // Ambiguous - contextual
     melancholic: ZoneType.WASTELAND,
@@ -472,7 +472,7 @@ export class SentimentEngine {
         if (zone === ZoneType.OPENER) return "establishing";
         if (zone === ZoneType.WASTELAND && trend === "rising") return "rising-action";
         if ((zone === ZoneType.WASTELAND || zone === ZoneType.MODERN_WORLD) && intensity > 0.7) return "climax";
-        if (zone === ZoneType.EESYSTEM) return "resolution";
+        if (zone === ZoneType.RESOLUTION) return "resolution";
         if (trend === "rising") return "rising-action";
         return "unknown";
     }
@@ -547,7 +547,7 @@ export class SentimentEngine {
             [ZoneType.OPENER]: ["harsh-distortion", "aggressive-drums", "noise"],
             [ZoneType.WASTELAND]: ["upbeat-melody", "cheerful-vocals", "major-key"],
             [ZoneType.MODERN_WORLD]: ["natural-only", "silence", "minimal"],
-            [ZoneType.EESYSTEM]: ["dissonance", "aggressive", "mechanical"],
+            [ZoneType.RESOLUTION]: ["dissonance", "aggressive", "mechanical"],
         };
         return map[zone] || [];
     }

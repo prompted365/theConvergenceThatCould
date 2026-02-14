@@ -37,7 +37,7 @@ Overshoot VLM Stream → SentimentEngine.processResult()
 
 ## Key Concepts
 - **EmotionalVector** - Geometric not categorical. Valence/Arousal/Dominance + zone affinity.
-- **Zone Mapping** - Emotions map to OPENER/WASTELAND/MODERN_WORLD/EESYSTEM
+- **Zone Mapping** - Emotions map to OPENER/WASTELAND/MODERN_WORLD/RESOLUTION
 - **Ethical Guardrails** - SOCIAL and PRESTIGE motivation layers blocked by construction
 - **EMA Smoothing** - α=0.3 prevents overlay flicker
 - **Overlay Modes** - HUD (metrics), Radar (radial quadrants), Veil (color wash)

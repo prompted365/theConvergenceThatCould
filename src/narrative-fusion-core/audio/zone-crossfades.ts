@@ -4,7 +4,7 @@
  * Defines crossfade behaviors for transitions between narrative zones
  * Each zone pair has custom crossfade curve and duration
  *
- * ZONES: OPENER → WASTELAND → MODERN_WORLD → EESYSTEM
+ * ZONES: OPENER → WASTELAND → MODERN_WORLD → RESOLUTION
  */
 
 import { ZoneType } from '../types';
@@ -48,13 +48,13 @@ export const ZONE_CROSSFADE_MATRIX: Record<string, ZoneCrossfadeSpec> = {
     parameters: { smoothness: 0.7 },
     narrative: 'Journey begins → thrust into civilization',
   },
-  'OPENER→EESYSTEM': {
+  'OPENER→RESOLUTION': {
     fromZone: ZoneType.OPENER,
-    toZone: ZoneType.EESYSTEM,
+    toZone: ZoneType.RESOLUTION,
     duration: 4.0,
     curve: 'exponential',
     parameters: { decay: 0.9 },
-    narrative: 'Journey begins → dissolution into ecosystem',
+    narrative: 'Journey begins → dissolution into emergence',
   },
 
   // WASTELAND → *
@@ -74,9 +74,9 @@ export const ZONE_CROSSFADE_MATRIX: Record<string, ZoneCrossfadeSpec> = {
     parameters: { decay: 0.7 },
     narrative: 'Emptiness → noise and structure',
   },
-  'WASTELAND→EESYSTEM': {
+  'WASTELAND→RESOLUTION': {
     fromZone: ZoneType.WASTELAND,
-    toZone: ZoneType.EESYSTEM,
+    toZone: ZoneType.RESOLUTION,
     duration: 5.0,
     curve: 'equal-power',
     parameters: {},
@@ -100,34 +100,34 @@ export const ZONE_CROSSFADE_MATRIX: Record<string, ZoneCrossfadeSpec> = {
     parameters: { base: 0.5 },
     narrative: 'Collapse of structure → emptiness',
   },
-  'MODERN_WORLD→EESYSTEM': {
+  'MODERN_WORLD→RESOLUTION': {
     fromZone: ZoneType.MODERN_WORLD,
-    toZone: ZoneType.EESYSTEM,
+    toZone: ZoneType.RESOLUTION,
     duration: 6.0,
     curve: 'equal-power',
     parameters: {},
     narrative: 'Dissolution of human world → natural emergence',
   },
 
-  // EESYSTEM → *
-  'EESYSTEM→OPENER': {
-    fromZone: ZoneType.EESYSTEM,
+  // RESOLUTION → *
+  'RESOLUTION→OPENER': {
+    fromZone: ZoneType.RESOLUTION,
     toZone: ZoneType.OPENER,
     duration: 3.0,
     curve: 'exponential',
     parameters: { decay: 0.85 },
     narrative: 'Return from transcendence → grounded beginning',
   },
-  'EESYSTEM→WASTELAND': {
-    fromZone: ZoneType.EESYSTEM,
+  'RESOLUTION→WASTELAND': {
+    fromZone: ZoneType.RESOLUTION,
     toZone: ZoneType.WASTELAND,
     duration: 3.5,
     curve: 's-curve',
     parameters: { smoothness: 0.5 },
     narrative: 'Life recedes → barren silence',
   },
-  'EESYSTEM→MODERN_WORLD': {
-    fromZone: ZoneType.EESYSTEM,
+  'RESOLUTION→MODERN_WORLD': {
+    fromZone: ZoneType.RESOLUTION,
     toZone: ZoneType.MODERN_WORLD,
     duration: 5.0,
     curve: 'dramatic-cut',
@@ -369,7 +369,7 @@ export class ZoneCrossfadeEngine {
     console.log('\n🔀 Zone Crossfade Matrix');
     console.log('='.repeat(80));
 
-    const zones = [ZoneType.OPENER, ZoneType.WASTELAND, ZoneType.MODERN_WORLD, ZoneType.EESYSTEM];
+    const zones = [ZoneType.OPENER, ZoneType.WASTELAND, ZoneType.MODERN_WORLD, ZoneType.RESOLUTION];
 
     for (const fromZone of zones) {
       console.log(`\n${fromZone} →`);

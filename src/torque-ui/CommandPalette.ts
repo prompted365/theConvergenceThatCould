@@ -13,7 +13,7 @@
  */
 
 import { EventEmitter } from 'events';
-import { ContextPersistence, ContextScope, Venture, ContextualSignal } from '../fusion-core/context/ContextPersistence';
+import { ContextPersistence, ContextScope, Venture, ContextualSignal, loadVentureConfigs } from '../fusion-core/context/ContextPersistence';
 
 export interface Command {
   id: string;
@@ -1355,11 +1355,11 @@ export class CommandPalette extends EventEmitter {
         angle: 120,
         action: async () => this.showContextMenu(),
         subMenu: [
-          { label: 'Sunlink', angle: 0, action: async () => this.switchContext({ venture: 'sunlink' }) },
-          { label: 'VoiceLens', angle: 60, action: async () => this.switchContext({ venture: 'voicelens' }) },
-          { label: 'EESystem', angle: 120, action: async () => this.switchContext({ venture: 'eesystem' }) },
-          { label: 'Forge', angle: 180, action: async () => this.switchContext({ venture: 'forge' }) },
-          { label: 'Ubiquity', angle: 240, action: async () => this.switchContext({ venture: 'ubiquity' }) },
+          ...loadVentureConfigs().map((v, i) => ({
+            label: v.displayName,
+            angle: (i * 360) / (loadVentureConfigs().length + 1),
+            action: async () => this.switchContext({ venture: v.slug }),
+          })),
           { label: 'Global', angle: 300, action: async () => this.switchContext({ venture: 'global' }) }
         ]
       },
@@ -1533,7 +1533,7 @@ export class CommandPalette extends EventEmitter {
   }
 
   private async correlateCrossVenture(): Promise<void> {
-    const allVentures: Venture[] = ['sunlink', 'voicelens', 'integraite', 'eesystem', 'forge'];
+    const allVentures = loadVentureConfigs().map(v => v.slug);
     const scopes = allVentures.map(v => ({ venture: v }));
     const insights = await this.contextPersistence.correlate(scopes);
     this.emit('correlation-results', insights);

@@ -345,7 +345,7 @@ export class AudioXBridge {
             [ZoneType.OPENER]: ["piano-soft", "ambient-warm", "breath"],
             [ZoneType.WASTELAND]: ["drone-low", "tension-strings", "wind-desolate"],
             [ZoneType.MODERN_WORLD]: ["synth-pulse", "percussion-minimal", "texture-digital"],
-            [ZoneType.EESYSTEM]: ["nature-ambient", "strings-warm", "water-gentle"],
+            [ZoneType.RESOLUTION]: ["nature-ambient", "strings-warm", "water-gentle"],
         };
         elements.push(...(zoneElements[zone] || ["ambient-neutral"]));
 
@@ -363,7 +363,7 @@ export class AudioXBridge {
             [ZoneType.OPENER]: ["room-tone-warm", "ambient-pad"],
             [ZoneType.WASTELAND]: ["wind-howl", "silence-textured"],
             [ZoneType.MODERN_WORLD]: ["city-hum", "electronic-texture"],
-            [ZoneType.EESYSTEM]: ["nature-birds", "water-distant"],
+            [ZoneType.RESOLUTION]: ["nature-birds", "water-distant"],
         };
         return map[zone] || ["ambient-minimal"];
     }
@@ -373,7 +373,7 @@ export class AudioXBridge {
             [ZoneType.OPENER]: ["harmonic-warm", "chord-gentle"],
             [ZoneType.WASTELAND]: ["harmonic-tension", "rhythm-sparse"],
             [ZoneType.MODERN_WORLD]: ["harmonic-complex", "synth-arpeggio"],
-            [ZoneType.EESYSTEM]: ["harmonic-open", "strings-sustained"],
+            [ZoneType.RESOLUTION]: ["harmonic-open", "strings-sustained"],
         };
         const elements = base[zone] || ["harmonic-neutral"];
         if (vector.arousal > 0.6) elements.push("rhythm-active");
@@ -389,7 +389,7 @@ export class AudioXBridge {
             [ZoneType.OPENER]: ["melody-intimate", "voice-hum"],
             [ZoneType.WASTELAND]: ["stinger-tension", "impact-distant"],
             [ZoneType.MODERN_WORLD]: ["melody-driving", "synth-lead"],
-            [ZoneType.EESYSTEM]: ["melody-soaring", "choir-soft"],
+            [ZoneType.RESOLUTION]: ["melody-soaring", "choir-soft"],
         };
         return base[zone] || ["accent-subtle"];
     }
@@ -404,7 +404,7 @@ export class AudioXBridge {
             [ZoneType.OPENER]: "beginning-warmth",
             [ZoneType.WASTELAND]: "tension-building",
             [ZoneType.MODERN_WORLD]: "complexity-unfolding",
-            [ZoneType.EESYSTEM]: "resolution-emerging",
+            [ZoneType.RESOLUTION]: "resolution-emerging",
         };
         return zoneBeats[zone] || "neutral-passage";
     }
@@ -414,7 +414,7 @@ export class AudioXBridge {
             [ZoneType.OPENER]: ["harsh-distortion", "aggressive-drums", "loud-brass"],
             [ZoneType.WASTELAND]: ["upbeat-melody", "cheerful-ukulele", "major-key-resolution"],
             [ZoneType.MODERN_WORLD]: ["organic-nature-only", "complete-silence"],
-            [ZoneType.EESYSTEM]: ["dissonance-heavy", "industrial-noise", "aggressive-synth"],
+            [ZoneType.RESOLUTION]: ["dissonance-heavy", "industrial-noise", "aggressive-synth"],
         };
         return map[zone] || [];
     }

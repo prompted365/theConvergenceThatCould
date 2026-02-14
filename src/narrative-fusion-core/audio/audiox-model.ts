@@ -277,7 +277,7 @@ export class AudioXModel {
       case ZoneType.OPENER: encoding[0] = 1; break;
       case ZoneType.WASTELAND: encoding[1] = 1; break;
       case ZoneType.MODERN_WORLD: encoding[2] = 1; break;
-      case ZoneType.EESYSTEM: encoding[3] = 1; break;
+      case ZoneType.RESOLUTION: encoding[3] = 1; break;
     }
     return encoding;
   }
@@ -346,7 +346,7 @@ export class AudioXModel {
     if (zoneEncoding[0] === 1) return 440.0;  // OPENER - A4
     if (zoneEncoding[1] === 1) return 220.0;  // WASTELAND - A3
     if (zoneEncoding[2] === 1) return 880.0;  // MODERN_WORLD - A5
-    if (zoneEncoding[3] === 1) return 110.0;  // EESYSTEM - A2
+    if (zoneEncoding[3] === 1) return 110.0;  // RESOLUTION - A2
     return 440.0;
   }
 

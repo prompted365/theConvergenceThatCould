@@ -9,14 +9,19 @@ services:
     volumes:
       # Persistence: maps /a0/usr so chats, memory, projects, settings survive restarts
       - ./vendor/agent-zero/usr:/a0/usr
-      # Config: .env for API keys and agent profile
-      - ./vendor/agent-zero/.env:/a0/.env
+      # Config: .env for API keys and agent profile (mounted into /a0/usr/ where A0 v0.9.7+ expects it)
+      - ./vendor/agent-zero/.env:/a0/usr/.env
       # Workspace: full operationTorque repo accessible to Mogul
       - ./:/workspace/operationTorque
+      # EEShow: podcast pipeline accessible to Mogul (read-write)
+      - /Users/breydentaylor/eesystem-podcast-pipeline-prod:/workspace/eeshow-adaptor
     environment:
       - WORKSPACE_DIR=/workspace/operationTorque
       - RUVECTOR_URL=http://host.docker.internal:6334
       - CRAWLSET_URL=http://host.docker.internal:8001
       - RUVECTOR_MOGUL_COLLECTION=mogul_memory
       - QUIVER_DRIFT_THRESHOLD=0.60
+      - EESHOW_PIPELINE_DIR=/workspace/eeshow-adaptor
+    mem_limit: 4g
+    memswap_limit: 6g
     restart: unless-stopped

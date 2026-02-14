@@ -14,7 +14,7 @@ The Narrative Fusion Core combines AudioX's narrative-aware media processing wit
 
 ### Key Innovations
 
-1. **Zone-Aware Correlation** - Signals correlated based on narrative zones (OPENER, WASTELAND, MODERN_WORLD, EESYSTEM)
+1. **Zone-Aware Correlation** - Signals correlated based on narrative zones (OPENER, WASTELAND, MODERN_WORLD, RESOLUTION)
 2. **Motivation Layer Routing** - Prevents manipulation by blocking SOCIAL/PRESTIGE layers
 3. **Manifold Operator Simulation** - Testable predictions for how operators move signals through narrative space
 4. **Kafka Telemetry** - Real-time monitoring with sentinel emit helpers
@@ -215,7 +215,7 @@ function getZoneCrossfade(zone: ZoneType): number {
     [ZoneType.OPENER]: 250,
     [ZoneType.WASTELAND]: 100,
     [ZoneType.MODERN_WORLD]: 100,
-    [ZoneType.EESYSTEM]: 250,
+    [ZoneType.RESOLUTION]: 250,
     [ZoneType.CUSTOM]: 150,
     [ZoneType.UNKNOWN]: 150,
   };

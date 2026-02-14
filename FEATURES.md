@@ -314,9 +314,9 @@ operationTorque implements **Canonical Governance** across all operations:
 
 ### Sunlink GPU Enhancement (5 minutes)
 ```typescript
-import { SunlinkGpuClient } from './src/sunlink-adapter/client.js';
+import { GpuAdapterClient } from './src/gpu-adapter/client.js';
 
-const client = new SunlinkGpuClient({ baseUrl: 'http://localhost:3001' });
+const client = new GpuAdapterClient({ baseUrl: 'http://localhost:3001' });
 
 const result = await client.enhanceImage({
   assessmentId: 'solar-001',

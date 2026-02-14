@@ -5,7 +5,7 @@
  * Works with Express, Fastify, Hono, or any Node.js framework
  */
 
-import { getSunlinkGpuClient } from "../client.js";
+import { getGpuAdapterClient } from "../client.js";
 
 // Example: Express webhook handler
 export async function handleSolarAssessmentWebhook(req: any, res: any) {
@@ -48,7 +48,7 @@ export async function handleSolarAssessmentWebhook(req: any, res: any) {
         // ========== NEW: GPU ENHANCEMENT ==========
 
         // Initialize GPU client
-        const gpuClient = getSunlinkGpuClient({
+        const gpuClient = getGpuAdapterClient({
             baseUrl: process.env.SUNLINK_GPU_API_URL || "http://localhost:3001",
         });
 
@@ -153,7 +153,7 @@ async function sendReportEmail(contactId: string, reportUrl: string): Promise<vo
 // ========== ALTERNATIVE: SINGLE IMAGE ENHANCEMENT ==========
 
 async function enhanceSingleImage(assessmentId: string, imageUrl: string, imageType: string) {
-    const gpuClient = getSunlinkGpuClient();
+    const gpuClient = getGpuAdapterClient();
 
     const enhanced = await gpuClient.enhanceImage({
         assessmentId,
@@ -171,7 +171,7 @@ async function enhanceSingleImage(assessmentId: string, imageUrl: string, imageT
 // ========== COST TRACKING ==========
 
 async function trackMonthlyGpuCosts() {
-    const gpuClient = getSunlinkGpuClient();
+    const gpuClient = getGpuAdapterClient();
 
     const now = new Date();
     const usage = await gpuClient.getMonthlyUsage(now.getFullYear(), now.getMonth() + 1);

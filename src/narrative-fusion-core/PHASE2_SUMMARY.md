@@ -25,7 +25,7 @@ Phase 2 implements the correlation and fusion layer of the Narrative Fusion Core
 
 - **Civilization Prior Grounding**: Finds shared priors between signals to strengthen correlation confidence
 
-- **Zone-Aware Grouping**: Only correlates signals within the same narrative zone (OPENER, WASTELAND, MODERN_WORLD, EESYSTEM)
+- **Zone-Aware Grouping**: Only correlates signals within the same narrative zone (OPENER, WASTELAND, MODERN_WORLD, RESOLUTION)
 
 - **Compute Optimization**:
   - Limit pairwise comparisons: 1000 max
@@ -210,7 +210,7 @@ testZoneFusion()
 #### Test 5: Batch Operations
 ```typescript
 testBatchOperations()
-  - Operator: ZoneTransitionOperator(EESYSTEM)
+  - Operator: ZoneTransitionOperator(RESOLUTION)
   - Input: 3 signals from different zones
   - Expected: Batch simulation with average accuracy
   - Accuracy: >85%

@@ -149,7 +149,7 @@ export class BorisStrikeEngine {
 
     if (this.config.queueStrategy === 'zone-based') {
       // Create zone-affinity workers
-      const zones = [ZoneType.OPENER, ZoneType.WASTELAND, ZoneType.MODERN_WORLD, ZoneType.EESYSTEM];
+      const zones = [ZoneType.OPENER, ZoneType.WASTELAND, ZoneType.MODERN_WORLD, ZoneType.RESOLUTION];
 
       for (let i = 0; i < this.config.numWorkers; i++) {
         const zone = zones[i % zones.length];

@@ -12,7 +12,7 @@
 import readline from 'readline';
 import { stdin as input, stdout as output } from 'process';
 import chalk from 'chalk';
-import { getContextPersistence } from '../fusion-core/context/ContextPersistence';
+import { getContextPersistence, loadVentureConfigs } from '../fusion-core/context/ContextPersistence';
 import { getCommandPalette, Command } from './CommandPalette';
 
 const CLEAR_LINE = '\x1b[2K\r';
@@ -297,13 +297,14 @@ class TorqueCLI {
     this.clear();
     console.log(chalk.bold.yellow('🔄 Switch Context:\n'));
 
+    const ventures = loadVentureConfigs();
     const contexts = [
-      { key: '1', venture: 'sunlink', label: 'Sunlink - Solar sales' },
-      { key: '2', venture: 'voicelens', label: 'VoiceLens - Voice analytics' },
-      { key: '3', venture: 'eesystem', label: 'EESystem - Energy show' },
-      { key: '4', venture: 'forge', label: 'Forge - Platform' },
-      { key: '5', venture: 'ubiquity', label: 'Ubiquity - Core OS' },
-      { key: '0', venture: null, label: 'Global - All ventures' }
+      ...ventures.map((v, i) => ({
+        key: String(i + 1),
+        venture: v.slug,
+        label: `${v.displayName} - ${v.description}`,
+      })),
+      { key: '0', venture: null, label: 'Global - All ventures' },
     ];
 
     contexts.forEach(ctx => {

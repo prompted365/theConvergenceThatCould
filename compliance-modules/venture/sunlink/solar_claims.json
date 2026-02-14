@@ -1,0 +1,30 @@
+{
+  "id": "solar_claims",
+  "domain": "venture.sunlink",
+  "description": "Solar marketing compliance for Sunlink venture claims",
+  "version": "1.0.0",
+  "always_on": false,
+  "patterns": {
+    "critical": [
+      "guaranteed savings",
+      "zero cost solar",
+      "free solar panels",
+      "no risk investment"
+    ],
+    "warning": [
+      "saves up to",
+      "eliminates electricity bill",
+      "pays for itself",
+      "investment return"
+    ],
+    "detect": [
+      "net metering",
+      "grid parity",
+      "solar incentive",
+      "tax credit",
+      "renewable energy certificate"
+    ]
+  },
+  "file_extensions": [".md", ".txt", ".json"],
+  "context_window": 50
+}

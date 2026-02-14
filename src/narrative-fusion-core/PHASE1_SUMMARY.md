@@ -59,7 +59,7 @@ while (running) {
 - `OPENER` - Opening sequences, introductions
 - `WASTELAND` - Desolate, empty, harsh environments
 - `MODERN_WORLD` - Urban, contemporary settings
-- `EESYSTEM` - Ecological, systemic perspectives
+- `RESOLUTION` - Ecological, systemic perspectives
 
 **Training Data:** 41 MITO clips from T7 Shield
 ```

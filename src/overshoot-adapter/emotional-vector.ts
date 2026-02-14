@@ -29,7 +29,7 @@ export interface EmotionalVector {
         opener: number;
         wasteland: number;
         modern: number;
-        eesystem: number;
+        resolution: number;
     };
     /** Strongest zone (argmax of zoneAffinity) */
     dominantZone: ZoneType;
@@ -80,27 +80,27 @@ const EMOTION_VECTORS: Record<string, { valence: number; arousal: number; domina
  */
 const EMOTION_ZONE_AFFINITY: Record<string, EmotionalVector["zoneAffinity"]> = {
     // OPENER-leaning: intimate, hopeful, serene, neutral
-    intimate:    { opener: 0.7, wasteland: 0.05, modern: 0.1,  eesystem: 0.15 },
-    hopeful:     { opener: 0.5, wasteland: 0.05, modern: 0.15, eesystem: 0.3 },
-    serene:      { opener: 0.35, wasteland: 0.0,  modern: 0.05, eesystem: 0.6 },
-    neutral:     { opener: 0.4, wasteland: 0.1,  modern: 0.35, eesystem: 0.15 },
+    intimate:    { opener: 0.7, wasteland: 0.05, modern: 0.1,  resolution: 0.15 },
+    hopeful:     { opener: 0.5, wasteland: 0.05, modern: 0.15, resolution: 0.3 },
+    serene:      { opener: 0.35, wasteland: 0.0,  modern: 0.05, resolution: 0.6 },
+    neutral:     { opener: 0.4, wasteland: 0.1,  modern: 0.35, resolution: 0.15 },
 
     // WASTELAND-leaning: tense, fearful, chaotic, ominous, melancholic, somber
-    tense:       { opener: 0.05, wasteland: 0.7, modern: 0.15, eesystem: 0.1 },
-    fearful:     { opener: 0.05, wasteland: 0.8, modern: 0.1,  eesystem: 0.05 },
-    chaotic:     { opener: 0.0,  wasteland: 0.75, modern: 0.2, eesystem: 0.05 },
-    ominous:     { opener: 0.05, wasteland: 0.7, modern: 0.15, eesystem: 0.1 },
-    melancholic: { opener: 0.15, wasteland: 0.5, modern: 0.1,  eesystem: 0.25 },
-    somber:      { opener: 0.15, wasteland: 0.45, modern: 0.1, eesystem: 0.3 },
+    tense:       { opener: 0.05, wasteland: 0.7, modern: 0.15, resolution: 0.1 },
+    fearful:     { opener: 0.05, wasteland: 0.8, modern: 0.1,  resolution: 0.05 },
+    chaotic:     { opener: 0.0,  wasteland: 0.75, modern: 0.2, resolution: 0.05 },
+    ominous:     { opener: 0.05, wasteland: 0.7, modern: 0.15, resolution: 0.1 },
+    melancholic: { opener: 0.15, wasteland: 0.5, modern: 0.1,  resolution: 0.25 },
+    somber:      { opener: 0.15, wasteland: 0.45, modern: 0.1, resolution: 0.3 },
 
     // MODERN_WORLD-leaning: energetic, mysterious
-    energetic:   { opener: 0.1, wasteland: 0.15, modern: 0.6,  eesystem: 0.15 },
-    mysterious:  { opener: 0.15, wasteland: 0.25, modern: 0.45, eesystem: 0.15 },
+    energetic:   { opener: 0.1, wasteland: 0.15, modern: 0.6,  resolution: 0.15 },
+    mysterious:  { opener: 0.15, wasteland: 0.25, modern: 0.45, resolution: 0.15 },
 
-    // EESYSTEM-leaning: peaceful, triumphant, joyful
-    peaceful:    { opener: 0.2, wasteland: 0.0,  modern: 0.05, eesystem: 0.75 },
-    triumphant:  { opener: 0.1, wasteland: 0.05, modern: 0.15, eesystem: 0.7 },
-    joyful:      { opener: 0.15, wasteland: 0.0,  modern: 0.2, eesystem: 0.65 },
+    // RESOLUTION-leaning: peaceful, triumphant, joyful
+    peaceful:    { opener: 0.2, wasteland: 0.0,  modern: 0.05, resolution: 0.75 },
+    triumphant:  { opener: 0.1, wasteland: 0.05, modern: 0.15, resolution: 0.7 },
+    joyful:      { opener: 0.15, wasteland: 0.0,  modern: 0.2, resolution: 0.65 },
 };
 
 // ============= VECTOR COMPUTATION =============
@@ -196,7 +196,7 @@ export function smoothVector(
             opener: lerp(current.zoneAffinity.opener, previous.zoneAffinity.opener),
             wasteland: lerp(current.zoneAffinity.wasteland, previous.zoneAffinity.wasteland),
             modern: lerp(current.zoneAffinity.modern, previous.zoneAffinity.modern),
-            eesystem: lerp(current.zoneAffinity.eesystem, previous.zoneAffinity.eesystem),
+            resolution: lerp(current.zoneAffinity.resolution, previous.zoneAffinity.resolution),
         },
         // These don't get smoothed - they're discrete
         dominantZone: current.dominantZone,
@@ -229,12 +229,12 @@ function modulateByVisualCues(
     // Color temperature affects zone affinity
     if (cues.colorTemperature === "warm") {
         result.opener += 0.05;
-        result.eesystem += 0.05;
+        result.resolution += 0.05;
         result.wasteland -= 0.05;
     } else if (cues.colorTemperature === "cool") {
         result.wasteland += 0.05;
         result.modern += 0.03;
-        result.eesystem -= 0.05;
+        result.resolution -= 0.05;
     }
 
     // Lighting
@@ -242,7 +242,7 @@ function modulateByVisualCues(
         result.wasteland += 0.05;
     } else if (cues.lighting === "bright") {
         result.modern += 0.03;
-        result.eesystem += 0.03;
+        result.resolution += 0.03;
     } else if (cues.lighting === "dim") {
         result.opener += 0.05;
         result.wasteland += 0.03;
@@ -252,19 +252,19 @@ function modulateByVisualCues(
     if (cues.movement === "chaotic" || cues.movement === "fast") {
         result.wasteland += 0.05;
         result.modern += 0.03;
-        result.eesystem -= 0.05;
+        result.resolution -= 0.05;
     } else if (cues.movement === "static" || cues.movement === "slow") {
         result.opener += 0.03;
-        result.eesystem += 0.03;
+        result.resolution += 0.03;
     }
 
     // Normalize to sum to ~1
-    const total = result.opener + result.wasteland + result.modern + result.eesystem;
+    const total = result.opener + result.wasteland + result.modern + result.resolution;
     if (total > 0) {
         result.opener /= total;
         result.wasteland /= total;
         result.modern /= total;
-        result.eesystem /= total;
+        result.resolution /= total;
     }
 
     return result;
@@ -275,14 +275,14 @@ function argmaxZone(affinity: EmotionalVector["zoneAffinity"]): ZoneType {
         ["opener", affinity.opener],
         ["wasteland", affinity.wasteland],
         ["modern", affinity.modern],
-        ["eesystem", affinity.eesystem],
+        ["resolution", affinity.resolution],
     ];
     entries.sort((a, b) => b[1] - a[1]);
     const zoneMap: Record<string, ZoneType> = {
         opener: ZoneType.OPENER,
         wasteland: ZoneType.WASTELAND,
         modern: ZoneType.MODERN_WORLD,
-        eesystem: ZoneType.EESYSTEM,
+        resolution: ZoneType.RESOLUTION,
     };
     return zoneMap[entries[0][0]] || ZoneType.UNKNOWN;
 }

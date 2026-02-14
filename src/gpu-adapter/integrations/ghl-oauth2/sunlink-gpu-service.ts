@@ -11,7 +11,7 @@
  * - Graceful degradation to original images
  */
 
-import { SunlinkGpuClient } from "../../client.js";
+import { GpuAdapterClient } from "../../client.js";
 
 export interface SunlinkAssessment {
     id: string;
@@ -46,7 +46,7 @@ export interface EnhancementResult {
 }
 
 export class SunlinkGpuService {
-    private client: SunlinkGpuClient;
+    private client: GpuAdapterClient;
     private supabase: any; // Import from your Supabase client
     private ghlApi: any; // Import from your GHL API client
 
@@ -55,8 +55,8 @@ export class SunlinkGpuService {
         supabase: any;
         ghlApi: any;
     }) {
-        this.client = new SunlinkGpuClient({
-            baseUrl: config.apiUrl || process.env.SUNLINK_GPU_API_URL || "http://localhost:3001",
+        this.client = new GpuAdapterClient({
+            baseUrl: config.apiUrl || process.env.GPU_ADAPTER_API_URL || "http://localhost:3001",
         });
         this.supabase = config.supabase;
         this.ghlApi = config.ghlApi;

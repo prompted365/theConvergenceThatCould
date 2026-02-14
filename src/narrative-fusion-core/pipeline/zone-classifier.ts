@@ -1,7 +1,7 @@
 /**
  * Zone Classifier
  *
- * Classifies signals into narrative zones (OPENER, WASTELAND, MODERN_WORLD, EESYSTEM)
+ * Classifies signals into narrative zones (OPENER, WASTELAND, MODERN_WORLD, RESOLUTION)
  * Trains on MITO 41-clip dataset from T7 Shield
  *
  * COMPUTE: Uses WASM for heavy ML inference
@@ -101,7 +101,7 @@ export class ZoneClassifier {
       'opener': ZoneType.OPENER,
       'wasteland': ZoneType.WASTELAND,
       'modern_world': ZoneType.MODERN_WORLD,
-      'eesystem': ZoneType.EESYSTEM,
+      'eesystem': ZoneType.RESOLUTION,
     };
 
     for (const [zoneName, zoneType] of Object.entries(zoneMap)) {

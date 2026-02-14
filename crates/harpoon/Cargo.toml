@@ -1,9 +1,9 @@
 [package]
-name = "eesystem_harpoon"
+name = "harpoon"
 version = "0.1.0"
 edition = "2021"
 authors = ["Prompted LLC <breyden@prompted.com>"]
-description = "Rust-driven EESystem podcast pipeline orchestrator with compiled compliance"
+description = "Domain-agnostic Aho-Corasick strike engine with compiled compliance scanning"
 
 [dependencies]
 homeskillet_boris = { path = "../homeskillet_boris" }
@@ -20,7 +20,7 @@ chrono = { version = "0.4", features = ["serde"] }
 clap = { version = "4", features = ["derive"] }
 
 [[bin]]
-name = "eesystem_harpoon"
+name = "harpoon"
 path = "src/main.rs"
 
 [dev-dependencies]

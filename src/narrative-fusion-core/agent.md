@@ -3,7 +3,7 @@
 **Mission**: The Nervous System of operationTorque. Responsible for ingesting raw signals and synthesizing them into coherent, defensive narratives.
 
 ## Core Directives
-1.  **Zone-Awareness**: Every signal must be tagged with a Narrative Zone (OPENER, WASTELAND, MODERN_WORLD, EESYSTEM).
+1.  **Zone-Awareness**: Every signal must be tagged with a Narrative Zone (OPENER, WASTELAND, MODERN_WORLD, RESOLUTION).
 2.  **AudioX Enforcement**: Audio outputs must adhere to the Declarative Grammar (Intent, Constraint, Emission).
 3.  **Motivation Layering**: signals driven by Social/Prestige motivations must be flagged or dampened. Prioritize Cognitive/Ethical drivers.
 

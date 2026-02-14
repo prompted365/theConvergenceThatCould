@@ -1,0 +1,24 @@
+{
+  "id": "zone_signals",
+  "domain": "narrative",
+  "description": "Zone-classification assist patterns for narrative content categorization",
+  "version": "1.0.0",
+  "always_on": false,
+  "patterns": {
+    "critical": [],
+    "warning": [],
+    "detect": [
+      "zone 1",
+      "zone 2",
+      "zone 3",
+      "inner zone",
+      "outer zone",
+      "transition point",
+      "signal detected",
+      "pattern recognized",
+      "narrative shift"
+    ]
+  },
+  "file_extensions": [".md", ".txt", ".json"],
+  "context_window": 50
+}

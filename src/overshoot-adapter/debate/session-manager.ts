@@ -257,7 +257,7 @@ export class DebateSessionManager {
             arousal: 0,
             dominance: 0,
             coherence: 0,
-            zoneAffinity: { opener: 0.25, wasteland: 0.25, modern: 0.25, eesystem: 0.25 },
+            zoneAffinity: { opener: 0.25, wasteland: 0.25, modern: 0.25, resolution: 0.25 },
             dominantZone: ZoneType.UNKNOWN,
             motivationLayer: MotivationLayer.COGNITIVE,
             suppressed: false,

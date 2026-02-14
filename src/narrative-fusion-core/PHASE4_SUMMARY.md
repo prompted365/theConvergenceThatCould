@@ -121,7 +121,7 @@ panic = "abort"      # Smaller binary size
 
 **Features**:
 - **Pipeline Metrics**: Signals processed, throughput, latency, coherence, blocked signals
-- **Zone Distribution**: Bar charts showing OPENER/WASTELAND/MODERN_WORLD/EESYSTEM counts
+- **Zone Distribution**: Bar charts showing OPENER/WASTELAND/MODERN_WORLD/RESOLUTION counts
 - **Correlation Stats**: Total correlations, avg confidence, fused signals, avg fusion size
 - **Boris Strike Performance**: Audio generated, avg speedup, active workers, throughput
 - **Ethical Violations**: Total violations, social manipulation, prestige exploitation, salience

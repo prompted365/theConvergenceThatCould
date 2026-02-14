@@ -228,7 +228,7 @@ A comprehensive pipeline that transforms raw narrative signals into audio files 
 - **Archetype classification** - k-NN on 328 timeless narratives
 
 ### 2. Zone-Aware Processing
-- **4 narrative zones**: OPENER, WASTELAND, MODERN_WORLD, EESYSTEM
+- **4 narrative zones**: OPENER, WASTELAND, MODERN_WORLD, RESOLUTION
 - **Zone-specific correlation** - Only correlates within zones
 - **12 zone crossfades** - Narrative-aware transitions (2-6s)
 - **MITO dataset training** - 41 clips for zone classification
@@ -351,7 +351,7 @@ src/narrative-fusion-core/
 
 4. **MITO Dataset** (41 clips, T7 Shield)
    - Zone classification training data
-   - OPENER, WASTELAND, MODERN_WORLD, EESYSTEM zones
+   - OPENER, WASTELAND, MODERN_WORLD, RESOLUTION zones
    - k-NN classifier with audio embeddings
 
 ---

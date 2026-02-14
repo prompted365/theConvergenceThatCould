@@ -14,7 +14,7 @@ from datetime import datetime
 import sys
 sys.path.append('/opt/python')  # Lambda layer path
 
-from sunlink_adapter.client import get_sunlink_gpu_client
+from gpu_adapter.client import get_gpu_adapter_client
 
 
 # AWS clients
@@ -78,7 +78,7 @@ def lambda_handler(event, context):
         # ========== NEW: GPU ENHANCEMENT ==========
 
         # Initialize GPU client
-        gpu_client = get_sunlink_gpu_client(
+        gpu_client = get_gpu_adapter_client(
             base_url=os.getenv('SUNLINK_GPU_API_URL', 'http://localhost:3001')
         )
 
@@ -201,7 +201,7 @@ def send_report_email(contact_id: str, report_url: str):
 
 def enhance_single_image(assessment_id: str, image_url: str, image_type: str):
     """Enhance single image"""
-    gpu_client = get_sunlink_gpu_client()
+    gpu_client = get_gpu_adapter_client()
 
     enhanced = gpu_client.enhance_image(
         assessment_id=assessment_id,
@@ -220,7 +220,7 @@ def enhance_single_image(assessment_id: str, image_url: str, image_type: str):
 
 def track_monthly_gpu_costs():
     """Track monthly GPU usage"""
-    gpu_client = get_sunlink_gpu_client()
+    gpu_client = get_gpu_adapter_client()
 
     now = datetime.now()
     usage = gpu_client.get_monthly_usage(now.year, now.month)

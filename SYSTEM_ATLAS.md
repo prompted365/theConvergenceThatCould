@@ -29,7 +29,7 @@ The system enforces Reality-First principles through rigorous governance (The Ca
 Central nervous system combining AudioX narrative-aware media processing with signal correlation. Processes 300-600 signals/sec with WASM acceleration (5x correlation, 2.5x zone fusion).
 
 **Key Features**:
-- Zone-Aware Correlation (OPENER/WASTELAND/MODERN_WORLD/EESYSTEM)
+- Zone-Aware Correlation (OPENER/WASTELAND/MODERN_WORLD/RESOLUTION)
 - Ethical Motivation Layer (blocks SOCIAL/PRESTIGE manipulation)
 - AudioX Integration (declarative media grammar)
 - Civilization Prior Index (300+ Aesop's Fables)
@@ -150,19 +150,19 @@ Mogul operates a dual memory system — FAISS (flat cosine similarity) for fast 
 **Native Tools:**
 - `ruvector_query` — Direct HNSW+GNN search, insert, graph queries, collection management
 - `crawlset_extract` — Web intelligence extraction via Crawlset pipeline (Playwright + Celery)
-- `boris_strike` — Homeskillet Boris parallel orchestration + EESystem Harpoon compliance scans
+- `boris_strike` — Homeskillet Boris parallel orchestration + Harpoon compliance scans
 
 **Lifecycle Extensions:**
 - `_55_quiver_memory_sync` (monologue_end) — Dual-writes every new memory to both FAISS and RuVector
 - `_55_quiver_drift_tracker` (message_loop_prompts_after) — Measures FAISS↔RuVector divergence, injects Collective Center on high drift
 
-#### EESystem Harpoon (Pipeline Orchestrator)
-- **Location**: `crates/eesystem_harpoon/`
+#### Harpoon (Compliance Strike Engine)
+- **Location**: `crates/harpoon/`
 - **Language**: Rust
 - **Ownership**: User-created ⭐
 - **Status**: Active Development
 
-Rust-driven orchestrator for the EESystem podcast production pipeline. Uses Boris Strike Patterns for parallel phase execution and Aho-Corasick EpitaphGuard for compiled FDA compliance enforcement. Blocks toxic medical claims in microseconds before disk write.
+Domain-agnostic Aho-Corasick strike engine with compiled compliance scanning. Loads composable pattern modules from `compliance-modules/` at runtime — Mogul creates custom modules for any client or domain. Uses Boris Strike Patterns for parallel phase execution and EpitaphGuard for enforcement. Blocks toxic claims in microseconds before disk write.
 
 #### MeetGeek MCP Server
 - **Location**: `src/index.ts`, `src/tools/meeting-tools.ts`
@@ -213,7 +213,7 @@ Context-aware command system with 100+ commands, including debate overlay shortc
 │  ┌──────────────────────────────────────────────────────────────┐  │
 │  │              SUPERINTENDENT LAYER (Agent Zero :50080)        │  │
 │  │  Autonomous Manor Manager · Sub-agent Delegation · Canon    │  │
-│  │  EESystem Harpoon (Rust) · Compiled Compliance · Oversight  │  │
+│  │  Harpoon (Rust) · Compiled Compliance · Oversight            │  │
 │  └──────────────────────────────────────────────────────────────┘  │
 │              │ delegates to ↓                                        │
 │  ┌──────────────────────────────────────────────────────────────┐  │

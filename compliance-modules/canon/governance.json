@@ -1,0 +1,26 @@
+{
+  "id": "governance",
+  "domain": "canon",
+  "description": "Canon governance pattern detection for policy drift and boundary enforcement",
+  "version": "1.0.0",
+  "always_on": false,
+  "patterns": {
+    "critical": [],
+    "warning": [
+      "override policy",
+      "bypass governance",
+      "ignore canon"
+    ],
+    "detect": [
+      "hallucination",
+      "drift",
+      "boundary violation",
+      "scope creep",
+      "unauthorized",
+      "policy exception",
+      "governance gap"
+    ]
+  },
+  "file_extensions": [".md", ".txt", ".json"],
+  "context_window": 50
+}

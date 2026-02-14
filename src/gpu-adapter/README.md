@@ -46,7 +46,7 @@ cp .env.example .env
 npm run build
 
 # Start
-./scripts/start-sunlink-adapter.sh
+./scripts/start-gpu-adapter.sh
 ```
 
 **Adapter runs on**: `http://localhost:3001`
@@ -84,9 +84,9 @@ curl -X POST http://localhost:3001/enhance/image \
 #### Option A: TypeScript/Node.js
 
 ```typescript
-import { getSunlinkGpuClient } from "@operationtorque/sunlink-adapter";
+import { getGpuAdapterClient } from "@operationtorque/gpu-adapter";
 
-const gpuClient = getSunlinkGpuClient({
+const gpuClient = getGpuAdapterClient({
   baseUrl: "http://localhost:3001",
 });
 
@@ -405,7 +405,7 @@ HOSTED_AI_TEAM_ID=team-sunlink
 ### Local Development
 
 ```bash
-./scripts/start-sunlink-adapter.sh
+./scripts/start-gpu-adapter.sh
 ```
 
 **Runs on:** `http://localhost:3001`
@@ -426,19 +426,19 @@ RUN pnpm run build
 ENV SUNLINK_ADAPTER_PORT=3001
 EXPOSE 3001
 
-CMD ["node", "dist/src/sunlink-adapter/api-server.js"]
+CMD ["node", "dist/src/gpu-adapter/api-server.js"]
 ```
 
 ```bash
-docker build -t sunlink-gpuaas-adapter .
-docker run -p 3001:3001 --env-file .env sunlink-gpuaas-adapter
+docker build -t gpu-adapter .
+docker run -p 3001:3001 --env-file .env gpu-adapter
 ```
 
 ### Production (PM2)
 
 ```bash
-pm2 start dist/src/sunlink-adapter/api-server.js \
-  --name sunlink-gpuaas-adapter \
+pm2 start dist/src/gpu-adapter/api-server.js \
+  --name gpu-adapter \
   --env production
 ```
 
@@ -454,7 +454,7 @@ Type=simple
 User=sunlink
 WorkingDirectory=/opt/operationTorque
 EnvironmentFile=/opt/operationTorque/.env
-ExecStart=/usr/bin/node dist/src/sunlink-adapter/api-server.js
+ExecStart=/usr/bin/node dist/src/gpu-adapter/api-server.js
 Restart=always
 
 [Install]
@@ -489,7 +489,7 @@ curl http://localhost:3001/usage/monthly?year=2026&month=1
 
 ```bash
 # Adapter logs
-tail -f logs/sunlink-adapter.log
+tail -f logs/gpu-adapter.log
 
 # Provider-level logs
 tail -f logs/gpuaas/*.log
@@ -548,14 +548,14 @@ async function enhanceWithRetry(request, maxRetries = 3) {
 ### Unit Tests
 
 ```bash
-npm test src/sunlink-adapter
+npm test src/gpu-adapter
 ```
 
 ### Integration Test
 
 ```bash
 # Start adapter
-./scripts/start-sunlink-adapter.sh &
+./scripts/start-gpu-adapter.sh &
 
 # Test
 curl -X POST http://localhost:3001/enhance/image \

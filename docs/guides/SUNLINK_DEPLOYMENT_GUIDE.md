@@ -245,7 +245,7 @@ cp /Users/breydentaylor/operationTorque/src/sunlink-adapter/client.ts \
 ```typescript
 // In your existing webhook: src/routes/sunlink/webhooks/createReportUrl.ts
 
-import { getSunlinkGpuClient } from './lib/sunlink-gpu-client';
+import { getGpuAdapterClient } from './src/gpu-adapter/client.js';
 
 export async function handleSolarAssessment(req, res) {
     // ... existing geocoding and Google Solar API code ...
@@ -264,7 +264,7 @@ export async function handleSolarAssessment(req, res) {
 
     // ========== NEW: GPU ENHANCEMENT ==========
     try {
-        const gpuClient = getSunlinkGpuClient({
+        const gpuClient = getGpuAdapterClient({
             baseUrl: process.env.SUNLINK_GPU_API_URL || 'http://localhost:3001',
         });
 

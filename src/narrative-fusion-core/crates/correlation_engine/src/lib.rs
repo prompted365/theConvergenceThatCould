@@ -17,7 +17,7 @@ pub enum ZoneType {
     OPENER = 0,
     WASTELAND = 1,
     MODERN_WORLD = 2,
-    EESYSTEM = 3,
+    RESOLUTION = 3,
 }
 
 /// Correlation type enumeration

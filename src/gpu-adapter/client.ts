@@ -1,7 +1,7 @@
 /**
- * Sunlink GPUaaS Client
+ * GPU Adapter Client
  *
- * TypeScript/JavaScript client for calling Sunlink GPUaaS Adapter API
+ * TypeScript/JavaScript client for calling GPU Adapter API
  * Use this from Node.js backends, Lambda functions, or frontend services
  */
 
@@ -72,12 +72,12 @@ export interface ProviderInfo {
     };
 }
 
-export class SunlinkGpuClient {
+export class GpuAdapterClient {
     private baseUrl: string;
     private timeout: number;
 
     constructor(config: { baseUrl?: string; timeout?: number } = {}) {
-        this.baseUrl = config.baseUrl || process.env.SUNLINK_GPU_API_URL || "http://localhost:3001";
+        this.baseUrl = config.baseUrl || process.env.GPU_ADAPTER_API_URL || "http://localhost:3001";
         this.timeout = config.timeout || 120000; // 2 minutes for GPU processing
     }
 
@@ -200,31 +200,31 @@ export class SunlinkGpuClient {
             if (!response.ok) {
                 const errorData = await response.json().catch(() => ({ error: response.statusText }));
                 throw new Error(
-                    `Sunlink GPU API error: ${response.status} ${errorData.error || response.statusText}`
+                    `GPU Adapter API error: ${response.status} ${errorData.error || response.statusText}`
                 );
             }
 
             return await response.json();
         } catch (error: any) {
             if (error.name === "AbortError") {
-                throw new Error("Sunlink GPU API request timeout");
+                throw new Error("GPU Adapter API request timeout");
             }
 
-            throw new Error(`Sunlink GPU API request failed: ${error.message}`);
+            throw new Error(`GPU Adapter API request failed: ${error.message}`);
         }
     }
 }
 
 // Singleton instance
-let clientInstance: SunlinkGpuClient | null = null;
+let clientInstance: GpuAdapterClient | null = null;
 
-export function getSunlinkGpuClient(config?: { baseUrl?: string; timeout?: number }): SunlinkGpuClient {
+export function getGpuAdapterClient(config?: { baseUrl?: string; timeout?: number }): GpuAdapterClient {
     if (!clientInstance && config) {
-        clientInstance = new SunlinkGpuClient(config);
+        clientInstance = new GpuAdapterClient(config);
     }
 
     if (!clientInstance) {
-        clientInstance = new SunlinkGpuClient();
+        clientInstance = new GpuAdapterClient();
     }
 
     return clientInstance;

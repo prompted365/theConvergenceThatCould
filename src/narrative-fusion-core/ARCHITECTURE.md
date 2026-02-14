@@ -53,7 +53,7 @@ enum ZoneType {
   OPENER = 'opener',           // Intimate, warm, establishing
   WASTELAND = 'wasteland',     // Tension, action, threat
   MODERN_WORLD = 'modern',     // Urban, educational, informational
-  EESYSTEM = 'eesystem',       // Hope, warmth, resolution
+  RESOLUTION = 'resolution',    // Hope, warmth, resolution
   CUSTOM = 'custom'            // User-defined zones
 }
 ```
@@ -484,7 +484,7 @@ class ZoneFusionEngine {
       case ZoneType.MODERN_WORLD:
         return { duration: 100, curve: 'sharp' };
 
-      case ZoneType.EESYSTEM:
+      case ZoneType.RESOLUTION:
         return { duration: 250, curve: 'smooth' };
 
       default:
