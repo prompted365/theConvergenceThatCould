@@ -1,3 +1,5 @@
+> **DEPRECATED**: 258KB stale snapshot from Jan 26. Archived 2026-02-14.
+
 # operationTorque - Complete System Documentation
 
 **Generated for LLM Ingestion**

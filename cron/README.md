@@ -475,7 +475,7 @@ For issues or questions:
 1. Check logs: `/Users/breydentaylor/operationTorque/logs/eesystem-cron.log`
 2. Review this README
 3. Check operationTorque documentation
-4. Review EESYSTEM_PODCAST_INTEGRATION_PLAN.md
+4. Review docs/archive/EESYSTEM_PODCAST_INTEGRATION_PLAN.md (archived)
 
 ## Version History
 

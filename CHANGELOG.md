@@ -1,5 +1,44 @@
 # Changelog
 
+## [1.1.0] - 2026-02-14 - Documentation Consolidation & Identity Refactors
+
+### Changed
+- Renamed Sunlink GPU Adapter → **GPU Adapter** across all docs (`src/gpu-adapter/`)
+- Renamed `docs/adapters/SUNLINK_ADAPTER.md` → `GPU_ADAPTER.md`
+- Renamed `docs/guides/SUNLINK_DEPLOYMENT_GUIDE.md` → `GPU_DEPLOYMENT_GUIDE.md`
+- Bumped SYSTEM_ATLAS.md to v1.1.0 with 7 GPU rename locations
+- Bumped CANON_INDEX.md to v1.1.0 with version history entry
+- Updated docs/DOCS_INDEX.md with corrected links and new sections
+- Relocated `TUI_README.md` → `src/tui/README.md`
+- Relocated `INSTRUCTORCA_STRIKE_SUMMARY.md` → `docs/dev_journals/`
+- Promoted `docs/THE_OUTSIDE_ARCHITECTURE_FINAL.md` (v3) → `docs/THE_OUTSIDE_ARCHITECTURE.md`
+
+### Added
+- **EEShow Podcast Adaptor** entry in SYSTEM_ATLAS.md (`adapters/eeshow-adaptor/`)
+- **Compliance Modules** entry in SYSTEM_ATLAS.md (`compliance-modules/`)
+- **`eeshow_pipeline`** Mogul native tool in SYSTEM_ATLAS.md
+- Superintendent (Mogul) section in docs/DOCS_INDEX.md
+- EEShow Podcast Pipeline section in docs/DOCS_INDEX.md
+- Harpoon, EEShow Adaptor, and Compliance Modules to ownership taxonomy
+
+### Fixed
+- Broken absolute path in CANON_INDEX.md Repository Context
+- Broken links to moved/renamed files in docs/DOCS_INDEX.md
+- Stale `EESYSTEM_CRON_11AM_EDT.md` reference in canon_audit.md
+
+### Archived (moved to `docs/archive/`)
+- `EESYSTEM_CRON_SETUP.md` — superseded by `cron/CLAUDE.md`
+- `EESYSTEM_CRON_11AM_EDT.md` — schedule now in `cron/CLAUDE.md`
+- `EESYSTEM_PODCAST_INTEGRATION_PLAN.md` — integration completed
+- `SCREENPIPE_INTEGRATION.md` — experimental Jan 9 integration
+- `SCREENPIPE_QUICKSTART.md` — experimental Jan 9 integration
+- `EPITAPH_SYSTEM_DOCUMENTATION.md` — concepts in `canon_audit.md`
+- `DEPENDENCIES_UPDATE.md` — one-time Jan 9 notes
+- `OPERATIONTORQUE_LLM_INGEST.md` — 258KB stale snapshot
+- `docs/THE_OUTSIDE_ARCHITECTURE.md` (v2) → `docs/archive/THE_OUTSIDE_ARCHITECTURE_V2.md`
+
+---
+
 ## [2026-01-18] - Boris WASM Package Production Release
 
 ### 🦀 Boris WASM Package v1.0.0

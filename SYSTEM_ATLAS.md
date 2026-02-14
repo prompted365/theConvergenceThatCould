@@ -1,6 +1,6 @@
 # operationTorque: Complete System Atlas
 
-**Version**: 1.0.0 | **Date**: February 2026
+**Version**: 1.1.0 | **Date**: February 2026
 **Mission**: Signal Processing Infrastructure for Defending Meaning
 
 ---
@@ -12,7 +12,7 @@ operationTorque is a production-grade intelligence orchestration platform combin
 The system enforces Reality-First principles through rigorous governance (The Canon), creating autonomous agents that operate with explicit covenants, verifiable boundaries, and human-in-the-loop validation.
 
 **Owner**: Prompted365
-**Key Components**: 14 user-created systems + 3 vendor integrations (RuVector, Raycast patterns, Agent Zero)
+**Key Components**: 17 user-created systems + 3 vendor integrations (RuVector, Raycast patterns, Agent Zero)
 
 ---
 
@@ -81,8 +81,8 @@ Supervised learning loop with 90% auto-process, 10% human audit. Electronic Epit
 
 ### 3. Adapter Layer
 
-#### Sunlink GPU Adapter
-- **Location**: `src/sunlink-adapter/`
+#### GPU Adapter
+- **Location**: `src/gpu-adapter/`
 - **Language**: TypeScript (server), Python (client)
 - **Ownership**: User-created ⭐
 - **Status**: Production ✅
@@ -113,6 +113,14 @@ Real-time VLM streaming with sentiment engine, emotional vector model (VAD), and
 - **Status**: Production ✅
 
 Real-time event ingestion from MeetGeek with HMAC signature validation. Routes to Fusion Core with audit-first architecture.
+
+#### EEShow Podcast Adaptor
+- **Location**: `adapters/eeshow-adaptor/`
+- **Language**: Python
+- **Ownership**: User-created ⭐
+- **Status**: Production ✅
+
+RSS-driven podcast pipeline for the Everything's Energy Show. Extracts episodes, runs NER, correlates with existing signals, and syncs to Airtable.
 
 ---
 
@@ -151,6 +159,7 @@ Mogul operates a dual memory system — FAISS (flat cosine similarity) for fast 
 - `ruvector_query` — Direct HNSW+GNN search, insert, graph queries, collection management
 - `crawlset_extract` — Web intelligence extraction via Crawlset pipeline (Playwright + Celery)
 - `boris_strike` — Homeskillet Boris parallel orchestration + Harpoon compliance scans
+- `eeshow_pipeline` — EEShow podcast RSS extraction, NER, and Airtable sync
 
 **Lifecycle Extensions:**
 - `_55_quiver_memory_sync` (monologue_end) — Dual-writes every new memory to both FAISS and RuVector
@@ -163,6 +172,14 @@ Mogul operates a dual memory system — FAISS (flat cosine similarity) for fast 
 - **Status**: Active Development
 
 Domain-agnostic Aho-Corasick strike engine with compiled compliance scanning. Loads composable pattern modules from `compliance-modules/` at runtime — Mogul creates custom modules for any client or domain. Uses Boris Strike Patterns for parallel phase execution and EpitaphGuard for enforcement. Blocks toxic claims in microseconds before disk write.
+
+#### Compliance Modules
+- **Location**: `compliance-modules/`
+- **Language**: JSON/YAML pattern definitions
+- **Ownership**: User-created ⭐
+- **Status**: Production ✅
+
+Composable pattern modules loaded by Harpoon at runtime. Each module defines domain-specific compliance rules (e.g., health claims, financial disclaimers). Mogul creates and manages custom modules per client.
 
 #### MeetGeek MCP Server
 - **Location**: `src/index.ts`, `src/tools/meeting-tools.ts`
@@ -253,8 +270,8 @@ Context-aware command system with 100+ commands, including debate overlay shortc
 │  ├──────────────────────────────────────────────────────────────┤  │
 │  │                                                              │  │
 │  │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │  │
-│  │  │ Sunlink GPU  │  │ Overshoot    │  │ Webhook      │      │  │
-│  │  │ Adapter      │  │ Vision       │  │ Server       │      │  │
+│  │  │ GPU Adapter  │  │ Overshoot    │  │ Webhook      │      │  │
+│  │  │              │  │ Vision       │  │ Server       │      │  │
 │  │  │              │  │ Adapter      │  │              │      │  │
 │  │  │ • HuggingFace│  │ • Real-time  │  │ • MeetGeek   │      │  │
 │  │  │ • Cloudflare │  │   VLM Stream │  │ • Real-time  │      │  │
@@ -305,7 +322,7 @@ Every iteration: Query BOTH systems with current context
 ### GPU Enhancement
 
 ```
-Assessment → Sunlink (3001) → Provider Selection →
+Assessment → GPU Adapter (3001) → Provider Selection →
   HuggingFace ($0.00) / Cloudflare ($0.45) / Hosted.AI ($54) →
     Real-ESRGAN 4x → Enhanced Image → S3 + Supabase + GHL
 ```
@@ -344,7 +361,7 @@ Assessment → Sunlink (3001) → Provider Selection →
 | Zone Fusion WASM    | Speedup             | 2.5x          |
 | RuVector            | Search Latency      | 61us p50      |
 | RuVector            | Search Speedup      | 150x-12,500x  |
-| Sunlink HuggingFace | Latency             | 3-5s          |
+| GPU Adapter HuggingFace | Latency         | 3-5s          |
 | Crawlset            | Pages/sec           | 10-20         |
 | Quiver Drift        | Measurement         | Per-iteration  |
 | Quiver Drift        | Threshold           | 0.60 Jaccard   |
@@ -356,7 +373,7 @@ Assessment → Sunlink (3001) → Provider Selection →
 ### User-Created (Prompted365) ⭐
 1. Narrative Fusion Core
 2. Homeskillet Boris WASM
-3. Sunlink Adapter
+3. GPU Adapter
 4. Overshoot Adapter (includes Debate Overlay)
 5. Webhook Server
 6. MeetGeek MCP Server
@@ -367,6 +384,9 @@ Assessment → Sunlink (3001) → Provider Selection →
 11. Autonomous Agent
 12. Cron Jobs
 13. **Crawlset** (Intelligence Pipeline)
+14. **Harpoon** (Compliance Strike Engine)
+15. **EEShow Podcast Adaptor**
+16. **Compliance Modules**
 
 ### Third-Party
 1. **RuVector** (ruvnet/ruvector) - Vector database
@@ -383,7 +403,7 @@ Assessment → Sunlink (3001) → Provider Selection →
 | Service            | Port | Purpose                          |
 |--------------------|------|----------------------------------|
 | Webhook Server     | 3000 | Event ingestion                  |
-| Sunlink Adapter    | 3001 | GPU enhancement                  |
+| GPU Adapter        | 3001 | GPU enhancement                  |
 | Overshoot Adapter  | 3002 | VLM streaming + sentiment        |
 | RuVector           | 6333 | Vector search                    |
 | Redis              | 6379 | Task queue + cache               |
@@ -401,6 +421,7 @@ Assessment → Sunlink (3001) → Provider Selection →
   - vendor/crawlset
   - vendor/ruvector
   - vendor/agent-zero (Manor Superintendent)
+  - adapters/eeshow-adaptor (EEShow Podcast Pipeline)
   - inspiration/* (68+ reference implementations)
 ```
 
@@ -449,7 +470,7 @@ cp .env.example .env
 
 # 6. Start services
 npm run webhook:start &           # Port 3000
-./scripts/start-sunlink-adapter.sh &   # Port 3001
+./scripts/start-gpu-adapter.sh &       # Port 3001
 npx ts-node src/overshoot-adapter/api-server.ts &  # Port 3002
 ```
 
@@ -473,7 +494,7 @@ npx ts-node src/overshoot-adapter/api-server.ts &  # Port 3002
 - **Cost**: $0.00/mo GPU via HuggingFace
 - **Governance**: Canon-enforced Reality-First development
 
-**Document Version**: 1.0.0
-**Generated**: February 12, 2026
+**Document Version**: 1.1.0
+**Generated**: February 14, 2026
 **Authority**: System Atlas (Canonical Reference)
 **Maintainer**: Prompted365 / operationTorque Team

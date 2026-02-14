@@ -1,3 +1,5 @@
+> **DEPRECATED**: Superseded by `cron/CLAUDE.md`. Archived 2026-02-14.
+
 # EESystem Podcast Weekly RSS Sync - Setup Complete
 
 ## Summary

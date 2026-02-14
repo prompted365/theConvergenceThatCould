@@ -1,3 +1,5 @@
+> **DEPRECATED**: Experimental Jan 9 integration. Archived 2026-02-14.
+
 # Screenpipe OCR Timeline Integration
 
 Complete implementation of Screenpipe OCR timeline integration for operationTorque. This system provides instant context recall and searchable history of everything you've seen on screen.

@@ -128,7 +128,7 @@ operationTorque/
 
 ## Learn More
 
-- [Full TUI Documentation](./TUI_README.md)
+- [Full TUI Documentation](./src/tui/README.md)
 - [Claude Code MCP Docs](https://docs.anthropic.com/claude/docs/model-context-protocol)
 - [MCP Specification](https://modelcontextprotocol.io/)
 

@@ -189,12 +189,12 @@ tools/mcp/
 ### 6. CRM Integration Layer
 
 **Component**: ghl-mcp-middleware
-**Integration Point**: `src/sunlink-adapter/integrations/ghl-oauth2/`
+**Integration Point**: `src/gpu-adapter/integrations/ghl-oauth2/`
 
 ```typescript
 // CURRENT STATE:
 // operationTorque has GHL OAuth2 integration:
-src/sunlink-adapter/integrations/ghl-oauth2/
+src/gpu-adapter/integrations/ghl-oauth2/
 ├── ghl-oauth2-client.ts
 ├── ghl-oauth2-server.ts
 └── INTEGRATION_GUIDE.md

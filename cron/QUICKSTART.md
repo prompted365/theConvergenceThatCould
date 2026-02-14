@@ -73,5 +73,5 @@ crontab -e
 ## Documentation
 
 - Full guide: `/Users/breydentaylor/operationTorque/cron/README.md`
-- Setup summary: `/Users/breydentaylor/operationTorque/EESYSTEM_CRON_SETUP.md`
-- Integration plan: `/Users/breydentaylor/operationTorque/EESYSTEM_PODCAST_INTEGRATION_PLAN.md`
+- Setup summary: `docs/archive/EESYSTEM_CRON_SETUP.md` (archived)
+- Integration plan: `docs/archive/EESYSTEM_PODCAST_INTEGRATION_PLAN.md` (archived)

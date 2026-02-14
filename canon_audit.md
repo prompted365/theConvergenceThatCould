@@ -270,7 +270,7 @@ You have access to the following audit MCP tools:
 ### Scheduled Audit Review
 
 ```typescript
-// From: EESYSTEM_CRON_11AM_EDT.md
+// From: cron/CLAUDE.md (originally EESYSTEM_CRON_11AM_EDT.md, now archived)
 // Daily at 11am EDT, run audit review
 class EESystemAuditJob {
   async runDailyAudit(): Promise<void> {

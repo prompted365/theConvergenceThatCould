@@ -1,8 +1,8 @@
-# Sunlink GPU Adapter
+# GPU Adapter
 
 **Backend-Agnostic Image Enhancement API**
 
-The Sunlink Adapter is a production-ready REST API for GPU-powered image enhancement with multi-provider support, cost optimization, and zero vendor lock-in.
+The GPU Adapter is a production-ready REST API for GPU-powered image enhancement with multi-provider support, cost optimization, and zero vendor lock-in.
 
 ---
 
@@ -29,7 +29,7 @@ Provide 4x resolution enhancement for solar assessment imagery while minimizing 
          │ HTTP REST
          ↓
 ┌─────────────────────────────────────┐
-│     Sunlink Adapter (Port 3001)     │
+│     GPU Adapter (Port 3001)         │
 │  ┌───────────────────────────────┐  │
 │  │  GPU Provider Orchestration   │  │
 │  │  ┌─────┐ ┌──────┐ ┌─────────┐│  │
@@ -56,7 +56,7 @@ Provide 4x resolution enhancement for solar assessment imagery while minimizing 
 
 ```bash
 cd /path/to/operationTorque
-./scripts/start-sunlink-adapter.sh
+./scripts/start-gpu-adapter.sh
 ```
 
 Server runs on http://localhost:3001
@@ -260,12 +260,12 @@ HOSTED_AI_TEAM_ID=team-sunlink
 
 Drop-in SDK for Sunlink integration (5-minute install).
 
-**Full guide**: [ghl-oauth2 Integration](../../src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md)
+**Full guide**: [ghl-oauth2 Integration](../../src/gpu-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md)
 
 **Quick Install**:
 ```bash
 # In ghl-oauth2-redis-postgres repo
-cp operationTorque/src/sunlink-adapter/integrations/ghl-oauth2/sunlink-gpu-service.ts \
+cp operationTorque/src/gpu-adapter/integrations/ghl-oauth2/sunlink-gpu-service.ts \
    src/services/gpu/
 ```
 
@@ -325,13 +325,13 @@ GROUP BY month;
 
 ```bash
 npm run build
-./scripts/start-sunlink-adapter.sh
+./scripts/start-gpu-adapter.sh
 ```
 
 ### Production (PM2)
 
 ```bash
-pm2 start dist/src/sunlink-adapter/api-server.js --name sunlink-adapter
+pm2 start dist/src/gpu-adapter/api-server.js --name gpu-adapter
 pm2 save
 pm2 startup
 ```
@@ -346,12 +346,12 @@ RUN npm install -g pnpm && pnpm install
 COPY . .
 RUN pnpm run build
 EXPOSE 3001
-CMD ["node", "dist/src/sunlink-adapter/api-server.js"]
+CMD ["node", "dist/src/gpu-adapter/api-server.js"]
 ```
 
 ```bash
-docker build -t sunlink-adapter .
-docker run -p 3001:3001 --env-file .env sunlink-adapter
+docker build -t gpu-adapter .
+docker run -p 3001:3001 --env-file .env gpu-adapter
 ```
 
 ---
@@ -365,11 +365,11 @@ docker run -p 3001:3001 --env-file .env sunlink-adapter
 curl http://localhost:3001/provider
 
 # Check logs
-tail -f logs/sunlink-adapter.log | grep "\[GPU\]"
+tail -f logs/gpu-adapter.log | grep "\[GPU\]"
 
 # Try manual provider switch
 export GPU_PROVIDER=cloudflare
-./scripts/start-sunlink-adapter.sh
+./scripts/start-gpu-adapter.sh
 ```
 
 ### High Costs
@@ -414,19 +414,19 @@ Check fallback status: `GET /provider`
 
 ## Component READMEs
 
-- **Full Adapter Documentation**: [src/sunlink-adapter/README.md](../../src/sunlink-adapter/README.md)
-- **Client Libraries**: See `src/sunlink-adapter/client.ts` and `client.py`
-- **Integration Examples**: `src/sunlink-adapter/examples/`
-- **Database Migrations**: `src/sunlink-adapter/migrations/`
+- **Full Adapter Documentation**: [src/gpu-adapter/README.md](../../src/gpu-adapter/README.md)
+- **Client Libraries**: See `src/gpu-adapter/client.ts` and `client.py`
+- **Integration Examples**: `src/gpu-adapter/examples/`
+- **Database Migrations**: `src/gpu-adapter/migrations/`
 
 ---
 
 ## Related Documentation
 
-- [Sunlink Deployment Guide](../guides/SUNLINK_DEPLOYMENT_GUIDE.md)
+- [GPU Deployment Guide](../guides/GPU_DEPLOYMENT_GUIDE.md)
 - [GPU Cost Comparison](../guides/GPU_COST_COMPARISON.md)
 - [GPU Provider Guide](../guides/GPU_PROVIDER_GUIDE.md)
-- [ghl-oauth2 Integration Guide](../../src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md)
+- [ghl-oauth2 Integration Guide](../../src/gpu-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md)
 
 ---
 

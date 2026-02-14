@@ -132,7 +132,7 @@ Topics:
 - `src/tools/audit-tools.ts` - Audit MCP tools
 - `autonomous-agent/` - Autonomous audit processors
 - `audit-logs/` - Pending, completed, and meta-learning logs
-- `EESYSTEM_CRON_11AM_EDT.md` - Scheduled audit reviews
+- `cron/CLAUDE.md` (originally EESYSTEM_CRON_11AM_EDT.md, now archived) - Scheduled audit reviews
 
 **When to reference**:
 - Before making any AI decision
@@ -281,6 +281,15 @@ const agent = {
 
 ### Version History
 
+- **v1.1.0** (2026-02-14) - Identity refactors, new components, documentation consolidation
+  - Sunlink Adapter renamed to GPU Adapter (`src/gpu-adapter/`)
+  - Added EEShow Podcast Adaptor (`adapters/eeshow-adaptor/`)
+  - Added Harpoon Compliance Strike Engine (`crates/harpoon/`)
+  - Added Compliance Modules (`compliance-modules/`)
+  - Added `eeshow_pipeline` Mogul native tool
+  - Archived 8 legacy root docs to `docs/archive/`
+  - Fixed broken absolute path in Repository Context
+
 - **v1.0.0** (2026-01-09) - Initial canonical governance framework
   - `canon_global.md` - Core principles and governance
   - `canon_boris.md` - Boris orchestration patterns
@@ -294,7 +303,7 @@ const agent = {
 
 ### File Tree Overview
 
-See `/Users/breydentaylor/.claude/projects/-Users-breydentaylor-operationTorque/b6a0349f-c107-4901-a330-bcf9956f1af3/tool-results/toolu_013JLnNS94kpoheuqC3DJc24.txt` for full recursive tree.
+See SYSTEM_ATLAS.md for the canonical component inventory.
 
 **Key directories**:
 ```
@@ -346,4 +355,4 @@ If you're an AI agent reading this:
 
 **Authority**: This index and all canon_*.md files are the source of truth for agent governance in operationTorque.
 
-**Last Updated**: 2026-01-09 (v1.0.0)
+**Last Updated**: 2026-02-14 (v1.1.0)

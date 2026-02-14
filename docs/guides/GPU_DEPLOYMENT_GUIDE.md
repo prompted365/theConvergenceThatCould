@@ -1,6 +1,6 @@
-# Sunlink GPUaaS Integration - Complete Deployment Guide
+# GPU Adapter - Complete Deployment Guide
 
-End-to-end guide for integrating Sunlink solar assessments with Prompted LLC's GPUaaS infrastructure via operationTorque.
+End-to-end guide for integrating solar assessments with Prompted LLC's GPUaaS infrastructure via the operationTorque GPU Adapter.
 
 ---
 
@@ -8,7 +8,7 @@ End-to-end guide for integrating Sunlink solar assessments with Prompted LLC's G
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                    Sunlink Solar Assessment Flow                    │
+│                    Solar Assessment GPU Enhancement Flow             │
 └─────────────────────────────────────────────────────────────────────┘
 
 Customer submits address
@@ -24,7 +24,7 @@ Customer submits address
            │ HTTP POST /enhance/assessment
            ▼
 ┌─────────────────────┐
-│ operationTorque     │  (Sunlink GPUaaS Adapter API)
+│ operationTorque     │  (GPU Adapter API)
 │ Adapter API         │  Port 3001
 │ - Route to provider │
 │ - Track costs       │
@@ -102,7 +102,7 @@ npm install
 npm run build
 
 # Start adapter
-./scripts/start-sunlink-adapter.sh
+./scripts/start-gpu-adapter.sh
 
 # Test (in new terminal)
 curl http://localhost:3001/health
@@ -138,25 +138,25 @@ Option A: **Docker** (recommended)
 
 ```bash
 # Build
-docker build -t sunlink-gpuaas-adapter .
+docker build -t gpu-adapter .
 
 # Run
 docker run -d \
-  --name sunlink-gpuaas-adapter \
+  --name gpu-adapter \
   -p 3001:3001 \
   --env-file .env \
   --restart unless-stopped \
-  sunlink-gpuaas-adapter
+  gpu-adapter
 
 # Check logs
-docker logs -f sunlink-gpuaas-adapter
+docker logs -f gpu-adapter
 ```
 
 Option B: **PM2**
 
 ```bash
-pm2 start dist/src/sunlink-adapter/api-server.js \
-  --name sunlink-gpuaas-adapter \
+pm2 start dist/src/gpu-adapter/api-server.js \
+  --name gpu-adapter \
   --env production
 
 pm2 save
@@ -166,10 +166,10 @@ pm2 startup  # Enable on boot
 Option C: **systemd**
 
 ```bash
-sudo cp deploy/sunlink-adapter.service /etc/systemd/system/
-sudo systemctl enable sunlink-adapter
-sudo systemctl start sunlink-adapter
-sudo systemctl status sunlink-adapter
+sudo cp deploy/gpu-adapter.service /etc/systemd/system/
+sudo systemctl enable gpu-adapter
+sudo systemctl start gpu-adapter
+sudo systemctl status gpu-adapter
 ```
 
 ---
@@ -181,7 +181,7 @@ sudo systemctl status sunlink-adapter
 Go to Supabase SQL editor and run:
 
 ```sql
--- From: src/sunlink-adapter/migrations/001_add_gpu_columns.sql
+-- From: src/gpu-adapter/migrations/001_add_gpu_columns.sql
 
 ALTER TABLE assessments
 ADD COLUMN IF NOT EXISTS rgb_url_4k TEXT,
@@ -231,12 +231,12 @@ SELECT * FROM gpu_usage LIMIT 1;
 
 If using npm package (once published):
 ```bash
-npm install @operationtorque/sunlink-adapter
+npm install @operationtorque/gpu-adapter
 ```
 
 Or copy files directly:
 ```bash
-cp /Users/breydentaylor/operationTorque/src/sunlink-adapter/client.ts \
+cp /Users/breydentaylor/operationTorque/src/gpu-adapter/client.ts \
    your-backend/src/lib/sunlink-gpu-client.ts
 ```
 
@@ -320,7 +320,7 @@ function generateReport(assessment) {
 ```bash
 # Copy client to Lambda layer
 mkdir -p lambda-layer/python/sunlink_adapter
-cp /Users/breydentaylor/operationTorque/src/sunlink-adapter/client.py \
+cp /Users/breydentaylor/operationTorque/src/gpu-adapter/client.py \
    lambda-layer/python/sunlink_adapter/client.py
 
 # Package layer
@@ -419,10 +419,10 @@ SELECT * FROM gpu_usage ORDER BY date DESC LIMIT 7;
 
 ```bash
 # Docker
-docker logs -f sunlink-gpuaas-adapter
+docker logs -f gpu-adapter
 
 # PM2
-pm2 logs sunlink-gpuaas-adapter
+pm2 logs gpu-adapter
 
 # Expected output:
 # Job gpu-job-123 completed on cloudflare: $0.000010
@@ -565,10 +565,10 @@ HOSTED_AI_TEAM_ID=team-sunlink
 
 ```bash
 # Docker
-docker restart sunlink-gpuaas-adapter
+docker restart gpu-adapter
 
 # PM2
-pm2 restart sunlink-gpuaas-adapter
+pm2 restart gpu-adapter
 
 # Check provider switched
 curl http://localhost:3001/provider
@@ -610,7 +610,7 @@ curl -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
 1. Adapter running: `curl http://localhost:3001/health`
 2. Provider healthy: `curl http://localhost:3001/provider`
 3. Backend can reach adapter: `telnet adapter-host 3001`
-4. Error logs: `docker logs sunlink-gpuaas-adapter`
+4. Error logs: `docker logs gpu-adapter`
 
 ### Issue: High costs
 

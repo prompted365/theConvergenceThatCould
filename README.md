@@ -201,7 +201,7 @@ console.log(result.costUsd);       // 0.00 (free)
 | `/provider` | GET | Current provider info |
 | `/health` | GET | Health check |
 
-**Full Documentation**: [Sunlink Adapter README](src/sunlink-adapter/README.md)
+**Full Documentation**: [GPU Adapter README](src/gpu-adapter/README.md)
 
 ---
 
@@ -216,7 +216,7 @@ Pre-configured service that auto-updates Supabase and GHL custom fields.
 # In ghl-oauth2-redis-postgres repo
 mkdir -p src/services/gpu
 
-cp operationTorque/src/sunlink-adapter/integrations/ghl-oauth2/sunlink-gpu-service.ts \
+cp operationTorque/src/gpu-adapter/integrations/ghl-oauth2/sunlink-gpu-service.ts \
    src/services/gpu/
 ```
 
@@ -235,7 +235,7 @@ const result = await gpuService.enhanceAssessment(assessment);
 // ✅ Returns enhanced URLs or originals on error
 ```
 
-**Full Guide**: [ghl-oauth2 Integration Guide](src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md)
+**Full Guide**: [ghl-oauth2 Integration Guide](src/gpu-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md)
 
 ---
 
@@ -413,7 +413,7 @@ COPY . .
 RUN pnpm run build
 
 EXPOSE 3000 3001
-CMD ["node", "dist/src/sunlink-adapter/api-server.js"]
+CMD ["node", "dist/src/gpu-adapter/api-server.js"]
 ```
 
 ```bash
@@ -424,7 +424,7 @@ docker run -p 3001:3001 --env-file .env operationtorque
 ### Production (PM2)
 
 ```bash
-pm2 start dist/src/sunlink-adapter/api-server.js --name sunlink-adapter
+pm2 start dist/src/gpu-adapter/api-server.js --name gpu-adapter
 pm2 start dist/src/webhook/webhook-server.js --name webhook-server
 pm2 save
 ```
@@ -685,7 +685,7 @@ npx tsx smoke-test.ts  # Type safety validation
 ./cron/install-cron.sh  # Install weekly job
 ```
 
-**→** [EESystem Cron Setup](EESYSTEM_CRON_SETUP.md) | [Scheduler Viewport](SCHEDULER_VIEWPORT.md)
+**→** [Cron Documentation](cron/README.md) | [Scheduler Viewport](SCHEDULER_VIEWPORT.md)
 
 ### 🔍 NER Engine
 
@@ -715,9 +715,9 @@ python main.py --input transcript.txt
 | [Architecture Diagram](ARCHITECTURE_DIAGRAM.md) | Complete system architecture |
 | [GPU Cost Comparison](docs/GPU_COST_COMPARISON.md) | HuggingFace vs AWS/Google/Cloudflare |
 | [GPU Provider Guide](docs/GPU_PROVIDER_GUIDE.md) | Toggle between providers |
-| [Sunlink Adapter](src/sunlink-adapter/README.md) | Backend-agnostic GPU API |
-| [ghl-oauth2 Integration](src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK |
-| [Sunlink Deployment](SUNLINK_DEPLOYMENT_GUIDE.md) | End-to-end deployment |
+| [GPU Adapter](src/gpu-adapter/README.md) | Backend-agnostic GPU API |
+| [ghl-oauth2 Integration](src/gpu-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK |
+| [GPU Deployment](docs/guides/GPU_DEPLOYMENT_GUIDE.md) | End-to-end deployment |
 | [Registry Architecture](REGISTRY_ARCHITECTURE.md) | Tool registry & pipeline system |
 | [Boris Integration](BORIS_IMPLEMENTATION_COMPLETE.md) | Parallel orchestration |
 | [Boris WASM Package](docs/architecture/HOMESKILLET_BORIS_WASM_PACKAGE.md) | Rust/WASM package documentation |

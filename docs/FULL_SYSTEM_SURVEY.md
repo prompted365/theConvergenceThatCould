@@ -33,7 +33,7 @@ Based on the SYSTEM_ATLAS.md and repository structure, here is a complete mappin
 | **Homeskillet Boris** | `crates/homeskillet_boris/` | Rust (WASM) | Production (crates.io) | Core | Fusion Core, Harpoon | 320-900 missions/sec, Strike Pattern parallelization (3.6x speedup), Dual-agent (Homeskillet + Harmony) |
 | **Crawlset** | `intelligence-pipeline/`, `vendor/crawlset/` | Python 3.11+ (FastAPI) | Production | Intelligence | RuVector, Celery, Redis, Playwright, Agent Zero | Self-hosted web intelligence, 3-priority Celery queues, 10-20 pages/sec |
 | **Audit System & Epitaphs** | `src/webhook/audit-system.ts` | TypeScript | Production | Intelligence | Fusion Core, Canon | 90% auto-process, 10% human audit, Meta-learning for Canon adjustments |
-| **Sunlink GPU Adapter** | `src/sunlink-adapter/` | TypeScript (server), Python (client) | Production | Adapter | HuggingFace, Cloudflare, Hosted.AI | $0.00/mo backend-agnostic GPU, 4x upscaling (Real-ESRGAN) |
+| **GPU Adapter** | `src/gpu-adapter/` | TypeScript (server), Python (client) | Production | Adapter | HuggingFace, Cloudflare, Hosted.AI | $0.00/mo backend-agnostic GPU, 4x upscaling (Real-ESRGAN) |
 | **Overshoot Vision Adapter** | `src/overshoot-adapter/` | TypeScript | Production | Adapter | Overshoot AI VLM, AudioX, Fusion Core | Real-time VLM streaming, SentimentEngine, EmotionalVector (VAD), RealtimeSentimentRail debate overlay |
 | **Webhook Server** | `src/webhook/` | TypeScript | Production | Adapter | MeetGeek, Fusion Core, Audit System | Real-time event ingestion, HMAC validation, Audit-first architecture |
 | **Autonomous Agent** | `autonomous-agent/` | Python + Bash | Active Development | Automation | State checkpointing, error recovery | Self-optimizing loop with autonomous execution |

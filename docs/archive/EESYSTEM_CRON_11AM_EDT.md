@@ -1,3 +1,5 @@
+> **DEPRECATED**: Schedule now in `cron/CLAUDE.md`. Archived 2026-02-14.
+
 # 📅 EESystem Podcast Cron - Thursday 11 AM EDT
 
 ## Updated Schedule Configuration

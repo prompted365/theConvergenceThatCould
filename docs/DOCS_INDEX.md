@@ -91,16 +91,16 @@ npx tsx smoke-test.ts  # TypeScript type validation
 
 ---
 
-## 🖼️ GPU Image Enhancement (Sunlink)
+## 🖼️ GPU Image Enhancement
 
 ### Core Documentation
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [Sunlink Adapter Overview](adapters/SUNLINK_ADAPTER.md) | Complete adapter documentation | ✅ Current |
-| [Sunlink Adapter README](../src/sunlink-adapter/README.md) | Backend-agnostic GPU API | ✅ Current |
-| [SUNLINK_DEPLOYMENT_GUIDE.md](guides/SUNLINK_DEPLOYMENT_GUIDE.md) | End-to-end deployment | ✅ Current |
-| [ghl-oauth2 Integration](../src/sunlink-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK | ✅ Current |
+| [GPU Adapter Overview](adapters/GPU_ADAPTER.md) | Complete adapter documentation | ✅ Current |
+| [GPU Adapter README](../src/gpu-adapter/README.md) | Backend-agnostic GPU API | ✅ Current |
+| [GPU_DEPLOYMENT_GUIDE.md](guides/GPU_DEPLOYMENT_GUIDE.md) | End-to-end deployment | ✅ Current |
+| [ghl-oauth2 Integration](../src/gpu-adapter/integrations/ghl-oauth2/INTEGRATION_GUIDE.md) | Drop-in SDK | ✅ Current |
 
 ### GPU Provider Documentation
 
@@ -120,17 +120,17 @@ npx tsx smoke-test.ts  # TypeScript type validation
 
 ---
 
-## 📅 EESystem Scheduler & Cron
+## 📅 Scheduling & Cron
 
 | Document | Description | Status |
 |----------|-------------|--------|
 | [cron/README.md](../cron/README.md) | Cron job system | ✅ Current |
 | [cron/QUICKSTART.md](../cron/QUICKSTART.md) | Cron setup quickstart | ✅ Current |
-| [EESYSTEM_CRON_SETUP.md](../EESYSTEM_CRON_SETUP.md) | EESystem configuration | ✅ Current |
-| [EESYSTEM_CRON_11AM_EDT.md](../EESYSTEM_CRON_11AM_EDT.md) | 11am EDT job | ✅ Current |
 | [EESYSTEM_INTEGRATION_COMPLETE.md](../EESYSTEM_INTEGRATION_COMPLETE.md) | Integration status | ✅ Current |
-| [EESYSTEM_PODCAST_INTEGRATION_PLAN.md](../EESYSTEM_PODCAST_INTEGRATION_PLAN.md) | Podcast integration plan | 🚧 In Progress |
 | [SCHEDULER_VIEWPORT.md](../SCHEDULER_VIEWPORT.md) | Scheduler viewport UI | ✅ Current |
+| [EESYSTEM_CRON_SETUP.md](archive/EESYSTEM_CRON_SETUP.md) | EESystem configuration | 📦 Archived |
+| [EESYSTEM_CRON_11AM_EDT.md](archive/EESYSTEM_CRON_11AM_EDT.md) | 11am EDT job | 📦 Archived |
+| [EESYSTEM_PODCAST_INTEGRATION_PLAN.md](archive/EESYSTEM_PODCAST_INTEGRATION_PLAN.md) | Podcast integration plan | 📦 Archived |
 
 ---
 
@@ -174,12 +174,33 @@ npx tsx smoke-test.ts  # TypeScript type validation
 
 ---
 
-## 🖥️ Screenpipe Integration
+## 🖥️ Screenpipe Integration (Archived)
 
 | Document | Description | Status |
 |----------|-------------|--------|
-| [SCREENPIPE_INTEGRATION.md](../SCREENPIPE_INTEGRATION.md) | OCR integration | 🚧 In Progress |
-| [SCREENPIPE_QUICKSTART.md](../SCREENPIPE_QUICKSTART.md) | Quickstart guide | 🚧 In Progress |
+| [SCREENPIPE_INTEGRATION.md](archive/SCREENPIPE_INTEGRATION.md) | OCR integration | 📦 Archived |
+| [SCREENPIPE_QUICKSTART.md](archive/SCREENPIPE_QUICKSTART.md) | Quickstart guide | 📦 Archived |
+
+---
+
+## 🧠 Superintendent (Mogul)
+
+| Document | Description | Status |
+|----------|-------------|--------|
+| [SYSTEM_ATLAS.md](../SYSTEM_ATLAS.md) | Full system atlas (Mogul section) | ✅ Current |
+| [MOGUL_OPERATIONAL_PLAN.md](../MOGUL_OPERATIONAL_PLAN.md) | Mogul operational plan | ✅ Current |
+
+**Mogul** is the Agent Zero superintendent running in Docker (`manor-superintendent`, port 50080). Features bicameral memory (FAISS + RuVector), Quiver Drift tracking, and native tools (`ruvector_query`, `crawlset_extract`, `boris_strike`, `eeshow_pipeline`).
+
+---
+
+## 🎙️ EEShow Podcast Pipeline
+
+| Document | Description | Status |
+|----------|-------------|--------|
+| [adapters/eeshow-adaptor/](../adapters/eeshow-adaptor/) | EEShow podcast adaptor | ✅ Current |
+
+RSS-driven pipeline for the Everything's Energy Show. Extracts episodes, runs NER, correlates with existing signals, and syncs to Airtable. Managed by Mogul via the `eeshow_pipeline` tool.
 
 ---
 
@@ -213,7 +234,7 @@ npx tsx smoke-test.ts  # TypeScript type validation
 | Document | Description | Status |
 |----------|-------------|--------|
 | [PRODUCTION_DEPLOYMENT.md](guides/PRODUCTION_DEPLOYMENT.md) | Production guide | ✅ Current |
-| [DEPENDENCIES_UPDATE.md](../DEPENDENCIES_UPDATE.md) | Dependency management | ✅ Current |
+| [DEPENDENCIES_UPDATE.md](archive/DEPENDENCIES_UPDATE.md) | Dependency management | 📦 Archived |
 
 ---
 
@@ -270,6 +291,7 @@ reasoning = winch.pull_profile('reasoning')
 |--------|---------|-------------|
 | ✅ Current | Active | Up-to-date, actively maintained |
 | 🚧 In Progress | Work in Progress | Being developed or updated |
+| 📦 Archived | Archived | Moved to `docs/archive/`, superseded |
 | 🔄 Legacy | Historical | Older documentation, may be outdated |
 | 📚 Reference | Reference Only | API specs, not user-facing guides |
 
@@ -327,4 +349,4 @@ When creating new documentation:
 
 ---
 
-**Last Updated**: 2026-01-18
+**Last Updated**: 2026-02-14

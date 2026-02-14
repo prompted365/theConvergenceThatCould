@@ -1,3 +1,5 @@
+> **DEPRECATED**: Concepts live in `canon_audit.md` and wake-up-briefing. Archived 2026-02-14.
+
 # 🎭 Epitaph System Documentation
 
 ## Overview

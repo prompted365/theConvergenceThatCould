@@ -1,3 +1,5 @@
+> **DEPRECATED**: Integration completed. Pipeline at `adapters/eeshow-adaptor/`. Archived 2026-02-14.
+
 # EESystem Podcast Pipeline Integration Plan for operationTorque
 
 ## Executive Summary

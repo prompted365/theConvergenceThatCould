@@ -1,3 +1,5 @@
+> **DEPRECATED**: One-time notes from Jan 9. Archived 2026-02-14.
+
 # Dependencies Update Required
 
 To use the multi-stream correlation engine, you need to add the following dependency to your `package.json`:

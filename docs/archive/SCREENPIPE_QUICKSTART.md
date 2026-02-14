@@ -1,3 +1,5 @@
+> **DEPRECATED**: See SCREENPIPE_INTEGRATION.md in archive. Archived 2026-02-14.
+
 # Screenpipe OCR Timeline - Quick Start Guide
 
 Get started with the Screenpipe integration in under 5 minutes.
